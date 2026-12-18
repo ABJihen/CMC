@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<openerp>
+
+	<data noupdate="0">
+	<!-- TITRE ANNULATION -->
+		<record id="titre_mail_template" model="email.template">
+			<field name="name">Annulation Titre - Envoie par email</field>
+			<field name="model_id" ref="transit_titre_update_bis.model_transit_titre" />
+			<field name="email_from">noreply@cmctunisia.com</field>
+			<field name="email_to">${ctx['email_to']}</field>
+			<field name="email_cc">${ctx['email_cc']}</field>
+			<field name="auto_delete" eval="True" />
+			<field name="add_followers" eval="False" />
+			<field name="subject">[Odoo ${ctx['company_name']}] Annulation Titre ${ctx['titre']}</field>			
+            <!--field name="report_template" ref="purchase_cmc_update.purchase_request"/-->
+            <!--field name="report_name">Demande_Achat_${ctx['purchase_name']}</field-->
+            <field name="lang">fr_FR</field>
+			<field name="body_html">
+        <![CDATA[
+ 			
+			<div>
+				<div>
+
+				    <p>Bonjour,</p>
+				    
+				    <p>Please note the cancellation of the following title: </p>
+				
+				    <table style="width:80% !important; margin:auto !important;">
+					    <tr>
+					        <td width="50%">
+						        <ul style="list-style-type:square;">
+						  			<li><strong>Number n°</strong>: ${ctx['titre']}</li>
+						  			<li><strong>Company</strong>: ${ctx['company_name']}</li>
+						  			<li><strong>Bank</strong>: ${ctx['bank']}</li>
+						  			<li><strong>Date</strong>: ${ctx['date']}</li>
+						  			<li><strong>Customer</strong>: ${ctx['partner']}</li>
+						  			<li><strong>Amount</strong>: ${ctx['amount']} ${ctx['currency']}</li>
+						  			<li><strong>Reason</strong>: ${ctx['reason']}</li>
+								</ul>
+							</td>				      
+					    </tr>				    				    					    
+					</table>
+									
+					<br/><br/>
+					
+				  </div>
+			</div>
+			<br><br><br><br>
+			--
+			<p style="color:red;"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>
+			Cordialement
+			
+			 ]]>
+			</field>
+		</record>
+		
+		
+		<!-- TITRE CREATION -->
+		<record id="cr_titre_mail_template" model="email.template">
+			<field name="name">Creation Titre - Envoie par email</field>
+			<field name="model_id" ref="transit_titre_update_bis.model_transit_titre" />
+			<field name="email_from">noreply@cmctunisia.com</field>
+			<field name="email_to">${ctx['email_to']}</field>
+			<field name="email_cc">${ctx['email_cc']}</field>
+			<field name="auto_delete" eval="True" />
+			<field name="add_followers" eval="False" />
+			<field name="subject">[Odoo ${ctx['company_name']}] Creation Titre ${ctx['titre']}</field>			
+            <!--field name="report_template" ref="purchase_cmc_update.purchase_request"/-->
+            <!--field name="report_name">Demande_Achat_${ctx['purchase_name']}</field-->
+            <field name="lang">fr_FR</field>
+			<field name="body_html">
+        <![CDATA[
+ 			
+			<div>
+				<div>
+
+				    <p>Bonjour,</p>
+				    
+				    <p>Please note the creation of the following title: </p>
+				
+				    <table style="width:80% !important; margin:auto !important;">
+					    <tr>
+					        <td width="50%">
+						        <ul style="list-style-type:square;">
+						  			<li><strong>Number n°</strong>: ${ctx['titre']}</li>
+						  			<li><strong>Company</strong>: ${ctx['company_name']}</li>
+						  			<li><strong>Bank</strong>: ${ctx['bank']}</li>
+						  			<li><strong>Date</strong>: ${ctx['date']}</li>
+						  			<li><strong>Customer</strong>: ${ctx['partner']}</li>
+						  			<li><strong>Amount</strong>: ${ctx['amount']} ${ctx['currency']}</li>
+								</ul>
+							</td>				      
+					    </tr>				    				    					    
+					</table>
+									
+					<br/><br/>
+					
+				  </div>
+			</div>
+			<br><br><br><br>
+			--
+			<p style="color:red;"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>
+			Cordialement
+			
+			 ]]>
+			</field>
+		</record>
+	</data>
+</openerp>

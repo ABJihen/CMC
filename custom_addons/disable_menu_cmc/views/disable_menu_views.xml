@@ -1,0 +1,52 @@
+<openerp>
+    <data>
+        <record model='ir.ui.menu' id='crm.menu_report_crm_leads_tree'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+
+        <record model='ir.ui.menu' id='crm.menu_report_crm_opportunities_tree'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='crm.menu_report_crm_phonecalls_tree'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='sale.menu_report_product_all'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='purchase.menu_action_purchase_order_report_all'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='product_margin.menu_action_product_margin'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='stock.menu_report_stock_line_date'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='stock_account.menu_action_wizard_valuation_history'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='account.menu_action_account_invoice_report_all'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='account.menu_action_account_entries_report_all'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='account.menu_action_account_treasury_report_all'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='account_voucher.menu_action_sale_receipt_report_all'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <record model='ir.ui.menu' id='account.menu_action_analytic_entries_report'>
+            <field name="groups_id" eval="[(6,0,[ref('disable_menu_cmc.group_disable_menu')])]"/>
+        </record>
+        <menuitem name="Settings"
+            id="menu_setting"
+            sequence="500" groups="disable_menu_cmc.group_menu_companies"/>
+
+        <menuitem id="base.menu_res_company_global" parent="menu_setting" name="Companies" sequence="2"
+            groups="base.group_no_one,disable_menu_cmc.group_menu_companies"/>
+        <menuitem action="base.action_res_company_form" id="base.menu_action_res_company_form" parent="base.menu_res_company_global"/>
+
+    </data>
+</openerp>

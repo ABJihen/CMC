@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report.-->
+<openerp>
+<data>
+<template id="report_factureglobalepartner">
+  <t t-call="report.html_container">
+    <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="transit_cmc.style"/>
+        </style>
+        <br/><br/>               
+		
+    <span t-foreach="partner(data)" t-as="p">
+                <p> <b>Dated:</b> <span t-esc="get_start_date(data)"/> <b>Until :</b> <span t-esc="get_end_date(data)"/>
+                    <br/>
+                    <b>Region:</b> <span t-esc="p[1]"/>   <b>Customer : <span t-esc="p[0]"/></b>  
+                    <b>(<span t-if="p[2]== 'R'">
+                                    Résident
+				</span>    
+                                <span t-if="p[2]== 'N'">
+                                    Non Résident
+                                </span>)</b>                 
+                </p>
+		<br/>
+	   <table>
+	          <thead>
+                        <tr>
+                            <th width="5%">Quantity</th>
+                            <th width="25%">Designation Article</th>
+                            <th width="12%">Code NGP</th>
+                            <th width="8%">PU (EUR) </th>
+                            <th width="10%">Value (EUR) </th>
+                            <th width="8%">PU (TND)</th>
+                            <th width="12%">Value (TND)</th>
+                            <th width="12%">WEIGHT (KG)</th>                            
+			</tr>	
+		 </thead>
+		<t t-set="ngp" t-value="test"/>
+                <t t-set="q1" t-value="0"/>
+                <t t-set="p1" t-value="0"/>
+                <t t-set="v1" t-value="0"/>
+                <t t-set="p2" t-value="0"/>
+                <t t-set="v2" t-value="0"/>
+                <t t-set="q2" t-value="0"/>
+                <t t-set="tot" t-value="0"/>
+               <t t-set="tilte" t-value="t"/>
+		<tbody>
+		 <span t-foreach="lines_partner(data, p[0])" t-as="l"> 
+		        <span t-if="ngp==test">
+                             <t t-set="ngp" t-value="l[4]"/>
+                             <t t-set="title" t-value="l[3]"/>
+                         </span>
+<t t-set="q3" t-value="l[3]"/>
+			 <span t-if="ngp!=l[4]">
+<t t-if="q1>0">
+                             <tr>
+                                <td><b><span t-esc="q1"/></b></td>
+                                <td><b><span t-esc="title"/></b></td>
+                                <td><b><span t-esc="ngp"/></b></td>
+                                <td><b><span t-esc="formatLang(p1/tot, digits=2)"/></b></td>
+                                <td><b><span t-esc="formatLang(v1, digits=2)"/></b></td>
+                                <td><b><span t-esc="formatLang(p2/tot, digits=3)"/></b></td>
+                                <td><b><span t-esc="formatLang(v2, digits=3)"/></b></td>
+                                <td><b><span t-esc="q2"/></b></td>
+                             </tr>
+</t>
+                             <t t-set="ngp" t-value="l[4]"/>
+			     <t t-set="title" t-value="l[3]"/>
+                             <t t-set="q1" t-value="0"/>
+<t t-set="q3" t-value="0"/>
+                             <t t-set="p1" t-value="0"/>
+                             <t t-set="v1" t-value="0"/>
+                             <t t-set="p2" t-value="0"/>
+                             <t t-set="v2" t-value="0"/>
+                             <t t-set="q2" t-value="0"/>
+                             <t t-set="tot" t-value="0"/>
+
+                         </span>
+<t t-if="l[1]>0">
+                             <tr>
+                                <td><span t-esc="l[1]"/><t t-set="q1" t-value="q1+l[1]"/></td>
+                                <td><span t-esc="l[2]"/></td>
+				<td><span t-esc="l[4]"/></td>
+                                <td><span t-esc="formatLang((l[5] / l[1]), digits=2)"/><t t-set="p1" t-value="(p1+(l[5] / l[1]))"/></td>
+                                <td><span t-esc="formatLang(l[5] , digits=2)"/><t t-set="v1" t-value="v1+l[5]"/></td>
+                                <td><span t-esc="formatLang((l[6] / l[1]), digits=3)"/><t t-set="p2" t-value="(p2+(l[6] / l[1]))"/></td>
+                                <td><span t-esc="formatLang(l[6], digits=3)"/><t t-set="v2" t-value="v2+l[6]"/></td>
+				<td><span t-if="l[7]&gt;0"><span t-esc="formatLang((l[8]/l[7])*l[1])"/><t t-set="q2" t-value="q2+((l[8]/l[7])*l[1])"/></span></td>
+                             </tr></t> 
+			  <t t-set="tot" t-value="tot+1"/>   
+	           </span>
+		  <tr>
+                                <td><b><span t-esc="q1"/></b></td>                     
+                                <td><b><span t-esc="q3"/></b></td>
+                                <td><b><span t-esc="ngp"/></b></td>
+                                <td><b><span t-esc="formatLang(p1/tot, digits=2)"/></b></td>
+                                <td><b><span t-esc="formatLang(v1, digits=2)"/></b></td>
+                                <td><b><span t-esc="formatLang(p2/tot, digits=3)"/></b></td>
+                                <td><b><span t-esc="formatLang(v2, digits=3)"/></b></td>
+                                <td><b><span t-esc="q2"/></b></td>
+                    </tr>
+                    <tr>
+		        <td><b>Total:</b></td>
+                        <td/>
+                        <td/>
+                        <td/>
+                        <td><b><u><span t-esc="formatLang(total_eur(data, p[0]),digits=2)"/></u></b></td>
+                        <td/>
+                        <td><b><u><span t-esc="formatLang(total_tnd(data, p[0]),digits=3)"/></u></b></td>
+                        <td/>
+                     </tr>
+	     </tbody>
+        </table>
+	<br/>
+	          <p> 
+                    STOPPED THIS BILL IN THE SUM OF:
+                    <span t-if="p[2]=='R'">
+                        <span t-esc="amount_to_text_fr((total_tnd(data, p[0])),'DINARS')"/>
+		    </span>
+		    <span t-if="p[2]=='N'">	
+                        <span t-esc="amount_to_text_fr((total_eur(data, p[0])),'EUROS')"/>
+                    </span>  
+                    <br/>
+                    GROSS WEIGHT: <span t-esc="poids(data, p[0])"/>
+                    <br/>
+                    PARCEL NUMBER: <span t-esc="nb_colis(data, p[0])"/>
+                    <br/>
+                    PAYMENT: VIREMENT BANCAIRE A VUE <br/>
+                    DELIVERY MODE: CF 
+                    <br/>                
+                    TOTAL DISCOUNT:  
+                    <span t-if="p[2]=='R'">
+                       <span t-esc="formatLang(total_remise(data,p[2],p[0]),digits=3)"/>
+		    </span>
+                    <span t-if="p[2]=='N'">
+                        <span t-esc="formatLang(total_remise(data,p[2],p[0]),digits=2)"/>
+		    </span>  
+                </p>
+       <p style="page-break-after:always;"/>
+   </span>
+
+    </div>
+  </t>
+ </t>
+</template>
+</data>
+</openerp>
+ 
+ 

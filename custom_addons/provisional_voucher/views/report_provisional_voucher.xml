@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_provisional_voucher_document">
+    <t t-call="report.external_layout">
+        <div class="page">
+            <br/>
+            <h4 class="text-center">
+                <strong >PROVISIONAL VOUCHER OF PAYMENT</strong>:
+                <span t-field="o.sequence"/><br/>
+                <p class="text-right"><strong>Date: </strong> <span t-field="o.date"/></p>
+
+            </h4>
+            <br></br><br></br>
+            <strong>Payment Term</strong>:
+            <span t-field="o.payment_term"/><br/>
+            <strong>Reference</strong>:
+            <span t-field="o.reference"/><br/>
+            <strong>Bank</strong>:
+            <span t-field="o.bank"/><br/>
+            <strong>Amount</strong>:
+            <span t-field="o.amount"/><br/>
+            <strong>Porter</strong>:
+            <span t-field="o.porter"/><br/>
+            <strong>Beneficiary</strong>:
+            <span t-field="o.beneficiary"/><br/>
+            <strong>Observation</strong>:
+            <span t-field="o.observation"/>
+            <br/><br/><br/>
+            <br/><br/><br/>
+            <br/><br/><br/>
+
+            <table class="table table-bordered">
+                <tr>
+                    <th class="text-center" width="33%">Porter</th>
+                    <th class="text-center" width="33%">Financial</th>
+                    <th class="text-center" width="33%">Direction</th>
+                </tr>
+                <tr>
+                    <td><br/><br/><br/><br/></td>
+                    <td><br/><br/><br/><br/></td>
+                    <td><br/><br/><br/><br/></td>
+                </tr>
+            </table>
+        </div>
+    </t>
+</template>
+
+<template id="report_provisional_voucher">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'create_uid.lang', 'provisional_voucher.report_provisional_voucher_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

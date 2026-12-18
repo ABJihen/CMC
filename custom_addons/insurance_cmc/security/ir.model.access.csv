@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_account_assurance,access.account.assurance,model_account_assurance,base.group_user,1,0,0,0
+access_paiement_confirmed,access.paiement.confirmed,model_paiement_confirmed,base.group_user,1,0,0,0
+access_commercial_balance,access.commercial.balance,model_commercial_balance,base.group_user,1,0,0,0

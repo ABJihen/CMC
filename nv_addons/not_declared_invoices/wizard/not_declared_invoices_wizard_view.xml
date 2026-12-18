@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	
+
+
+		 <!-- WIZARD -->
+         <record id="report_not_declared_invoices_wizard_form_view" model="ir.ui.view">
+            <field name="name">report.not.declared.invoices.wizard.form</field>
+            <field name="model">not.declared.invoices.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                        <field name="type_declaration" />
+                        <field name="refund" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight" />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Not Declared Invoices"
+            res_model="not.declared.invoices.wizard"
+            src_model="not.declared.invoices"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_not_declared_invoices_act_window"/>
+            
+            
+        <menuitem action="report_not_declared_invoices_act_window" id="menu_action_not_declared_invoices" name="Not Declared Invoices" sequence="11" parent="transit_cmc.menu_finance_transit" groups="transit_cmc.group_transit_user_cmc"/>
+        <!--groups="accounting_reporting.group_customer_turnover"-->
+
+
+    </data>
+</openerp>

@@ -1,0 +1,52 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* product_web
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-07 15:21+0000\n"
+"PO-Revision-Date: 2025-04-07 15:21+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_web
+#: view:product.template:product_web.view_product_template_form
+msgid "Accounting"
+msgstr "Comptabilité"
+
+#. module: product_web
+#: field:product.template,most_sold:0
+msgid "Most Sold"
+msgstr "Plus Vendu"
+
+#. module: product_web
+#: model:ir.model,name:product_web.model_product_template
+msgid "Product Template"
+msgstr "Modèle d'article"
+
+#. module: product_web
+#: model:res.groups,name:product_web.group_product_web
+msgid "Product Web"
+msgstr "Produit Web"
+
+#. module: product_web
+#: view:product.template:product_web.view_product_template_form
+msgid "Web"
+msgstr "Web"
+
+#. module: product_web
+#: field:product.template,web_description:0
+msgid "Web Description"
+msgstr "Description Web"
+
+#. module: product_web
+#: field:product.template,web_price:0
+msgid "Web Price"
+msgstr "Prix Web"
+

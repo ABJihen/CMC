@@ -1,0 +1,102 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* edit_date_done_picking
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-10 13:28+0000\n"
+"PO-Revision-Date: 2024-10-10 13:28+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:268
+#, python-format
+msgid "%s-%s-return"
+msgstr "%s-%s-retour"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:62
+#, python-format
+msgid "Back order <em>%s</em> <b>created</b>."
+msgstr "Bon de retour <em>%s</em> <b>crée</b>."
+
+#. module: edit_date_done_picking
+#: field:stock.picking,date_delivery:0
+msgid "Date of Delivery"
+msgstr "Date livraison"
+
+#. module: edit_date_done_picking
+#: field:stock.picking,invoicing:0
+msgid "Direct invoicing"
+msgstr "Facturation directe"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:162
+#, python-format
+msgid "Error"
+msgstr "Erreur"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:310
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: edit_date_done_picking
+#: model:ir.model,name:edit_date_done_picking.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:320
+#, python-format
+msgid "Please specify at least one non-zero quantity."
+msgstr "Merci d'indiquer au moins une quantité non nulle."
+
+#. module: edit_date_done_picking
+#: model:ir.model,name:edit_date_done_picking.model_stock_return_picking
+msgid "Return Picking"
+msgstr "Retour de marchandise"
+
+#. module: edit_date_done_picking
+#: model:ir.model,name:edit_date_done_picking.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:162
+#, python-format
+msgid "The roundings of your Unit of Measures %s on the move vs. %s on the product don't allow to do these operations or you are not transferring the picking at once. "
+msgstr "Les arrondis des unités de mesure (%s dans le mouvement et %s dans l'article) ne permettent pas de faire ces opérations ; ou vous ne transférez pas la préparation en une seule fois."
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:284
+#, python-format
+msgid "Warning !"
+msgstr "Attention !"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:320
+#, python-format
+msgid "Warning!"
+msgstr "Attention!"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:284
+#, python-format
+msgid "You have manually created product lines, please delete them to proceed"
+msgstr "Vous avez ajouté des lignes de produit manuellement : veuillez les supprimer pour continuer"
+
+#. module: edit_date_done_picking
+#: code:addons/edit_date_done_picking/stock_cmc.py:311
+#, python-format
+msgid "new qty > move line qty"
+msgstr "new qty > move line qty"
+

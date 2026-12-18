@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data> 
+<template id="style">  
+  		table.mystyle{  
+                                border:0px; 
+                                font-size:90%;
+                                }
+                        td{
+                                border-collapse:collapse;  
+                                border-right:1px solid #000000;
+				border-left:1px solid #000000;  
+				border-bottom:1px solid #000000;
+				border-top:1px solid #000000;
+				padding:5px;
+                                }
+                        th{
+                                border-collapse:collapse;
+				border-top:1px solid #000000;
+                                border-right:1px solid #000000;
+				border-left:1px solid #000000;
+                                border-bottom:1px solid #000000;
+				padding:5px;
+				text-align:center;
+                                } 
+</template>     
+<template id="report_dailyreport">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+	 <style type="text/css">
+            <t t-call="crm_cmc.style"/>
+        </style>
+	<p><b>Date: <span t-field="o.date"/></b></p>
+	<p align="center"><b>Daily Report Salesman</b></p>
+	<p><b>Name Customer:</b> <span t-field="o.partner_id"/></p>
+	<p><b>Locality:</b> <span t-field="o.locality"/></p>
+	<p><b>Contact:</b> <span t-field="o.user_id"/></p>
+	<p><b>Reason Visit:</b> <span t-field="o.reason_visit"/></p>
+	<p><b>Observation:</b> <span t-field="o.observation"/></p>
+	<br /><br /><br />
+        <p align="center"><b>Signature Responsible Commercial</b></p>
+      </div>
+      </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

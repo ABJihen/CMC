@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            string="Invoice NGP" 
+            id="action_report_invoice_supplier_ngp" 
+            model="account.invoice" 
+            name="invoice_supplier_ngp.report_accountinvoicengp" 
+            file="invoice_supplier_ngp.report_accountinvoicengp" 
+            report_type="qweb-pdf"
+        />
+
+       
+    </data>
+</openerp>

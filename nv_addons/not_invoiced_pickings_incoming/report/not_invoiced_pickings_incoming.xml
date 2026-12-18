@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+  <data>
+
+        <record id="action_not_invoiced_pickings_incoming" model="ir.actions.report.xml">
+	          <field name="name">Export Not Invoiced Picking Incoming</field>
+	          <field name="model">stock.picking</field>
+	          <field name="type">ir.actions.report.xml</field>
+	          <field name="report_name">not.invoiced.pickings.incoming</field>
+	          <field name="report_type">xls</field>
+	          <field name="auto" eval="False"/>
+        </record>
+
+
+  </data>
+</openerp>

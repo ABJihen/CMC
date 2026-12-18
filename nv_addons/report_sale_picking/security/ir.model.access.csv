@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_pickings_turnover_wizard,access.pickings.turnover.wizard,model_report_pickings_turnover_wizard,base.group_user,1,0,0,0
+access_report_pickings_turnover,access.report.pickings.turnover,model_report_pickings_turnover,base.group_user,1,0,0,0

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+	
+	
+		<record model="ir.ui.view" id="sale_order_form2">
+			<field name="name">sale.order.form</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale_cmc.cmc_view_order_form"/>
+            <field name="arch" type="xml">  								
+				 <xpath expr="////page/field/tree/field[@name='discount']" position="replace">                                      
+                    <field name="discount" groups="base.group_prix_unit_visible,sale_line_discount.apply_discount" on_change="onchange_discount(discount,context)"/>		
+				 	<field name="discount_amt" readonly="1"/>	
+                </xpath>
+				 	 	
+			</field>
+		</record>
+		
+		
+		
+
+	</data>
+</openerp>

@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+
+<!--record id="view_account_journal_form_inherit" model="ir.ui.view">
+        <field name="name">account.journal.form</field>
+        <field name="model">account.journal</field>
+        <field name="inherit_id" ref="account.view_account_journal_form"/>
+        <field name="arch" type="xml">
+            <field name="type" position="after">
+                <field name="unpaid_supp_journal_id"/>
+                <field name="discount_supp_journal_id"/>
+            </field>
+           
+        </field>
+    </record-->
+	
+<!-- Account Voucher supplier-->  
+       <record id="inherit_view_vendor_payment_form" model="ir.ui.view">
+            <field name="name">account.voucher</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="account_voucher.view_vendor_payment_form"/>
+            <field name="arch" type="xml">
+            <button name="proforma_voucher" position="after">
+                    <button name="action_unpaid_supp_voucher" string="Unpaid" type="object" attrs="{'invisible': ['|', ('state', '!=', 'posted'),('code', 'not in', ['T180', 'T150', 'T120', 'T30', 'T45', 'T60', 'T90', 'TAV', 'AVAL','CHAV','CHAVE', 'TREUR'])]}" class="oe_highlight" />
+                    <!--button name="action_unpaid_discount_supp_voucher" string="Unpaidd Discount Bill" type="object" attrs="{'invisible': ['|',('state', '!=', 'posted'),('code', 'not in', ['T180', 'T150', 'T120', 'T30', 'T45', 'T60', 'T90', 'TAV', 'AVAL', 'TREUR'])]}" class="oe_highlight"/-->
+
+                      </button>
+                 
+                   
+            </field>
+        </record>
+
+
+   
+       
+
+
+
+      
+</data>
+</openerp>
+
+
+
+

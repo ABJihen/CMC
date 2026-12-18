@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="0">
+        <record forcecreate="1" id="seq_type_credit_letter" model="ir.sequence.type">
+            <field name="name">Credit Letter seq</field>
+            <field name="code">credit.letter.seq</field>
+        </record>
+        
+        <record forcecreate="1" id="seq_credit_letter" model="ir.sequence">
+            <field name="name">Credit Letter Sequence</field>
+            <field name="code">credit.letter.seq</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sCL</field>
+        </record>
+        
+	
+
+    </data>
+</openerp> 
+ 

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+
+		<template id="layout_footer_invoice_mail" inherit_id="report_qweb_invoice_mail.layout_footer_invoice_mail">
+			<xpath expr="//span[@t-if='not o.payment_term.name']" position="after">
+				<span t-if="o.partner_id.rib_domiciliation">
+					<br />
+					<b>RIB</b>
+					:
+					<span t-if="o.partner_id.resident=='N'">
+						<span t-field="o.partner_id.bank_domicilation_id" />
+					</span>
+					<span t-if="o.partner_id.resident=='R'">
+						<span t-field="o.partner_id.resident_bank_id" />
+					</span>
+					<span t-field="o.partner_id.rib_domiciliation" />
+				</span>
+			</xpath>
+		</template>
+		
+		<template id="layout_footer_invoice_mail_stampless" inherit_id="report_qweb_invoice_mail_stampless.layout_footer_invoice_mail">
+			<xpath expr="//span[@t-if='not o.payment_term.name']" position="after">
+				<span t-if="o.partner_id.rib_domiciliation">
+					<br />
+					<b>RIB</b>
+					:
+					<span t-if="o.partner_id.resident=='N'">
+						<span t-field="o.partner_id.bank_domicilation_id" />
+					</span>
+					<span t-if="o.partner_id.resident=='R'">
+						<span t-field="o.partner_id.resident_bank_id" />
+					</span>
+					<span t-field="o.partner_id.rib_domiciliation" />
+				</span>
+			</xpath>
+		</template>
+		
+		<template id="layout_footer_invoice" inherit_id="report_qweb_invoice_template_d.layout_footer_invoice">
+			<xpath expr="//span[@t-if='o.payment_term.name']" position="after">
+				<span t-if="o.partner_id.rib_domiciliation">
+					<br />
+					RIB
+					:
+					<span t-if="o.partner_id.resident=='N'">
+						<span t-field="o.partner_id.bank_domicilation_id" />
+					</span>
+					<span t-if="o.partner_id.resident=='R'">
+						<span t-field="o.partner_id.resident_bank_id" />
+					</span>
+					<span t-field="o.partner_id.rib_domiciliation" />
+				</span>
+			</xpath>
+		</template>
+	</data>
+</openerp>

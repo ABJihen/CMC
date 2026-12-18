@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<!--layout HEADEAR and fOOTER-->
+<template id="layout_transfer">
+<t t-name="payment_order.transfer_order">
+  <t t-if="o and 'company_id' in o">
+    <t t-set="company" t-value="o.company_id"/>
+  </t>
+
+  <t t-if="not o or not 'company_id' in o">
+    <t t-set="company" t-value="res_company"/>
+  </t>
+    <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+
+    <t t-call="payment_order.layout_header_transfer"/>
+    <t t-raw="0"/>
+  <t t-call="payment_order.layout_footer_transfer"/>
+</t>
+</template>
+<!--layout HEADEAR-->
+<template id="layout_header_transfer">
+<t t-name="payment_order.layout_header">
+   <div class="header">
+       <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+               <t t-foreach="docs" t-as="o">
+
+           <span t-if="o.order_type=='transfer_order_simple'">
+               <span t-if="o.with_negociation">
+                    <h3> AVEC NEGOCIATION </h3>
+               </span>
+           </span>
+	 <span t-if="o.order_type in ('transfer_order_C_D_fin_cur', 'transfer_order_C_D')">
+               <h3> CONTRE DOCUMENTS </h3>
+           </span>
+
+
+           <table class="table_header">
+                <tr>
+                    <td class="td_header" rowspan="2">
+                        BANQUE INTERNATIONALE ARABE DE TUNISIE
+                        Société anonyme au capital de 100.000.000 Dinars
+                        Siège social :70-72 avenue Habib Bourguiba –Tunis
+                        Tél : 340-733*Telex : 12396*-13090-13091BIATUN
+                        RC Tunis 38.852-B.Postal 169- C.P. 1015
+                    </td>
+                    <td class="td2_header">
+                        ORDRE  DE VIREMENT POUR
+                    </td>
+                </tr>
+               <span t-if="o.order_type  in ('transfer_order_financial_currency','transfer_order_C_D_fin_cur') ">
+               <tr><td class="td3_header">FINANCEMENT EN DEVISE</td></tr>
+               </span>
+
+           </table>
+	<br/>
+               </t>
+   </div>
+</t>
+</template>
+
+<!--layout FOOTER Invoice Mail-->
+<template id="layout_footer_transfer">
+<t t-name="payment_order.layout_footer_transfer">
+    <div class="footer">
+        <style type="text/css">
+             <t t-call="payment_order.style"/>
+        </style>
+        <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+
+   </div>
+</t>
+</template>
+
+</data>
+</openerp>

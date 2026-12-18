@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+       
+        <report
+            id="report_turnover_insurance"
+            model="indicator.turnover.insurance"
+            string="Impression Turnover Insurance"
+            report_type="qweb-pdf"
+            name="report_limite_credit.report_turnover_insurance"
+            file="report_limite_credit.report_turnover_insurance"
+        />
+
+        <record id="paperformat_report_insurance" model="report.paperformat">
+		            <field name="name">Rapport Assurance</field>
+		            <field name="default" eval="True"/>
+		            <field name="format">A4</field>
+		        	<field name="page_height">0</field>
+		        	<field name="page_width">0</field>
+		            <field name="orientation">Portrait</field>
+		            <field name="margin_top">45</field>
+		            <field name="margin_bottom">23</field>
+		            <field name="margin_left">5</field>
+		            <field name="margin_right">5</field>
+		            <field name="header_line" eval="False"/>
+		            <field name="header_spacing">40</field>
+		            <field name="dpi">90</field>
+		        </record>
+		
+		        
+		        <record id="report_turnover_insurance" model="ir.actions.report.xml">
+		            <field name="paperformat_id" ref="report_limite_credit.paperformat_report_insurance"/>
+		        </record>
+
+    </data>
+</openerp>
+
+
+

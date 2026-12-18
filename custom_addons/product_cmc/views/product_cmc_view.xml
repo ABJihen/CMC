@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+<data>
+    <record model="ir.ui.view" id="view_product_category_form1">
+      <field name="name">product.category.form.inherit1</field>
+      <field name="model">product.category</field>
+      <field name="inherit_id" ref="product.product_category_form_view"/>
+      <field name="arch" type="xml">    
+        <xpath expr="//group[@name='parent']/field[@name='type']" position="after"> 
+            <field name="code_ngp" />  
+            <field name="classe"/>   
+            <field name="poids" />
+            <field name="colis"/>             
+        </xpath>     
+      </field>
+    </record>
+    <record model="ir.ui.view" id="view_product_template_form">
+        <field name="name">product.template.inherit1</field>
+        <field name="model">product.template</field>       
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <data>
+                <page string="Accounting" groups="account.group_account_invoice" position="replace">
+                    <page string="Accounting" groups="account.group_account_invoice">                      
+                        <group name="properties">
+                            <group>
+                                <field name="property_account_income" domain="[('type','=','other')]" groups="account.group_account_user"/>
+                                <field name="taxes_id" colspan="2" widget="many2many_tags"/>
+                            </group>
+                            <group>
+                                <field name="property_account_expense" domain="[('type','=','other')]" groups="account.group_account_user"/>
+                                <field name="supplier_taxes_id" colspan="2" widget="many2many_tags"/>
+                            </group>
+                        </group>
+                    </page>
+                </page>
+
+                <field name="active" position="after">
+                    <field name="baracode_cmc" string="CMC Barcode"/>                    
+                    <field name="code_ngp" string="Code NGP"/>
+                </field>  
+                            
+                <field name="uom_po_id" position="after">
+                    <field name="stock_min"/>
+                    <field name="stock_security"/>
+                </field>         
+            </data>
+        </field>
+    </record>
+    <record id="view_change_purchase_cost_price" model="ir.ui.view">
+            <field name="name">Change Purchase Cost Price</field>
+            <field name="model">stock.change.purchase.cost.price</field>
+            <field name="arch" type="xml">
+              <form string="Change Purchase Cost Price" version="7.0">
+                  <separator string="Change Purchase Cost Price"/>
+                  <group>
+                      <field name="new_purchase_cost_price" string="Purchase Cost Price"/>
+                  </group>
+                  <footer>
+                      <button name="change_purchase_cost_price" string="_Apply" type="object" class="oe_highlight"/>
+                      or
+                      <button string="Cancel" class="oe_link" special="cancel" />
+                  </footer>
+              </form>
+            </field>
+        </record>
+     <record id="action_view_change_purchase_cost_price" model="ir.actions.act_window">
+            <field name="name">Change Purchase Cost Price</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">stock.change.purchase.cost.price</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_change_purchase_cost_price"/>
+            <field name="target">new</field>
+        </record>
+       <!-- <record id="view_template_property_cmc_form" model="ir.ui.view">
+            <field name="name">product.template.stock.property.form.inherit</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="stock_account.view_template_property_form"/>
+            <field name="arch" type="xml">                          
+                <field name="standard_price" position="replace">                    
+                    <field name="standard_price" readonly="1" widget="monetary" options="{'currency_field': 'company_currency_id'}"  attrs="{'readonly':['&amp;', ('valuation','=','real_time'), ('cost_method', 'in', ['standard', 'average'])]}" groups="product_cmc.group_standard_price" nolabel="1"/>
+                </field>   
+                
+                <field name="cost_method" position="after">    
+                    <field name="company_currency_id" invisible="True"/>   
+                    <label string="Purchase Cost Price" for="purchase_cost_price" align="1.0" groups="product_cmc.group_standard_price"/>
+                      <div groups="base.group_user">
+                        <field name="purchase_cost_price" readonly="1" widget="monetary" options="{'currency_field': 'company_currency_id'}"  nolabel="1" attrs="{'readonly':['&amp;', ('valuation','=','real_time'), ('cost_method', 'in', ['standard', 'average'])]}" groups="product_cmc.group_standard_price"/>
+			                <button name="%(action_view_change_purchase_cost_price)d" string="- update"
+                            type="action" attrs="{'invisible':[('cost_method','&lt;&gt;','average')]}"
+                            class="oe_link" groups="product_cmc.group_standard_price"/>
+                      </div>
+                </field>                 
+            </field>
+        </record>-->
+
+    <record model="ir.ui.view" id="view_product_only_form1">
+        <field name="name">product.form.inherit1</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <data>
+                <xpath expr="/form/*" position="before">
+                    <header>
+                        <button string='Synchronize Product' name="product_synchronize" type="object" class="oe_highlight"
+                                confirm="Are you sure you want to synchronize this Product ?" groups="product_cmc.group_synchronize_product"/>
+                    </header>
+                </xpath>
+
+
+                <!--<field name="ean13" position="replace"/>-->
+                <field name="default_code" position="replace"/>
+                <div class="oe_title" position="replace">
+                    <div class="oe_title" style="width: 390px;">
+                      <field name="id" invisible="1"/>
+                        <label class="oe_edit_only" for="default_code" string="Internal number"/>
+                        <field name="default_code" required="1"  attrs="{'readonly': [('id', '!=', False)]}" />                       
+                        <label class="oe_edit_only" for="name" string="Product Name"/> 
+                        <field name="name"/>
+                        <label for="categ_id" class="oe_edit_only"/>
+                        <field name="categ_id"/>                       
+                    </div>  
+                </div>
+
+                <field name="active" position="after">
+
+                    <field name="ean13"/>
+                </field>
+
+                <field name="standard_price" position="replace">
+                    <field name="standard_price" readonly="1" widget="monetary" options="{'currency_field': 'company_currency_id'}"  attrs="{'readonly':['&amp;', ('valuation','=','real_time'), ('cost_method', 'in', ['standard', 'average'])]}" groups="product_cmc.group_standard_price" nolabel="1"/>
+                </field>
+
+                <field name="cost_method" position="after">
+                    <field name="company_currency_id" invisible="True"/>
+                    <label string="Purchase Cost Price" for="purchase_cost_price" align="1.0" groups="product_cmc.group_standard_price"/>
+                      <div groups="base.group_user">
+                        <field name="purchase_cost_price" readonly="1" widget="monetary" options="{'currency_field': 'company_currency_id'}"  nolabel="1" attrs="{'readonly':['&amp;', ('valuation','=','real_time'), ('cost_method', 'in', ['standard', 'average'])]}" groups="product_cmc.group_standard_price"/>
+                      </div>
+                </field>
+            </data>
+        </field>
+    </record>
+  
+    <record model="ir.ui.view" id="view_product_only_form2">
+        <field name="name">product.template</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product_cmc.view_product_only_form1" />
+        <field name="groups_id" eval="[(6, 0, [ref('__export__.res_groups_120')])]"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='default_code']" position="replace">
+                 <field name="default_code" required="1"/>
+            </xpath>
+        </field>
+    </record>
+  
+
+    <record model="ir.ui.view" id="view_product_form2">
+        <field name="name">product.inherit1</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_normal_form_view"/>
+        <field name="arch" type="xml">
+            <data>               
+
+                <!--<field name="ean13" position="replace"/>-->
+                <field name="default_code" position="replace"/> 
+                <div class="oe_title" position="replace">
+                    <div class="oe_title" style="width: 390px;">
+                      <field name="id" invisible="1"/>
+                        <label class="oe_edit_only" for="default_code" string="Internal number"/>   
+                        <field name="default_code" required="1" attrs="{'readonly': [('id', '!=', False)]}"/>                       
+                        <label class="oe_edit_only" for="name" string="Product Name"/> 
+                        <field name="name"/>
+                        <label for="categ_id" class="oe_edit_only"/>
+                        <field name="categ_id"/>                       
+                    </div>  
+                </div>
+                <field name="standard_price" position="replace">
+                    <field name="standard_price" readonly="1" widget="monetary" options="{'currency_field': 'company_currency_id'}"  attrs="{'readonly':['&amp;', ('valuation','=','real_time'), ('cost_method', 'in', ['standard', 'average'])]}" groups="product_cmc.group_standard_price" nolabel="1"/>
+                </field>
+
+                <field name="cost_method" position="after">
+                    <field name="company_currency_id" invisible="True"/>
+                    <label string="Purchase Cost Price" for="purchase_cost_price" align="1.0" groups="product_cmc.group_standard_price"/>
+                      <div groups="base.group_user">
+                        <field name="purchase_cost_price" readonly="1" widget="monetary" options="{'currency_field': 'company_currency_id'}"  nolabel="1" attrs="{'readonly':['&amp;', ('valuation','=','real_time'), ('cost_method', 'in', ['standard', 'average'])]}" groups="product_cmc.group_standard_price"/>
+			                <button name="%(action_view_change_purchase_cost_price)d" string="- update"
+                            type="action" attrs="{'invisible':[('cost_method','&lt;&gt;','average')]}"
+                            class="oe_link" groups="product_cmc.group_edit_standard_price"/>
+                      </div>
+                </field>
+            </data>
+        </field>
+    </record> 
+
+     <record id="product_search_iherit_form_view" model="ir.ui.view">
+            <field name="name">product.search.form</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_search_form_view"/>
+            <field name="arch" type="xml">
+                <field name="categ_id" position="after">
+                    <field name="loc_rack"/>
+                </field>
+                <group string='Group by...' position="inside">
+                    <filter string="Rack" name="groupby_locrack" domain="[]"
+                            context="{'group_by' : 'loc_rack'}"/>
+                </group>
+            </field>
+        </record>
+
+   <record id="cmc_product_product_tree_view" model="ir.ui.view">
+            <field name="name">product.product.tree</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_product_tree_view"/>
+            <field name="arch" type="xml">
+                <field name="ean13" position="replace">
+                    <field name="baracode_cmc"/>
+                </field>
+                <field name="name" position= "after">
+                    <field name="classe"/>
+                    <field name="categ_id"/>
+                    <field name="loc_rack"/>
+                </field>
+                <field name="state" position= "before">
+                    <field name="standard_price" groups="product_cmc.group_standard_price"/>
+                    <field name="purchase_cost_price" groups="product_cmc.group_standard_price"/>
+                    <field name="last_purchase_price" groups="product_cmc.group_standard_price"/>
+                    <field name="last_inventory_date"/>
+                </field>
+            </field>
+        </record>
+   
+   <record id="view_template_property_form_new" model="ir.ui.view">
+    <field name="name">product.template.stock.property.form.new.inherit</field>
+    <field name="model">product.template</field>
+    <field name="inherit_id" ref="stock.view_template_property_form"/>
+    <field name="arch" type="xml">
+        <field name="virtual_available" position='after'>
+            <field name="incoming_order_qty" class="oe_inline"/>
+            <field name="forecasted_qty" class="oe_inline"/>
+        </field>
+             <group string="Stock and Expected Variations" position="replace">
+                <group string="Stock and Expected Variations" attrs="{'invisible': [('type', '=', 'service')]}" groups="base.group_user">
+
+                        <label for="qty_available"/>
+                            <div>
+                                <field name="qty_available" class="oe_inline"/>
+                                <button name="%(stock.action_view_change_product_quantity)d" string="⇒ Update"
+                                    type="action"
+                                    class="oe_link" groups="product_cmc.group_inventory_per_product" />
+                            </div>
+                        <label for="incoming_qty"/>
+                            <div>
+                                <field name="incoming_qty" class="oe_inline"/>
+                                <button string="⇒ Request Procurement" name="%(stock.act_make_procurement)d" type="action" class="oe_link"/>
+                            </div>
+                        <field name="virtual_available"/>
+                    </group>
+        </group>
+    </field>
+</record>
+
+    <report header='False' auto="True" id="report_code_barre" model="product.product" name="code_barre" string="CMC barcode " rml="product_cmc/report/code_barre.rml" /> 
+
+
+
+
+
+
+</data>
+</openerp>
+
+

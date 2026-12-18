@@ -1,0 +1,276 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* provisional_voucher
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-11-23 10:23+0000\n"
+"PO-Revision-Date: 2016-11-23 10:23+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,amount:0
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Amount"
+msgstr "Montant"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,bank:0
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Bank"
+msgstr "Banque"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,beneficiary:0
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Beneficiary"
+msgstr "Bénéficiaire"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: provisional_voucher
+#: selection:provisional.voucher,state:0
+msgid "Cancel"
+msgstr "Annulé"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: provisional_voucher
+#: help:provisional.voucher,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: provisional_voucher
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Date:"
+msgstr "Date :"
+
+#. module: provisional_voucher
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Direction"
+msgstr "Direction"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+#: selection:provisional.voucher,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+msgid "Draft Provisional Voucher"
+msgstr "Bon provisoire brouillon"
+
+#. module: provisional_voucher
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Financial"
+msgstr "Financier"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+msgid "Group By..."
+msgstr "Grouper par..."
+
+#. module: provisional_voucher
+#: help:provisional.voucher,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: provisional_voucher
+#: field:provisional.voucher,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: provisional_voucher
+#: help:provisional.voucher,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: provisional_voucher
+#: field:provisional.voucher,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: provisional_voucher
+#: help:provisional.voucher,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,sequence:0
+msgid "Number Provisional Voucher"
+msgstr "Numéro"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,observation:0
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Observation"
+msgstr "Motif"
+
+#. module: provisional_voucher
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "PROVISIONAL VOUCHER OF PAYMENT"
+msgstr "BON PROVISOIRE DE RÉGLEMENT  N°"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,payment_term:0
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Payment Term"
+msgstr "Mode de paiement"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,porter:0
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Porter"
+msgstr "Porteur"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_form
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: provisional_voucher
+#: model:ir.actions.act_window,name:provisional_voucher.action_provisional_voucher
+#: model:ir.actions.report.xml,name:provisional_voucher.provisional_voucher
+#: model:ir.model,name:provisional_voucher.model_provisional_voucher
+#: model:ir.ui.menu,name:provisional_voucher.menu_provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_form
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_tree
+#: model:res.groups,name:provisional_voucher.group_provisional_voucher
+msgid "Provisional Voucher"
+msgstr "Bon provisoire"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,reference:0
+#: view:website:provisional_voucher.report_provisional_voucher_document
+msgid "Reference"
+msgstr "Référence"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+msgid "Search Provisional Voucher"
+msgstr "Chercher Bon provisoire"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+#: field:provisional.voucher,state:0
+msgid "Status"
+msgstr "État"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_form
+msgid "Validate"
+msgstr "Valider"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+#: selection:provisional.voucher,state:0
+msgid "Validated"
+msgstr "Validé"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_form
+msgid "Confirm"
+msgstr "Confirmer"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+#: selection:provisional.voucher,state:0
+msgid "Confirmed"
+msgstr "Confirmé"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+#: selection:provisional.voucher,state:0
+msgid "Appured"
+msgstr "Appuré"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_form
+msgid "Appured"
+msgstr "Appurer"
+
+#. module: provisional_voucher
+#: view:provisional.voucher:provisional_voucher.view_provisional_voucher_filter
+msgid "Validated Provisional Voucher"
+msgstr "Bon provisoire validé"
+
+#. module: provisional_voucher
+#: field:provisional.voucher,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: provisional_voucher
+#: help:provisional.voucher,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+

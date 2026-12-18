@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+		<!--For Backend-->
+		<template id="assets_backend" inherit_id="web.assets_backend"> 
+		     <xpath expr="." position="inside">
+		         <link rel="stylesheet" href="/supplier_invoice_attachment/static/src/css/invoice.css"/> 
+		     </xpath>        
+		</template>
+		<!--For Frontkend-->
+		<!-- template id="assets_frontend" inherit_id="website.assets_frontend">
+		      <xpath expr="." position="inside">
+		          <link rel="stylesheet" href="/supplier_invoice_attachment/static/src/css/invoice.css"/>
+		      </xpath>
+		</template-->
+
+		<record id="account_invoice_form_view" model="ir.ui.view">
+			<field name="name">account.invoice.form.view</field>
+			<field name="model">account.invoice</field>
+			<field name="inherit_id" ref="account.invoice_supplier_form" />
+			<field name="arch" type="xml">
+				<xpath expr="//page[@string='Other Info']/group" position="after">
+                    <group string="Attachment Invoice">
+						<field name="file_id" widget='many2many_binary' class='oe_attachments_file' string='Scanned Invoice'/>
+                    </group>
+                </xpath>					
+
+   <!--        AVEC MODIFICATION DU FICHER addons/web/static/src/xmlbase.xml            -->
+
+			</field>
+		</record>
+
+		
+
+
+
+	</data>
+</openerp>
+ 

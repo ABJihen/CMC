@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+		<record id="envoie_accuse" model="res.groups">
+	    	<field name="name">ENVOIE ACCUSE BL</field>
+	   		<field name="category_id" ref="base.module_category_warehouse_management"/>
+		</record>
+
+		<record id="view_stock_config_settings" model="ir.ui.view">
+			<field name="name">stock.config.settings.form</field>
+			<field name="model">stock.config.settings</field>
+			<field name="inherit_id" ref="stock.view_stock_config_settings" />
+			<field name="arch" type="xml">
+				<xpath expr="//form/group[3]" position="after">
+					<group>
+						<label for="id" string="Livraisons" />
+						<div>
+							<div>
+								<field name="accuse_bl" class="oe_inline" />
+								<label for="accuse_bl" />
+							</div>
+
+						</div>
+					</group>
+				</xpath>
+			</field>
+		</record>
+
+		<record id="view_stock_config_settings_form" model="ir.ui.view">
+			<field name="name">stock.config.settings.form</field>
+			<field name="model">stock.config.settings</field>
+			<field name="arch" type="xml">
+				<form string="Envoie Accusé" class="oe_form_configuration">
+					<header>
+						<button string="Enregistrer" type="object" name="execute"
+							class="oe_highlight" />
+						or
+						<button string="Annuler" type="object" name="cancel"
+							class="oe_link" />
+					</header>
+					<sheet>
+					<group >
+						<label for="id" string="Livraisons" />
+						<div>
+							<div>
+								<label for="accuse_bl" />
+								<field name="accuse_bl" />
+							</div>
+						</div>
+					</group>
+					</sheet>
+				</form>
+			</field>
+		</record>
+		<record id="stock_config_settings_actions" model="ir.actions.act_window">
+			<field name="name">Envoie Accusé</field>
+			<field name="res_model">stock.config.settings</field>
+			<field name="view_id" ref="view_stock_config_settings_form" />
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+		<menuitem id="stock_config_settings_menu" name="Accusé Réception"
+			parent="stock.menu_stock_root" sequence="7" groups="stock_picking_cmc.envoie_accuse" />
+		<menuitem id="stock_config_settings_menuitem" name="Envoie Accusé"
+			parent="stock_config_settings_menu" action="stock_config_settings_actions" groups="stock_picking_cmc.envoie_accuse"/>
+
+	</data>
+</openerp>

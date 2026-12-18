@@ -1,0 +1,253 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* recovery_program
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-12-09 12:05+0000\n"
+"PO-Revision-Date: 2016-12-09 12:05+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_form
+#: selection:recovery.program,state:0
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: recovery_program
+#: field:recovery.program,create_uid:0
+#: field:recovery.program.line,create_uid:0
+msgid "Created by"
+msgstr "créer par"
+
+#. module: recovery_program
+#: field:recovery.program,create_date:0
+#: field:recovery.program.line,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: recovery_program
+#: field:recovery.program.line,partner_id:0
+msgid "Customer"
+msgstr "Client"
+
+#. module: recovery_program
+#: help:recovery.program,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+#: selection:recovery.program,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+msgid "Draft recovery Program"
+msgstr "Programme de recouvrement Brouillon"
+
+#. module: recovery_program
+#: field:recovery.program,message_follower_ids:0
+msgid "Followers"
+msgstr "Abonnés"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+msgid "Group By..."
+msgstr "Grouper par..."
+
+#. module: recovery_program
+#: help:recovery.program,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: recovery_program
+#: field:recovery.program,id:0
+#: field:recovery.program.line,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: recovery_program
+#: help:recovery.program,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: recovery_program
+#: field:recovery.program,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Est un abonné"
+
+#. module: recovery_program
+#: field:recovery.program,message_last_post:0
+msgid "Last Message Date"
+msgstr "Derniére Date de Message"
+
+#. module: recovery_program
+#: field:recovery.program,write_uid:0
+#: field:recovery.program.line,write_uid:0
+msgid "Last Updated by"
+msgstr "Derniére mise à jour par"
+
+#. module: recovery_program
+#: field:recovery.program,write_date:0
+#: field:recovery.program.line,write_date:0
+msgid "Last Updated on"
+msgstr "Derniére mise à jour en"
+
+#. module: recovery_program
+#: field:recovery.program,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: recovery_program
+#: help:recovery.program,message_ids:0
+msgid "Messages and communication history"
+msgstr "Historique Messages et communication"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+msgid "Name deliverer"
+msgstr "Chargé recouvrement"
+
+#. module: recovery_program
+#: field:recovery.program,partner_id:0
+#: view:website:recovery_program.report_recovery_program_document
+msgid "Name of deliverer"
+msgstr "Nom du livreur"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_form
+#: selection:recovery.program.line,state:0
+msgid "Not Received"
+msgstr "Non Réçu"
+
+#. module: recovery_program
+#: view:website:recovery_program.report_recovery_program_document
+msgid "Note"
+msgstr "Note"
+
+#. module: recovery_program
+#: field:recovery.program,name:0
+msgid "Number Recovry Program"
+msgstr "Numéro du Programme de recouvrement"
+
+#. module: recovery_program
+#: field:recovery.program.line,observation:0
+#: view:website:recovery_program.report_recovery_program_document
+msgid "Observation"
+msgstr "Observation"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_form
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: recovery_program
+#: view:website:recovery_program.report_recovery_program_document
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: recovery_program
+#: view:website:recovery_program.report_recovery_program_document
+#: field:recovery.program.line,property_payment_term:0
+msgid "Payment Term"
+msgstr "Nature de réglement"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_form
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_form
+msgid "Program line"
+msgstr "line du programme"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_form
+#: selection:recovery.program.line,state:0
+msgid "Received"
+msgstr "Réçu"
+
+#. module: recovery_program
+#: field:recovery.program,date:0
+msgid "Recovery Date"
+msgstr "Date du programme de recouvrement"
+
+#. module: recovery_program
+#: model:ir.actions.act_window,name:recovery_program.action_recovery_program
+#: model:ir.actions.report.xml,name:recovery_program.recovery_program
+#: model:ir.model,name:recovery_program.model_recovery_program
+#: model:ir.ui.menu,name:recovery_program.menu_recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+#: view:recovery.program:recovery_program.view_recovery_program_form
+#: view:recovery.program:recovery_program.view_recovery_program_tree
+#: field:recovery.program.line,recovery_program_id:0
+#: model:res.groups,name:recovery_program.group_recovery_program
+#: view:website:recovery_program.report_recovery_program_document
+msgid "Recovery Program"
+msgstr "Programme de recouvrement"
+
+#. module: recovery_program
+#: model:ir.model,name:recovery_program.model_recovery_program_line
+#: field:recovery.program,line_ids:0
+msgid "Recovery Program Line"
+msgstr "Line programme de recouvrement"
+
+#. module: recovery_program
+#: field:recovery.program,region:0
+#: view:website:recovery_program.report_recovery_program_document
+msgid "Region"
+msgstr "Région"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+msgid "Search Recovery Program"
+msgstr "Chercher programme de recouvrement"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+#: field:recovery.program,state:0
+#: field:recovery.program.line,state:0
+msgid "Status"
+msgstr "État"
+
+#. module: recovery_program
+#: field:recovery.program,message_summary:0
+msgid "Summary"
+msgstr "Conclusion"
+
+#. module: recovery_program
+#: view:website:recovery_program.report_recovery_program_document
+msgid "Tunis le:"
+msgstr "Tunis le:"
+
+#. module: recovery_program
+#: field:recovery.program,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_form
+msgid "Validate"
+msgstr "Valider"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+#: selection:recovery.program,state:0
+msgid "Validated"
+msgstr "Validé"
+
+#. module: recovery_program
+#: view:recovery.program:recovery_program.view_recovery_program_filter
+msgid "Validated recovery Program"
+msgstr "programme de recouvrement validé"
+

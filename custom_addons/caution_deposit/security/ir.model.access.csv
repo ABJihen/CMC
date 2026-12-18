@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_caution_deposit,access.caution.deposit,model_caution_deposit,base.group_user,1,1,1,1
+access_caution_deposit_move,access.caution.deposit.move,model_caution_deposit_move,base.group_user,1,1,1,1
+access_caution_deposit_type,access.caution.deposit.type,model_caution_deposit_type,base.group_user,1,1,1,1

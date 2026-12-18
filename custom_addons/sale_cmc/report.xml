@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_devismail"
+            model="sale.order"
+            string="Quotation Mail"
+            report_type="qweb-pdf"
+            name="sale_cmc.report_devismail"
+            attachment_use="False"
+            file="sale_cmc.report_devismail"
+        />        
+
+        <report 
+            id="action_report_devismailwithoutproductref"
+            model="sale.order"
+            string="Quotation Mail Without Product Reference"
+            report_type="qweb-pdf"
+            name="sale_cmc.report_devismailwithoutproductref"
+            attachment_use="False"
+            file="sale_cmc.report_devismailwithoutproductref"
+        />        
+    </data>
+</openerp> 

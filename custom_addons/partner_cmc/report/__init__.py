@@ -1,0 +1,2 @@
+import report_account_partner
+import report_account_partner_xls

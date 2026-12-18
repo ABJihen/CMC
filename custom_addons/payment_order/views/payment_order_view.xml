@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <record id="view_payment_order_inherit_form" model="ir.ui.view">
+            <field name="name">payment.order.form</field>
+            <field name="model">payment.order</field>
+            <field name="inherit_id" ref="account_payment.view_payment_order_form"/>
+            <field name="arch" type="xml">
+                <button name="open" position="before">
+                    <button name="payment_print" string="Print" type="object" class="oe_highlight" groups="base.group_user"
+                            attrs="{'invisible':[('order_type', 'in', ('transfer_order_simple','transfer_order_C_D','transfer_order_intern','transfer_order_financial_currency'))]}"/>
+                    <!--<button name="transfer_print" string="Transfer Order print" type="object" class="oe_highlight"-->
+                            <!--attrs="{'invisible':['|','|',('order_type', 'not in', ('transfer_order_simple','transfer_order_C_D','transfer_order_intern','transfer_order_financial_currency')),('state', '=', 'draft'),('bank_name','!=','BIAT')]}"/>-->
+                    <!--<button name="sworn_statement_print" string="sworn statement print" type="object" class="oe_highlight"-->
+                            <!--attrs="{'invisible':['|','|',('order_type', 'not in', ('transfer_order_simple','transfer_order_C_D','transfer_order_intern','transfer_order_financial_currency')),('state', '=', 'draft'),('bank_name','!=','BIAT')]}"/>-->
+                    <!--<button name="financial_currency_print" string="financial currency print" type="object" class="oe_highlight"-->
+                            <!--attrs="{'invisible':['|','|',('order_type', 'not in', ('transfer_order_simple','transfer_order_C_D','transfer_order_intern','transfer_order_financial_currency')),('state', '=', 'draft'),('bank_name','!=','BIAT')]}"/>-->
+                    <!--<button name="technique_file_print" string="technique file print" type="object" class="oe_highlight"-->
+                            <!--attrs="{'invisible':['|','|',('order_type', 'not in', ('transfer_order_simple','transfer_order_C_D','transfer_order_intern','transfer_order_financial_currency')),('state', '=', 'draft'),('bank_name','!=','BIAT')]}"/>-->
+
+
+                </button>
+                <xpath expr="//field[@name='mode']" position="after">
+                    <field name="order_type"/>
+                    <field name="bank_name" invisible="1" />
+                    <field name="total_amount" invisible="1" />
+                    <field name="total" readonly="1"/>
+                    <field name="partner_id" />
+                    <field domain="[('partner_id','=',partner_id)]"  name="bank_id_destination"/>
+
+                </xpath >
+                <xpath expr="//field[@name='date_prefered']" position="before">
+                    <field name="nbr_month"/>
+                    <field name="new_date_maturity" on_change="_check_new_date_maturity"/>
+
+                </xpath>
+                <xpath expr="//field[@name='date_scheduled']" position="after">
+                    <field name="with_negociation"/>
+                    <field name="bank_ids" domain="[('company_id','=', company_id)]"/>
+                    <field name="bank_service" />
+
+                </xpath>
+                <xpath expr="//page/group/field[@name='move_line_id']" position="replace">
+                    <field name="move_line_id" on_change="onchange_move_line(move_line_id,parent.mode,parent.date_prefered,parent.date_scheduled,currency,company_currency)" domain="[('reconcile_id','=', False), ('credit', '>',0), ('account_id.reconcile', '=', True),('amount_to_pay','>', 0), ('partner_id','=', parent.partner_id)]"
+                    />
+                </xpath>
+
+                <xpath expr="//tree/field[@name='amount_currency']" position="replace">
+                    <field name="amount_currency" string="Amount" sum="Amount Total"/>
+                </xpath>
+
+
+            </field>
+        </record>
+
+		<record id="hr_employee_form_inherit" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit</field>
+            <field name="model">hr.employee</field>
+            <field name="priority">30</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+
+				<field name="identification_id" position="before">
+
+				   <field name="cin_id"/>
+				   <field name="issue_date" />
+				</field>
+
+
+			</field>
+		</record>
+
+    </data>
+</openerp>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<openerp>
+	<data>
+        <template id="report_saleform" inherit_id="sale_form.report_sale_form_document">
+            <span t-field="line.purchase_cost_price" position="replace">  
+            	<span t-field="line.product_cost_price" />    
+            </span>
+            <span t-esc="line.cc_sale_price - line.purchase_cost_price" position="replace">
+            	<span t-esc="line.cc_sale_price - line.product_cost_price" />
+            </span>
+        </template>
+    </data>
+
+	<data noupdate="0">
+		<record id="sale_order_line_send_email" model="email.template">
+			<field name="name">Fiche de Vente - Envoie par email</field>
+			<field name="model_id" ref="sale_form_mail.model_sale_order_line" />
+			<field name="email_from">noreply@cmctunisia.com</field>
+			<field name="email_to">${ctx['email_to']}</field>
+			<field name="email_cc">${ctx['email_cc']}</field>
+			<field name="auto_delete" eval="True" />
+			<field name="subject">Fiche de Vente</field>			
+            <field name="report_template" ref="sale_form.sale_form"/>
+            <field name="report_name">FV_${(object.order_partner_id.name)}_${(object.product_id.default_code)}</field>
+			<field name="body_html">
+        <![CDATA[
+ 			
+			<div>
+				<div style="font-size: 12px; ">
+
+				    <p>Bonjour,</p>
+				    
+				    <p>Ci_suivant la fiche de vente: </p>
+				
+				    <table style="width:90% !important; margin:auto !important;">
+					    <tr>
+					        <td width="50%"><strong>Date commande</strong>: ${object.order_date.split('-')[2].split(' ')[0] + '-' + object.order_date.split('-')[1] + '-' + object.order_date.split('-')[0]}</td>
+					        <td width="50%"><strong>Reference commande</strong>: ${object.order_id and object.order_id.name or ''}</td>
+					    </tr>
+					    <tr>
+					        <td> <strong>Partenaire</strong>: ${object.order_partner_id and object.order_partner_id.name or ''}</td>
+					        <td><strong>Adresse</strong>: ${object.order_partner_id.street}, ${object.order_partner_id.state_id and object.order_partner_id.state_id.name or ''}, ${object.order_partner_id.country_id and object.order_partner_id.country_id.name or ''}</td>
+					    </tr>
+					    <tr>
+					        <td><strong>Resident</strong>: ${ctx['resident']}</td>					        
+					        <td><strong>Assurance</strong>: ${ctx['insured']}</td>
+					    </tr>
+					    <tr>
+					        <td> <strong>Montant Assure</strong>: ${object.insurance_credit_limit}</td>
+					        <td><strong>Credit</strong>: ${object.credit}</td>
+					    </tr>
+					    <tr>
+					        <td><strong>Modalite de paiement du client</strong>: ${object.payment_term and object.payment_term.name or ''}</td>
+					        <td> <strong>Condition de paiment speciale</strong>: ${object.special_payment_term and object.special_payment_term or ''}</td>
+					    </tr>
+					    <tr>
+					        <td><strong>Commercial</strong>: ${object.salesman_order_line_id and object.salesman_order_line_id.name or ''}</td>
+					        <td> <strong>Delai de garantie fournisseur</strong>: ${object.supplier_warrenty_date and object.supplier_warrenty_date.split('-')[2] + '-' + object.supplier_warrenty_date.split('-')[1] + '-' + object.supplier_warrenty_date.split('-')[0] or ''}</td>
+					    </tr>
+					    <tr>
+					        <td><strong>Delai de garantie societe</strong>: ${object.company_warrenty_date and object.company_warrenty_date.split('-')[2] + '-' + object.company_warrenty_date.split('-')[1] + '-' + object.company_warrenty_date.split('-')[0] or ''}</td>
+					        <td/>
+					    </tr>
+					</table>
+					<br/><br/>
+					<table style="border-collapse: collapse; width:90% !important; margin:auto !important; border:1px solid black !important;">
+					    <tr>
+					        <th style="border:1px solid black !important;">Article</th>
+					        <th style="border:1px solid black !important;">Quantite</th>
+					        <th style="border:1px solid black !important;">N° de serie</th>
+					        <th style="border:1px solid black !important;">PV en devise de vente</th>
+					        <th style="border:1px solid black !important;">PV en devise societe</th>
+					        <th style="border:1px solid black !important;">PR en devise societe</th>
+					        <th style="border:1px solid black !important;">Marge (PV-PR)</th>
+					        <th style="border:1px solid black !important;">Taux de marge/CA</th>
+					        <th style="border:1px solid black !important;">Taux de marge/PR</th>
+					    </tr>
+						%for line in object.order_id.order_line:
+							<tr>
+					            <td style="border:1px solid black !important;">${line.product_id and line.product_id.display_name or ''}</td>
+					            <td style="border:1px solid black !important;">${line.product_uom_qty}</td>
+					            <td style="border:1px solid black !important;">
+									%for a in line.serial_number_ids:
+										${a.serial_number},
+									%endfor
+					            </td>
+					            <td style="border:1px solid black !important;">${line.price_unit and line.price_unit or '0.00'}</td>
+					            <td style="border:1px solid black !important;">${line.cc_sale_price and line.cc_sale_price or '0.000'}</td>
+					            <td style="border:1px solid black !important;">${line.product_cost_price and line.product_cost_price or '0.000'}</td>
+					            <td style="border:1px solid black !important;">${line.cc_sale_price - line.product_cost_price}</td>
+					            <td style="border:1px solid black !important;">${line.margin and line.margin or '0.0'}</td>
+					            <td style="border:1px solid black !important;">${line.cost_margin and line.cost_margin or '0.0'}</td>
+					        </tr>
+						%endfor
+					</table>
+				  </div>
+			</div>
+			<br>
+			<p>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</p>
+			
+			 ]]>
+			</field>
+		</record>
+	</data>
+</openerp>

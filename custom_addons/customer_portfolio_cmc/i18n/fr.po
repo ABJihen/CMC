@@ -1,0 +1,1205 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* customer_portfolio_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-12-30 14:03+0000\n"
+"PO-Revision-Date: 2019-12-30 14:03+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:350
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:413
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:479
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:602
+#, python-format
+msgid "A selected move line was already reconciled."
+msgstr "A selected move line was already reconciled."
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Account Number"
+msgstr "N° de copmte"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,payment_slip_ids:0
+#: field:payment.slip,voucher_ids:0
+msgid "Account Voucher"
+msgstr "Réglements"
+
+#. module: customer_portfolio_cmc
+#: model:ir.model,name:customer_portfolio_cmc.model_account_voucher
+msgid "Accounting Voucher"
+msgstr "Justificatif comptable"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+msgid "Additional notes..."
+msgstr "Notes complémentaires..."
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:62
+#, python-format
+msgid "Affectations des paiements clients"
+msgstr "Affectations des paiements clients"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_form
+msgid "Allocation"
+msgstr "Allocation"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:636
+#, python-format
+msgid "Already discounted unpaid."
+msgstr "Already discounted unpaid."
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:543
+#, python-format
+msgid "Already discounted."
+msgstr "Already discounted."
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book.line,amount:0
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+#: view:website:customer_portfolio_cmc.report_paymentslip
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Amount"
+msgstr "Montant"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Amount Payed:"
+msgstr "Montant payé:"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+msgid "Amount in invoice currency"
+msgstr "Montant en devise facture"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Amount to"
+msgstr "S'élevant à"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Are you sure you want to unreconcile this record?"
+msgstr "Etes-vous certain de vouloir déléttrer cette écriture ?"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+#: selection:receipt.book,state:0
+msgid "Assigned"
+msgstr "Assigner"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+msgid "Assigned Receipt Book"
+msgstr "Assigner carnet"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,bank_transmitter:0
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+#: field:payment.slip,res_partner_bank_id:0
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Bank"
+msgstr "Banque d'émetteur"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Bank signature"
+msgstr "Signature de la Banque"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Bank transmitter:"
+msgstr "Banque de l'émetteur:"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:93
+#, python-format
+msgid "Banque d'émetteur"
+msgstr "Banque d'émetteur"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Banque domiciliatrice"
+msgstr "Banque domiciliatrice"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,bill_ok:0
+msgid "Bill ok"
+msgstr "Bill ok"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,seq_number_copy:0
+msgid "Book Number"
+msgstr "Numéro du carnet de réglement"
+
+#. module: customer_portfolio_cmc
+#: model:ir.actions.report.xml,name:customer_portfolio_cmc.action_report_accountvoucher
+#: model:ir.actions.report.xml,name:customer_portfolio_cmc.action_report_paymentslip
+msgid "Bordereau"
+msgstr "Bordereau"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,cc_amount:0
+msgid "CC Amount"
+msgstr "Montant"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+#: selection:receipt.book,state:0
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: customer_portfolio_cmc
+#: model:res.groups,name:customer_portfolio_cmc.group_cancel_account_voucher
+msgid "Cancel Account Voucher"
+msgstr "annulation des paiements"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Cancel Voucher"
+msgstr "Annuler ce bon."
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book.line,canceled:0
+msgid "Canceled"
+msgstr "Annulé"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Cashing Bill N°"
+msgstr "Verssement traite N°"
+
+#. module: customer_portfolio_cmc
+#: selection:payment.slip,type_payment_slip:0
+msgid "Cashing Bill of Exchange"
+msgstr "Verssement traite"
+
+#. module: customer_portfolio_cmc
+#: selection:payment.slip,type_payment_slip:0
+msgid "Cashing Check"
+msgstr "Versement Chéque"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Cashing Check N°"
+msgstr "Versement Chéque N°"
+
+#. module: customer_portfolio_cmc
+#: model:ir.model,name:customer_portfolio_cmc.model_bank_check_transmit
+msgid "Check Transmit"
+msgstr "Chèques émis"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+#: field:account.voucher,bank_check_transmit_id:0
+msgid "Check number"
+msgstr "N° chèque émis"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:78
+#, python-format
+msgid "Choosing before Name of deliverer"
+msgstr "Choisir avant un nom de livreur"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+#: selection:receipt.book,state:0
+msgid "Cleared"
+msgstr "Appurer"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+msgid "Cleared Receipt Book"
+msgstr "Appurer le carnet de réglement"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:88
+#, python-format
+msgid "Client"
+msgstr "Client"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,code:0
+msgid "Code"
+msgstr "Code"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,comment:0
+msgid "Comment"
+msgstr "Commentaire"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Comment:"
+msgstr "Note:"
+
+#. module: customer_portfolio_cmc
+#: field:res.partner,commercial_credit:0
+msgid "Commercial Credit"
+msgstr "Commercial Credit"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,company_currency_id:0
+msgid "Company Currency"
+msgstr "Company Currency"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,company_currency_amount:0
+msgid "Company Currency Amount"
+msgstr "Montant en devise société"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,create_uid:0
+#: field:receipt.book,create_uid:0
+#: field:receipt.book.line,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,create_date:0
+#: field:receipt.book,create_date:0
+#: field:receipt.book.line,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_filter_customer_pay
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+msgid "Customer"
+msgstr "Client"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_form
+msgid "Customer Payments"
+msgstr "Réglement Client"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Customer account Voucher:"
+msgstr "Bordereau de réglement client:"
+
+#. module: customer_portfolio_cmc
+#: model:ir.actions.report.xml,name:customer_portfolio_cmc.action_report_customerpaymentallocations
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+msgid "Customer payments allocations"
+msgstr "Affectations des paiements clients"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Customer:"
+msgstr "Client:"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:87
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+#: field:payment.slip,date_slip:0
+#: field:receipt.book.line,date:0
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+#: view:website:customer_portfolio_cmc.report_receipt_document
+#, python-format
+msgid "Date"
+msgstr "Date"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:94
+#, python-format
+msgid "Date de bordereau"
+msgstr "Date de bordereau"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,circulation_date:0
+msgid "Date de mise en circulation"
+msgstr "Date de mise en circulation"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,reception_date:0
+msgid "Date de reception"
+msgstr "Date de reception"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Date due:"
+msgstr "Date d'échéance:"
+
+#. module: customer_portfolio_cmc
+#: help:payment.slip,message_last_post:0
+#: help:receipt.book,message_last_post:0
+#: help:receipt.book.line,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date de dérnier message"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,date_unpaid:0
+msgid "Date unpaid"
+msgstr "Date de l'impayé"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Date:"
+msgstr "Date :"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: selection:account.voucher,state_bill:0
+msgid "Discount Bill"
+msgstr "Escompter Traite"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,discount_bill_ok:0
+#: field:account.voucher,discount_due_bill_ok:0
+msgid "Discount bill ok"
+msgstr "Discount bill ok"
+
+#. module: customer_portfolio_cmc
+#: field:account.journal,discount_journal_id:0
+msgid "Discount journal"
+msgstr "Journal des escomptes"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Discounting Bill N°"
+msgstr "Escompte Traite N°"
+
+#. module: customer_portfolio_cmc
+#: selection:payment.slip,type_payment_slip:0
+msgid "Discounting Bill of Exchange"
+msgstr "Escompte Traite"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,display_name:0
+#: field:receipt.book,display_name:0
+#: field:receipt.book.line,display_name:0
+#: field:report.customer_portfolio_cmc.report_accountvoucher,display_name:0
+#: field:report.customer_portfolio_cmc.report_customerpaymentallocations,display_name:0
+#: field:report.customer_portfolio_cmc.report_paymentslip,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: customer_portfolio_cmc
+#: field:account.journal,display_paiement:0
+msgid "Display in paiement"
+msgstr "Afficher dans les modes de paiement"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+#: selection:payment.slip,state:0
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+#: selection:receipt.book,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+msgid "Draft Payment Slip"
+msgstr "Bordereau Brouillon"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+msgid "Draft Receipt Book"
+msgstr "carnet Brouillon"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Due"
+msgstr "Due"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,due_date:0
+msgid "Due Date"
+msgstr "Date d'échéance"
+
+#. module: customer_portfolio_cmc
+#: model:ir.model,name:customer_portfolio_cmc.model_payment_slip
+#: model:ir.model,name:customer_portfolio_cmc.model_receipt_book
+#: model:ir.model,name:customer_portfolio_cmc.model_receipt_book_line
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: customer_portfolio_cmc
+#: selection:receipt.book,state:0
+msgid "En coffre"
+msgstr "En coffre"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,number_end:0
+msgid "End Number"
+msgstr "Numéro fin"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "End Number:"
+msgstr "N° Fin:"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:350
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:413
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:479
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:520
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:543
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:584
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:602
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:636
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:644
+#, python-format
+msgid "Error"
+msgstr "Error"
+
+#. module: customer_portfolio_cmc
+#: model:ir.actions.report.xml,name:customer_portfolio_cmc.action_report_customer_payment_allocations_xls
+msgid "Export customer payments allocations"
+msgstr "Exporter état affectations des paiements clients"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Extra Info"
+msgstr "Info Supplémentaire "
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Extra Journal Items"
+msgstr "Extra Journal Items"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:97
+#, python-format
+msgid "Facture"
+msgstr "Facture"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,message_follower_ids:0
+#: field:receipt.book,message_follower_ids:0
+#: field:receipt.book.line,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+msgid "Forced Cleared"
+msgstr "Forcer L'appurement"
+
+#. module: customer_portfolio_cmc
+#: model:res.groups,name:customer_portfolio_cmc.group_authorise_confirmed_account_voucher
+msgid "Forced Confirmed Account Voucher"
+msgstr "Forcer confirmation du paiement"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+msgid "Generate"
+msgstr "Generate"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+msgid "Group By..."
+msgstr "Regrouper par..."
+
+#. module: customer_portfolio_cmc
+#: help:payment.slip,message_summary:0
+#: help:receipt.book,message_summary:0
+#: help:receipt.book.line,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,id:0
+#: field:receipt.book,id:0
+#: field:receipt.book.line,id:0
+#: field:report.customer_portfolio_cmc.report_accountvoucher,id:0
+#: field:report.customer_portfolio_cmc.report_customerpaymentallocations,id:0
+#: field:report.customer_portfolio_cmc.report_paymentslip,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: customer_portfolio_cmc
+#: help:payment.slip,message_unread:0
+#: help:receipt.book,message_unread:0
+#: help:receipt.book.line,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "Des nouveaux messages ont besoin de votre attention"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+msgid "Internal Notes"
+msgstr "Notes"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher.line,invoice_rate:0
+msgid "Invoice rate"
+msgstr "Taux de change facture"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,message_is_follower:0
+#: field:receipt.book,message_is_follower:0
+#: field:receipt.book.line,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: customer_portfolio_cmc
+#: model:ir.model,name:customer_portfolio_cmc.model_account_journal
+msgid "Journal"
+msgstr "Journal"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,journal_bill_id:0
+msgid "Journal Bill"
+msgstr "Journal banque traite"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+#: model:ir.model,name:customer_portfolio_cmc.model_account_move_line
+msgid "Journal Items"
+msgstr "Écritures comptables"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,message_last_post:0
+#: field:receipt.book,message_last_post:0
+#: field:receipt.book.line,message_last_post:0
+msgid "Last Message Date"
+msgstr "Date de dérnier message"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,__last_update:0
+#: field:receipt.book,__last_update:0
+#: field:receipt.book.line,__last_update:0
+#: field:report.customer_portfolio_cmc.report_accountvoucher,__last_update:0
+#: field:report.customer_portfolio_cmc.report_customerpaymentallocations,__last_update:0
+#: field:report.customer_portfolio_cmc.report_paymentslip,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,write_uid:0
+#: field:receipt.book,write_uid:0
+#: field:receipt.book.line,write_uid:0
+msgid "Last Updated by"
+msgstr "dérniére mise à jour par"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,write_date:0
+#: field:receipt.book,write_date:0
+#: field:receipt.book.line,write_date:0
+msgid "Last Updated on"
+msgstr "érniére mise à jour en"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Made by"
+msgstr "Effectué par"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Memo:"
+msgstr "Mémo:"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,message_ids:0
+#: field:receipt.book,message_ids:0
+#: field:receipt.book.line,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: customer_portfolio_cmc
+#: help:payment.slip,message_ids:0
+#: help:receipt.book,message_ids:0
+#: help:receipt.book.line,message_ids:0
+msgid "Messages and communication history"
+msgstr "Historique Messages et communication"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+msgid "Method payment"
+msgstr "Methode de paiement"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Method payment:"
+msgstr "Méthode de paiement:"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:90
+#, python-format
+msgid "Methode de paiement"
+msgstr "Methode de paiement"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:584
+#, python-format
+msgid "Missed journal discount."
+msgstr "Missed journal discount."
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:644
+#, python-format
+msgid "Missed journal unpaid or journal discount."
+msgstr "Missed journal unpaid or journal discount."
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:520
+#, python-format
+msgid "Missed journal unpaid."
+msgstr "Missed journal unpaid."
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:100
+#, python-format
+msgid "Montant en devise facture"
+msgstr "Montant en devise facture"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:99
+#, python-format
+msgid "Montant en devise société"
+msgstr "Montant en devise société"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:91
+#, python-format
+msgid "Montant payé"
+msgstr "Montant payé"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,move_line_ids:0
+msgid "Move line ids"
+msgstr "Move line ids"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Name :"
+msgstr "Nom d'émetteur:"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,name_transmitter:0
+msgid "Name Transmitter"
+msgstr "Nom d'émetteur"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+msgid "Name deliverer"
+msgstr "Nom livreur"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,name_deliverer:0
+#: field:receipt.book,partner_id:0
+msgid "Name of deliverer"
+msgstr "Nom de livreur"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Name of deliverer:"
+msgstr "Nom de livreur:"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Num CHEQUE"
+msgstr "Num CHEQUE"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Num TRAITE"
+msgstr "Num TRAITE"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,seq_number:0
+msgid "Number Book"
+msgstr "Numéro de carnet"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,number_end_int:0
+msgid "Number End"
+msgstr "Numéro fin"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,number_start_int:0
+msgid "Number Start"
+msgstr "Numéro début"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,receipt_number:0
+msgid "Number of Receipt"
+msgstr "Numéro réçu de réglement"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Number receipt book:"
+msgstr "N° réçu de réglement:"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:92
+#, python-format
+msgid "Numéro de bordereau"
+msgstr "Numéro de bordereau"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "N°"
+msgstr "N°"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book.line,object:0
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Object"
+msgstr "Objet"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book.line,observ:0
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Observation"
+msgstr "Motif"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+#: view:website:customer_portfolio_cmc.report_paymentslip
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "On:"
+msgstr "Le: "
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_form
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+msgid "Open"
+msgstr "Réouvrir"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher.line,amount_inv_unreconciled:0
+msgid "Open Invoice Balance"
+msgstr "Restant en devise facture"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher.line,amount_inv_original:0
+msgid "Original Invoice Amount"
+msgstr "Montant en devise facture"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Paid"
+msgstr "payer"
+
+#. module: customer_portfolio_cmc
+#: selection:account.voucher,state_bill:0
+msgid "Paid After Discount"
+msgstr "Payé aprés escompte"
+
+#. module: customer_portfolio_cmc
+#: selection:account.voucher,state_bill:0
+msgid "Paid Bill"
+msgstr "Payer Traite "
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book.line,paiement_mode:0
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Paiement Mode"
+msgstr "Mode de règlement"
+
+#. module: customer_portfolio_cmc
+#: model:ir.model,name:customer_portfolio_cmc.model_res_partner
+#: field:receipt.book.line,partner_id:0
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Payment Method"
+msgstr "Méthode de paiement"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Payment Ref"
+msgstr "Ref. du règlement"
+
+#. module: customer_portfolio_cmc
+#: model:ir.actions.act_window,name:customer_portfolio_cmc.action_payment_slip
+#: model:ir.ui.menu,name:customer_portfolio_cmc.menu_payment_slip
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_form
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_tree
+msgid "Payment Slip"
+msgstr "Bordereau"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,slip_no:0
+#: field:payment.slip,slip_no_copy:0
+msgid "Payment Slip Number"
+msgstr "Numéro de bordereau"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+msgid "Payment amount"
+msgstr "Montant payé"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Post"
+msgstr "Comptabiliser"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,receipt_book:0
+#: model:ir.actions.report.xml,name:customer_portfolio_cmc.receipt_book
+#: model:ir.ui.menu,name:customer_portfolio_cmc.menu_receipt_book
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_tree
+#: field:receipt.book.line,receipt_book_id:0
+#: model:res.groups,name:customer_portfolio_cmc.group_receipt_book
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Receipt Book"
+msgstr "Carnet de réglement"
+
+#. module: customer_portfolio_cmc
+#: model:ir.ui.menu,name:customer_portfolio_cmc.menu_receipt_book_line
+#: view:receipt.book.line:customer_portfolio_cmc.view_receipt_book_line_tree
+msgid "Receipt Book Line"
+msgstr "Liste reçu de règlement"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_form
+#: field:receipt.book,receipt_book_line_ids:0
+msgid "Receipt Book Lines"
+msgstr "Reçu de règlement"
+
+#. module: customer_portfolio_cmc
+#: model:res.groups,name:customer_portfolio_cmc.group_receipt_book_force
+msgid "Receipt Book force"
+msgstr "Receipt Book force"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book.line,receipt_book_number:0
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Receipt Number"
+msgstr "N° reçu"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+msgid "Reference"
+msgstr "Référence"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "Reference voucher:"
+msgstr "Réference de réglement:"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:89
+#, python-format
+msgid "Réference"
+msgstr "Réference"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+msgid "Search Payment Slip"
+msgstr "Chercher Bordereau"
+
+#. module: customer_portfolio_cmc
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+msgid "Search Receipt Book"
+msgstr "Chercher Carnet"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Set to Draft"
+msgstr "Mettre à l'état \"Brouillon\""
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Signature of the applicant"
+msgstr "Signature du déposant"
+
+#. module: customer_portfolio_cmc
+#: model:res.groups,name:customer_portfolio_cmc.group_payment_slip
+msgid "Slip Payment"
+msgstr "Bordereau"
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,number_start:0
+msgid "Start Number"
+msgstr "Numéro Début"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_receipt_document
+msgid "Start Number:"
+msgstr "N° Début:"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+#: field:payment.slip,state:0
+#: view:receipt.book:customer_portfolio_cmc.view_receipt_book_filter
+#: field:receipt.book,state:0
+msgid "Status"
+msgstr "État"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,state_bill:0
+msgid "Status Bill"
+msgstr "État traite"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,status_check:0
+msgid "Statut cheque"
+msgstr "Statut cheque"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,message_summary:0
+#: field:receipt.book,message_summary:0
+#: field:receipt.book.line,message_summary:0
+msgid "Summary"
+msgstr "Résumer"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: customer_portfolio_cmc
+#: help:account.voucher,code:0
+msgid "The code will be displayed on reports."
+msgstr "Ce code doit être afficher dans raports"
+
+#. module: customer_portfolio_cmc
+#: sql_constraint:payment.slip:0
+msgid "This Reg.No is number already registered!"
+msgstr "Ce No.Reg est déjà existant!"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:80
+#, python-format
+msgid "This name of deliverer already exist in receipt book where state is assigned:"
+msgstr "Ce nom de livreur existe déjà dans un autre carnet de réglement qui n'est pas encore appuré"
+
+#. module: customer_portfolio_cmc
+#: sql_constraint:receipt.book:0
+msgid "This number_end is number already registered!"
+msgstr "Ce numéro de fin existe déjà!"
+
+#. module: customer_portfolio_cmc
+#: sql_constraint:receipt.book:0
+msgid "This number_start is number already registered!"
+msgstr "Le numéro de début est déjà existant!"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:327
+#, python-format
+msgid "This receipt number already exist in cash payment"
+msgstr "Ce numéro de réglement existe dans un paiement par caisse"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:324
+#, python-format
+msgid "This receipt number already exist in other customer payment"
+msgstr "ce numéro de réçu de réglement existe déjà dans un autre réglement"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:321
+#, python-format
+msgid "This receipt number already exist in receipt book where state is cleared"
+msgstr "Ce numéro de réglement existe déjà dans un carnet appuré"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:318
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:330
+#, python-format
+msgid "This receipt number is not found in receipt book"
+msgstr "Ce numéro de réglement n'appartient à aucun carnet"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:99
+#, python-format
+msgid "This receipt number is not found:"
+msgstr "Ce numéro de réglement est introuvable:"
+
+#. module: customer_portfolio_cmc
+#: sql_constraint:receipt.book:0
+msgid "This seq_number is number already registered!"
+msgstr "Le numéro de carnet est déjà existant!!"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:98
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+#: view:website:customer_portfolio_cmc.report_customerpaymentallocations
+#, python-format
+msgid "Titre"
+msgstr "Titre"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,total:0
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Total"
+msgstr "Total"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_form
+msgid "Total Allocation"
+msgstr "Total Allocation"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:96
+#, python-format
+msgid "Total de bordereau"
+msgstr "Total de bordereau"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,type_payment_slip:0
+msgid "Type"
+msgstr "Type"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+msgid "Type Payment Slip"
+msgstr "Type Bordereau"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/report/report_customer_payment_allocations_xls.py:95
+#, python-format
+msgid "Type de bordereau"
+msgstr "Type de bordereau"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+msgid "Unpaid"
+msgstr "impayer"
+
+#. module: customer_portfolio_cmc
+#: selection:account.voucher,state_bill:0
+msgid "Unpaid After Discount"
+msgstr "Impayé aprés escompte"
+
+#. module: customer_portfolio_cmc
+#: selection:account.voucher,state_bill:0
+msgid "Unpaid Bill"
+msgstr "Impayer Traite"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+msgid "Unpaid Discount Bill"
+msgstr "Impayer traite escompté"
+
+#. module: customer_portfolio_cmc
+#: field:account.journal,unpaid_journal_id:0
+msgid "Unpaid Journal"
+msgstr "Journal des impayés"
+
+#. module: customer_portfolio_cmc
+#: field:payment.slip,message_unread:0
+#: field:receipt.book,message_unread:0
+#: field:receipt.book.line,message_unread:0
+msgid "Unread Messages"
+msgstr "Messages non-lus"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_form
+#: selection:payment.slip,state:0
+msgid "Versed"
+msgstr "Verser"
+
+#. module: customer_portfolio_cmc
+#: view:payment.slip:customer_portfolio_cmc.view_payment_slip_filter
+msgid "Versed Payment Slip"
+msgstr "Verser Bordereau"
+
+#. module: customer_portfolio_cmc
+#: model:ir.model,name:customer_portfolio_cmc.model_account_voucher_line
+msgid "Voucher Lines"
+msgstr "Lignes de justificatif"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:78
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:1009
+#, python-format
+msgid "Warning"
+msgstr "Erreur"
+
+#. module: customer_portfolio_cmc
+#: field:account.voucher,website_message_ids:0
+#: field:payment.slip,website_message_ids:0
+#: field:receipt.book,website_message_ids:0
+#: field:receipt.book.line,website_message_ids:0
+msgid "Website Messages"
+msgstr "Messages du site web"
+
+#. module: customer_portfolio_cmc
+#: help:account.voucher,website_message_ids:0
+#: help:payment.slip,website_message_ids:0
+#: help:receipt.book,website_message_ids:0
+#: help:receipt.book.line,website_message_ids:0
+msgid "Website communication history"
+msgstr "Historique de communication du site web"
+
+#. module: customer_portfolio_cmc
+#: code:addons/customer_portfolio_cmc/customer_portfolio_cmc.py:1009
+#, python-format
+msgid "You have to cancel %s first "
+msgstr "Il faut annuler le payement %s d'abort "
+
+#. module: customer_portfolio_cmc
+#: field:receipt.book,last_date:0
+msgid "date"
+msgstr "date"
+
+#. module: customer_portfolio_cmc
+#: view:account.voucher:customer_portfolio_cmc.inherit_account_voucher_form
+#: view:account.voucher:customer_portfolio_cmc.inherit_view_vendor_payment_form
+msgid "e.g. 003/10"
+msgstr "par exemple: 003/10"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_accountvoucher
+msgid "name deliverer:"
+msgstr "Nom de livreur:"
+
+#. module: customer_portfolio_cmc
+#: model:ir.actions.act_window,name:customer_portfolio_cmc.action_receipt_book
+msgid "receipt.book"
+msgstr "carnet de réglement"
+
+#. module: customer_portfolio_cmc
+#: model:ir.actions.act_window,name:customer_portfolio_cmc.action_receipt_book_line
+msgid "receipt.book.line"
+msgstr "Liste reçu de règlement"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "shooter"
+msgstr "Tireur"
+

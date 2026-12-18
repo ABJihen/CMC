@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+	        
+<!--layout HEADEAR and fOOTER for stock_value_category -->
+<template id="layout_stock_value_category">
+<t t-name="stock_reporting.stock_value_category">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="stock_reporting.layout_header_stock_value_category"/> 
+    <t t-raw="0"/> 
+  <t t-call="stock_reporting.layout_footer_stock_value_category"/> 
+</t>
+</template>
+
+<!--CSS-->
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template> 
+<!--layout HEADEAR stock_value_categorye-->
+<template id="layout_header_stock_value_category">
+<t t-name="stock_reporting.layout_header_stock_value_category">
+   <div class="header">
+     <style type="text/css">
+            <t t-call="stock_reporting.style"/>
+     </style> 
+         <table> 
+           <tr>
+             <th style="text-align:center;width=30%;font-size:15px;"><img t-if="company.logo" t-att-src="'data:image/png;base64,%s' % company.logo" style="max-height: 130px;"/></th>
+             <th style="text-align:center;width=50%;font-size:13px;">Stock values by category<br/></th>   
+             <th style="text-align:center;width=20%;font-size:12px;"><span t-esc="time.strftime('%d-%m-%Y', time.localtime())"/></th>
+           </tr>       			
+      </table>     
+   </div>
+</t>
+</template>
+
+<!--layout FOOTER stock_value_category-->
+<template id="layout_footer_stock_value_category">
+<t t-name="stock_reporting.layout_footer_stock_value_category">
+    <div class="footer"> 
+      <style type="text/css">
+        <t t-call="stock_reporting.style"/>
+      </style>
+  	<br />						
+	<table style="border-top: 1px solid black;width: 100%;">
+	     <tr >
+		<td style="text-align:right;border:0px;font-size:9px;" width="95%"><b>Page <span style="font-size:9px;" class="page"/></b></td>
+		<td style="text-align:left;border:0px;font-size:9px;"><b> / <span style="font-size:9px;" class="topage"/></b></td>
+	     </tr>
+        </table>
+             <div style="text-align:center;font-size:100%;font-color:#08298A>;">
+               <span t-field="company.rml_header1"/><br/>
+               Tax identification number <span t-field="company.vat"/> RC: <span t-field="company.company_registry"/>
+             </div>
+    </div>      
+</t>
+</template>
+
+</data>
+</openerp> 

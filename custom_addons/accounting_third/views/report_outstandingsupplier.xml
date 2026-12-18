@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+
+       <record id="report_outstandingsupplier_view" model="ir.ui.view">
+            <field name="name">Outstanding supplier</field>
+            <field name="model">report.outstandingsupplier</field>
+            <field name="arch" type="xml">
+             <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="date_from" />
+                        <field name="date_to" />
+                    </group>
+                    <footer>
+                        <button name="check_report" string="Print" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+           </field>
+        </record>
+        
+       <record id="action_report_outstandingsupplier" model="ir.actions.act_window">
+             <field name="name">Outstanding supplier</field>
+             <field name="res_model">report.outstandingsupplier</field>
+             <field name="type">ir.actions.act_window</field>
+             <field name="view_type">form</field>
+             <field name="view_mode">form</field>
+             <field name="view_id" ref="report_outstandingsupplier_view"/>
+             <field name="context">{}</field>
+             <field name="target">new</field>
+       </record>
+       
+       
+       <menuitem id="menu_report_outstandingsupplier" name="Report Outstanding Supplier" parent="menu_payment_supplier" action="action_report_outstandingsupplier" sequence="3" groups="group_accounting_third_cmc"/>
+
+</data>
+</openerp> 

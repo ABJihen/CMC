@@ -1,0 +1,626 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* placement_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-10-31 10:10+0000\n"
+"PO-Revision-Date: 2016-10-31 10:10+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: placement_management
+#: field:made.available,amount:0
+#: view:website:placement_management.report_interet_placement
+#: view:website:placement_management.report_placement
+msgid "Amount"
+msgstr "Montant"
+
+#. module: placement_management
+#: view:made.available:placement_management.made_available_filter
+#: field:placement,bank:0
+#: field:report.placement,bank:0
+#: view:website:placement_management.report_interet_placement
+msgid "Bank"
+msgstr "Banque"
+
+#. module: placement_management
+#: view:website:placement_management.report_placement
+msgid "Banque:"
+msgstr "Banque:"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "Gross"
+msgstr "Brut"
+
+#. module: placement_management
+#: view:made.available:placement_management.view_made_available_form
+#: selection:made.available,state:0
+#: view:placement:placement_management.view_placement_form
+#: selection:placement,state:0
+#: view:report.interet.placement:placement_management.report_interet_placement_view
+#: view:report.placement:placement_management.report_placement_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: placement_management
+#: field:tmm.code,code:0
+msgid "Code"
+msgstr "Code TMM"
+
+#. module: placement_management
+#: field:made.available,create_uid:0
+#: field:placement,create_uid:0
+#: field:placement.type,create_uid:0
+#: field:report.interet.placement,create_uid:0
+#: field:report.placement,create_uid:0
+#: field:tmm.code,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: placement_management
+#: field:made.available,create_date:0
+#: field:placement,create_date:0
+#: field:placement.type,create_date:0
+#: field:report.interet.placement,create_date:0
+#: field:report.placement,create_date:0
+#: field:tmm.code,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: placement_management
+#: field:placement,date:0
+#: view:website:placement_management.report_interet_placement
+#: view:website:placement_management.report_placement
+msgid "Date"
+msgstr "Date de souscription"
+
+#. module: placement_management
+#: help:made.available,message_last_post:0
+#: help:placement,message_last_post:0
+#: help:placement.type,message_last_post:0
+#: help:tmm.code,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: placement_management
+#: field:placement,day:0
+#: view:website:placement_management.report_interet_placement
+msgid "Day"
+msgstr "Nombre de jours"
+
+#. module: placement_management
+#: selection:made.available,state:0
+#: selection:placement,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "Gap"
+msgstr "Ecarts"
+
+#. module: placement_management
+#: field:placement,ecart_brut:0
+msgid "Ecart brut"
+msgstr "Ecart brut"
+
+#. module: placement_management
+#: field:placement,ecart_net:0
+msgid "Ecart net"
+msgstr "Ecart net"
+
+#. module: placement_management
+#: field:placement,ecart_rate:0
+msgid "Ecart rate"
+msgstr "En Taux"
+
+#. module: placement_management
+#: model:ir.model,name:placement_management.model_made_available
+#: model:ir.model,name:placement_management.model_placement
+#: model:ir.model,name:placement_management.model_placement_type
+#: model:ir.model,name:placement_management.model_tmm_code
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "In dinars Gross"
+msgstr "En dinars Brut"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "In dinars net"
+msgstr "En dinars net"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "In Rate"
+msgstr "En taux"
+
+#. module: placement_management
+#: view:made.available:placement_management.made_available_filter
+#: view:placement:placement_management.placement_filter
+msgid "Extended Filters..."
+msgstr "Extended Filters..."
+
+#. module: placement_management
+#: field:made.available,message_follower_ids:0
+#: field:placement,message_follower_ids:0
+#: field:placement.type,message_follower_ids:0
+#: field:tmm.code,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: placement_management
+#: field:report.placement,date_from:0
+msgid "From"
+msgstr "Date du"
+
+#. module: placement_management
+#: view:report.interet.placement:placement_management.report_interet_placement_view
+#: view:report.placement:placement_management.report_placement_view
+msgid "General Information"
+msgstr "General Information"
+
+#. module: placement_management
+#: view:made.available:placement_management.made_available_filter
+#: view:placement:placement_management.placement_filter
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: placement_management
+#: help:made.available,message_summary:0
+#: help:placement,message_summary:0
+#: help:placement.type,message_summary:0
+#: help:tmm.code,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: placement_management
+#: field:made.available,id:0
+#: field:placement,id:0
+#: field:placement.type,id:0
+#: field:report.interet.placement,id:0
+#: field:report.placement,id:0
+#: field:report.placement_management.report_interet_placement,id:0
+#: field:report.placement_management.report_placement,id:0
+#: field:tmm.code,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: placement_management
+#: help:made.available,message_unread:0
+#: help:placement,message_unread:0
+#: help:placement.type,message_unread:0
+#: help:tmm.code,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: placement_management
+#: model:ir.model,name:placement_management.model_report_interet_placement
+msgid "Interet Placement"
+msgstr "Suivi des intérêts"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "Interest Received"
+msgstr "Intérêts Reçus"
+
+#. module: placement_management
+#: field:placement,received_interet_brut:0
+msgid "Interet received brut"
+msgstr "Intérêts reçues brut"
+
+#. module: placement_management
+#: field:placement,received_interet_net:0
+msgid "Interet received net"
+msgstr "Intérêts reçues net"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "Interets"
+msgstr "Intérêts"
+
+#. module: placement_management
+#: field:made.available,message_is_follower:0
+#: field:placement,message_is_follower:0
+#: field:placement.type,message_is_follower:0
+#: field:tmm.code,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: placement_management
+#: field:made.available,message_last_post:0
+#: field:placement,message_last_post:0
+#: field:placement.type,message_last_post:0
+#: field:tmm.code,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: placement_management
+#: field:made.available,write_uid:0
+#: field:placement,write_uid:0
+#: field:placement.type,write_uid:0
+#: field:report.interet.placement,write_uid:0
+#: field:report.placement,write_uid:0
+#: field:tmm.code,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: placement_management
+#: field:made.available,write_date:0
+#: field:placement,write_date:0
+#: field:placement.type,write_date:0
+#: field:report.interet.placement,write_date:0
+#: field:report.placement,write_date:0
+#: field:tmm.code,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: placement_management
+#: model:ir.actions.act_window,name:placement_management.action_report_made_available
+#: view:made.available:placement_management.made_vailable_tree_view
+msgid "Made Available"
+msgstr "Mise à Disposition"
+
+#. module: placement_management
+#: model:ir.ui.menu,name:placement_management.menu_report_made_available
+#: view:made.available:placement_management.view_made_available_form
+msgid "Maide Available"
+msgstr "Mise à Disposition"
+
+#. module: placement_management
+#: model:ir.ui.menu,name:placement_management.menu_report_financing_placement
+msgid "Management Financing and Placement"
+msgstr "Gestion de placement"
+
+#. module: placement_management
+#: model:res.groups,name:placement_management.group_management_placement_cmc
+msgid "Management Placement"
+msgstr "Gestion des Placements"
+
+#. module: placement_management
+#: field:made.available,message_ids:0
+#: field:placement,message_ids:0
+#: field:placement.type,message_ids:0
+#: field:tmm.code,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: placement_management
+#: help:made.available,message_ids:0
+#: help:placement,message_ids:0
+#: help:placement.type,message_ids:0
+#: help:tmm.code,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "Month:"
+msgstr "Mois:"
+
+#. module: placement_management
+#: view:website:placement_management.report_placement
+msgid "Currency:"
+msgstr "Monnaie:"
+
+#. module: placement_management
+#: view:website:placement_management.report_placement
+msgid "Nbr day"
+msgstr "Nombre de jours"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "Net"
+msgstr "Net"
+
+#. module: placement_management
+#: field:made.available,num:0
+msgid "Number"
+msgstr "Numéro"
+
+#. module: placement_management
+#: field:made.available,partner_id:0
+msgid "Partner"
+msgstr "Nom du bénéficière"
+
+#. module: placement_management
+#: field:placement,partner_id:0
+#: field:report.interet.placement,partner_id:0
+#: field:report.placement,partner_id:0
+msgid "Partner id"
+msgstr "Partner id"
+
+#. module: placement_management
+#: field:report.interet.placement,period_id:0
+msgid "Period"
+msgstr "Période"
+
+#. module: placement_management
+#: model:ir.actions.act_window,name:placement_management.action_placement
+#: model:ir.model,name:placement_management.model_report_placement
+#: model:ir.ui.menu,name:placement_management.menu_placement
+#: view:placement:placement_management.placement_tree_view
+#: view:placement:placement_management.view_placement_form
+msgid "Placement"
+msgstr "Placement"
+
+#. module: placement_management
+#: model:ir.actions.act_window,name:placement_management.action_placement_type
+#: model:ir.ui.menu,name:placement_management.menu_type_placement
+msgid "Placement Type"
+msgstr "Type de placement"
+
+#. module: placement_management
+#: view:website:placement_management.report_placement
+msgid "Placement type"
+msgstr "Type de placement"
+
+#. module: placement_management
+#: view:report.interet.placement:placement_management.report_interet_placement_view
+#: view:report.placement:placement_management.report_placement_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: placement_management
+#: view:report.interet.placement:placement_management.report_interet_placement_view
+#: view:report.placement:placement_management.report_placement_view
+msgid "Properties"
+msgstr "Properties"
+
+#. module: placement_management
+#: field:placement,rate:0
+#: view:website:placement_management.report_interet_placement
+msgid "Rate"
+msgstr "Taux"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "Rate Month"
+msgstr "Taux mensuel"
+
+#. module: placement_management
+#: field:placement,rate_additionnal:0
+msgid "Rate additional"
+msgstr "Taux additionnel"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "Received Interets"
+msgstr "Intérêts Reçus"
+
+#. module: placement_management
+#: view:placement:placement_management.placement_filter
+#: field:placement,reference:0
+msgid "Reference"
+msgstr "N° Placement actions"
+
+#. module: placement_management
+#: model:ir.actions.act_window,name:placement_management.action_report_interet_placement
+#: model:ir.ui.menu,name:placement_management.menu_report_interet_placement
+msgid "Report Interet Placement"
+msgstr "Suivi des intérêts"
+
+#. module: placement_management
+#: model:ir.actions.act_window,name:placement_management.action_report_placement
+#: model:ir.ui.menu,name:placement_management.menu_report_placement
+msgid "Report Placement"
+msgstr "Suivi des Placement"
+
+#. module: placement_management
+#: view:made.available:placement_management.made_available_filter
+msgid "Search made available"
+msgstr "Search made available"
+
+#. module: placement_management
+#: view:placement:placement_management.placement_filter
+msgid "Search placement"
+msgstr "Search placement"
+
+#. module: placement_management
+#: field:made.available,date_sent:0
+msgid "Sent Date"
+msgstr "Date Envoi"
+
+#. module: placement_management
+#: view:website:placement_management.report_placement
+msgid "Society:"
+msgstr "Société:"
+
+#. module: placement_management
+#: field:made.available,state:0
+#: field:placement,state:0
+msgid "Status"
+msgstr "Etat"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "Followed by interest on"
+msgstr "Suivie des Intérêts sur"
+
+#. module: placement_management
+#: field:made.available,message_summary:0
+#: field:placement,message_summary:0
+#: field:placement.type,message_summary:0
+#: field:tmm.code,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: placement_management
+#: field:report.interet.placement,tmm:0
+msgid "TMM"
+msgstr "TMM"
+
+#. module: placement_management
+#: model:ir.actions.act_window,name:placement_management.action_tmm_code
+#: model:ir.ui.menu,name:placement_management.menu_tmm_code
+#: view:tmm.code:placement_management.tmm_code_tree_view
+#: view:tmm.code:placement_management.view_tmm_code_form
+msgid "TMM Code"
+msgstr "Code TMM"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "TMM for month"
+msgstr "TMM du mois du"
+
+#. module: placement_management
+#: view:website:placement_management.report_placement
+msgid "Rate"
+msgstr "Taux"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "Theoretical Interets"
+msgstr "Intérêts théoriques"
+
+#. module: placement_management
+#: view:website:placement_management.report_interet_placement
+msgid "Theoritical Interest"
+msgstr "Intérêts théoriques à recevoir"
+
+#. module: placement_management
+#: field:report.placement,date_to:0
+msgid "To"
+msgstr "jusqu'à"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "Tombe"
+msgstr "Tombée"
+
+#. module: placement_management
+#: view:website:placement_management.report_placement
+msgid "Fall"
+msgstr "Tombée"
+
+#. module: placement_management
+#: view:made.available:placement_management.made_vailable_tree_view
+msgid "Total"
+msgstr "Total"
+
+#. module: placement_management
+#: field:placement.type,type_placement:0
+msgid "Type"
+msgstr "Type"
+
+#. module: placement_management
+#: view:placement.type:placement_management.placement_type_tree_view
+#: view:placement.type:placement_management.view_placement_type_form
+msgid "Type Placement"
+msgstr "Type de Placement"
+
+#. module: placement_management
+#: view:placement.type:placement_management.view_placement_type_form
+msgid "Type of Placemet"
+msgstr "Type de Placement"
+
+#. module: placement_management
+#: field:placement,type_placement:0
+#: field:report.interet.placement,type_placement:0
+#: field:report.placement,type_placement:0
+msgid "Type placement"
+msgstr "Type de placement"
+
+#. module: placement_management
+#: field:made.available,message_unread:0
+#: field:placement,message_unread:0
+#: field:placement.type,message_unread:0
+#: field:tmm.code,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: placement_management
+#: view:made.available:placement_management.view_made_available_form
+#: selection:made.available,state:0
+#: view:placement:placement_management.view_placement_form
+#: selection:placement,state:0
+msgid "Validate"
+msgstr "Valider"
+
+#. module: placement_management
+#: field:made.available,date_value:0
+msgid "Value Date"
+msgstr "Date Valeur"
+
+#. module: placement_management
+#: view:placement:placement_management.placement_tree_view
+#: view:placement:placement_management.view_placement_form
+msgid "amount_placement"
+msgstr "Montant TND"
+
+#. module: placement_management
+#: field:made.available,bank_name:0
+msgid "bank"
+msgstr "banque"
+
+#. module: placement_management
+#: field:placement,code_tmm:0
+msgid "code tmm"
+msgstr "Code TMM"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "date fin placement"
+msgstr "Date fin placement"
+
+#. module: placement_management
+#: field:placement,num_doc:0
+msgid "doc"
+msgstr "N°document"
+
+#. module: placement_management
+#: field:placement,nbr_action:0
+msgid "nbr actions"
+msgstr "Nombre actions"
+
+#. module: placement_management
+#: view:report.interet.placement:placement_management.report_interet_placement_view
+#: view:report.placement:placement_management.report_placement_view
+msgid "or"
+msgstr "or"
+
+#. module: placement_management
+#: field:placement,received_rate:0
+msgid "rate received"
+msgstr "Taux"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "received interet brut"
+msgstr "Intérêts reçues brut"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "received interet net"
+msgstr "Intérêts reçues brut"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "received rate"
+msgstr "Intérêts reçus"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "theoretical interet brut"
+msgstr "Intérêts théoriques brut"
+
+#. module: placement_management
+#: view:placement:placement_management.view_placement_form
+msgid "theoretical interet net"
+msgstr "Intérêts théoriques brut"
+
+#. module: placement_management
+#: field:placement,val_action:0
+msgid "val actions"
+msgstr "Valeur TND"
+

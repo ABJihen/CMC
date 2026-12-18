@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>			    
+<template id="report_bla">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report_qweb_bl_template_a.layout_bl_a">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="report_qweb_bl_template_a.style_bl"/>
+        </style>
+             <table width="100%">
+                  <span t-foreach="o.move_lines" t-as="move_lines">
+                            <tr>
+                                <td width="13%"></td>
+                                <td width="15%"><div style="text-align:left;padding:5px;"><span t-field="move_lines.product_id.default_code"/></div></td>
+                                <td width="24%"><div style="text-align:left;padding:5px;"><span t-field="move_lines.product_id.name"/></div></td>
+                                <td width="15%">
+                                    <span t-if="o.partner_id.bl_price==True">
+                                        <div style="text-align:center;padding:5px;"><span t-esc="formatLang(((move_lines.procurement_id.sale_line_id.price_unit * (100 - move_lines.procurement_id.sale_line_id.discount))/100 ),digits=3)"/></div>
+                                    </span>
+                                </td>
+                                <td width="11%"><div style="text-align:center;padding:5px;padding-right:3px"><span t-esc="decimal(move_lines.product_qty)"/></div></td>
+                                <td   width="8%">
+                                    <span t-if="o.partner_id.bl_price==True">
+                                        <div style="text-align:center;padding:5px;padding-left:3px"><span t-esc="formatLang(((move_lines.procurement_id.sale_line_id.price_unit * move_lines.product_qty * (100 - move_lines.procurement_id.sale_line_id.discount))/100),digits=3)"/></div>
+                                    </span>
+                                </td>
+                                <td></td>
+                            </tr>
+                  </span>
+              </table> 
+           </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 
+ 

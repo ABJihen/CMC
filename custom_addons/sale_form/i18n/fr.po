@@ -1,0 +1,420 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_form
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-26 15:31+0000\n"
+"PO-Revision-Date: 2019-11-26 15:31+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Adress"
+msgstr "Adresse"
+
+#. module: sale_form
+#: model:ir.ui.menu,name:sale_form.menu_aftersale_id
+msgid "After-Sale Services"
+msgstr "Services après vente"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "CC Price unit"
+msgstr "PV en devise société"
+
+#. module: sale_form
+#: field:sale.order.line,cc_sale_price:0
+msgid "CC sale price"
+msgstr "PV en devise société"
+
+#. module: sale_form
+#: view:voucher.assembly:sale_form.voucher_assembly_form_view
+#: selection:voucher.assembly,state:0
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: sale_form
+#: field:sale.order.line,company_warrenty_date:0
+#: view:website:sale_form.report_sale_form_document
+msgid "Company warrenty date"
+msgstr "Délai de garantie société"
+
+#. module: sale_form
+#: view:voucher.assembly:sale_form.voucher_assembly_form_view
+#: selection:voucher.assembly,state:0
+msgid "Confirmed"
+msgstr "Confirmé"
+
+#. module: sale_form
+#: field:sale.order.line,cost_margin:0
+msgid "Cost Margin"
+msgstr "Marge sur coût"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Cost price"
+msgstr "PR en devise société"
+
+#. module: sale_form
+#: field:machine.serial.number,create_uid:0
+#: field:product.machine.details,create_uid:0
+#: field:voucher.assembly,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: sale_form
+#: field:machine.serial.number,create_date:0
+#: field:product.machine.details,create_date:0
+#: field:voucher.assembly,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Credit"
+msgstr "Crédit"
+
+#. module: sale_form
+#: help:sale.order.line,insurance_credit_limit:0
+msgid "Credit limit granted by the insurance company."
+msgstr "Montant Assuré"
+
+#. module: sale_form
+#: field:sale.order.line,payment_term:0
+msgid "Customer Payment Term"
+msgstr "Modalité de paiement du client"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "D.A.F"
+msgstr "D.A.F"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "D.G"
+msgstr "D.G"
+
+#. module: sale_form
+#: field:product.machine.details,date:0
+#: field:sale.order.line,order_date:0
+#: field:voucher.assembly,date:0
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Date"
+msgstr "Date"
+
+#. module: sale_form
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Description:"
+msgstr "Description:"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Direction"
+msgstr "Direction"
+
+#. module: sale_form
+#: field:machine.serial.number,display_name:0
+#: field:product.machine.details,display_name:0
+#: field:voucher.assembly,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: sale_form
+#: selection:voucher.assembly,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: sale_form
+#: field:machine.serial.number,id:0
+#: field:product.machine.details,id:0
+#: field:voucher.assembly,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Insurance credit limit"
+msgstr "Montant Assuré"
+
+#. module: sale_form
+#: field:sale.order.line,insurance_credit_limit:0
+msgid "Insurance's Credit Limit"
+msgstr "Montant Assuré"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Isured"
+msgstr "Assurance"
+
+#. module: sale_form
+#: field:machine.serial.number,__last_update:0
+#: field:product.machine.details,__last_update:0
+#: field:voucher.assembly,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: sale_form
+#: field:machine.serial.number,write_uid:0
+#: field:product.machine.details,write_uid:0
+#: field:voucher.assembly,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: sale_form
+#: field:machine.serial.number,write_date:0
+#: field:product.machine.details,write_date:0
+#: field:voucher.assembly,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: sale_form
+#: field:voucher.assembly,product_ids:0
+msgid "Machine"
+msgstr "Machine"
+
+#. module: sale_form
+#: view:voucher.assembly:sale_form.voucher_assembly_form_view
+msgid "Machine Details"
+msgstr "Machine"
+
+#. module: sale_form
+#: view:sale.order.line:sale_form.sale_form_form_view
+msgid "Machine serial number"
+msgstr "Machine"
+
+#. module: sale_form
+#: field:sale.order.line,margin:0
+msgid "Margin"
+msgstr "Marge"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Margin (PV-PR)"
+msgstr "Marge (PV-PR)"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Margin rate/CA"
+msgstr "Taux de marge/CA"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Margin rate/PR"
+msgstr "Taux de marge/PR"
+
+#. module: sale_form
+#: field:sale.order.line,mrp_production_id:0
+msgid "Mrp production"
+msgstr "Ordre de fabrication"
+
+#. module: sale_form
+#: field:voucher.assembly,name:0
+msgid "Name"
+msgstr "Numéro"
+
+#. module: sale_form
+#: field:voucher.assembly,note:0
+msgid "Note"
+msgstr "Note"
+
+#. module: sale_form
+#: field:product.machine.details,number:0
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Number"
+msgstr "Nombre"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "On:"
+msgstr "Le: "
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Order Date"
+msgstr "Date commande"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Order ref"
+msgstr "Référence commande"
+
+#. module: sale_form
+#: field:voucher.assembly,partner_id:0
+#: view:website:sale_form.report_sale_form_document
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Payment term"
+msgstr "Modalité de paiement du client"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Price unit"
+msgstr "PV en devise de vente"
+
+#. module: sale_form
+#: view:sale.order.line:sale_form.sale_form_form_view
+#: view:voucher.assembly:sale_form.voucher_assembly_form_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: sale_form
+#: field:product.machine.details,product_id:0
+#: view:website:sale_form.report_sale_form_document
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Product"
+msgstr "Article"
+
+#. module: sale_form
+#: field:sale.order.line,product_cost_price:0
+msgid "Product cost price"
+msgstr "Coût de revient pondéré dans fiche article"
+
+#. module: sale_form
+#: field:sale.order.line,last_purchase_cost_price:0
+#: field:sale.order.line,purchase_cost_price:0
+msgid "Purchase cost price"
+msgstr "Dernier coût d'achat en devise société"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "R.Purchase"
+msgstr "R.Achat"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "R.Salesmen"
+msgstr "R.Commercial"
+
+#. module: sale_form
+#: field:sale.order.line,resident:0
+#: view:website:sale_form.report_sale_form_document
+msgid "Resident"
+msgstr "Résident"
+
+#. module: sale_form
+#: model:ir.actions.act_window,name:sale_form.sale_form_action
+#: model:ir.actions.report.xml,name:sale_form.sale_form
+#: model:ir.ui.menu,name:sale_form.menu_sale_form
+#: field:machine.serial.number,sale_form_id:0
+#: view:sale.order.line:sale_form.sale_form_form_view
+#: view:sale.order.line:sale_form.sale_form_tree_view
+#: view:website:sale_form.report_sale_form_document
+msgid "Sale form"
+msgstr "Fiche de vente"
+
+#. module: sale_form
+#: model:ir.model,name:sale_form.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Ligne de commandes de vente"
+
+#. module: sale_form
+#: field:sale.order.line,salesman_order_line_id:0
+#: view:website:sale_form.report_sale_form_document
+msgid "Salesman"
+msgstr "Commercial"
+
+#. module: sale_form
+#: view:website:sale_form.report_sale_form_document
+msgid "Salesmen"
+msgstr "Commercial"
+
+#. module: sale_form
+#: field:machine.serial.number,serial_number:0
+#: field:product.machine.details,serial_number:0
+#: view:website:sale_form.report_sale_form_document
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Serial number"
+msgstr "N° de serie"
+
+#. module: sale_form
+#: field:sale.order.line,serial_number_ids:0
+msgid "Serial number ids"
+msgstr "N° de serie"
+
+#. module: sale_form
+#: field:sale.order.line,special_payment_term:0
+#: view:website:sale_form.report_sale_form_document
+msgid "Special payment term"
+msgstr "Condition de paiement spéciale"
+
+#. module: sale_form
+#: field:voucher.assembly,state:0
+msgid "State"
+msgstr "État"
+
+#. module: sale_form
+#: field:sale.order.line,insured:0
+msgid "Status"
+msgstr "Assurance"
+
+#. module: sale_form
+#: field:sale.order.line,supplier_warrenty_date:0
+#: view:website:sale_form.report_sale_form_document
+msgid "Supplier warrenty date"
+msgstr "Délai de garantie fournisseur"
+
+#. module: sale_form
+#: field:product.machine.details,technician:0
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Technician"
+msgstr "Technicien"
+
+#. module: sale_form
+#: help:sale.order.line,payment_term:0
+msgid "This payment term will be used instead of the default one for sale orders and customer invoices"
+msgstr "This payment term will be used instead of the default one for sale orders and customer invoices"
+
+#. module: sale_form
+#: field:sale.order.line,credit:0
+msgid "Total Receivable"
+msgstr "Solde Actuel"
+
+#. module: sale_form
+#: help:sale.order.line,credit:0
+msgid "Total amount this customer owes you."
+msgstr "Total amount this customer owes you."
+
+#. module: sale_form
+#: model:res.groups,name:sale_form.group_voucher_assembly
+msgid "Voucher Aassembly"
+msgstr "Bon de Montage"
+
+#. module: sale_form
+#: model:ir.actions.act_window,name:sale_form.voucher_assembly_action
+#: model:ir.actions.report.xml,name:sale_form.voucher_assembly
+#: model:ir.ui.menu,name:sale_form.menu_voucher_assembly
+#: field:product.machine.details,voucher_assembly_id:0
+#: field:sale.order.line,voucher_assembly_id:0
+#: view:voucher.assembly:sale_form.voucher_assembly_form_view
+#: view:voucher.assembly:sale_form.voucher_assembly_tree_view
+#: view:website:sale_form.report_voucher_assembly_document
+msgid "Voucher Assembly"
+msgstr "Bon de Montage"
+
+#. module: sale_form
+#: model:res.groups,name:sale_form.group_sale_form
+msgid "group_sale_form"
+msgstr "Gérer la fiche de vente"
+
+#. module: sale_form
+#: model:res.groups,name:sale_form.group_sale_form_price
+msgid "group_sale_form_price"
+msgstr "Consulter les prix dans la fiche de vente"
+

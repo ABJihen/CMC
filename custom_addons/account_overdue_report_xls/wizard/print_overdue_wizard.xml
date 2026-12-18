@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <record id="overdue_payment_xls_wizard_view" model="ir.ui.view">
+            <field name="name">overdue.payment.xls.wizard</field>
+            <field name="model">overdue.payment.wizard</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="account_overdue.overdue_payment_wizard_view"/>
+            <field name="arch" type="xml">
+                <data>
+                    <button string="Print" position="after">
+                        <button icon="gtk-execute" name="xls_export" string="Export" type="object" context="{'xls_export':1}" colspan="2"/>
+                    </button>
+                </data>
+            </field>
+        </record>
+
+    </data>
+</openerp>

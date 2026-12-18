@@ -1,0 +1,6 @@
+import report_accountinvoice 
+import report_accountinvoicesdirecte
+import report_accountinvoicessimple
+import report_accountmailinvoice
+import report_accountmailrefund
+ 

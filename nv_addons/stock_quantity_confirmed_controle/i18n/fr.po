@@ -1,0 +1,55 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* stock_quantity_confirmed_controle
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-07-15 09:08+0000\n"
+"PO-Revision-Date: 2021-07-15 09:08+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_quantity_confirmed_controle
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:36
+#, python-format
+msgid " photos non definie \n"
+msgstr " photo non définie. \n"
+
+#. module: stock_quantity_confirmed_controle
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:38
+#, python-format
+msgid " poids et photos non definies \n"
+msgstr " poids et photo non définies. \n"
+
+#. module: stock_quantity_confirmed_controle
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:34
+#, python-format
+msgid " poids non defini \n"
+msgstr " poids non défini. \n"
+
+#. module: stock_quantity_confirmed_controle
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:41
+#, python-format
+msgid "%s ."
+msgstr "%s ."
+
+#. module: stock_quantity_confirmed_controle
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:41
+#, python-format
+msgid "Invalid action !"
+msgstr "Action Invalide !"
+
+#. module: stock_quantity_confirmed_controle
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:34
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:36
+#: code:addons/stock_quantity_confirmed_controle/stock_quantity_confirmed_cmc.py:38
+#, python-format
+msgid "Produit: "
+msgstr "Produit: "
+

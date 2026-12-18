@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<openerp>
+
+	<data >
+		<record id="view_titre_attach_wizard" model="ir.ui.view">
+	        <field name="name">view_titre_attach_wizard</field>
+	        <field name="model">titre.attach.wizard</field>
+	        <field name="arch" type="xml">
+	        <form string="Save">              
+	                <group>
+	                        <group>
+	                        		<field name="type" widget="radio" required="1"/>
+	                        		<field name="titre_id" invisible="0" />
+	                                <field name="attachment_id" invisible="0" readonly="0" />
+	                                <field name="datas" filename="datas_fname" readonly="0" required="1"/>
+	                           		<field name="datas_fname" invisible="0" readonly="0"/>
+	                        </group>
+	                </group>
+	                <footer>
+	                        <button name="attach_file" 
+	                                string="Apply" 
+	                                type="object" 
+	                                class="oe_highlight btn-primary"/>
+	                        <button string="Cancel" class="btn-default" special="cancel" />
+	                </footer>
+	        </form>
+	        </field>
+	        </record>
+	
+	        <record id="action_titre_attach_wizard" model="ir.actions.act_window">
+		        <field name="name">Attach File</field>
+		        <field name="res_model">titre.attach.wizard</field>
+		        <field name="view_type">form</field>
+		        <field name="view_mode">form</field>
+		        <field name="view_id" ref="view_titre_attach_wizard"/>
+		        <field name="target">new</field>
+	        </record>
+	</data>
+</openerp>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_cash_voucher_document">
+    <t t-call="report.external_layout">
+        <div class="page">
+            <p class="text-right">Tunis the: <span t-field="o.date"/></p>
+            <p style="border: 1px solid; margin-left:100px;margin-right:100px;padding:10px;text-align: center;"><b>voucher of <span t-field="o.statement_id.journal_id.name"/> N°:  <span t-field="o.statement_id.name"/>/<span t-field="o.sequence"/></b></p>
+            <br/>
+            <div class="row">
+                <div class="col-xs-6"></div>
+                <div class="col-xs-3" style="padding:10px;text-align:right;"><b>AMOUNT DT:  </b></div>
+                <div class="col-xs-2" style="border: 1px solid;padding:10px;text-align: left;"><span t-esc="abs(o.amount)" /></div>
+                <div class="col-xs-1"></div>
+            </div><br/>
+            <div class="row">
+                <div class="col-xs-4"><b>Amount in All Letters:</b></div>
+                <div class="col-xs-8"><span t-field="o.amount_to_text"/></div>
+            </div><br/>
+            <div class="row">
+                <div class="col-xs-4"><b>Beneficiary / pourer:</b></div>
+                <div class="col-xs-8"><span t-field="o.partner_id"/></div>
+            </div><br/>
+            <div class="row">
+                <div class="col-xs-4"><b>Wording:</b></div>
+                <div class="col-xs-8"><span t-field="o.name"/></div>
+            </div><br/>
+            <div class="row">
+                <div class="col-xs-4"><b>Reference:</b></div>
+                <div class="col-xs-8"><span t-field="o.ref"/></div>
+            </div><br/>
+            <div class="row">
+                <div class="col-xs-4"><b>Observation:</b></div>
+                <div class="col-xs-8"><span t-field="o.note"/></div>
+            </div><br/><br/><br/><br/><br/>
+            <div class="row">
+                <div class="col-xs-3" style="text-align:center;"><b><u>Cashier Visa</u></b></div>
+                <div class="col-xs-3" style="text-align:center;"><b><u>DAF Visa</u></b></div>
+                <div class="col-xs-3" style="text-align:center;"><b><u>Manager Visa</u></b></div>
+                <div class="col-xs-3" style="text-align:center;"><b><u>Visa Beneficiary / Pourer</u></b></div>
+            </div><br/>
+        </div>
+    </t>
+</template>
+
+<template id="report_cash_voucher">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'partner_id.lang', 'bank_cash.report_cash_voucher_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

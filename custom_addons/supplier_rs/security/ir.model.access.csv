@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_supplier_rs_supplier_rs,supplier_rs.supplier_rs,model_supplier_rs_supplier_rs,,1,0,0,0

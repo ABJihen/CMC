@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<openerp>
+	<data noupdate="1">
+	
+	
+	 <record  id="parameter1" model="ir.config_parameter"> 
+	    <field name="key">id_class_aiguille</field> 
+	    <field name="value">482</field> 
+	</record> 
+        
+        <record  id="parameter2" model="ir.config_parameter"> 
+	    <field name="key">id.class.accessoire</field> 
+	    <field name="value">449</field> 
+	</record> 
+        
+        <record  id="parameter3" model="ir.config_parameter"> 
+	    <field name="key">id.class.gerber</field> 
+	    <field name="value">572</field> 
+	</record> 
+        
+        <record  id="parameter4" model="ir.config_parameter"> 
+	    <field name="key">id.class.fourniture</field> 
+	    <field name="value">506</field> 
+	</record> 
+        
+        <record  id="parameter5" model="ir.config_parameter"> 
+	    <field name="key">id.class.machine</field> 
+	    <field name="value">581</field> 
+	</record> 
+        
+        <record  id="parameter6" model="ir.config_parameter"> 
+	    <field name="key">id.class.emballage</field> 
+	    <field name="value">490</field> 
+	</record> 
+        
+        <record  id="parameter7" model="ir.config_parameter"> 
+	    <field name="key">id.categ.teinture</field> 
+	    <field name="value">663</field> 
+	</record> 
+        
+        <record  id="parameter8" model="ir.config_parameter"> 
+	    <field name="key">id.categ.colle</field> 
+	    <field name="value">661</field> 
+	</record> 
+        
+        <record  id="parameter9" model="ir.config_parameter"> 
+	    <field name="key">id.categ.solvant</field> 
+	    <field name="value">662</field> 
+	</record> 
+        
+        <record  id="parameter10" model="ir.config_parameter"> 
+	    <field name="key">id.categ.repassage</field> 
+	    <field name="value">611</field> 
+	</record> 
+        
+        <record  id="parameter11" model="ir.config_parameter"> 
+	    <field name="key">id.categ.thermocolage</field> 
+	    <field name="value">618</field> 
+	</record> 
+        
+         <record  id="parameter12" model="ir.config_parameter"> 
+	    <field name="key">id.categ.doublure</field> 
+	    <field name="value">569</field> 
+	</record> 
+        
+        <record  id="parameter13" model="ir.config_parameter"> 
+	    <field name="key">id.class.piece</field> 
+	    <field name="value">623</field> 
+	</record> 
+        
+        <record forcecreate="1" id="parameter14" model="ir.config_parameter"> 
+	    <field name="key">id.categ.huile</field> 
+	    <field name="value">666</field> 
+	</record> 
+        
+        <record forcecreate="1" id="parameter15" model="ir.config_parameter"> 
+	    <field name="key">id.categ.bombe</field> 
+	    <field name="value">659</field> 
+	</record> 
+        
+        <record forcecreate="1" id="parameter16" model="ir.config_parameter"> 
+	    <field name="key">id.categ.detacheur</field> 
+	    <field name="value">664</field> 
+	</record> 
+       		
+    </data>
+</openerp>

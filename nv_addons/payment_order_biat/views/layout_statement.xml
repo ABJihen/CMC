@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<!--layout HEADEAR and fOOTER-->
+<template id="layout_statement">
+<t t-name="payment_order.layout_statement">
+  <t t-if="o and 'company_id' in o">
+    <t t-set="company" t-value="o.company_id"/>
+  </t>
+
+  <t t-if="not o or not 'company_id' in o">
+    <t t-set="company" t-value="res_company"/>
+  </t>
+    <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+
+    <t t-call="payment_order.layout_header_statement"/>
+    <t t-raw="0"/>
+</t>
+</template>
+<!--layout HEADEAR-->
+<template id="layout_header_statement">
+<t t-name="payment_order.layout_header_statement">
+   <div class="header">
+       <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+       <br/><br/><br/>
+       <h1 class="h1_header">Annexe 3: Déclaration sur l'honneur</h1>
+
+
+	<br/>
+
+   </div>
+</t>
+</template>
+
+</data>
+</openerp>

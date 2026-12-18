@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+         <record id="stock_analysis_form_view" model="ir.ui.view">
+            <field name="name">stock.analysis.form</field>
+            <field name="model">stock.analysis</field>
+            <field name="arch" type="xml">
+                <form string="Properties categories" version="7.0" >
+                    <group col="4" string="General Information">
+                        <field name="default_code"/>
+                        <field name="product_id"/>
+                        <field name="partner_id" domain="[('supplier', '=', True)]"/>                        
+                        <field name="classe_categ_id" domain="[('classe','=','True')]"/>
+                        <field name="categ_id"/>
+                        <field name="product_brand_id"/>
+                        <field name="loc_rack" />
+                        <field name="stock_zero" />
+                        <field name="stock_negative"/>
+                        <field name="stock_repture" />
+                        <field name="product_not_sold"/>    
+                        <field name="date_stk"/>                 
+                        <field name="from_date"/>
+                        <field name="to_date"/>                      
+                        
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object" class="oe_highlight"/>
+                        <button name="print_report" string="print stock value" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+        <act_window name="Stock Status"
+            res_model="stock.analysis"
+            src_model="product.product"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="stock_analysis_act_window"/>
+        
+        
+        
+        
+        <menuitem id="base.next_id_73" name="Purchase" parent="base.menu_reporting" sequence="10"/>
+        <menuitem icon="STOCK_JUSTIFY_FILL" action="stock_analysis_act_window" id="menu_action_stock_analysis" name="Stock Status" sequence="5" parent="base.next_id_73"/>
+
+       <!-- Move analysis --> 	
+         <record id="move_analysis_form_view" model="ir.ui.view">
+            <field name="name">move.analysis.form</field>
+            <field name="model">move.analysis</field>
+            <field name="arch" type="xml">
+                <form string="Properties categories" version="7.0" >
+		        <group>
+			   <group>
+				<field name="from_date" />
+				<field name="default_code" />
+				<field name="product_brand_id" />			    
+				<field name="partner_id" domain="[('is_company','=','True')]"/>
+				<field name="loc_rack" />
+			    </group>
+			    <group>
+				<field name="to_date" />			    
+				<field name="product_id" />
+				<field name="categ_id" />
+				<field name="state_id"/>
+			   </group>
+			</group>			
+		        <group> 
+			  <group>   
+			    <field name="sale"/>  
+			    <field name="bl"/>                        
+			    <field name="bl_invoice"/> 
+			  </group>    		                           
+			  <group>
+                            <field name="purchase"/>			    
+			 </group>
+		      </group> 
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object"  class="oe_highlight"  />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+         </record>
+        <act_window name="Move Status"
+            res_model="move.analysis"
+            src_model="product.product"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="move_analysis_act_window"/>
+        
+        
+        <menuitem icon="STOCK_JUSTIFY_FILL" action="move_analysis_act_window" id="menu_action_move_analysis" name="Move Status" sequence="6" parent="base.next_id_73"/>     
+
+
+
+        <!-- Stock in a Date -->
+         <record id="stock_date_analysis_form_view" model="ir.ui.view">
+            <field name="name">stock.date.analysis.form</field>
+            <field name="model">stock.date.analysis</field>
+            <field name="arch" type="xml">
+                <form string="Stock in a date" version="7.0">
+		        <group>
+                   <group>
+                       <field name="date" />
+                       <field name="product_id" />
+
+                    </group>
+                    <group>
+
+                        <field name="categ_id" />
+                        <field name="loc_rack" />
+                   </group>
+			    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object"  class="oe_highlight" />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+         </record>
+        <act_window name="Stock in a date"
+            res_model="stock.date.analysis"
+            src_model="stock.date"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="stock_date_window"/>
+
+
+        <menuitem icon="STOCK_JUSTIFY_FILL" action="stock_date_window" id="menu_action_stock_date" name="Stock date" sequence="6" parent="stock.next_id_61" groups="group_stock_in_a_date"/>
+
+      
+    </data>
+</openerp>

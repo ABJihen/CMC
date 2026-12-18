@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	
+<!-- Rate Echeance Decaissement --> 
+
+         <record id="rate_echeance_decaissement_form_view" model="ir.ui.view">
+            <field name="name">rate.echeance.decaissement.form</field>
+            <field name="model">rate.echeance.decaissement</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="periode"/>			
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+<!-- Rate Echeance Encaissement --> 
+
+         <record id="rate_echeance_encaissement_form_view" model="ir.ui.view">
+            <field name="name">rate.echeance.encaissement.form</field>
+            <field name="model">rate.echeance.encaissement</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="periode"/>			
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+<!-- Evolution turnover per salesman --> 
+
+         <record id="evolution_turnover_salesman_form_view" model="ir.ui.view">
+            <field name="name">evolution.turnover.salesman.form</field>
+            <field name="model">salesman.evolution.turnover</field>
+            <field name="arch" type="xml">
+                <form string="Properties Salesman Turnover" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date"/>
+                        <field name="to_date"/>
+                        <field name="salesman_id"/>
+			            <field name="categ_id"/>
+                        <field name="state_id"/>
+                    </group>
+                    <footer>
+                         <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+<!-- Rate Conversion devis --> 
+
+      <record id="rate_conversion_devis_form_view" model="ir.ui.view">
+            <field name="name">rate.conversion.devis.form</field>
+            <field name="model">rate.conversion.devis</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date"/>
+                        <field name="to_date"/>
+                        <field name="salesman_id"/>
+                    </group>
+                    <footer>
+                         <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+<!-- Rate customer inactive --> 
+
+        <record id="customer_inactive_form_view" model="ir.ui.view">
+            <field name="name">customer.inactive.form</field>
+            <field name="model">customer.inactive</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date"/>
+                        <field name="to_date"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+<!-- CA Partner Traditionnal --> 
+
+         <record id="ca_partner_traditionnal_form_view" model="ir.ui.view">
+            <field name="name">ca.partner.traditionnal.form</field>
+            <field name="model">ca.partner.traditionnal</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="date"/>
+			<field name="date_invoiced"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+<!-- CA New Product --> 
+
+         <record id="ca_new_product_form_view" model="ir.ui.view">
+            <field name="name">ca.new.product.form</field>
+            <field name="model">ca.new.product</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="date"/>
+			<field name="date_invoiced"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+<!-- rate discount moyen --> 
+
+         <record id="discount_moyen_form_view" model="ir.ui.view">
+            <field name="name">discount.moyen.form</field>
+            <field name="model">discount.moyen</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                         <field name="categ_id"/>
+                    </group>
+                    <footer>
+                         <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+<!-- marge brute --> 
+
+         <record id="marge_brute_form_view" model="ir.ui.view">
+            <field name="name">marge.brute.form</field>
+            <field name="model">marge.brute</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                         <field name="product_id"/>
+                    </group>
+                    <footer>
+                         <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+<!-- Evolution du delai de reglement --> 
+
+         <record id="evolution_payment_form_view" model="ir.ui.view">
+            <field name="name">evolution.payment.form</field>
+            <field name="model">evolution.payment</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                         <field name="partner_id"/>
+                    </group>
+                    <footer>
+                         <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>	
+    </data>
+</openerp>

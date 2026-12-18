@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="0">
+        <record forcecreate="1" id="seq_type_placement" model="ir.sequence.type">
+            <field name="name">Placement seq</field>
+            <field name="code">placement.seq</field>
+        </record>
+        
+        <record forcecreate="1" id="seq_placement" model="ir.sequence">
+            <field name="name">Placement Sequence</field>
+            <field name="code">placement.seq</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "6" name= "padding"/>
+            <field name="prefix">PLACE</field>
+        </record>
+        
+	<record forcecreate="1" id="seq_type_available" model="ir.sequence.type">
+            <field name="name">available seq</field>
+            <field name="code">available.seq</field>
+        </record>
+        
+        <record forcecreate="1" id="seq_available" model="ir.sequence">
+            <field name="name">available Sequence</field>
+            <field name="code">available.seq</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "6" name= "padding"/>
+            <field name="prefix">MD</field>
+        </record>
+
+    </data>
+</openerp> 
+ 
+ 

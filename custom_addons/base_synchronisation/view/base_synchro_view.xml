@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <!-- FORMVIEW -->
+        <record id="view_base_action_form" model="ir.ui.view">
+            <field name="name">base.action.form</field>
+            <field name="model">base.action</field>
+            <field name="arch" type="xml">
+                <form string="actions">
+                    <group col="4">
+                        <field name="sequence" />
+                        <field name="name" />
+                        <field name="manager_id" />
+                        <field name="action_model" on_change="onchange_action_model(action_fields_ids,action_model)"/>
+                         <field name="action_active" />
+                    </group>
+                     <group>
+                         <field name="action_key_fields" placeholder="default_code,name"/>
+                         <field name="additional_domain"/>
+                    </group>
+
+                     <notebook>
+                        <page string="Fields">
+                            <field name="action_fields_ids">
+                                <tree string="Fields Description" editable="bottom">
+                                    <field name="ir_field_id"/>
+                                    <field name="name"/>
+                                    <field name="ttype"/>
+                                    <field name="relation"/>
+                                    <field name="foreign_key_fields" attrs="{'required': [('ttype','=','many2one'),('to_import','=',True)]}" placeholder="type,name"/>
+                                    <field name="to_import" attrs="{'readonly': [('ttype','in',('one2many','many2many'))]}"/>
+
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+
+                </form>
+        </field>
+        </record>!
+        <!-- FORMVIEW -->
+        <record id="view_base_synchro_form" model="ir.ui.view">
+            <field name="name">base.synchro.form</field>
+            <field name="model">base.manager</field>
+            <field name="arch" type="xml">
+                <form string="Synchronisation">
+                        <header>
+                            <button name="open_connections" string="Test Connections " type="object" class="oe_highlight"/>
+                            <button name="run_actions_manual" string="Run Actions" class="oe_highlight" type="object"/>
+                        </header>
+                        <sheet>
+                            <group>
+                            <field name="name" />
+                            </group>
+                            <newline/>
+                            <group col="4">
+                                    <field name="source_host"/>
+                                    <field name="source_database"/>
+                                    <field name="source_login"/>
+                                    <field name="source_password" password="True"/>
+                                </group>
+                            <group col="4">
+                                    <newline/>
+                                    <field name="target_host"/>
+                                    <field name="target_database"/>
+                                    <field name="target_login"/>
+                                    <field name="target_password" password="True"/>
+                            </group>
+                            <group col="4">
+                                <field name="start_write_date" />
+                                <field name="end_write_date" />
+
+                            </group>
+                            <notebook>
+                            <page string="Actions">
+                                <field name="action_ids">
+                                    <tree string="Actions Description">
+                                        <field name="sequence"/>
+                                        <field name="name"/>
+                                        <field name="action_model"/>
+                                        <field name="action_model_name"/>
+                                        <field name="action_key_fields"/>
+                                        <field name="additional_domain"/>
+                                        <field name="action_active" />
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+
+                        </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- TREEVIEW -->
+        <record id="view_base_synchro_tree" model="ir.ui.view">
+            <field name="name">base.synchro.tree</field>
+            <field name="model">base.manager</field>
+            <field name="arch" type="xml">
+                <tree string="Synchronisation" >
+                    <field name="name"/>
+                    <field name="source_host"/>
+                    <field name="source_database"/>
+                    <field name="target_host"/>
+                    <field name="target_database"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="action_base_synchro" model="ir.actions.act_window">
+            <field name="name">Base Synchronisation</field>
+            <field name="res_model">base.manager</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            <field name="view_id" ref="view_base_synchro_tree"/>
+            <field name="help" type="html">
+                <p class="oe_view_nocontent_create"> Click to create a Manager Synchronisation.</p>
+            </field>
+        </record>
+	
+
+        <menuitem
+            name="Synchro"
+            id="menu_sync"
+            sequence="20"
+            />
+
+        <menuitem
+            name="Data"
+            id="menu_data"
+            sequence="10"
+            parent="menu_sync"
+            />
+         <menuitem id="synch_config" name="Manager" parent="menu_data" sequence="40" action="action_base_synchro"/>
+
+    </data>
+</openerp>
+
+<!-- vim:expandtab:smartindent:tabstop=4:softtabstop=4:shiftwidth=4
+     -->

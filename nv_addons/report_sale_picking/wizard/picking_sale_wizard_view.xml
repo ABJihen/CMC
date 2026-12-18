@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	
+
+
+<!-- Turnover BY Month -->
+         <record id="report_pickings_turnover_wizard_form_view" model="ir.ui.view">
+            <field name="name">report.pickings.turnover.wizard.form</field>
+            <field name="model">report.pickings.turnover.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                        <field name="classe" />
+                        <field name="categ_id" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Category Turnover (BL)"
+            res_model="report.pickings.turnover.wizard"
+            src_model="report.pickings.turnover"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_pickings_turnover_act_window"/>
+
+
+    </data>
+</openerp>

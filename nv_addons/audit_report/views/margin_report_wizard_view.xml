@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+       <!-- report facture Global Pour Transit -->
+
+       <record id="margin_report_wizard_view" model="ir.ui.view">
+            <field name="name">margin.report.wizard.form</field>
+            <field name="model">margin.report.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Report" >
+                 <notebook colspan="2">
+                    <page string="Filters" name="filters">
+                    	<group>
+                    		<field name="year" required="1"/>
+                    	</group>
+                        <group>
+                            <group>
+                            	<field name="date_from"  />
+                            </group>
+                            <group>
+                                <field name="date_to"  />                             
+                            </group>  
+                                              
+                        </group>
+                        <group>
+                        	<field name="sp_filter"  required="1"/> 
+							<field name="company"  required="1"/> 
+						</group>
+                    </page>
+                </notebook>
+                <footer>
+                    <button icon="gtk-execute" name="xls_export" string="Export Excel" type="object" context="{'xlsx_export':1}" colspan="2"/>
+                    or
+                    <button string="Cancel" class="oe_link" special="cancel" />
+                </footer>
+            </form>
+            </field>
+        </record>
+
+       <record id="margin_report_wizard_action" model="ir.actions.act_window">
+            <field name="name">margin.report.report</field>
+            <field name="res_model">margin.report.wizard</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="margin_report_wizard_view"/>
+            <field name="context">{}</field>
+            <field name="target">new</field>
+       </record>
+
+		<menuitem id="menu_margin_report"  name="margin" parent="audit_report.menu_margin_reporting" action="margin_report_wizard_action" sequence="50" />
+	
+	<report
+	    id="partner_xlsx"
+	    model="res.partner"
+	    string="MARGE DES VENTES"
+	    report_type="xlsx"
+	    name="report.margin.xls"
+	    file="report.margin.xls"
+	    attachment_use="False"
+	  />
+       
+       </data>
+    </openerp>

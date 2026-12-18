@@ -1,0 +1,202 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* crm_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170225\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-10-06 10:51+0000\n"
+"PO-Revision-Date: 2017-10-06 10:51+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:242
+#, python-format
+msgid "Alert for unanswered opportunities"
+msgstr "Alerte opportunités sans réponses"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:227
+#, python-format
+msgid "Creation Date"
+msgstr "Date de création"
+
+#. module: crm_cmc
+#: selection:crm.lead,reason_of_lost:0
+msgid "Delivery time"
+msgstr "Délai"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:219
+#, python-format
+msgid "Hello"
+msgstr "Bonjour"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:223
+#, python-format
+msgid "Here is the list of unanswered opportunities:"
+msgstr "Voici la liste des opportunités sans réponses:"
+
+#. module: crm_cmc
+#: view:crm.lead:crm_cmc.inherit_crm_lead_form
+msgid "Lead"
+msgstr "Piste"
+
+#. module: crm_cmc
+#: model:ir.model,name:crm_cmc.model_crm_lead
+msgid "Lead/Opportunity"
+msgstr "Piste/opportunité"
+
+#. module: crm_cmc
+#: view:crm.lead:crm_cmc.inherit_crm_lead_tree
+msgid "Leads"
+msgstr "Pistes"
+
+#. module: crm_cmc
+#: view:crm.lead:crm_cmc.inherit_crm_lead_form
+msgid "Lost raison"
+msgstr "Raisons"
+
+#. module: crm_cmc
+#: selection:crm.lead,reason_of_lost:0
+msgid "Other"
+msgstr "Autres"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:229
+#, python-format
+msgid "Partner"
+msgstr "Client"
+
+#. module: crm_cmc
+#: selection:crm.lead,reason_of_lost:0
+msgid "Price"
+msgstr "Prix"
+
+#. module: crm_cmc
+#: field:crm.lead,reason_of_lost:0
+msgid "Reason of lost"
+msgstr "Raison de perdre"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:108
+#, python-format
+msgid "Reason of lost is required"
+msgstr "Raison de perdre est obligatoire"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:90
+#, python-format
+msgid "Request from CRM for quotation:  "
+msgstr "Réponce du CRM pour le devis:  "
+
+#. module: crm_cmc
+#: field:crm.lead,src_db_name:0
+msgid "SRC db name"
+msgstr "Source base"
+
+#. module: crm_cmc
+#: field:crm.lead,src_email_answer:0
+msgid "SRC email answer"
+msgstr "Source email réponse"
+
+#. module: crm_cmc
+#: field:crm.lead,src_quotation_id:0
+msgid "SRC quotation id"
+msgstr "Source devis id"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:230
+#, python-format
+msgid "Stage"
+msgstr "Étape"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:228
+#, python-format
+msgid "Subject"
+msgstr "Opportunité"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:56
+#, python-format
+msgid "Target server not configured %s."
+msgstr "Serveur de synch non configuré %s."
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:56
+#, python-format
+msgid "Target server not found!"
+msgstr "Serveur de synch non configuré!"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:123
+#, python-format
+msgid "The opportunity is lost because of "
+msgstr "L'opportunité est perdue pour une raison de "
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:154
+#, python-format
+msgid "The opportunity is won"
+msgstr "L'opportunité est gagnée"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:118
+#, python-format
+msgid "To relieve your sales pipe and group all Lost opportunities, configure one of your sales stage as follow:\n"
+"probability = 0 %, select \"Change Probability Automatically\".\n"
+"Create a specific stage or edit an existing one by editing columns of your opportunity pipe."
+msgstr "To relieve your sales pipe and group all Lost opportunities, configure one of your sales stage as follow:\n"
+"probability = 0 %, select \"Change Probability Automatically\".\n"
+"Create a specific stage or edit an existing one by editing columns of your opportunity pipe."
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:148
+#, python-format
+msgid "To relieve your sales pipe and group all Won opportunities, configure one of your sales stage as follow:\n"
+"probability = 100 % and select \"Change Probability Automatically\".\n"
+"Create a specific stage or edit an existing one by editing columns of your opportunity pipe."
+msgstr "To relieve your sales pipe and group all Won opportunities, configure one of your sales stage as follow:\n"
+"probability = 100 % and select \"Change Probability Automatically\".\n"
+"Create a specific stage or edit an existing one by editing columns of your opportunity pipe."
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:81
+#, python-format
+msgid "Unable to Connect to Database. 'Error: %s'"
+msgstr "Impossible de connecter à la base de données. 'Erreur: %s'"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:96
+#, python-format
+msgid "Unable to search the quotation. 'Error: %s'"
+msgstr "Impossible de trouver le devis. 'Error: %s'"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:126
+#: code:addons/crm_cmc/crm_cmc.py:158
+#, python-format
+msgid "Unable to send request for appro. 'Error: %s'"
+msgstr "Impossible d'envoyer la réponse. 'Error: %s'"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:107
+#: code:addons/crm_cmc/crm_cmc.py:117
+#: code:addons/crm_cmc/crm_cmc.py:147
+#, python-format
+msgid "Warning!"
+msgstr "Warning!"
+
+#. module: crm_cmc
+#: code:addons/crm_cmc/crm_cmc.py:221
+#, python-format
+msgid "We inform you that there is %s unconfirmed opportunity (s) within %s days as agreed in the instance proceeding."
+msgstr "Nous vous signalons qu'il y a %s opportunité(s) non confirmée(s) dans le délai de %s jour(s) comme convenu dans la procédure relative a l’instance."

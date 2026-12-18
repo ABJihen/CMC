@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+<!-- Turnover By Month -->   
+
+        <record id="view_report_month_turnover_tree" model="ir.ui.view">
+            <field name="name">report.month.turnover.tree</field>
+            <field name="model">report.month.turnover</field>
+            <field name="inherit_id" ref="accounting_reporting.view_report_month_turnover_tree"/>
+            <field name="arch" type="xml">
+                    <field name="partner_id" position= 'after'>
+                        
+                    	<field name='group_id'/>
+                       
+                    </field>
+            </field>
+       </record>
+       
+        
+        <record id="view_report_month_turnover_filter" model="ir.ui.view">
+            <field name="name">report.month.turnover.select</field>
+            <field name="model">report.month.turnover</field>
+            <field name="inherit_id" ref="accounting_reporting.view_report_month_turnover_filter"/>
+            <field name="arch" type="xml">
+                    <search string="Search Turnover" position= 'replace'>
+                        
+                    	<search string="Search Turnover">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="state_id" string="State"/>
+                        <field name="group_id" string="Group"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="state_id" string="State" icon="terp-go-month" context="{'group_by':'state_id'}"/>
+                      <filter name="group_id" string="Group" icon="terp-go-month" context="{'group_by':'group_id'}"/>
+	        </search>
+                       
+                    </search>
+            </field>
+       </record>  
+
+<!-- Turnover By Category -->   
+
+        <record id="view_report_category_turnover_tree" model="ir.ui.view">
+            <field name="name">report.category.turnover.tree</field>
+            <field name="model">report.category.turnover</field>
+            <field name="inherit_id" ref="accounting_reporting.view_report_category_turnover_tree"/>
+            <field name="arch" type="xml">
+                    <field name="partner_id" position= 'after'>
+                        
+                    	<field name='group_id'/>
+                       
+                    </field>
+            </field>
+       </record>
+       
+        
+        <record id="view_report_category_turnover_filter" model="ir.ui.view">
+            <field name="name">report.category.turnover.select</field>
+            <field name="model">report.category.turnover</field>
+            <field name="inherit_id" ref="accounting_reporting.view_report_category_turnover_filter"/>
+            <field name="arch" type="xml">
+                    <search string="Search Turnover" position= 'replace'>
+                         <search string="Search Turnover">
+			                    <group expand="0" string="Extended Filters...">
+				                    <field name="categ_id" />
+				                    <field name="product_id"/>
+				                    <field name="partner_id"/>
+				                    <field name="group_id" string="Group"/>
+			                   </group> 
+				           		<group expand="0" string="Group By..."> 
+				                    <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+				                    <filter name="group_id" string="Group" icon="terp-go-month" context="{'group_by':'group_id'}"/>
+				                    <filter name="group_product" string="Product" icon="terp-accessories-archiver" context="{'group_by':'product_id'}"/>
+				                    <filter name="group_category" string="Category" icon="terp-accessories-archiver" context="{'group_by':'categ_id'}"/>                    
+				                    <filter name="group_product_classe_id" string="Product Classe" icon="terp-accessories-archiver" context="{'group_by':'product_classe_id'}"/>		      
+			                   </group>
+	        			</search>
+                    	
+                       
+                    </search>
+            </field>
+       </record>  
+
+    
+ 
+    
+ 
+</data>
+</openerp>

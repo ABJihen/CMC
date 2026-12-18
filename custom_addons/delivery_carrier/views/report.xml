@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+
+    <report
+                    id="carrier_program"
+                    model="carrier.program"
+                    string="Carrier Program"
+                    report_type="qweb-pdf"
+                    name="delivery_carrier.report_carrier_program"
+                    file="transporteur_program"
+
+                />
+
+        <record id="paperformat_carrier_program" model="report.paperformat">
+            <field name="name">Carrier Program</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">65</field>
+            <field name="margin_bottom">20</field>
+            <field name="margin_left">3</field>
+            <field name="margin_right">3</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">60</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="carrier_program" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="delivery_carrier.paperformat_carrier_program"/>
+        </record>
+  </data>
+</openerp>

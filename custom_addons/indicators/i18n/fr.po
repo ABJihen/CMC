@@ -1,0 +1,1568 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* indicators
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-01-08 13:20+0000\n"
+"PO-Revision-Date: 2019-01-08 13:20+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: indicators
+#: field:sale.recovery.tracking,commercial_credit:0
+msgid " CC Commercial Credit"
+msgstr " Solde Commecial"
+
+#. module: indicators
+#: field:sale.recovery.tracking,insurance_credit_limit:0
+msgid " CC Insurance Credit Limit"
+msgstr " Plafond Assurance"
+
+#. module: indicators
+#: field:report.purchase.tracking,cc_price_unit:0
+msgid " CC Price unit"
+msgstr "P.U devise société"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:67
+#, python-format
+msgid " Quantite commandee "
+msgstr " Quantite commandee "
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:68
+#, python-format
+msgid " Quantite livree "
+msgstr " Quantite livree "
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:257
+#, python-format
+msgid "180j < Echus <=360j"
+msgstr "180j < Echus <=360j"
+
+#. module: indicators
+#: selection:stock.operation.analysis,invoice_state:0
+msgid "2binvoiced"
+msgstr "À facturé"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:256
+#, python-format
+msgid "90j < Echus <= 180j"
+msgstr "90j < Echus <= 180j"
+
+#. module: indicators
+#: field:sale.recovery.tracking,property_account_receivable:0
+msgid "Account"
+msgstr "Compte comptable"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:61
+#, python-format
+msgid "Appro"
+msgstr "Appro"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: indicators
+#: field:sale.recovery.tracking,area_id:0
+#: field:sale.value,area_id:0
+#: field:sale.value.refund,area_id:0
+msgid "Area"
+msgstr "Zone"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:259
+#, python-format
+msgid "Assurance"
+msgstr "Assurance"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "August"
+msgstr "Août"
+
+#. module: indicators
+#: selection:stock.operation.analysis,type:0
+msgid "BL"
+msgstr "BL"
+
+#. module: indicators
+#: field:deliveries.tracking,value_bl:0
+#: field:deliveries.tracking.recap,value_bl:0
+msgid "BL Value"
+msgstr "Valeur BL"
+
+#. module: indicators
+#: selection:stock.operation.analysis,type:0
+msgid "BR"
+msgstr "BR"
+
+#. module: indicators
+#: field:salesman.ca.evolution,ca_value:0
+msgid "CA"
+msgstr "CA"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:135
+#, python-format
+msgid "CA Cumule N"
+msgstr "CA Cumulé N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:143
+#, python-format
+msgid "CA Cumule N-1"
+msgstr "CA Cumulé N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:248
+#, python-format
+msgid "CA Global N"
+msgstr "CA Global N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:252
+#, python-format
+msgid "CA Global N-1"
+msgstr "CA Global N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:247
+#, python-format
+msgid "CA N"
+msgstr "CA N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:251
+#, python-format
+msgid "CA N-1"
+msgstr "CA N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:114
+#, python-format
+msgid "CA T1 N"
+msgstr "CA T1 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:116
+#, python-format
+msgid "CA T1 N-1"
+msgstr "CA T1 N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:119
+#, python-format
+msgid "CA T2 N"
+msgstr "CA T2 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:121
+#, python-format
+msgid "CA T2 N-1"
+msgstr "CA T2 N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:124
+#, python-format
+msgid "CA T3 N"
+msgstr "CA T3 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:126
+#, python-format
+msgid "CA T3 N-1"
+msgstr "CA T3 N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:129
+#, python-format
+msgid "CA T4 N"
+msgstr "CA T4 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:131
+#, python-format
+msgid "CA T4 N-1"
+msgstr "CA T4 N-1"
+
+#. module: indicators
+#: field:sale.recovery.tracking,company_credit_limit:0
+msgid "CC Company Credit Limit"
+msgstr "Plafond Société"
+
+#. module: indicators
+#: field:purchase.value,cc_purchase_value:0
+#: field:purchase.value.refund,cc_purchase_value:0
+#: field:report.purchase.tracking,cc_purchase_value:0
+msgid "CC Purchase value"
+msgstr "Valeur en devise société"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_solde_m_1:0
+msgid "CC Solde month-1"
+msgstr "Solde mois-1"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_solde_m_2:0
+msgid "CC Solde month-2"
+msgstr "Solde mois-2"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_solde_m_3:0
+msgid "CC Solde month-3"
+msgstr "Solde mois-3"
+
+#. module: indicators
+#: field:stock.value,cc_stock_value:0
+msgid "CC Stock Value"
+msgstr "Valeur du stock en devise société"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_turnover:0
+msgid "CC Turnover"
+msgstr "C.A global"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_turnover_m_1:0
+msgid "CC Turnover month-1"
+msgstr "C.A mois-1"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_turnover_m_2:0
+msgid "CC Turnover month-2"
+msgstr "C.A mois-2"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_turnover_m_3:0
+msgid "CC Turnover month-3"
+msgstr "C.A mois-3"
+
+#. module: indicators
+#: field:sale.recovery.tracking,cc_turnover_last_year:0
+msgid "CC Turnover y-1"
+msgstr "C.A ANNEE-1"
+
+#. module: indicators
+#: field:sale.value,cc_sale_value:0
+#: field:sale.value.refund,cc_sale_value:0
+msgid "CC sale value"
+msgstr "Valeur en devise société"
+
+#. module: indicators
+#: field:wizard.salesman.ca.evolution,ca_currency:0
+msgid "Ca currency"
+msgstr "Devise"
+
+#. module: indicators
+#: view:turnover.insurance:indicators.turnover_insurance_form_view
+#: view:wizard.salesman.ca.evolution:indicators.salesman_ca_evolution_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: indicators
+#: selection:stock.operation.analysis,state:0
+msgid "Cancelled"
+msgstr "Annuler"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:59
+#, python-format
+msgid "Categorie"
+msgstr "Categorie"
+
+#. module: indicators
+#: field:indicator.invoice.echu,charge_of_recovery:0
+#: field:indicator.turnover.insurance,charge_of_recovery:0
+#: field:invoice.echu,charge_of_recovery:0
+#: field:sale.recovery.tracking,charge_of_recovery:0
+#: field:turnover.insurance,charge_of_recovery:0
+msgid "Charge of recovery"
+msgstr "Chargé recouvrement"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:112
+#: code:addons/indicators/report/salesman_instance_xls.py:58
+#: view:report.purchase.tracking:indicators.report_purchase_tracking_filter
+#, python-format
+msgid "Classe"
+msgstr "Classe"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:246
+#: code:addons/indicators/report/salesman_instance_xls.py:64
+#, python-format
+msgid "Client"
+msgstr "Client"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:62
+#, python-format
+msgid "Code Article"
+msgstr "Code Article"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:65
+#: model:ir.ui.menu,name:indicators.menu_indicators_commercial
+#, python-format
+msgid "Commercial"
+msgstr "Commercial"
+
+#. module: indicators
+#: field:stock.value,company_id:0
+msgid "Company"
+msgstr "Société"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_indicators_comptable
+msgid "Comptable"
+msgstr "Comptabilité"
+
+#. module: indicators
+#: field:follow.purchase,contact_id:0
+msgid "Contact"
+msgstr "Acheteur"
+
+#. module: indicators
+#: field:report.purchase.tracking,invoice_cost_price:0
+msgid "Cost Price unit"
+msgstr "Coût achat facture"
+
+#. module: indicators
+#: selection:deliveries.tracking.recap,type_program:0
+msgid "Counter"
+msgstr "Comptoir"
+
+#. module: indicators
+#: field:invoice.echu,create_uid:0
+#: field:turnover.insurance,create_uid:0
+#: field:wizard.salesman.ca.evolution,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: indicators
+#: field:invoice.echu,create_date:0
+#: field:turnover.insurance,create_date:0
+#: field:wizard.salesman.ca.evolution,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: indicators
+#: field:follow.purchase,currency_id:0
+#: field:report.purchase.tracking,currency_id:0
+msgid "Currency"
+msgstr "Devise"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.stock_operation_analysis_action
+#: model:ir.ui.menu,name:indicators.menu_stock_operation_analysis
+msgid "Current Stock Analysis"
+msgstr "Analyse de stock"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.stock_value_action
+#: model:ir.ui.menu,name:indicators.menu_stock_value
+msgid "Current Stock Value"
+msgstr "Valeur du stock actuel"
+
+#. module: indicators
+#: view:deliveries.tracking:indicators.deliveries_tracking_filter
+#: view:deliveries.tracking.recap:indicators.deliveries_tracking_recap_filter
+#: view:follow.purchase:indicators.follow_purchase_filter
+#: view:purchase.value:indicators.purchase_value_filter
+#: view:purchase.value.refund:indicators.purchase_value_refund_filter
+#: view:report.purchase.tracking:indicators.report_purchase_tracking_filter
+#: view:sale.value:indicators.sale_value_filter
+#: view:sale.value.refund:indicators.sale_value_refund_filter
+#: view:stock.operation.analysis:indicators.stock_operation_analysis_filter
+msgid "Current Year"
+msgstr "Année courante"
+
+#. module: indicators
+#: field:sale.recovery.tracking,customs_code:0
+msgid "Custom Code"
+msgstr "Code en douane"
+
+#. module: indicators
+#: field:sale.recovery.tracking,partner_id:0
+#: field:sale.value,partner_id:0
+#: field:sale.value.refund,partner_id:0
+msgid "Customer"
+msgstr "Client"
+
+#. module: indicators
+#: field:deliveries.tracking,nb_customers:0
+#: field:deliveries.tracking.recap,nb_customers:0
+msgid "Customers Number"
+msgstr "NB CLIENTS"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:66
+#: field:purchase.value,date:0
+#: field:purchase.value.refund,date:0
+#: field:sale.value,date:0
+#: field:sale.value.refund,date:0
+#: field:stock.operation.analysis,date:0
+#, python-format
+msgid "Date"
+msgstr "Date"
+
+#. module: indicators
+#: field:follow.purchase,date_due:0
+msgid "Date Due"
+msgstr "Date échéance"
+
+#. module: indicators
+#: field:report.purchase.tracking,date_invoice:0
+msgid "Date Invoice"
+msgstr "Date facture"
+
+#. module: indicators
+#: field:follow.purchase,date_order:0
+msgid "Date Order"
+msgstr "Date Commande"
+
+#. module: indicators
+#: field:follow.purchase,date_payment:0
+msgid "Date Payment"
+msgstr "Date Paiement"
+
+#. module: indicators
+#: field:follow.purchase,date_picking:0
+msgid "Date Reception"
+msgstr "Date Réception"
+
+#. module: indicators
+#: field:follow.purchase,date_notice_reception:0
+msgid "Date notice reception"
+msgstr "Date d'avis d'arrivée"
+
+#. module: indicators
+#: field:follow.purchase,minimum_planned_date:0
+msgid "Date planned"
+msgstr "Date prévue de réception"
+
+#. module: indicators
+#: field:follow.purchase,date_transfer_file_transit_service:0
+msgid "Date transfer of the file to the transit service"
+msgstr "Date du transfert du dossier au service transit"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: indicators
+#: field:deliveries.tracking,partner_id:0
+msgid "Deliverer"
+msgstr "Livreur"
+
+#. module: indicators
+#: field:deliveries.tracking,nb_deliveries:0
+msgid "Deliveries Number"
+msgstr "NB DE LIVRAISONS"
+
+#. module: indicators
+#: view:deliveries.tracking:indicators.view_deliveries_tracking_graph
+#: model:ir.actions.act_window,name:indicators.deliveries_tracking_action
+#: model:ir.model,name:indicators.model_deliveries_tracking
+#: model:ir.ui.menu,name:indicators.menu_deliveries_tracking
+msgid "Deliveries Tracking"
+msgstr "Suivi des livraisons"
+
+#. module: indicators
+#: view:deliveries.tracking.recap:indicators.view_deliveries_tracking_recap_graph
+#: model:ir.actions.act_window,name:indicators.deliveries_tracking_recap_action
+#: model:ir.model,name:indicators.model_deliveries_tracking_recap
+#: model:ir.ui.menu,name:indicators.menu_deliveries_tracking_recap
+msgid "Deliveries Tracking Recap"
+msgstr "Suivi des livraisons Recap"
+
+#. module: indicators
+#: selection:deliveries.tracking.recap,type_program:0
+msgid "Delivery"
+msgstr "Livreur"
+
+#. module: indicators
+#: field:stock.operation.analysis,designation:0
+msgid "Designation"
+msgstr "Designation"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:63
+#, python-format
+msgid "Designation Article"
+msgstr "Designation Article"
+
+#. module: indicators
+#: selection:wizard.salesman.ca.evolution,ca_currency:0
+msgid "Dinars"
+msgstr "Dinars"
+
+#. module: indicators
+#: field:deliveries.tracking,display_name:0
+#: field:deliveries.tracking.recap,display_name:0
+#: field:follow.purchase,display_name:0
+#: field:indicator.invoice.echu,display_name:0
+#: field:indicator.turnover.insurance,display_name:0
+#: field:invoice.echu,display_name:0
+#: field:purchase.value,display_name:0
+#: field:purchase.value.refund,display_name:0
+#: field:report.purchase.tracking,display_name:0
+#: field:sale.recovery.tracking,display_name:0
+#: field:sale.value,display_name:0
+#: field:sale.value.refund,display_name:0
+#: field:salesman.ca.evolution,display_name:0
+#: field:stock.operation.analysis,display_name:0
+#: field:stock.value,display_name:0
+#: field:turnover.insurance,display_name:0
+#: field:wizard.salesman.ca.evolution,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: indicators
+#: selection:stock.operation.analysis,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_0_30:0
+msgid "Due (0_30)"
+msgstr "Échu (0_30)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_180_360:0
+msgid "Due (180_360)"
+msgstr "Échu (180_360)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_30_60:0
+msgid "Due (30_60)"
+msgstr "Échu (30_60)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_360_540:0
+msgid "Due (360_540)"
+msgstr "Échu (360_540)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_60_90:0
+msgid "Due (60_90)"
+msgstr "Échu (60_90)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_90_180:0
+msgid "Due (90_180)"
+msgstr "Échu (90_180)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_sup_540:0
+msgid "Due (>540)"
+msgstr "Échu (>540)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_in_0_30:0
+msgid "Due in (0_30)"
+msgstr "Échu dans (0_30)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_in_30_60:0
+msgid "Due in (30_60)"
+msgstr "Échu dans (30_60)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_in_60_90:0
+msgid "Due in (60_90)"
+msgstr "Échu dans (60_90)"
+
+#. module: indicators
+#: field:indicator.invoice.echu,due_in_sup_90:0
+msgid "Due in (>90)"
+msgstr "Échu dans (>90)"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:255
+#, python-format
+msgid "Echus <= 90j"
+msgstr "Echus <= 90j"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:258
+#, python-format
+msgid "Echus > 360j"
+msgstr "Echus > 360j"
+
+#. module: indicators
+#: selection:wizard.salesman.ca.evolution,ca_currency:0
+msgid "Euros"
+msgstr "Euros"
+
+#. module: indicators
+#: code:addons/indicators/models/indicators_purchase.py:131
+#: code:addons/indicators/models/indicators_purchase.py:204
+#: selection:follow.purchase,purchase_type:0
+#: selection:report.purchase.tracking,purchase_type:0
+#, python-format
+msgid "Exploitation"
+msgstr "Exploitation"
+
+#. module: indicators
+#: view:wizard.salesman.ca.evolution:indicators.salesman_ca_evolution_form_view
+msgid "Export Excel CA per Classe"
+msgstr "Excel CA par classe"
+
+#. module: indicators
+#: view:wizard.salesman.ca.evolution:indicators.salesman_ca_evolution_form_view
+msgid "Export Excel CA per Customer"
+msgstr "Excel CA per client"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: indicators
+#: field:follow.purchase,financial_charges:0
+msgid "Financial charges"
+msgstr "Charge financier"
+
+#. module: indicators
+#: view:follow.purchase:indicators.view_follow_purchase_tree
+#: model:ir.actions.act_window,name:indicators.follow_purchase_action
+#: model:ir.model,name:indicators.model_follow_purchase
+#: model:ir.ui.menu,name:indicators.menu_follow_purchase
+msgid "Follow Purchase"
+msgstr "Suivi des commandes achats"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:60
+#, python-format
+msgid "Fournisseur"
+msgstr "Fournisseur"
+
+#. module: indicators
+#: field:wizard.salesman.ca.evolution,from_date:0
+msgid "From"
+msgstr "Du"
+
+#. module: indicators
+#: view:turnover.insurance:indicators.turnover_insurance_form_view
+#: view:wizard.salesman.ca.evolution:indicators.salesman_ca_evolution_form_view
+msgid "General Information"
+msgstr "Informations Générales"
+
+#. module: indicators
+#: field:follow.purchase,global_value:0
+msgid "Global Value currency company"
+msgstr "Valeur global en devise société"
+
+#. module: indicators
+#: view:follow.purchase:indicators.follow_purchase_filter
+#: view:report.purchase.tracking:indicators.report_purchase_tracking_filter
+#: view:stock.value:indicators.view_stock_value_search
+msgid "Group By"
+msgstr "Grouper par"
+
+#. module: indicators
+#: field:deliveries.tracking,id:0
+#: field:deliveries.tracking.recap,id:0
+#: field:follow.purchase,id:0
+#: field:indicator.invoice.echu,id:0
+#: field:indicator.turnover.insurance,id:0
+#: field:invoice.echu,id:0
+#: field:purchase.value,id:0
+#: field:purchase.value.refund,id:0
+#: field:report.purchase.tracking,id:0
+#: field:sale.recovery.tracking,id:0
+#: field:sale.value,id:0
+#: field:sale.value.refund,id:0
+#: field:salesman.ca.evolution,id:0
+#: field:stock.operation.analysis,id:0
+#: field:stock.value,id:0
+#: field:turnover.insurance,id:0
+#: field:wizard.salesman.ca.evolution,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: indicators
+#: code:addons/indicators/models/indicators_comptable.py:127
+#: model:ir.model,name:indicators.model_indicator_invoice_echu
+#: model:ir.model,name:indicators.model_invoice_echu
+#, python-format
+msgid "Indicator Invoice Echu"
+msgstr "Créances Échues/Échoires"
+
+#. module: indicators
+#: code:addons/indicators/models/indicators_comptable.py:26
+#: view:indicator.turnover.insurance:indicators.view_indicator_turnover_insurance_tree
+#: model:ir.actions.act_window,name:indicators.turnover_insurance_act_window
+#: model:ir.model,name:indicators.model_indicator_turnover_insurance
+#: model:ir.ui.menu,name:indicators.menu_indicator_turnover_insurance
+#, python-format
+msgid "Indicator turnover insurance"
+msgstr "Suivi des limites de crédit"
+
+#. module: indicators
+#: model:ir.module.category,name:indicators.module_indicators
+#: model:ir.ui.menu,name:indicators.menu_indicators
+msgid "Indicators"
+msgstr "Indicateurs"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,risk_insurance_code:0
+msgid "Insurance code"
+msgstr "Code assurance"
+
+#. module: indicators
+#: code:addons/indicators/models/indicators_purchase.py:132
+#: code:addons/indicators/models/indicators_purchase.py:205
+#: selection:follow.purchase,purchase_type:0
+#: selection:report.purchase.tracking,purchase_type:0
+#, python-format
+msgid "Insured"
+msgstr "Assuré"
+
+#. module: indicators
+#: selection:stock.operation.analysis,type:0
+msgid "Internal"
+msgstr "Bon Interne"
+
+#. module: indicators
+#: field:follow.purchase,invoice_id:0
+#: field:report.purchase.tracking,invoice_id:0
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: indicators
+#: field:stock.operation.analysis,invoice_state:0
+msgid "Invoice state"
+msgstr "Contrôle de facturation"
+
+#. module: indicators
+#: selection:stock.operation.analysis,invoice_state:0
+msgid "Invoiced"
+msgstr "Facturé"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: indicators
+#: field:deliveries.tracking,__last_update:0
+#: field:deliveries.tracking.recap,__last_update:0
+#: field:follow.purchase,__last_update:0
+#: field:indicator.invoice.echu,__last_update:0
+#: field:indicator.turnover.insurance,__last_update:0
+#: field:invoice.echu,__last_update:0
+#: field:purchase.value,__last_update:0
+#: field:purchase.value.refund,__last_update:0
+#: field:report.purchase.tracking,__last_update:0
+#: field:sale.recovery.tracking,__last_update:0
+#: field:sale.value,__last_update:0
+#: field:sale.value.refund,__last_update:0
+#: field:salesman.ca.evolution,__last_update:0
+#: field:stock.operation.analysis,__last_update:0
+#: field:stock.value,__last_update:0
+#: field:turnover.insurance,__last_update:0
+#: field:wizard.salesman.ca.evolution,__last_update:0
+msgid "Last Modified on"
+msgstr "Date dernière modification"
+
+#. module: indicators
+#: field:invoice.echu,write_uid:0
+#: field:turnover.insurance,write_uid:0
+#: field:wizard.salesman.ca.evolution,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: indicators
+#: field:invoice.echu,write_date:0
+#: field:turnover.insurance,write_date:0
+#: field:wizard.salesman.ca.evolution,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,insurance_credit_limit:0
+msgid "Limit credit insurance"
+msgstr "Limite credit assurance"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_indicators_logistic
+msgid "Logistic"
+msgstr "Logistique"
+
+#. module: indicators
+#: selection:deliveries.tracking.recap,type_program:0
+msgid "Louage"
+msgstr "Louage"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: indicators
+#: model:res.groups,name:indicators.group_indicators_user_cmc
+msgid "Menu Indicators"
+msgstr "Menu Indicateurs"
+
+#. module: indicators
+#: model:res.groups,name:indicators.group_indicators_commercial_user_cmc
+msgid "Menu Indicators Commercial"
+msgstr "Menu Indicateurs Commercial"
+
+#. module: indicators
+#: model:res.groups,name:indicators.group_indicators_comptable_user_cmc
+msgid "Menu Indicators Comptable"
+msgstr "Menu Indicateurs Comptabilité"
+
+#. module: indicators
+#: model:res.groups,name:indicators.group_indicators_logistic_user_cmc
+msgid "Menu Indicators Logistic"
+msgstr "Menu Indicateurs Logistique"
+
+#. module: indicators
+#: model:res.groups,name:indicators.group_indicators_purchase_user_cmc
+msgid "Menu Indicators Purchase"
+msgstr "Menu Indicateurs Achat"
+
+#. module: indicators
+#: model:res.groups,name:indicators.group_indicators_sale_user_cmc
+msgid "Menu Indicators Sale"
+msgstr "Menu Indicateurs Vente"
+
+#. module: indicators
+#: model:res.groups,name:indicators.group_indicators_stock_user_cmc
+msgid "Menu Indicators Stock"
+msgstr "Menu Indicateurs Stock"
+
+#. module: indicators
+#: field:deliveries.tracking,mileage:0
+#: field:deliveries.tracking.recap,mileage:0
+msgid "Mileage"
+msgstr "KILOMÉTRAGE"
+
+#. module: indicators
+#: field:deliveries.tracking,month:0
+#: field:deliveries.tracking.recap,month:0
+#: field:stock.operation.analysis,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_indicators_my_dash
+msgid "My Dash"
+msgstr "Tableau de bord"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_board_my_dash
+msgid "My Dashboard"
+msgstr "Mon tableau de bord"
+
+#. module: indicators
+#: field:salesman.ca.evolution,nb_customer:0
+msgid "NB customer"
+msgstr "NB client"
+
+#. module: indicators
+#: field:follow.purchase,name:0
+#: field:indicator.invoice.echu,name:0
+#: field:indicator.turnover.insurance,name:0
+msgid "Name"
+msgstr "N° bon de commande"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:136
+#, python-format
+msgid "Nb client Cumule N"
+msgstr "Nb client Cumulé N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:144
+#, python-format
+msgid "Nb client Cumule N-1"
+msgstr "Nb client Cumulé N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:145
+#, python-format
+msgid "Nb client Portfeuille par classe"
+msgstr "Nb client Portfeuille par classe"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:115
+#, python-format
+msgid "Nb client T1 N"
+msgstr "Nb client T1 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:117
+#, python-format
+msgid "Nb client T1 N-1"
+msgstr "Nb client T1 N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:120
+#, python-format
+msgid "Nb client T2 N"
+msgstr "Nb client T2 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:122
+#, python-format
+msgid "Nb client T2 N-1"
+msgstr "Nb client T2 N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:125
+#, python-format
+msgid "Nb client T3 N"
+msgstr "Nb client T3 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:127
+#, python-format
+msgid "Nb client T3 N-1"
+msgstr "Nb client T3 N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:130
+#, python-format
+msgid "Nb client T4 N"
+msgstr "Nb client T4 N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:132
+#, python-format
+msgid "Nb client T4 N-1"
+msgstr "Nb client T4 N-1"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:260
+#, python-format
+msgid "Nombre piste"
+msgstr "Nombre de piste"
+
+#. module: indicators
+#: selection:stock.operation.analysis,invoice_state:0
+msgid "None"
+msgstr "Non Applicable"
+
+#. module: indicators
+#: field:follow.purchase,date_notice_clearance:0
+msgid "Note notice clearance"
+msgstr "Date de dédouanement"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: indicators
+#: field:deliveries.tracking.recap,nb_bl:0
+#: field:stock.operation.analysis,nb_bl:0
+msgid "Number BL"
+msgstr "NB BL"
+
+#. module: indicators
+#: field:follow.purchase,object:0
+msgid "Object"
+msgstr "Object"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:138
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:249
+#, python-format
+msgid "Objectif CA Cumule N"
+msgstr "Objectif CA Cumule N"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: indicators
+#: view:turnover.insurance:indicators.turnover_insurance_form_view
+#: view:wizard.salesman.ca.evolution:indicators.salesman_ca_evolution_form_view
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: indicators
+#: field:stock.value,date:0
+msgid "Operation Date"
+msgstr "Date"
+
+#. module: indicators
+#: field:stock.operation.analysis,over_credit:0
+msgid "Over credit"
+msgstr "Dépassement credit"
+
+#. module: indicators
+#: selection:stock.operation.analysis,state:0
+msgid "Partially Available"
+msgstr "Partiellement disponible"
+
+#. module: indicators
+#: field:indicator.invoice.echu,partner_id:0
+#: field:indicator.turnover.insurance,partner_id:0
+#: field:invoice.echu,partner_id:0
+#: field:turnover.insurance,partner_id:0
+msgid "Partner"
+msgstr "Client"
+
+#. module: indicators
+#: view:follow.purchase:indicators.follow_purchase_filter
+#: field:follow.purchase,payment_term:0
+msgid "Payment Term"
+msgstr "Mode de paiement"
+
+#. module: indicators
+#: field:indicator.invoice.echu,property_payment_term:0
+#: field:indicator.turnover.insurance,property_payment_term:0
+msgid "Payment term"
+msgstr "Mode de paiement"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:140
+#, python-format
+msgid "Potentiel du client annuel N"
+msgstr "Potentiel du client annuel N"
+
+#. module: indicators
+#: field:report.purchase.tracking,price_unit:0
+msgid "Price unit"
+msgstr "P.U"
+
+#. module: indicators
+#: field:follow.purchase,procurement_charges:0
+msgid "Procurement charges"
+msgstr "Charge Apro"
+
+#. module: indicators
+#: field:purchase.value,product_id:0
+#: field:purchase.value.refund,product_id:0
+#: field:report.purchase.tracking,product_id:0
+#: field:sale.value,product_id:0
+#: field:sale.value.refund,product_id:0
+#: view:stock.value:indicators.view_stock_value_search
+#: field:stock.value,product_id:0
+msgid "Product"
+msgstr "Produit"
+
+#. module: indicators
+#: field:purchase.value,categ_id:0
+#: field:purchase.value.refund,categ_id:0
+#: field:report.purchase.tracking,categ_id:0
+#: field:sale.value,categ_id:0
+#: field:sale.value.refund,categ_id:0
+#: view:stock.value:indicators.view_stock_value_search
+#: field:stock.value,product_categ_id:0
+msgid "Product Category"
+msgstr "Catégorie"
+
+#. module: indicators
+#: field:purchase.value,classe_id:0
+#: field:purchase.value.refund,classe_id:0
+#: field:report.purchase.tracking,classe_id:0
+#: field:sale.value,classe_id:0
+#: field:sale.value.refund,classe_id:0
+#: field:salesman.ca.evolution,classe_id:0
+#: view:stock.value:indicators.view_stock_value_search
+#: field:stock.value,product_classe_id:0
+msgid "Product Classe"
+msgstr "Classe"
+
+#. module: indicators
+#: field:stock.value,quantity:0
+msgid "Product Quantity"
+msgstr "Quantité"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_indicators_purchase
+msgid "Purchase"
+msgstr "Achats"
+
+#. module: indicators
+#: field:purchase.value,purchase_quantity:0
+#: field:purchase.value.refund,purchase_quantity:0
+#: field:report.purchase.tracking,purchase_quantity:0
+msgid "Purchase Quantity"
+msgstr "Quantité"
+
+#. module: indicators
+#: view:report.purchase.tracking:indicators.view_report_purchase_tracking_tree
+msgid "Purchase Tracking"
+msgstr "Suivi des achats"
+
+#. module: indicators
+#: field:report.purchase.tracking,purchase_type:0
+msgid "Purchase Type"
+msgstr "Type commande"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.purchase_value_action
+#: model:ir.ui.menu,name:indicators.menu_purchase_value
+#: view:purchase.value:indicators.view_purchase_value_graph
+msgid "Purchase Value"
+msgstr "Valeur des achats"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.purchase_value_refund_action
+#: model:ir.ui.menu,name:indicators.menu_purchase_value_refund
+#: view:purchase.value.refund:indicators.view_purchase_value_refund_graph
+msgid "Purchase Value Refund"
+msgstr "Valeur des avoirs achats"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.report_purchase_tracking_action
+#: model:ir.model,name:indicators.model_report_purchase_tracking
+#: model:ir.ui.menu,name:indicators.menu_report_purchase_tracking
+msgid "Purchase tracking"
+msgstr "Suivi des achats"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_purchase_value
+#: field:report.purchase.tracking,purchase_value:0
+msgid "Purchase value"
+msgstr "Valeur des achats"
+
+#. module: indicators
+#: field:purchase.value,eur_purchase_value:0
+#: field:purchase.value.refund,eur_purchase_value:0
+msgid "Purchase value EUR"
+msgstr "Valeur en EUR"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_purchase_value_refund
+msgid "Purchase value refund"
+msgstr "Valeur des avoirs achats"
+
+#. module: indicators
+#: field:salesman.ca.evolution,quarter:0
+msgid "Quarter"
+msgstr "Trimestre"
+
+#. module: indicators
+#: selection:deliveries.tracking.recap,type_program:0
+msgid "Quick post"
+msgstr "Rapide poste"
+
+#. module: indicators
+#: selection:stock.operation.analysis,state:0
+msgid "Ready to Transfer"
+msgstr "Prêt à transférer"
+
+#. module: indicators
+#: view:sale.recovery.tracking:indicators.view_sale_recovery_tracking_tree
+msgid "Recovery Tracking"
+msgstr "Suivi de recouvrement (TND)"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.sale_recovery_tracking_action
+#: model:ir.ui.menu,name:indicators.menu_sale_recovery_tracking
+msgid "Recovery Tracking CC"
+msgstr "Suivi de recouvrement (TND)"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:57
+#, python-format
+msgid "Reference"
+msgstr "Référence"
+
+#. module: indicators
+#: field:follow.purchase,supplier_invoice_number:0
+msgid "Reference invoice"
+msgstr "Référence Facture Fournisseur"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_instance_xls.py:69
+#, python-format
+msgid "Reste"
+msgstr "Reste"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_indicators_sale
+msgid "Sale"
+msgstr "Ventes"
+
+#. module: indicators
+#: field:sale.value,sale_quantity:0
+#: field:sale.value.refund,sale_quantity:0
+msgid "Sale Quantity"
+msgstr "Quantité"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_sale_recovery_tracking
+msgid "Sale Recovery Tracking"
+msgstr "Suivi de recouvrement (TND)"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.sale_value_action
+#: model:ir.ui.menu,name:indicators.menu_sale_value
+#: view:sale.value:indicators.view_sale_value_graph
+#: view:sale.value:indicators.view_sale_value_tree
+msgid "Sale Value"
+msgstr "Valeur des ventes"
+
+#. module: indicators
+#: model:ir.actions.act_window,name:indicators.sale_value_refund_action
+#: model:ir.ui.menu,name:indicators.menu_sale_value_refund
+#: view:sale.value.refund:indicators.view_sale_value_refund_graph
+#: view:sale.value.refund:indicators.view_sale_value_refund_tree
+msgid "Sale Value Refund"
+msgstr "Valeur des avois ventes"
+
+#. module: indicators
+#: field:report.purchase.tracking,sale_price:0
+msgid "Sale price"
+msgstr "P.V"
+
+#. module: indicators
+#: field:sale.value,eur_sale_value:0
+#: field:sale.value.refund,eur_sale_value:0
+msgid "Sale value EUR"
+msgstr "Valeur en EUR"
+
+#. module: indicators
+#: field:salesman.ca.evolution,salesman_id:0
+#: field:wizard.salesman.ca.evolution,salesman:0
+msgid "Salesman"
+msgstr "Commercial"
+
+#. module: indicators
+#: code:addons/indicators/models/indicators_commercial.py:27
+#: model:ir.actions.act_window,name:indicators.salesman_ca_evolution_act_window
+#: model:ir.model,name:indicators.model_salesman_ca_evolution
+#: model:ir.model,name:indicators.model_wizard_salesman_ca_evolution
+#: model:ir.ui.menu,name:indicators.menu_salesman_ca_evolution
+#: view:salesman.ca.evolution:indicators.view_salesman_ca_evolution_graph
+#: view:wizard.salesman.ca.evolution:indicators.salesman_ca_evolution_form_view
+#, python-format
+msgid "Salesman CA Evolution"
+msgstr "Evolution CA par commercial "
+
+#. module: indicators
+#: view:deliveries.tracking:indicators.deliveries_tracking_filter
+#: view:deliveries.tracking.recap:indicators.deliveries_tracking_recap_filter
+#: view:follow.purchase:indicators.follow_purchase_filter
+#: view:indicator.turnover.insurance:indicators.indicator_turnover_insurance_filter
+#: view:purchase.value:indicators.purchase_value_filter
+#: view:purchase.value.refund:indicators.purchase_value_refund_filter
+#: view:report.purchase.tracking:indicators.report_purchase_tracking_filter
+#: view:sale.value:indicators.sale_value_filter
+#: view:sale.value.refund:indicators.sale_value_refund_filter
+#: view:stock.operation.analysis:indicators.stock_operation_analysis_filter
+msgid "Search"
+msgstr "Chercher"
+
+#. module: indicators
+#: field:sale.recovery.tracking,sector_id:0
+#: field:sale.value,sector_id:0
+#: field:sale.value.refund,sector_id:0
+msgid "Sector"
+msgstr "Secteur"
+
+#. module: indicators
+#: selection:deliveries.tracking,month:0
+#: selection:deliveries.tracking.recap,month:0
+#: selection:stock.operation.analysis,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,solde:0
+msgid "Solde"
+msgstr "Solde"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,solde_1:0
+msgid "Solde 31/12/N-1"
+msgstr "Solde 31/12/N-1"
+
+#. module: indicators
+#: field:indicator.invoice.echu,solde_commercial:0
+msgid "Solde Commercial"
+msgstr "Solde actuel"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:253
+#, python-format
+msgid "Solde client"
+msgstr "Solde client"
+
+#. module: indicators
+#: field:stock.value,standard_price:0
+msgid "Standard price"
+msgstr "Coût de revient"
+
+#. module: indicators
+#: field:indicator.invoice.echu,state_id:0
+#: field:indicator.turnover.insurance,state_id:0
+#: field:invoice.echu,state_id:0
+#: field:stock.operation.analysis,state:0
+#: field:turnover.insurance,state_id:0
+msgid "State"
+msgstr "Région"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_indicators_stock
+msgid "Stock"
+msgstr "Stock"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_inventory_tracking
+msgid "Stock Inventory Lines"
+msgstr "Suivi des inventaires"
+
+#. module: indicators
+#: view:stock.value:indicators.view_stock_value_graph
+#: view:stock.value:indicators.view_stock_value_search
+#: view:stock.value:indicators.view_stock_value_tree
+msgid "Stock Value At Date"
+msgstr "Valeur du stock"
+
+#. module: indicators
+#: view:stock.operation.analysis:indicators.view_stock_operation_analysis_graph
+msgid "Stock analysis"
+msgstr "Analyse de stock"
+
+#. module: indicators
+#: view:follow.purchase:indicators.follow_purchase_filter
+#: field:follow.purchase,partner_id:0
+#: field:purchase.value,partner_id:0
+#: field:purchase.value.refund,partner_id:0
+#: view:report.purchase.tracking:indicators.report_purchase_tracking_filter
+#: field:report.purchase.tracking,partner_id:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: indicators
+#: field:report.purchase.tracking,supplier_contact:0
+msgid "Supplier contact"
+msgstr "Acheteur"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:139
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:250
+#, python-format
+msgid "Taux de Realisation Cumule N"
+msgstr "Taux de Realisation Cumule N"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:146
+#, python-format
+msgid "Taux de client  n'ayant pas realise de CA N (%)"
+msgstr "Taux de client  n'ayant pas realise de CA N (%)"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:147
+#, python-format
+msgid "Taux de client  n'ayant pas realise de CA N-1 (%)"
+msgstr "Taux de client  n'ayant pas realise de CA N-1 (%)"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_categ_evolution_xls.py:141
+#, python-format
+msgid "Taux de penetration realise N"
+msgstr "Taux de penetration realise N"
+
+#. module: indicators
+#: help:follow.purchase,contact_id:0
+msgid "The internal user that is in charge of communicating with this contact if any."
+msgstr "The internal user that is in charge of communicating with this contact if any."
+
+#. module: indicators
+#: field:wizard.salesman.ca.evolution,to_date:0
+msgid "To"
+msgstr "Au"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:254
+#, python-format
+msgid "Total impayés"
+msgstr "Total impayés"
+
+#. module: indicators
+#: selection:stock.operation.analysis,state:0
+msgid "Transferred"
+msgstr "Transféré"
+
+#. module: indicators
+#: field:follow.purchase,transit_charges_previsionnel:0
+msgid "Transit charges previsionnel"
+msgstr "Charge de transit "
+
+#. module: indicators
+#: code:addons/indicators/models/indicators_purchase.py:133
+#: code:addons/indicators/models/indicators_purchase.py:206
+#: selection:follow.purchase,purchase_type:0
+#: selection:report.purchase.tracking,purchase_type:0
+#, python-format
+msgid "Transport"
+msgstr "Transport"
+
+#. module: indicators
+#: model:ir.ui.menu,name:indicators.menu_commercial_tracking
+msgid "Turnover By Salesman"
+msgstr "CA PAR COMMERCIAL"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,turnover:0
+msgid "Turnover N"
+msgstr "CA N"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,turnover_1:0
+msgid "Turnover N-1"
+msgstr "CA N-1"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,turnover_2:0
+msgid "Turnover N-2"
+msgstr "CA N-2"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_turnover_insurance
+msgid "Turnover insurance"
+msgstr "CA assurance"
+
+#. module: indicators
+#: field:follow.purchase,purchase_type:0
+#: field:stock.operation.analysis,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: indicators
+#: field:deliveries.tracking.recap,type_program:0
+msgid "Type program"
+msgstr "Type programme livraison"
+
+#. module: indicators
+#: code:addons/indicators/report/salesman_ca_evolution_xls.py:205
+#, python-format
+msgid "Unable to Connect to Database. 'Error: %s'"
+msgstr "Pas de connexion. 'Error: %s'"
+
+#. module: indicators
+#: field:follow.purchase,currency_value:0
+msgid "Value Currency"
+msgstr "Valeur en devise"
+
+#. module: indicators
+#: code:addons/indicators/models/indicators_purchase.py:134
+#: code:addons/indicators/models/indicators_purchase.py:207
+#: selection:follow.purchase,purchase_type:0
+#: selection:report.purchase.tracking,purchase_type:0
+#, python-format
+msgid "Various Consumption"
+msgstr "Diverses consommations"
+
+#. module: indicators
+#: selection:stock.operation.analysis,state:0
+msgid "Waiting Another Operation"
+msgstr "Attente autre opération"
+
+#. module: indicators
+#: selection:stock.operation.analysis,state:0
+msgid "Waiting Availability"
+msgstr "Attente de disponibilité"
+
+#. module: indicators
+#: field:deliveries.tracking,year:0
+#: field:deliveries.tracking.recap,year:0
+#: field:stock.operation.analysis,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: indicators
+#: field:follow.purchase,declaration_id:0
+msgid "declaration"
+msgstr "declaration"
+
+#. module: indicators
+#: field:indicator.turnover.insurance,company_credit_limit:0
+msgid "limit credit company"
+msgstr "limite credit société"
+
+#. module: indicators
+#: view:turnover.insurance:indicators.turnover_insurance_form_view
+#: view:wizard.salesman.ca.evolution:indicators.salesman_ca_evolution_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_sale_value
+msgid "sale value"
+msgstr "Valeur des ventes"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_sale_value_refund
+msgid "sale value refund"
+msgstr "Valeur des avois ventes"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_stock_operation_analysis
+msgid "stock Analysis"
+msgstr "Analyse de stock"
+
+#. module: indicators
+#: model:ir.model,name:indicators.model_stock_value
+msgid "stock value"
+msgstr "Valeur du stock"
+
+#. module: indicators
+#: help:follow.purchase,global_value:0
+msgid "value invoice company currecy + charge transit + charge financial + charge procurement + value transport + value insurance"
+msgstr "valeur facture en devise société + charge transit + charge finaciére + charge approvisionnement + valeur facture transport + valeur facture assurance"
+

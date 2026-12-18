@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <!-- salesman turnover -->
+        <menuitem   action="accounting_reporting.turnover_salesman_act_window"  id="menu_commercial_tracking" sequence="2" parent="menu_indicators_commercial" groups="group_indicators_commercial_user_cmc"/>
+
+
+        <!-- Turnover BY Salesman -->
+
+         <record id="salesman_ca_evolution_form_view" model="ir.ui.view">
+            <field name="name">wizard.salesman.ca.evolution.form</field>
+            <field name="model">wizard.salesman.ca.evolution</field>
+            <field name="arch" type="xml">
+                <form string="Salesman CA Evolution">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                        <field name="salesman"  />
+                        <field name="ca_currency"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        <button icon="gtk-execute" name="xls_export" string="Export Excel CA per Customer" type="object" context="{'xls_export':2}" colspan="2"/>
+                        <button icon="gtk-execute" name="xls_export" string="Export Excel CA per Classe" type="object" context="{'xls_export':1}" colspan="2"/>
+
+                          or  <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+
+
+        <act_window name="Salesman CA Evolution"
+                    res_model="wizard.salesman.ca.evolution"
+                    src_model="salesman.ca.evolution"
+                    view_mode="form"
+                    target="new"
+                    key2="client_action_multi"
+                    id="salesman_ca_evolution_act_window"/>
+
+
+        <!-- Salesman CA Evolution -->
+        <record id="view_salesman_ca_evolution_graph" model="ir.ui.view">
+            <field name="name">salesman.ca.evolution.graph</field>
+            <field name="model">salesman.ca.evolution</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Salesman CA Evolution" type="pivot" stacked="False">
+                        <field name='salesman_id' type="row"/>
+			            <field name='classe_id' type="row"/>
+                        <field name="quarter" type="col"/>
+                        <field name="ca_value" type="measure"/>
+                        <field name="nb_customer" type="measure" group_operator="avg"/>
+                 </graph>
+            </field>
+        </record>
+
+
+        <menuitem action="salesman_ca_evolution_act_window" id="menu_salesman_ca_evolution" parent="menu_indicators_commercial" sequence="1" groups="group_indicators_commercial_user_cmc"/>
+
+    </data>
+</openerp>

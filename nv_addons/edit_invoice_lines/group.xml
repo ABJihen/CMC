@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+        <record id="edit_invoice_lines" model="res.groups">
+	    	<field name="name">EDITER LIGNES FACTURE</field>
+	   		<field name="category_id" ref="base.module_category_accounting_and_finance"/>
+		</record>
+		
+        
+    </data>
+</openerp>

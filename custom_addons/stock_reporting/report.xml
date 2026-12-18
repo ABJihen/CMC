@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_stock_value_category"
+            model="product.product"
+            string="Stock Value Category"
+            report_type="qweb-pdf"
+            name="stock_reporting.stock_value_category"
+            attachment_use="False"
+            file="stock_reporting.stock_value_category"
+        /> 
+        <report 
+            id="action_report_productqtybycateg"
+            model="product.product"
+            string="Etat "
+            report_type="qweb-pdf"
+            name="stock_reporting.report_productqtybycateg"
+            attachment_use="False"
+            file="stock_reporting.report_productqtybycateg"
+        /> 
+	<record id="paperformat_report_productqtybycateg" model="report.paperformat">
+	  <field name="name">Etat </field>
+	  <field name="default" eval="True"/>
+	  <field name="format">A4</field>
+	  <field name="page_height">0</field>
+	  <field name="page_width">0</field>
+	  <field name="orientation">Portrait</field>
+	  <field name="margin_top">55</field>
+	  <field name="margin_bottom">20</field>
+	  <field name="margin_left">5</field>
+	  <field name="margin_right">5</field>
+	  <field name="header_line" eval="False"/>
+	  <field name="header_spacing">50</field>
+	  <field name="dpi">90</field>
+      </record>
+      <record id="stock_reporting.action_report_productqtybycateg" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="stock_reporting.paperformat_report_productqtybycateg" />
+     </record>		
+    </data>
+</openerp>

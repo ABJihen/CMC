@@ -1,0 +1,416 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* bank_engagment
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-22 09:31+0000\n"
+"PO-Revision-Date: 2019-11-22 09:31+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: bank_engagment
+#: selection:bank.engagment,type_operation:0
+msgid "AVAL"
+msgstr "AVAL"
+
+#. module: bank_engagment
+#: field:bank.engagment,amount:0
+msgid "Amount"
+msgstr "Montant"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+#: view:bank.engagment:bank_engagment.view_bank_engagment_tree
+#: field:bank.engagment.installment,bank_engagment_id:0
+#: model:ir.actions.act_window,name:bank_engagment.action_bank_engagment
+#: model:ir.model,name:bank_engagment.model_bank_engagment
+#: model:ir.ui.menu,name:bank_engagment.menu_bank_engagment
+#: model:res.groups,name:bank_engagment.group_bank_engagment
+msgid "Bank Engagment"
+msgstr "Engagement Bancaire"
+
+#. module: bank_engagment
+#: model:ir.actions.act_window,name:bank_engagment.action_bank_engagment_paid
+msgid "Bank engagment paid"
+msgstr "Engagement bancaire payé"
+
+#. module: bank_engagment
+#: field:bank.engagment,beneficiary:0
+msgid "Beneficiary"
+msgstr "Bénéficiaire"
+
+#. module: bank_engagment
+#: field:bank.engagment,cc_amount:0
+msgid "CC Amount"
+msgstr "Montant(TND)"
+
+#. module: bank_engagment
+#: selection:bank.engagment,type_operation:0
+msgid "CMT"
+msgstr "CMT"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+#: selection:bank.engagment,state:0
+#: view:bank.engagment.paid:bank_engagment.bank_engagment_paid_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: bank_engagment
+#: field:bank.engagment.installment,capital:0
+msgid "Capital Installment"
+msgstr "Montant en principal"
+
+#. module: bank_engagment
+#: field:bank.engagment,ccb_number:0
+msgid "Ccb number"
+msgstr "Compte Bancaire"
+
+#. module: bank_engagment
+#: selection:bank.engagment,type_operation:0
+msgid "Consolidation"
+msgstr "Consolidation"
+
+#. module: bank_engagment
+#: field:bank.engagment,create_uid:0
+#: field:bank.engagment.installment,create_uid:0
+#: field:bank.engagment.paid,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: bank_engagment
+#: field:bank.engagment,create_date:0
+#: field:bank.engagment.installment,create_date:0
+#: field:bank.engagment.paid,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: bank_engagment
+#: field:bank.engagment,currency_id:0
+msgid "Currency"
+msgstr "Devise"
+
+#. module: bank_engagment
+#: field:bank.engagment,due_date:0
+msgid "Date due"
+msgstr "Date d'échéance"
+
+#. module: bank_engagment
+#: field:bank.engagment,application_date:0
+msgid "Date of application"
+msgstr "Date d'application"
+
+#. module: bank_engagment
+#: help:bank.engagment,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: bank_engagment
+#: field:bank.engagment.installment,name:0
+msgid "Description"
+msgstr "Description"
+
+#. module: bank_engagment
+#: field:bank.engagment,display_name:0
+#: field:bank.engagment.installment,display_name:0
+#: field:bank.engagment.paid,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+#: selection:bank.engagment,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+msgid "Draft Bank Engagment"
+msgstr "Brouillon"
+
+#. module: bank_engagment
+#: field:bank.engagment.installment,due_date:0
+msgid "Due date"
+msgstr "Date d'échéance"
+
+#. module: bank_engagment
+#: field:bank.engagment,duration:0
+msgid "Duration (days)"
+msgstr "Durée (jours)"
+
+#. module: bank_engagment
+#: model:ir.actions.report.xml,name:bank_engagment.action_bank_engagment_list_xls
+msgid "Export Selected Bank Engagments"
+msgstr "Exporter les engagements bancaires sélectionnés"
+
+#. module: bank_engagment
+#: selection:bank.engagment,type_operation:0
+msgid "Financial Currency"
+msgstr "Financement en devise"
+
+#. module: bank_engagment
+#: selection:bank.engagment,type_operation:0
+msgid "Financial Export"
+msgstr "Préfinancement export"
+
+#. module: bank_engagment
+#: field:bank.engagment,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+msgid "Group By..."
+msgstr "Grouper par..."
+
+#. module: bank_engagment
+#: code:addons/bank_engagment/models/bank_engagment.py:104
+#, python-format
+msgid "Hello,"
+msgstr "Hello,"
+
+#. module: bank_engagment
+#: help:bank.engagment,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: bank_engagment
+#: field:bank.engagment,id:0
+#: field:bank.engagment.installment,id:0
+#: field:bank.engagment.paid,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: bank_engagment
+#: help:bank.engagment,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: bank_engagment
+#: field:bank.engagment,initial_date:0
+msgid "Initial Date"
+msgstr "Date de départ"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+msgid "Installment Information"
+msgstr "Tranches"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+#: field:bank.engagment,installment_id:0
+msgid "Installments"
+msgstr "Tranches"
+
+#. module: bank_engagment
+#: field:bank.engagment.installment,interest:0
+msgid "Interest"
+msgstr "Montant en intérêts"
+
+#. module: bank_engagment
+#: field:bank.engagment,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: bank_engagment
+#: field:bank.engagment,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: bank_engagment
+#: field:bank.engagment,__last_update:0
+#: field:bank.engagment.installment,__last_update:0
+#: field:bank.engagment.paid,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: bank_engagment
+#: field:bank.engagment,write_uid:0
+#: field:bank.engagment.installment,write_uid:0
+#: field:bank.engagment.paid,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: bank_engagment
+#: field:bank.engagment,write_date:0
+#: field:bank.engagment.installment,write_date:0
+#: field:bank.engagment.paid,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: bank_engagment
+#: selection:bank.engagment,type_operation:0
+msgid "Loan"
+msgstr "Prêt bancaire"
+
+#. module: bank_engagment
+#: field:bank.engagment,maturity:0
+msgid "Maturity (days)"
+msgstr "Maturité (jours)"
+
+#. module: bank_engagment
+#: field:bank.engagment,merchandise:0
+msgid "Merchandise"
+msgstr "Marchandises"
+
+#. module: bank_engagment
+#: field:bank.engagment,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: bank_engagment
+#: help:bank.engagment,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: bank_engagment
+#: field:bank.engagment,sequence:0
+msgid "Number Bank engagment"
+msgstr "N° engagement"
+
+#. module: bank_engagment
+#: field:bank.engagment.installment,number:0
+msgid "Number installment"
+msgstr "N° tranche"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+#: selection:bank.engagment,state:0
+#: view:bank.engagment.paid:bank_engagment.bank_engagment_paid_form_view
+msgid "Paid"
+msgstr "Payé"
+
+#. module: bank_engagment
+#: field:bank.engagment,paid_amount:0
+#: field:bank.engagment.paid,paid_amount:0
+msgid "Paid Amount"
+msgstr "Montant décaissé"
+
+#. module: bank_engagment
+#: field:bank.engagment,payment_date:0
+#: field:bank.engagment.paid,payment_date:0
+msgid "Payment date"
+msgstr "Date de paiement"
+
+#. module: bank_engagment
+#: field:bank.engagment,reference:0
+msgid "Reference"
+msgstr "Réf Dossier"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+#: selection:bank.engagment,state:0
+msgid "Renew"
+msgstr "Renouvelé"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+msgid "Search Bank Engagment"
+msgstr "Chercher"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+#: field:bank.engagment,state:0
+msgid "Status"
+msgstr "État"
+
+#. module: bank_engagment
+#: field:bank.engagment,message_summary:0
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_tree
+#: field:bank.engagment.installment,total:0
+msgid "Total"
+msgstr "Total"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+#: field:bank.engagment,type_operation:0
+msgid "Type operation"
+msgstr "Type d'opération"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+#: selection:bank.engagment,state:0
+msgid "Unpaid"
+msgstr "Impayé"
+
+#. module: bank_engagment
+#: field:bank.engagment,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+msgid "Validate"
+msgstr "Valider"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+#: selection:bank.engagment,state:0
+msgid "Validated"
+msgstr "Validé"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_filter
+msgid "Validated Bank Engagment"
+msgstr "Validé"
+
+#. module: bank_engagment
+#: code:addons/bank_engagment/models/bank_engagment.py:106
+#, python-format
+msgid "You will find attached the statement that contains the list of bank engagments whose due date is equal to d-%s."
+msgstr "Vous trouverez ci-joint l'état qui contient la liste des engagements bancaires dont la date d'échéance est égale à j-%s."
+
+#. module: bank_engagment
+#: code:addons/bank_engagment/models/bank_engagment.py:103
+#, python-format
+msgid "[Odoo %s] Deadline alert for bank engagments"
+msgstr "[Odoo %s] Alerte d'échéances pour les engagements bancaires"
+
+#. module: bank_engagment
+#: field:bank.engagment,bank_id:0
+msgid "bank"
+msgstr "Banque"
+
+#. module: bank_engagment
+#: code:addons/bank_engagment/models/bank_engagment.py:100
+#, python-format
+msgid "bank_engagment_alert_"
+msgstr "alerte_engagements_bancaires_"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+msgid "capital"
+msgstr "Capital"
+
+#. module: bank_engagment
+#: selection:bank.engagment,type_operation:0
+msgid "credit letter"
+msgstr "Lettre de crédit"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+msgid "interest"
+msgstr "Intérêt"
+
+#. module: bank_engagment
+#: view:bank.engagment.paid:bank_engagment.bank_engagment_paid_form_view
+msgid "or"
+msgstr "or"
+
+#. module: bank_engagment
+#: view:bank.engagment:bank_engagment.view_bank_engagment_form
+msgid "total"
+msgstr "Total"
+

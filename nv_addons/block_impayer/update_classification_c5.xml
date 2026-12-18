@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <record id="view_account_voucher_form_inherit_c5" model="ir.ui.view">
+            <field name="name">account.voucher.form.inherit.c5</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="account_voucher.view_vendor_receipt_form"/>
+            <field name="arch" type="xml">
+
+                
+                <xpath expr="//header" position="inside">
+                    <button
+                        name="action_block_c5"
+                        string="Block C5"
+                        type="object"
+                        class="oe_highlight"
+                        groups="block_impayer.group_block_impayer"
+			            attrs="{
+			    'invisible': [
+			        '&amp;', 
+			        ('journal_id', '!=', 100),
+			        ('journal_id', '!=', 110), 
+			        ('journal_id', '!=', 103), 
+			        ('journal_id', '!=', 104), 
+			        ('journal_id', '!=', 105), 
+			        ('journal_id', '!=', 106), 
+			        ('journal_id', '!=', 107), 
+			        ('journal_id', '!=', 108), 
+			        ('journal_id', '!=', 109), 
+			        ('journal_id', '!=', 127)
+			    ]
+			}"/>
+                </xpath>
+                
+
+
+            </field>
+     
+        </record>
+        <record id="group_block_impayer" model="res.groups">
+            <field name="name">Block Impayé</field>
+            <field name="category_id" ref="base.module_category_accounting"/>
+        </record>
+
+    </data>
+</openerp>

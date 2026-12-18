@@ -1,0 +1,583 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* bank_statement_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160127\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-07-19 08:46+0000\n"
+"PO-Revision-Date: 2016-07-19 08:46+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "August"
+msgstr "Aout"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Autorisation"
+msgstr "Autorisation"
+
+#. module: bank_statement_report
+#: view:report.payment.supplier:bank_statement_report.payment_supplier_report_cmc_search
+#: field:report.payment.supplier,bank:0
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_search
+msgid "Bank"
+msgstr "Banque"
+
+#. module: bank_statement_report
+#: model:ir.model,name:bank_statement_report.model_res_partner_bank
+msgid "Bank Accounts"
+msgstr "Comptes bancaires"
+
+#. module: bank_statement_report
+#: model:ir.actions.act_window,name:bank_statement_report.action_bank_statement_report
+#: model:ir.ui.menu,name:bank_statement_report.menu_bank_statement_report
+msgid "Bank Situation"
+msgstr "Situation bancaire"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_search
+msgid "Bank Situaton"
+msgstr "Situation bancaire"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Bank Solde"
+msgstr "Solde Banque"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Bank Statement"
+msgstr "Relevé bancaire"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.view_partner_bank_form_edi
+msgid "Bank fees"
+msgstr "Condition Bancaire"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,bill_cashing_external:0
+msgid "Bill cashing exernal"
+msgstr "Effets à l'encaissement sur l'étranger"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,bill_cashing_local:0
+msgid "Bill cashing local"
+msgstr "Effets à l'encaissement sur la Tunisie"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,bill_discount:0
+msgid "Bill discount"
+msgstr "Remise d'effets ou protêt"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,bill_expect_external:0
+msgid "Bill expect exernal"
+msgstr "Effets éscomptés sur l'étranger"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,bill_expect_local:0
+msgid "Bill expect local"
+msgstr "Effets escomptés sur la Tunisie"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,bill_payment:0
+msgid "Bill payment"
+msgstr "Réglement d'effets"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Creances Expired"
+msgstr "Creances Clts Echues"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Creances Partners"
+msgstr "Creances Clients"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Creances Partners Month +1"
+msgstr "Creances Clts Mois+1"
+
+#. module: bank_statement_report
+#: field:report.payment.supplier,date:0
+msgid "Date due"
+msgstr "Date due"
+
+#. module: bank_statement_report
+#: field:report.payment.supplier,day:0
+msgid "Day"
+msgstr "Day"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "December"
+msgstr "Decembre"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Eng Month+1"
+msgstr "Eng Mois+1"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Engagement Month"
+msgstr "Engagement du Mois"
+
+#. module: bank_statement_report
+#: view:report.payment.supplier:bank_statement_report.payment_supplier_report_cmc_search
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_search
+msgid "Extended Filters..."
+msgstr "Extended Filters..."
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "February"
+msgstr "February"
+
+#. module: bank_statement_report
+#: view:report.payment.supplier:bank_statement_report.payment_supplier_report_cmc_search
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_search
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: bank_statement_report
+#: field:report.payment.supplier,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Instaces Versement"
+msgstr "Instances Versement"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Instances Paiement"
+msgstr "Instances Paiement"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "March"
+msgstr "Marce"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: bank_statement_report
+#: field:report.payment.supplier,month:0
+msgid "Month"
+msgstr "Moi"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: bank_statement_report
+#: model:ir.actions.act_window,name:bank_statement_report.action_payment_supplier_report
+#: model:ir.ui.menu,name:bank_statement_report.menu_payment_supplier_report
+#: view:report.payment.supplier:bank_statement_report.payment_supplier_report_cmc_search
+msgid "Payment Supplier"
+msgstr "Echéancier mensuel, par Banque et Année "
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Real Solde"
+msgstr "Solde Réel"
+
+#. module: bank_statement_report
+#: model:ir.model,name:bank_statement_report.model_report_payment_supplier
+msgid "Report"
+msgstr "Rapport"
+
+#. module: bank_statement_report
+#: view:report.payment.supplier:bank_statement_report.payment_supplier_report_cmc_graph_view
+msgid "Report bill cashing"
+msgstr "Report bill cashing"
+
+#. module: bank_statement_report
+#: selection:report.payment.supplier,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Week 1"
+msgstr "Semaine 1"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "Week 2"
+msgstr "Semaine 2"
+
+#. module: bank_statement_report
+#: field:report.payment.supplier,year:0
+msgid "Year"
+msgstr "Year"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "bank name"
+msgstr "Banque"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,certified_check:0
+msgid "certified check"
+msgstr "Chéques cértifiés"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,check_account_keeping_fees:0
+msgid "check account fees"
+msgstr "Frais de tenue de compte chéque"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,check_cashing_external:0
+msgid "check caching external"
+msgstr "Encaissement de chèque tiré sur l'étranger"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,check_caching_local:0
+msgid "check caching local"
+msgstr "Encaissement de chèque tiré sur la Tunisie"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,check_not_fees_povision:0
+msgid "check not fees provision"
+msgstr "Récupération des frais sur chèque sans provision"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,current_account_keeping_fees:0
+msgid "current account fees"
+msgstr "Frais de tenue de compte courrant"
+
+#. module: bank_statement_report
+#: view:res.partner.bank:bank_statement_report.bank_statement_report_cmc_tree_view
+msgid "day"
+msgstr "J+1"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,electronic_card:0
+msgid "electronic card"
+msgstr "Cartes Electroniques"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,international_card:0
+msgid "international card"
+msgstr "Cartes Internationales"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,local_card:0
+msgid "local card"
+msgstr "cartes locales"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,reglement_succession_not_resident:0
+msgid "reglement succession not resident"
+msgstr "réglement de succession par hériter non résident"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,reglement_succession_resident:0
+msgid "reglement succession resident"
+msgstr "réglement de succession par hériter résident"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,research_account_partner:0
+msgid "research_account_partner"
+msgstr "Recherche pour le compte de la clientèle de documents archivés"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,saving_account_keeping_fees:0
+msgid "saving account fees"
+msgstr "Frais de tenue de compte d'épargne"
+
+#. module: bank_statement_report
+#: field:report.payment.supplier,amount:0
+msgid "total"
+msgstr "total"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,transfer_issued_external:0
+msgid "transfer issued external"
+msgstr "Virement emis sur l'étranger"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,transfer_issued_local:0
+msgid "transfer issued local"
+msgstr "Virement emis sur la Tunisie"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,transfer_received_external:0
+msgid "transfer received external"
+msgstr "Virement reçus sur l'étranger"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,transfer_received_local:0
+msgid "transfer received local"
+msgstr "Virement reçus sur la Tunisie"
+
+#. module: bank_statement_report
+#: model:res.groups,name:bank_statement_report.group_bank_statement_report
+msgid "Bank Statement"
+msgstr "Situation Bancaire"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,recuperation_effet_impayed:0
+msgid "recuperation_effet_impayed"
+msgstr "Récupération des frais sur effets impayés"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,autre:0
+msgid "autre"
+msgstr "Autres"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,mise_opposition_effet:0
+msgid "mise_opposition_effet"
+msgstr "Mise en opposition effet"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,effet_place:0
+msgid "effet_place"
+msgstr "Sur Place"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,effet_hors_place:0
+msgid "effet_hors_place"
+msgstr "Hors Place"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,delivrance_effet:0
+msgid "delivrance_effet"
+msgstr "Délivrance de bon à payer pour effets à représenter"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,mise_opposition_cheque:0
+msgid "mise_opposition_cheque"
+msgstr "Mise en opposition"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,avis_cheque_not_povision:0
+msgid "avis_cheque_not_povision"
+msgstr "Préavis sur Chéque sans provision"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,reconstitution_cheque_not_povision:0
+msgid "reconstitution_cheque_not_povision"
+msgstr "Reconstitution sur chéque sans provisions"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,transfer_interbanq_telecompense:0
+msgid "transfer_interbanq_telecompense"
+msgstr "Virement inter-bancaire Télécompensé"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,support_papier:0
+msgid "support_papier"
+msgstr "Sur support papier"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,support_electronique:0
+msgid "support_electronique"
+msgstr "Sur support électronique"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,prelevement_received:0
+msgid "prelevement_received"
+msgstr "Prélèvement reçu"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,prelevement_emis:0
+msgid "prelevement_emis"
+msgstr "Prélèvement émis"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,caution_bloked_provision:0
+msgid "caution_bloked_provision"
+msgstr "Avec blocage de provision (par mois indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,caution_not_bloked_provision:0
+msgid "caution_not_bloked_provision"
+msgstr "Sans blocage de provision (par mois indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,internet_banking:0
+msgid "internet_banking"
+msgstr "Internet Banking"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,title_importation_exportation:0
+msgid "title_importation_exportation"
+msgstr "Titre d'importation et titres d'exportation (TTN)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,information_investissement:0
+msgid "information_investissement"
+msgstr "Demande F1, F2 et fiche d'information d'investissement"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,open_commission_bloked_provision:0
+msgid "open_commission_bloked_provision"
+msgstr "Avec blocage de provision"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,open_commission_not_bloked_provision:0
+msgid "open_commission_not_bloked_provision"
+msgstr "Sans blocage de provision (par mois indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,update_commission_bloked_provision:0
+msgid "update_commission_bloked_provision"
+msgstr "Avec blocage de provision (par trimestre indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,update_commission_not_bloked_provision:0
+msgid "update_commission_not_bloked_provision"
+msgstr "Sans blocage de provision (par mois indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,update_amount:0
+msgid "update_amount"
+msgstr "Montant ou durée (par mois indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,update_autre:0
+msgid "update_autre"
+msgstr "Autres modifications"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commision_engagement:0
+msgid "commision_engagement"
+msgstr "Commission d'engagement"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_realisation:0
+msgid "commission_realisation"
+msgstr "Commission de réalisation"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commision_transmission_doc:0
+msgid "commision_transmission_doc"
+msgstr "Commission de transmission de documents"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_confirmed:0
+msgid "commission_confirmed"
+msgstr "Commission de confirmation (par trimestre indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,amount_doc_export:0
+msgid "amount_doc_export"
+msgstr "Montant ou durée"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,update_doc_export:0
+msgid "update_doc_export"
+msgstr "Autres modifications"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_realisation_doc_export:0
+msgid "commission_realisation_doc_export"
+msgstr "Commission de réalisation"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_notification_doc_export:0
+msgid "commission_notification_doc_export"
+msgstr "Commission de notification"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_leve_doc_export:0
+msgid "commission_leve_doc_export"
+msgstr "Commission de levée de document"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_payment:0
+msgid "commission_payment"
+msgstr "Commission de paiement différé (par trimestre indivisible)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_acceptation_doc_import:0
+msgid "commission_acceptation_doc_import"
+msgstr "Commission d'acceptation"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_realisation_doc_import:0
+msgid "commission_realisation_doc_import"
+msgstr "Commission de réalisation"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_endos:0
+msgid "commission_endos"
+msgstr "Commission d'endos"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_change_realisation_doc_export:0
+msgid "commission_change_realisation_doc_export"
+msgstr "Commission de change et de réalisation"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_acceptation_encaissement_doc_export:0
+msgid "commission_acceptation_encaissement_doc_export"
+msgstr "Commission d'acceptation & d'encaissement"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_encaissement_check_devise_local:0
+msgid "commission_encaissement_check_devise_local"
+msgstr "Commission sur encaissement de cheques en devises sur la Tunisie"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,commission_encaissement_check_devise_external:0
+msgid "commission_encaissement_check_devise_external"
+msgstr "Commission sur encaissement de cheques en devises sur l'étranger"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,reglement_tnd:0
+msgid "reglement_tnd"
+msgstr "Réglés en dinars (commission de réalisation)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,reglement_devise:0
+msgid "reglement_devise"
+msgstr "Réglés en devises (commission de réalisation)"
+
+#. module: bank_statement_report
+#: field:res.partner.bank,virement_emis:0
+msgid "virement_emis"
+msgstr "Virements émis et chèque de banque en devises"

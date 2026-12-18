@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+        <record id="view_company_cmc" model="ir.ui.view">
+            <field name="name">res.company.cmc.config</field>
+            <field name="model">res.company</field>
+            <field name="inherit_id" ref="base.view_company_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//group[@name='account_grp']" position="inside">
+                       <field name="sale_price_currency_id" string="Devise Prix de Vente"/>
+                       <field name="sale_price_currency_rate" string="Taux Devise Prix de Vente"/>
+                </xpath>
+                <field name="company_registry" position = "after">
+                    <field name="info_douane"/>
+		    <field name="capital"/>
+                </field> 
+            </field>
+        </record> 
+        
+        <record id="view_cmc_currency_form" model="ir.ui.view">
+            <field name="name">res.cmc.currency.form</field>
+            <field name="model">res.currency</field>
+            <field name="inherit_id" ref="base.view_currency_form"/>
+            <field name="arch" type="xml">
+                <field  name="rate_ids" position="replace">
+                    <notebook colspan="4">
+                        <page string="Taux devise achat et finance" groups="currency_cmc.group_purchase_finance_devise">         
+                            <field mode="tree" name="rate_ids" attrs="{'readonly':[('base','=',True)]}">
+                                <tree string="Rates" editable="bottom">
+                                    <field name="name"/>
+                                    <field name="rate"/>
+                                </tree>                                  
+                            </field>
+                         
+                            <div class="oe_chatter" groups="currency_cmc.group_purchase_finance_devise">
+                                <field name="message_purchase_rate_ids"/>
+                            </div>
+                          
+                        </page>
+                        <page string="Taux devise de vente" groups="currency_cmc.group_sale_devise">           
+                            <field mode="tree" name="sale_rate_ids">
+                               <tree string="Sale Rates" editable="bottom">
+                                   <field name="date_sale_currency_rate"/>
+                                   <field name="sale_currency_rate"/>
+                               </tree>
+                            </field>
+                            
+                            <div class="oe_chatter" groups="currency_cmc.group_sale_devise">
+                                <field name="message_sale_rate_ids"/>
+                            </div>
+                         
+                        </page>
+                    </notebook>     
+                </field>  
+            </field>
+        </record>  
+	
+        <!-- mail.message tree: short view !-->
+        <record model="ir.ui.view" id="view_message_tree_cmc">
+            <field name="name">mail.message.tree</field>
+            <field name="model">mail.message</field>
+            <field name="priority">20</field>
+            <field name="inherit_id" ref="mail.view_message_tree"/>
+            <field name="arch" type="xml">
+                   <field name="subject" position = "replace">
+                          <field name="subject" invisible="1"/>            
+                    </field> 
+                    <field name="res_id" position = "replace">
+                          <field name="res_id" invisible="1"/>            
+                    </field>
+                    <field name="model" position = "replace">
+                          <field name="model" invisible="1"/>            
+                    </field>
+                     <field name="author_id" position = "after">
+                          <field name="body" type="html"/>
+                    </field>
+	  </field>	
+	</record>
+    </data>
+</openerp>
+
+

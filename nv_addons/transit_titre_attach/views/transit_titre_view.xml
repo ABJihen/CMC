@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<openerp>
+	<data>
+		<!-- Transit titre -->		
+
+		<record model="ir.ui.view" id="view_transit_titre_tree">
+			<field name="name">Transit titre</field>
+			<field name="model">transit.titre</field>
+			<field name="inherit_id" ref="transit_titre_update.view_transit_titre_tree" />
+			<field name="arch" type="xml">
+
+				<field name="state" position="after">
+					<field name="cx5_file" />
+					<field name="vert_file" />
+					<field name="titre_file" />
+					<field name="declaration_file" />
+					<button string="Attach File" type="object" class="oe_finesse_highlight" name="attach" icon="gtk-attach"/>
+					<button string="Save" type="object" class="oe_finesse_highlight" name="emp_system_save" icon="gtk-floppy"/>
+                    	
+				</field>
+			</field>
+		</record>
+		
+		<record model="ir.ui.view" id="view_transit_titre_form">
+			<field name="name">Transit titre</field>
+			<field name="model">transit.titre</field>
+			<field name="inherit_id" ref="transit_titre_update_bis.view_transit_titre_form" />
+			<field name="arch" type="xml">
+
+				<page string="Old Allocations" position="after">
+					<page string="Attachments"><!-- -->
+						<group>
+							<field name="cx5_attachment_id" readonly="1" widget="many2many_binary" />
+							<field name="vert_attachment_id" readonly="1" widget="many2many_binary" />
+							<field name="titre_attachment_id" readonly="1" widget="many2many_binary" />
+							<field name="declaration_attachment_id" readonly="1" widget="many2many_binary" />
+						</group>
+					</page>
+					
+				</page>
+			</field>
+		</record>
+
+
+	</data>
+</openerp>

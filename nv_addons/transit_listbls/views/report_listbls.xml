@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report. -->
+<openerp>
+	<data>
+		<template id="style">
+			body, table, td, span, div {
+			font-family: Dejavu Sans;
+			font-size:14px;
+			}
+
+			table {
+			border-collapse:collapse;
+			width:100%;
+			}
+
+			th {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			td {
+			border:0px;
+			border-right:1px solid black;
+			padding: 4px;
+			}
+
+			hr {
+			border:1px solid black;
+			width:50%;
+			margin-left:0;
+			text-align:left;
+			}
+
+			td {
+			word-wrap: break-word;
+			/* All browsers since IE 5.5+ */
+			overflow-wrap: break-word; /* Renamed
+			property in CSS3 draft spec */
+			vertical-align:top;
+
+			}
+		</template>
+		<template id="report_listbls">
+			<t t-call="report.html_container">
+				<t t-call="report.external_layout">
+					<div class="page">
+						<style type="text/css">
+							<t t-call="transit_listbls.style"/>
+						</style>
+						<br/>
+						<span t-foreach="partner(data)" t-as="p">
+							<p><br/><br/>
+							<span style="float:right;">
+								Tunis le,
+								<span t-esc="formatLang(time.strftime('%Y-%m-%d'), date=True)"/>
+							</span>
+							<br/>
+							<br/>
+							<t t-set="resident" t-value="p[2]"/>
+							<div style="text-align:center;">
+								<span style="text-align:center;">
+									<b>
+										List Bls
+										<span t-esc="p[0]"/>
+										:
+										<span t-esc="formatLang(get_start_date(data),date=True)"/>
+										-
+										<span t-esc="formatLang(get_end_date(data),date=True)"/>
+										<br/>
+										<span t-if="resident== 'N'">
+											EUR Total:
+											<span t-esc="formatLang(get_total_bls(data, p[3])[0], digits=2)"/>
+											EUR
+										</span>
+										<span t-if="resident== 'R'">
+											DINARS Total:
+											<span t-esc="formatLang(get_total_bls(data, p[3])[1], digits=3)"/>
+											DINARS
+										</span>
+									</b>
+	
+								</span>
+							</div>
+							<br/>
+							<br/>
+							<span>
+								<b>Customs code:</b>
+								<span t-esc="p[4]"/>
+							</span>
+							<br/>
+							<!--span>
+								<b>State:</b>
+								<span t-esc="p[1]"/>
+							</span>
+							<br/-->
+							<span>
+								<b>Nature:</b>
+								<span t-if="resident== 'R'">
+									Resident
+								</span>
+								<span t-if="resident== 'N'">
+									Not Resident
+								</span>
+							</span>
+							<br/>
+							<br/>
+							<table class="table table-condensed" style="border: 1px solid black; margin:auto; width:60%;">
+								<thead style="display: table-header-group;">
+									<tr>
+										<th width="20%" style="text-align:center;">Number</th>
+										<th width="20%" style="text-align:center;">Delivery Date</th>
+										<th width="20%" style="text-align:center;">Amount</th>
+									</tr>
+								</thead>
+								<tbody>
+									<span t-foreach="get_lines_bls(data,p[3])" t-as="l">
+										<t t-if="l[4] &gt; 0">
+											<tr>
+												<td>
+													<span t-esc="l[1]"/>
+												</td>
+												<td>
+													<span t-esc="datetime.datetime.strptime(l[2], '%m/%d/%Y').strftime('%d-%m-%Y')"/>
+												</td>
+												<td style="text-align:right;">
+													<span t-if="resident== 'R'">
+														<span t-esc="formatLang(l[4], digits=3)"/>
+													</span>
+													<span t-if="resident== 'N'">
+														<span t-esc="formatLang(l[3], digits=2)"/>
+													</span>
+												</td>
+											</tr>
+										</t>
+									</span>
+	
+								</tbody>
+							</table>
+						</p>
+						<p style="page-break-after:always;"/>
+						</span>
+					</div>
+				</t>
+			</t>
+		</template>
+	</data>
+</openerp>
+ 
+ 

@@ -1,0 +1,163 @@
+# Translation of OpenERP Server.
+# This file contains the translation of the following modules:
+#	* product_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenERP Server 7.0-20140804-231303\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2015-02-11 10:08+0000\n"
+"PO-Revision-Date: 2015-02-11 10:08+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module:fiche_technique
+#: field:product.template,semi_finished:0
+msgid "Semi Finished"
+msgstr "Semi fini"
+
+#. module:fiche_technique
+#: field:product.template,color:0
+msgid "Color"
+msgstr "Couleur"
+
+#. module:fiche_technique
+#: field:product.template,printing_processing:0
+msgid "Printing Processing"
+msgstr "Traitement d'impression"
+
+#. module:fiche_technique
+#: field:product.template,width:0
+msgid "Width"
+msgstr "Largeur"
+
+#. module:fiche_technique
+#: field:product.template,micronas:0
+msgid "Micronas"
+msgstr "Micronage"
+
+#. module:fiche_technique
+#: field:product.template,theoretical_weight:0
+msgid "Theoretical weight"
+msgstr "Poids théorique"
+
+#. module:fiche_technique
+#: field:product.template,shape:0
+msgid "Shape"
+msgstr "Forme"
+
+#. module:fiche_technique
+#: field:product.template,diameter:0
+msgid "Diameter"
+msgstr "Diamétre"
+
+#. module:fiche_technique
+#: field:product.template,printing:0
+msgid "Printing"
+msgstr "Impression"
+
+#. module:fiche_technique
+#: field:product.template,cliche_ids:0
+msgid "Cliche"
+msgstr "Cliché"
+
+#. module:fiche_technique
+#: field:product.template,packing:0
+msgid "Packing"
+msgstr "Conditionnement"
+
+#. module:fiche_technique
+#: field:product.template,operating_range_ids:0
+msgid "Operating range"
+msgstr "Gamme opératoire"
+
+#. module:fiche_technique
+#: field:operating.range,weight:0
+msgid "weight (Kg/min)"
+msgstr "Poids (Kg/min)"
+
+#. module:fiche_technique
+#: field:cliche,code_cliche:0
+msgid "Code Cliche"
+msgstr "Code Cliché"
+
+#. module:fiche_technique
+#: field:cliche,color_cliche:0
+msgid "Color Cliche"
+msgstr "Coleur Cliché"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Semi Finished"
+msgstr "Semi Fini"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Color"
+msgstr "Couleur"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Printing Processing"
+msgstr "Traitement impression"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Micronas"
+msgstr "Micronage"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Theoretical Weight"
+msgstr "Poids théorique"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Printing"
+msgstr "Impression"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Packing"
+msgstr "Conditionnement"
+
+#. module:fiche_technique
+#: view:product.template:fiche_technique.view_product_template_form1
+msgid "Operating range"
+msgstr "Gamme Opératoire"
+
+#. module:fiche_technique
+#: view:view_product_template_form1:0
+#: selection:product.template,printing_processing:0
+#: selection:product.template,printing:0
+msgid "Yes"
+msgstr "Oui"
+
+#. module:fiche_technique
+#: view:view_product_template_form1:0
+#: selection:product.template,printing_processing:0
+#: selection:product.template,printing:0
+msgid "No"
+msgstr "Non"
+
+#. module:fiche_technique
+#: view:view_product_template_form1:0
+#: selection:product.template,zip:0
+msgid "Curseur"
+msgstr "Avec curseur"
+
+#. module:fiche_technique
+#: view:view_product_template_form1:0
+#: selection:product.template,packing:0
+msgid "Piece"
+msgstr "Par piéce"
+
+#. module:fiche_technique
+#: view:view_product_template_form1:0
+#: selection:product.template,packing:0
+msgid "Roll"
+msgstr "Par rouleau"

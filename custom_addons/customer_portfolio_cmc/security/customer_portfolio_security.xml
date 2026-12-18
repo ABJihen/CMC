@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data noupdate="0">
+ 
+   <record id="group_receipt_book" model="res.groups">
+        <field name="name">Receipt Book</field>
+        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+   </record>
+    <record id="group_receipt_book_force" model="res.groups">
+        <field name="name">Receipt Book force</field>
+        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+   </record>
+   <record id="group_payment_slip" model="res.groups">
+        <field name="name">Slip Payment</field>
+        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+   </record>
+   <record id="group_authorise_confirmed_account_voucher" model="res.groups">
+        <field name="name">Forced Confirmed Account Voucher</field>
+	<field name="category_id" ref="base.module_category_accounting_and_finance"/>
+        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+    </record>
+    <record id="group_cancel_account_voucher" model="res.groups">
+        <field name="name">Cancel Account Voucher</field>
+	<field name="category_id" ref="base.module_category_accounting_and_finance"/>
+        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+    </record>
+</data>
+</openerp>

@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+    <!--  Make the purchase-->
+
+        <record id="wizard_form_view" model="ir.ui.view">
+            <field name="name">Create purchase order</field>
+            <field name="model">purchase.order.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Create purchase order">
+                    <group colspan="2">
+                        <label string="Select an exist purchase order to add product or create a new"/>
+                    </group>
+                    <group>
+                        <field name="orders" String="purchase order"/>
+                    </group>
+
+                    <footer>
+                        <button name="makeOrder" string="Confirm" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+    <act_window name="Create purchase order"
+            res_model="purchase.order.wizard"
+            src_model="stock.move"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="action_view_purchase_order_instance"
+            />
+
+
+     <!--  Make Global BL -->
+
+        <record id="wizard_bl_form_view" model="ir.ui.view">
+            <field name="name">Create Global BL</field>
+            <field name="model">stock.picking.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Create Global BL">
+                    <!--<group>-->
+                        <!--<field name="delivery_order " String="Delevry Orders"/>-->
+                    <!--</group>-->
+
+                    <footer>
+                        <button name="makeOrder" string="Confirm" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+    <act_window name="Create Global BL"
+            res_model="stock.picking.wizard"
+            src_model="stock.move"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="action_view_bl_instance"
+            />
+
+
+
+
+    <record id="view_sale_analysis_tree" model="ir.ui.view">
+        <field name="name">sale.analysis.tree</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <tree string="Product Sale" create="false" delete="false">         
+                <field name="default_code" />
+                <field name="name" />
+                <field name="product_qty_saled" sum="Total qty"/>
+                <field name="sale_value"  sum="Total value"/>
+                <field name="company_sale_currency_id"/>
+           </tree>
+        </field>
+    </record>
+    <record id="view_sale_analysis_graph" model="ir.ui.view">
+         <field name="name">sale.analysis.graph</field>
+         <field name="model">product.product</field>
+         <field name="arch" type="xml">
+             <graph string="Product Sale" type="bar">
+                 <field name="default_code"/>
+                 <field name="product_qty_saled" operator="+"/>
+             </graph>
+         </field>
+    </record>
+    
+    
+    <record id="view_sale_analysis_search" model="ir.ui.view">
+        <field name="name">sale.analysis.search</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <search string="Product Sale">
+                <field name="default_code" default_focus="1"/>            
+                <group expand="0" string="Extended Filters...">               
+                    <field name="categ_id"/>                  
+                </group>
+                <group expand="1" string="Group By...">       
+                    <filter name="group_classe" string="Product Classe" icon="terp-stock_symbol-selection" context="{'group_by':'classe'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    
+    <!-- product_margin --> 
+    
+   <record id="view_product_margin_analysis_tree" model="ir.ui.view">
+        <field name="name">product.margin.analysis.tree</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <tree string="Product Margin" create="false" delete="false">         
+                <field name="default_code" />
+                <field name="name" />
+                <field name="standard_price" />
+                <field name="company_currency_id" string="Currency"/>
+                <field name="currency_list_price" />
+                <field name="company_sale_currency_id" string="Currency"/>
+                 <field name="product_margin" />
+           </tree>
+        </field>
+    </record>
+    <record id="view_product_margin_analysis_graph" model="ir.ui.view">
+         <field name="name">product.margin.analysis.graph</field>
+         <field name="model">product.product</field>
+         <field name="arch" type="xml">
+             <graph string="Product Margin" type="bar">
+                 <field name="default_code"/>
+                 <field name="standard_price" operator="+"/>
+             </graph>
+         </field>
+    </record>
+    
+            
+    <!-- Order customer analysis --> 
+    
+    <record id="view_order_customer_analysis_tree" model="ir.ui.view">
+        <field name="name">order.customer.analysis.tree</field>
+        <field name="model">stock.move</field>
+        <field name="priority" eval="50"/>	
+        <field name="arch" type="xml">
+            <tree string="Order Customer Analysis" create="false" delete="false">
+		        <field name="picking_id" />
+	            <field name="create_date"/>
+                <field name="partner"/>
+                <field name="salesman_id"/>
+                <field name="classe"/>
+                <field name="categ_id"/>
+                <field name="supplier_id"/>
+                <field name="contact_id"/>
+                <field name="product_id" />
+		        <field name="product_uom_qty_sale"/>
+		        <field name="product_deliver_qty"/>
+                <field name="product_qty" string="Reste"/>
+                <field name="product_available_qty"/>
+                <button string="Afficher quantite" name="action_show_qty" type="object" icon="STOCK_FIND"/>
+                <field name="confirmed_supplier_order"/>
+                <field name="qty_sold_n_1"/>
+                <field name="nbr_customers_n_1"/>
+                <field name="nbr_sales_n_1"/>
+                <field name="currency_list_price"/>
+                <field name="standard_price"/>
+                <field name="percentage_qty_rest"/>
+                <field name="state"/>
+                <field name="order_state"/>
+                <field name="force_treated"/>
+                <field name="ref_bl_global"/>
+                <button string="Force Treated" name="action_force_treated" type="object"
+                            attrs="{'invisible':['|',('state', '=', 'done'),('force_treated', '=', True)]}" icon="gtk-apply"/>
+           </tree>
+        </field>
+    </record>
+    <record id="view_order_customer_comptoir_analysis_tree" model="ir.ui.view">
+        <field name="name">order.customer.comptoir.analysis.tree</field>
+        <field name="model">stock.move</field>
+        <field name="priority" eval="50"/>
+        <field name="arch" type="xml">
+            <tree string="Order Customer Analysis" create="false" delete="false">
+		        <field name="picking_id" />
+	            <field name="create_date"/>
+                <field name="partner"/>
+                <field name="salesman_id"/>
+                <field name="classe"/>
+                <field name="categ_id"/>
+                <field name="supplier_id"/>
+                <field name="contact_id"/>
+                <field name="product_id" />
+		        <field name="product_uom_qty_sale"/>
+		        <field name="product_deliver_qty"/>
+                <field name="product_qty" string="Reste"/>
+                <field name="product_available_qty"/>
+                <button string="Afficher quantite" name="action_show_qty" type="object" icon="STOCK_FIND"/>
+                <field name="confirmed_supplier_order"/>
+                <field name="state"/>
+                <field name="order_state"/>
+                <field name="force_treated"/>
+                <field name="ref_bl_global"/>
+           </tree>
+        </field>
+    </record>
+    <!-- stock move-->
+        <record id="view_move_inherit_form" model="ir.ui.view">
+            <field name="name">stock.move.form.inherit</field>
+            <field name="model">stock.move</field>
+            <field name="inherit_id" ref="stock.view_move_form"/>
+            <field name="arch" type="xml">
+                <field name="origin" position="after">
+                    <field name="ref_bl_global"/>
+                </field>
+            </field>
+        </record>
+
+
+
+
+    <record id="view_order_customer_analysis_form_inherit" model="ir.ui.view">
+        <field name="name">order.customer.analysis.form.inherit</field>
+        <field name="model">stock.move</field>
+        <field name="priority">50</field>	
+        <field name="arch" type="xml">
+            <form string="Order Customer Analysis" version="7.0" create="false" delete="false">
+                <header>
+                    <button name="action_cancel" string="Cancel" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'done')]}"/>
+                    <button name="action_force_treated" string="Force Treated" type="object" class="oe_highlight" attrs="{'invisible':['|',('state', '=', 'done'),('force_treated', '=', True)]}"/>
+                </header>
+                <sheet>
+                <group>
+                    <group>
+			            <field name="picking_id" readonly="1"/>
+                        <field name="classe"/>
+                        <field name="categ_id"/>
+                        <field name="supplier_id"/>
+                        <field name="contact_id"/>
+                        <field name="product_tmpl_id" readonly="1"/>
+                        <field name="partner" readonly="1"/>
+                        <field name="salesman_id"/>
+                        <field name="date_write" readonly="1"/>
+                        <field name="qty_sold_n_1"/>
+                        <field name="nbr_customers_n_1"/>
+                        <field name="force_treated" invisible="1"/>
+                    </group>
+                    <group>
+                        <field name="product_uom_qty_sale" readonly="1"/>
+                        <field name="product_qty" String="Reste" readonly="1"/>
+			            <field name="product_deliver_qty" readonly="1"/>
+                        <field name="product_available_qty" readonly="1"/>
+			            <field name="state" readonly="1"/>
+                        <field name="nbr_sales_n_1"/>
+                        <field name="currency_list_price"/>
+                        <field name="standard_price"/>
+                        <field name="percentage_qty_rest"/>
+
+                    </group>
+                </group>
+                </sheet>
+           </form>
+        </field>
+    </record>
+    <record id="view_order_customer_comptoir_analysis_form_inherit" model="ir.ui.view">
+        <field name="name">order.customer.comptoir.analysis.form.inherit</field>
+        <field name="model">stock.move</field>
+        <field name="priority">50</field>
+        <field name="arch" type="xml">
+            <form string="Order Customer Analysis" version="7.0" create="false" delete="false">
+                <sheet>
+                <group>
+                    <group>
+			            <field name="picking_id" readonly="1"/>
+                        <field name="classe"/>
+                        <field name="categ_id"/>
+                        <field name="supplier_id"/>
+                        <field name="contact_id"/>
+                        <field name="product_tmpl_id" readonly="1"/>
+                        <field name="partner" readonly="1"/>
+                        <field name="salesman_id"/>
+                        <field name="date_write" readonly="1"/>
+
+                    </group>
+                    <group>
+                        <field name="product_uom_qty_sale" readonly="1"/>
+                        <field name="product_qty" String="Reste" readonly="1"/>
+			            <field name="product_deliver_qty" readonly="1"/>
+                        <field name="product_available_qty" readonly="1"/>
+			            <field name="state" readonly="1"/>
+
+                    </group>
+                </group>
+                </sheet>
+           </form>
+        </field>
+    </record>
+    <record id="view_order_customer_analysis_search" model="ir.ui.view">
+        <field name="name">order.customer.analysis.search</field>
+        <field name="model">stock.move</field>
+        <field name="inherit_id" ref="stock.view_move_search"/>
+        <field name="arch" type="xml">
+             <filter string="Product" position="after">
+                <filter name="partner_id" string="Partner" context="{'group_by':'partner_id'}"/>
+             </filter>
+        </field>
+    </record>
+
+    <record id="view_order_product_inherit_search" model="ir.ui.view">
+        <field name="name">sale.report.search</field>
+        <field name="model">sale.report</field>
+        <field name="inherit_id" ref="sale.view_order_product_search"/>
+        <field name="arch" type="xml">
+            <filter string="This Year" position="replace">
+                <filter string="This Year" name="year" domain="[('date','&lt;=', time.strftime('%%Y-12-31')),('date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+            </filter>
+            <filter name="Quotations" position="replace">
+                <filter name="Quotations" string="Quotations" domain="[('state','=','confirmed')]"/>
+            </filter>
+            <filter name="Sales" position="replace">
+                <filter name="Sales" string="Sales" domain="[('state','not in',('draft','confirmed', 'cancel'))]"/>
+            </filter>
+        </field>
+    </record>
+   
+
+    <record id="view_purchase_order_inherit_search" model="ir.ui.view">
+            <field name="name">report.purchase.order.search</field>
+            <field name="model">purchase.report</field>
+            <field name="inherit_id" ref="purchase.view_purchase_order_search"/>
+
+            <field name="arch" type="xml">
+                <filter string="Orders" position="replace">
+                    <filter string="This Year" name="year" domain="[('date','&lt;=', time.strftime('%%Y-12-31')),('date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+                    <filter string="Orders" name="orders" domain="[('state','in',('approved','done'))]"/>
+                </filter>
+
+            </field>
+    </record>
+
+    <record model="ir.ui.view" id="qty_show_wizard_form_view">
+        <field name="name">qty.show.wizard.form</field>
+        <field name="model">qty.show.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Information">
+                <group>
+                    <field name="message"/>
+                </group>
+
+            </form>
+        </field>
+    </record>
+    <act_window id="qty_show_wizard_action"
+                multi="True"
+                key2="client_action_multi"
+                name="Information"
+                res_model="qty.show.wizard"
+                src_model="stock.move"
+                view_mode="form"
+                target="new"
+                view_type="form"
+    />
+</data>
+</openerp>

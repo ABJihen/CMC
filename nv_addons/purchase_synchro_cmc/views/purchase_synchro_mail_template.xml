@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<openerp>
+
+	<data noupdate="0">
+		<record id="purchase_order_mail_template" model="email.template">
+			<field name="name">Commande Achat - Envoie par email</field>
+			<field name="model_id" ref="purchase_synchro_cmc.model_purchase_order" />
+			<field name="email_from">noreply@cmctunisia.com</field>
+			<field name="email_to">${ctx['email_to']}</field>
+			<field name="email_cc">${ctx['email_cc']}</field>
+			<field name="auto_delete" eval="True" />
+			<field name="subject">[Odoo ${ctx['company_name']}] Commande Achat ${ctx['purchase_name']}</field>			
+            <field name="report_template" ref="purchase.action_report_purchase_order"/>
+            <field name="report_name">CA_CMCN_${ctx['purchase_name']}</field>
+			<field name="body_html">
+        <![CDATA[
+ 			
+			<div>
+				<div>
+
+				    <p>Bonjour,</p>
+				    
+				    <p>Ci_joint la Commande d'achat: </p>
+				
+				    <table style="width:80% !important; margin:auto !important;">
+					    <tr>
+					        <td width="50%">
+						        <ul style="list-style-type:square;">
+						  			<li><strong>Quotation n°</strong>: ${ctx['sale_name']}</li>
+						  			<li><strong>Products Number</strong>: ${ctx['products_number']}</li>
+								</ul>
+							</td>				      
+					    </tr>				    				    					    
+					</table>
+									
+					<br/><br/>
+					
+				  </div>
+			</div>
+			<br><br><br><br>
+			--
+			<p style="color:red;"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>
+			Cordialement
+			
+			 ]]>
+			</field>
+		</record>
+	</data>
+</openerp>

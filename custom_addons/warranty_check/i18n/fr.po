@@ -1,0 +1,242 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* warranty_check
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170225\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-04-21 08:49+0000\n"
+"PO-Revision-Date: 2017-04-21 08:49+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: warranty_check
+#: help:warranty.check,state:0
+msgid " * The 'Draft' status is used when a user is encoding a new and unconfirmed check.                         \n"
+"* The 'Validated' when the check is validated,                         \n"
+"* The 'Returned' status is used when user return check to the partner."
+msgstr " * The 'Draft' status is used when a user is encoding a new and unconfirmed check.                         \n"
+"* The 'Validated' when the check is validated,                         \n"
+"* The 'Returned' status is used when user return check to the partner."
+
+#. module: warranty_check
+#: field:warranty.check,bank_id:0
+msgid "Bank id"
+msgstr "Banque"
+
+#. module: warranty_check
+#: field:warranty.check,cc_check_amount:0
+msgid "Cc check amount"
+msgstr "Montant en devise société"
+
+#. module: warranty_check
+#: field:warranty.check,check_amount:0
+msgid "Check amount"
+msgstr "Montant du chèque"
+
+#. module: warranty_check
+#: field:warranty.check,check_number:0
+msgid "Check number"
+msgstr "N° du chèque"
+
+#. module: warranty_check
+#: field:warranty.check,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: warranty_check
+#: field:warranty.check,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: warranty_check
+#: field:warranty.check,currency_id:0
+msgid "Currency id"
+msgstr "Devise"
+
+#. module: warranty_check
+#: field:warranty.check,date_due:0
+msgid "Date due"
+msgstr "Echéance"
+
+#. module: warranty_check
+#: help:warranty.check,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: warranty_check
+#: field:warranty.check,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+#: selection:warranty.check,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+msgid "Draft Warranty Check"
+msgstr "Chèque de garentie brouillon"
+
+#. module: warranty_check
+#: field:warranty.check,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: warranty_check
+#: help:warranty.check,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: warranty_check
+#: field:warranty.check,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: warranty_check
+#: help:warranty.check,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: warranty_check
+#: field:warranty.check,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: warranty_check
+#: field:warranty.check,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: warranty_check
+#: field:warranty.check,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: warranty_check
+#: field:warranty.check,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: warranty_check
+#: field:warranty.check,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: warranty_check
+#: field:warranty.check,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: warranty_check
+#: help:warranty.check,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: warranty_check
+#: field:warranty.check,name_of_guarantor:0
+msgid "Name of guarantor"
+msgstr "Nom du garant"
+
+#. module: warranty_check
+#: field:warranty.check,observation:0
+msgid "Observation"
+msgstr "Observation"
+
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+msgid "Partner"
+msgstr "Client"
+
+#. module: warranty_check
+#: field:warranty.check,partner_id:0
+msgid "Partner id"
+msgstr "Client"
+
+#. module: warranty_check
+#: selection:warranty.check,state:0
+msgid "Returned"
+msgstr "Retourné"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+msgid "Search Warranty Check"
+msgstr "Chercher"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+#: field:warranty.check,state:0
+msgid "Status"
+msgstr "Statut"
+
+#. module: warranty_check
+#: field:warranty.check,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_tree
+msgid "Total"
+msgstr "Total"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_form
+msgid "Transfer"
+msgstr "Transférer"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+#: selection:warranty.check,state:0
+msgid "Transfers"
+msgstr "Transféré au portfeuille"
+
+#. module: warranty_check
+#: field:warranty.check,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_form
+msgid "Validate"
+msgstr "Valider"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_form
+msgid "Return"
+msgstr "Retourner"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+#: selection:warranty.check,state:0
+msgid "Validated"
+msgstr "Validé"
+
+#. module: warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+msgid "Validated Warranty Check"
+msgstr "Validé"
+
+#. module: warranty_check
+#: model:ir.actions.act_window,name:warranty_check.action_warranty_check
+#: model:ir.model,name:warranty_check.model_warranty_check
+#: model:ir.ui.menu,name:warranty_check.menu_warranty_check
+#: model:res.groups,name:warranty_check.group_warranty_check
+#: view:warranty.check:warranty_check.view_warranty_check_filter
+#: view:warranty.check:warranty_check.view_warranty_check_form
+#: view:warranty.check:warranty_check.view_warranty_check_tree
+msgid "Warranty Check"
+msgstr "Chèques de garantie"
+

@@ -1,0 +1,315 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* payment_titre_reporting
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-24 14:56+0000\n"
+"PO-Revision-Date: 2025-09-24 14:56+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_titre_reporting
+#: model:ir.model,name:payment_titre_reporting.model_account_voucher
+msgid "Accounting Voucher"
+msgstr "Justificatif comptable"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,amount:0
+msgid "Amount"
+msgstr "Montant"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "August"
+msgstr "Août"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre.wizard:payment_titre_reporting.report_voucher_titre_wizard_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,currency_id:0
+msgid "Currency"
+msgstr "Devise"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,display_name:0
+#: field:report.voucher.titre.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_filter
+msgid "Extended Filters..."
+msgstr "Extended Filters..."
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre.wizard,from_date:0
+msgid "From"
+msgstr "De"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre.wizard:payment_titre_reporting.report_voucher_titre_wizard_form_view
+msgid "General Information"
+msgstr "Informations Générales"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,id:0
+#: field:report.voucher.titre.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_tree
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,amount_total:0
+msgid "Invoice Amount"
+msgstr "Montant Facture"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,cc_amount_total:0
+msgid "Invoice Amount Company Currency"
+msgstr "Montant Facture (Devise Société)"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,invoice_date:0
+msgid "Invoice Date"
+msgstr "Date Facture"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,invoice_id:0
+msgid "Invoice id"
+msgstr "Invoice id"
+
+#. module: payment_titre_reporting
+#: help:report.voucher.titre,cc_amount_total:0
+msgid "Invoice total amount in the company currency (useful when invoice currency is different from company currency)."
+msgstr "Invoice total amount in the company currency (useful when invoice currency is different from company currency)."
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_filter
+msgid "Journal"
+msgstr "Journale"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,journal_id:0
+msgid "Journal id"
+msgstr "Journale"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: payment_titre_reporting
+#: help:report.voucher.titre,invoice_date:0
+msgid "Keep empty to use the current date"
+msgstr "Keep empty to use the current date"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,__last_update:0
+#: field:report.voucher.titre.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_filter
+#: field:report.voucher.titre,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre.wizard:payment_titre_reporting.report_voucher_titre_wizard_form_view
+msgid "Open Report"
+msgstr "Ouvrir"
+
+#. module: payment_titre_reporting
+#: field:account.voucher,origin_amount:0
+msgid "Paiement Amount"
+msgstr "Montant Paiement"
+
+#. module: payment_titre_reporting
+#: field:account.voucher,origin_currency_id:0
+msgid "Paiement Currency"
+msgstr "Devise Paiement"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_filter
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_tree
+msgid "Partner"
+msgstr "Client"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,partner_id:0
+msgid "Partner id"
+msgstr "Client"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre.wizard:payment_titre_reporting.report_voucher_titre_wizard_form_view
+msgid "Properties"
+msgstr "Properties"
+
+#. module: payment_titre_reporting
+#: model:ir.actions.act_window,name:payment_titre_reporting.report_voucher_wizard_act_window
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_tree
+msgid "Report Titre Voucher"
+msgstr "Rapport Paiements Sans Titre"
+
+#. module: payment_titre_reporting
+#: code:addons/payment_titre_reporting/wizard/report_voucher_wiz.py:46
+#: model:ir.model,name:payment_titre_reporting.model_report_voucher_titre
+#, python-format
+msgid "Report Voucher Titre"
+msgstr "Rapport Paiements Sans Titre"
+
+#. module: payment_titre_reporting
+#: model:ir.model,name:payment_titre_reporting.model_report_voucher_titre_wizard
+msgid "Report Voucher Titre Wizard"
+msgstr "Rapport Paiements Sans Titre"
+
+#. module: payment_titre_reporting
+#: field:account.voucher,resident:0
+msgid "Resident"
+msgstr "Résident"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_filter
+msgid "Search"
+msgstr "Recherche"
+
+#. module: payment_titre_reporting
+#: selection:report.voucher.titre,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre.wizard,to_date:0
+msgid "To"
+msgstr "à"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_tree
+msgid "Voucher"
+msgstr "Paiement"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,voucher_currency:0
+msgid "Voucher Currency"
+msgstr "Devise Paiement"
+
+#. module: payment_titre_reporting
+#: model:ir.ui.menu,name:payment_titre_reporting.menu_action_voucher
+msgid "Voucher Reporting"
+msgstr "Rapport Paiements"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,voucher_id:0
+msgid "Voucher id"
+msgstr "Paiement"
+
+#. module: payment_titre_reporting
+#: field:report.voucher.titre,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_tree
+msgid "cctotal"
+msgstr "Total (Société)"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre.wizard:payment_titre_reporting.report_voucher_titre_wizard_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: payment_titre_reporting
+#: view:report.voucher.titre:payment_titre_reporting.view_report_voucher_titre_tree
+msgid "total"
+msgstr "Total"
+

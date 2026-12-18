@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report.-->
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td {
+			    font-family: Dejavu Sans;
+			    font-size:13px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_devismail">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="sale_cmc.layout_devismail">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="sale_cmc.style"/>
+        </style>
+		 <table>
+                            <tr><td width="25%" style="border:0px" align="center"><b>PROFORMA INVOICE</b></td></tr>
+                            <tr><td width="25%" style="border:0px" align="center"><b>Number: <span t-field="o.name"/> The: <span t-esc="time.strftime('%d-%m-%Y', time.strptime(o.date_order, '%Y-%m-%d %H:%M:%S'))"/></b></td></tr>
+                             			
+		</table>
+		<br/>
+                <table>
+                            <tr><td width="75%" style="border:0px"></td><td width="25%" style="border:0px"><b><span t-field="o.partner_id.name"/></b></td></tr>
+                            <tr><td width="75%" style="border:0px"></td><td width="25%" style="border:0px"><span t-field="o.partner_id.street"/></td></tr>
+                            <tr><td width="75%" style="border:0px"></td><td width="25%" style="border:0px">Phone: <span t-field="o.partner_id.phone"/></td></tr>
+                            <tr><td width="75%" style="border:0px"></td><td width="25%" style="border:0px"> Fax: <span t-field="o.partner_id.fax"/></td></tr>
+                            <tr><td width="75%" style="border:0px"></td><td width="25%" style="border:0px">MF: <span t-field="o.partner_id.customs_code"/></td></tr>     			
+		</table>
+		<table>
+                            <tr><td style="border:0px" align="left">To the attention of: <span t-field="o.contact.name"/></td></tr>
+                            <tr><td style="border:0px" align="left">Your contact: <span t-field="o.user_id.name"/></td></tr>
+                            <tr><td style="border:0px" align="left">E-mail: <span t-field="o.user_id.email"/></td></tr>
+                            <tr><td style="border:0px" align="left">Phone: <span t-field="o.user_id.partner_id.phone"/></td></tr>      			
+		</table>
+		<br/><br/><br/>	
+	        <table>
+	          <thead>
+                        <tr>
+                            <th width="20%">Reference</th>
+                            <th width="30%">Designation</th>
+                            <th width="10%">Qty</th>
+                            <th width="10%">PU</th>
+                            <th width="10%">Discount</th>
+                            <th width="10%">Price</th>
+                            <th width="10%">Available</th>
+			</tr>	
+		  </thead>
+		  <tbody>
+		    
+		  <span t-foreach="o.order_line" t-as="line">  
+                        <tr>
+			  <span t-if="line.product_id.default_code">
+                            <td width="20%"><span t-esc="line.product_id.default_code"/></td>
+			  </span>
+			  <span t-if="not line.product_id.default_code">
+                            <td width="20%"></td>
+                        </span>
+                            <td width="30%"><span t-esc="line.name"/></td>
+                            <td width="10%" align="center"><span t-esc="decimal(line.product_uom_qty)"/></td>
+                            <td width="10%" align="center"><span t-field="line.price_unit"/></td>
+                            <td width="10%" align="center"><span t-field="line.discount"/></td>
+                            <td width="10%" align="center"><span t-esc="formatLang(line.price_subtotal, digits=get_digits(dp='Account'), currency_obj=o.pricelist_id.currency_id)"/></td>
+                            <td width="10%" align="center"><span t-field="line.disponible"/></td>
+                        </tr>
+		       
+		   </span>	
+		</tbody>
+		</table>
+	        <table>	          
+                        <tr>
+                            <td align="right" style="border-top:0px"><b>Total: <span t-esc="formatLang(o.amount_total, dp='Account', currency_obj=o.pricelist_id.currency_id)"/></b></td>
+                       </tr>
+		</table>
+	
+		<p><span t-field="o.note"/></p>
+		<br/>
+		<p><span t-field="o.payment_term"/></p>
+		<p>STOPPED THIS PROFORMA INVOICE FOR THE SUM OF: <span t-esc="o.amount_to_text"/><span/></p>
+		<p>OFFER VALID 15 DAYS</p>
+		<p>REMAINING AT YOUR ENTIRE DISPOSAL FOR ALL ADDITIONAL INFORMATION</p>
+		<p>WAITING FOR YOUR CONFIRMATION Please accept, Sir, OUR DISTINGUISHED GREETINGS</p>
+		<br/>
+		<p align="right"><b>COMMERCIAL SERVICE</b></p>
+           </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

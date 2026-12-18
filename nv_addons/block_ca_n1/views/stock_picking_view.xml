@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+	  <record model="ir.ui.view" id="stock_picking_form">
+        <field name="name">stock.picking.form</field>
+        <field name="model">stock.picking</field>
+        <field name="type">form</field>
+        <field name="inherit_id" ref="stock_picking_approval_cmc.view_cmc_picking_autorise_form" />
+        <field name="arch" type="xml">
+            <xpath expr="/form/header//button[@name='action_autoriser']" position="after">
+            	<field name="over_ca_n1" invisible="1"/>
+            	<button name="action_autoriser_ca_n1" string="Autoriser CA N-1" attrs="{'invisible': ['|','|', ('over_ca_n1','=',True), ('state','!=','confirmed'),('picking_type_code','=','internal')]}" type="object" class="oe_highlight" groups="block_ca_n1.ca_n1_autorise"/>    
+            </xpath>
+                       
+        </field>
+    </record>
+      
+      
+     
+       
+       
+        
+    </data>
+</openerp>

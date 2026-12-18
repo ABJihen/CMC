@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+		        
+<!--layout HEADEAR and fOOTER -->
+<template id="layout">
+<t t-name="fiche_technique.template_product">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="fiche_technique.layout_header"/> 
+    <t t-raw="0"/> 
+</t>
+</template>
+
+<!--layout HEADEAR -->
+<template id="style2">
+  <script>       
+  			body, table, td, span, div {
+			    font-family: Helvetica, Arial;
+			    font-size:15px;
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+ </script>
+</template>
+<template id="layout_header">
+<t t-name="fiche_technique.layout_header">
+   <div class="header"> 
+        <style type="text/css">
+            <t t-call="fiche_technique.style2"/>
+        </style>
+               <table width="100%">
+			          <tr>
+                                    <th width="10%"><img t-if="company.logo" t-att-src="'data:image/png;base64,%s' % company.logo" style="max-height: 80px;"/></th>
+				    <th width="70%"><center>DOCUMENT ORGANISATIONNEL <br /> Fiche Technique Produit Fini</center></th>
+				    <td width="20%"><b>REF:</b> <br />
+				                                Date de creation: <br />
+				                                Date de mise a jour: <br />
+								Page: <span class="page"></span>/<span class="topage"></span></td>
+                                </tr>
+                </table>          
+   </div>
+</t>
+</template>
+
+</data>
+</openerp>

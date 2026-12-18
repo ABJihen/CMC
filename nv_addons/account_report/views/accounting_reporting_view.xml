@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+
+
+
+<!-- Turnover By Month -->   
+
+        <record id="view_report_month_account_tree" model="ir.ui.view">
+            <field name="name">report.month.account.tree</field>
+            <field name="model">report.month.account</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Report">
+		            <field name="date"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="invoice_id" string="invoice"/>
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="day" invisible="1"/>
+                    <field name="cc_amount_untaxed" sum="Total HT"/>
+                    <field name="cc_amount_timbre" sum="Timbre"/>
+                    <field name="cc_amount_tva" sum="Tva"/>
+                    <field name="cc_amount_taxed" sum="Total TTC"/>
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_month_account_filter" model="ir.ui.view">
+            <field name="name">report.month.account.select</field>
+            <field name="model">report.month.account</field>
+            <field name="arch" type="xml">
+                <search string="Search Report">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="invoice_id" string="Invoice"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="invoice_id" string="Invoice" icon="terp-go-month" context="{'group_by':'invoice_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+    
+ <menuitem action="report_account_wizard_act_window" id="menu_action_account_month" name="Account by month" sequence="16" parent="account.menu_finance_reporting" groups="accounting_reporting.group_customer_turnover"/>
+
+
+
+<record id="view_report_rs_account_tree" model="ir.ui.view">
+            <field name="name">report.rs.account.tree</field>
+            <field name="model">report.rs.account</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Report">
+		            <field name="date"/>
+		            <field name="journal_id" />
+		            <field name="voucher_id" string="Voucher"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="tax_number" string="Tax Number"/>                  
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="day" invisible="1"/>
+                    <field name="amount" sum="Total RS"/>                    
+                    <field name="type" invisible="1"/>
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_rs_account_filter" model="ir.ui.view">
+            <field name="name">report.rs.account.select</field>
+            <field name="model">report.rs.account</field>
+            <field name="arch" type="xml">
+                <search string="Search Report">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="journal_id" string="Journal"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="journal_id" string="Journal" icon="terp-go-month" context="{'group_by':'journal_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+    
+  <menuitem action="report_rs_account_wizard_act_window" id="menu_action_account_rs" name="RS Report" sequence="16" parent="account.menu_finance_reporting" groups="accounting_reporting.group_customer_turnover"/>
+
+</data>
+</openerp>
+

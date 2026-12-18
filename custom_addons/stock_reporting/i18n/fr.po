@@ -1,0 +1,599 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* stock_reporting
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-27 08:19+0000\n"
+"PO-Revision-Date: 2019-11-27 08:19+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_reporting
+#: view:move.analysis:stock_reporting.move_analysis_form_view
+#: view:report.productqtybycateg:stock_reporting.report_productqtybycateg_view
+#: view:stock.analysis:stock_reporting.stock_analysis_form_view
+#: view:stock.date.analysis:stock_reporting.stock_date_analysis_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: stock_reporting
+#: field:stock.date,loc_case:0
+msgid "Case"
+msgstr "Case"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.report_productqtybycateg
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: stock_reporting
+#: view:stock.date:stock_reporting.view_stock_date_search
+#: field:stock.date,classe:0
+msgid "Class"
+msgstr "Classe"
+
+#. module: stock_reporting
+#: field:move.analysis,create_uid:0
+#: field:report.productqtybycateg,create_uid:0
+#: field:stock.analysis,create_uid:0
+#: field:stock.date.analysis,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: stock_reporting
+#: field:move.analysis,create_date:0
+#: field:report.productqtybycateg,create_date:0
+#: field:stock.analysis,create_date:0
+#: field:stock.date.analysis,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: stock_reporting
+#: field:stock.date,date:0
+#: field:stock.date.analysis,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: stock_reporting
+#: field:stock.analysis,date_stk:0
+msgid "Date Au"
+msgstr "Date Au"
+
+#. module: stock_reporting
+#: field:move.analysis,default_code:0
+#: field:stock.analysis,default_code:0
+msgid "Default Code"
+msgstr "Référence"
+
+#. module: stock_reporting
+#: help:move.analysis,sale:0
+msgid "Deliver Product"
+msgstr "Deliver Product"
+
+#. module: stock_reporting
+#: field:move.analysis,display_name:0
+#: field:report.productqtybycateg,display_name:0
+#: field:report.stock_reporting.report_productqtybycateg,display_name:0
+#: field:report.stock_reporting.stock_value_category,display_name:0
+#: field:stock.analysis,display_name:0
+#: field:stock.date,display_name:0
+#: field:stock.date.analysis,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: stock_reporting
+#: model:ir.actions.report.xml,name:stock_reporting.action_report_productqtybycateg
+msgid "Etat "
+msgstr "Etat "
+
+#. module: stock_reporting
+#: field:stock.analysis,stock_zero:0
+msgid "Exclude Stock Zero/Negative"
+msgstr "Exclure Stock Zéro/Négatif"
+
+#. module: stock_reporting
+#: field:move.analysis,from_date:0
+#: field:stock.analysis,from_date:0
+msgid "From"
+msgstr "Période Du"
+
+#. module: stock_reporting
+#: view:report.productqtybycateg:stock_reporting.report_productqtybycateg_view
+#: view:stock.analysis:stock_reporting.stock_analysis_form_view
+msgid "General Information"
+msgstr "Information Générale"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Gerber"
+msgstr "Gerber"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Glues"
+msgstr "Colles"
+
+#. module: stock_reporting
+#: view:stock.date:stock_reporting.view_stock_date_search
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: stock_reporting
+#: field:move.analysis,id:0
+#: field:report.productqtybycateg,id:0
+#: field:report.stock_reporting.report_productqtybycateg,id:0
+#: field:report.stock_reporting.stock_value_category,id:0
+#: field:stock.analysis,id:0
+#: field:stock.date,id:0
+#: field:stock.date.analysis,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: stock_reporting
+#: help:move.analysis,purchase:0
+msgid "Incomming Product"
+msgstr "Incomming Product"
+
+#. module: stock_reporting
+#: field:stock.move,product_code:0
+msgid "Internal Reference"
+msgstr "Référence"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Ironing"
+msgstr "Repassage"
+
+#. module: stock_reporting
+#: field:move.analysis,__last_update:0
+#: field:report.productqtybycateg,__last_update:0
+#: field:report.stock_reporting.report_productqtybycateg,__last_update:0
+#: field:report.stock_reporting.stock_value_category,__last_update:0
+#: field:stock.analysis,__last_update:0
+#: field:stock.date,__last_update:0
+#: field:stock.date.analysis,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: stock_reporting
+#: field:move.analysis,write_uid:0
+#: field:report.productqtybycateg,write_uid:0
+#: field:stock.analysis,write_uid:0
+#: field:stock.date.analysis,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: stock_reporting
+#: field:move.analysis,write_date:0
+#: field:report.productqtybycateg,write_date:0
+#: field:stock.analysis,write_date:0
+#: field:stock.date.analysis,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Lining"
+msgstr "Doublure"
+
+#. module: stock_reporting
+#: field:product.product,stock_min_nbr_year:0
+msgid "Minimum stock in number of months"
+msgstr "Stock minimum en nombre de mois"
+
+#. module: stock_reporting
+#: help:product.product,stock_min_nbr_year:0
+msgid "Minimum stock in number of months = 12 / number of orders per years"
+msgstr "Stock minimum en nombre de mois = 12 / Nombre de commande par an"
+
+#. module: stock_reporting
+#: model:ir.model,name:stock_reporting.model_move_analysis
+#: view:stock.move:stock_reporting.view_move_analysis_form_inherit
+#: view:stock.move:stock_reporting.view_move_analysis_tree
+msgid "Move Analysis"
+msgstr "Move Analysis"
+
+#. module: stock_reporting
+#: code:addons/stock_reporting/wizard/stock_reporting.py:182
+#: model:ir.actions.act_window,name:stock_reporting.move_analysis_act_window
+#: model:ir.ui.menu,name:stock_reporting.menu_action_move_analysis
+#, python-format
+msgid "Move Status"
+msgstr "MOUVEMENTS D'ARTICLE"
+
+#. module: stock_reporting
+#: field:stock.move,product_name:0
+msgid "Name"
+msgstr "Désignation"
+
+#. module: stock_reporting
+#: view:stock.move:stock_reporting.view_move_analysis_form_inherit
+#: view:stock.move:stock_reporting.view_move_analysis_tree
+msgid "Num Operation"
+msgstr "Num Opération"
+
+#. module: stock_reporting
+#: help:product.product,customer_nbr_n_1_n:0
+msgid "Number of customer (N-1) =  Number of customers N-1 if < 5 and +5 if Number of customers N-1 >=5"
+msgstr "Nombre de client (vente (N-1)) =  Nombre de client N-1 si < 5 et +5 si Nombre de client N-1 >=5"
+
+#. module: stock_reporting
+#: field:move.analysis,bl:0
+msgid "On BL"
+msgstr "Sur BL"
+
+#. module: stock_reporting
+#: field:move.analysis,bl_invoice:0
+msgid "On Invoice"
+msgstr "Sur Facture"
+
+#. module: stock_reporting
+#: view:move.analysis:stock_reporting.move_analysis_form_view
+#: view:stock.analysis:stock_reporting.stock_analysis_form_view
+#: view:stock.date.analysis:stock_reporting.stock_date_analysis_form_view
+msgid "Open Result"
+msgstr "Chercher"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.layout_footer_stock_value_category
+msgid "Page"
+msgstr "Page"
+
+#. module: stock_reporting
+#: field:move.analysis,partner_id:0
+#: field:stock.analysis,partner_id:0
+#: view:stock.move:stock_reporting.view_move_analysis_form_inherit
+#: view:stock.move:stock_reporting.view_move_analysis_tree
+msgid "Partner"
+msgstr "Client/Fournisseur"
+
+#. module: stock_reporting
+#: field:stock.move,state_id:0
+msgid "Partner State"
+msgstr "Partner State"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Pieces"
+msgstr "Pièces"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Points"
+msgstr "Aiguilles"
+
+#. module: stock_reporting
+#: view:report.productqtybycateg:stock_reporting.report_productqtybycateg_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: stock_reporting
+#: model:ir.model,name:stock_reporting.model_product_product
+#: field:move.analysis,product_id:0
+#: field:stock.analysis,product_id:0
+#: field:stock.date,product_id:0
+#: field:stock.date.analysis,product_id:0
+msgid "Product"
+msgstr "Article"
+
+#. module: stock_reporting
+#: field:move.analysis,product_brand_id:0
+#: field:stock.analysis,product_brand_id:0
+#: field:stock.move,product_brand_id:0
+msgid "Product Brand"
+msgstr "Product Brand"
+
+#. module: stock_reporting
+#: model:ir.model,name:stock_reporting.model_report_productqtybycateg
+#: model:ir.ui.menu,name:stock_reporting.menu_report_productqtybycateg
+#: model:res.groups,name:stock_reporting.group_product_by_category
+msgid "Product By Category"
+msgstr "STOCK PAR CATEGORIE"
+
+#. module: stock_reporting
+#: field:move.analysis,categ_id:0
+#: field:report.productqtybycateg,categ_id:0
+#: field:stock.analysis,categ_id:0
+#: view:stock.date:stock_reporting.view_stock_date_search
+#: field:stock.date,categ_id:0
+#: field:stock.date.analysis,categ_id:0
+msgid "Product Category"
+msgstr "Catégorie"
+
+#. module: stock_reporting
+#: field:report.productqtybycateg,classe:0
+#: field:stock.analysis,classe_categ_id:0
+msgid "Product Classe"
+msgstr "Classe de produit"
+
+#. module: stock_reporting
+#: view:stock.move:stock_reporting.view_move_analysis_tree
+msgid "Product Qty"
+msgstr "Product Qty"
+
+#. module: stock_reporting
+#: field:stock.analysis,product_not_sold:0
+msgid "Product not Sold"
+msgstr "Articles non Vendu"
+
+#. module: stock_reporting
+#: help:stock.analysis,stock_negative:0
+msgid "Product width negative stock."
+msgstr "Product width negative stock."
+
+#. module: stock_reporting
+#: help:stock.analysis,stock_zero:0
+msgid "Product width stock zero or negative."
+msgstr "Product width stock zero or negative."
+
+#. module: stock_reporting
+#: view:report.productqtybycateg:stock_reporting.report_productqtybycateg_view
+msgid "Properties"
+msgstr "Propriétés"
+
+#. module: stock_reporting
+#: view:move.analysis:stock_reporting.move_analysis_form_view
+#: view:stock.analysis:stock_reporting.stock_analysis_form_view
+msgid "Properties categories"
+msgstr "Properties categories"
+
+#. module: stock_reporting
+#: field:move.analysis,purchase:0
+msgid "Purchase"
+msgstr "Achat"
+
+#. module: stock_reporting
+#: field:product.product,product_stk_qty:0
+msgid "Quantite In Stock"
+msgstr "Quantité en Stock"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.report_productqtybycateg
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: stock_reporting
+#: field:product.product,qty_monthly_sold:0
+msgid "Quantity monthly sold"
+msgstr "Quantité Mensuelle Vendue"
+
+#. module: stock_reporting
+#: help:product.product,qty_monthly_sold:0
+msgid "Quantity monthly sold = Quantity sold N-1 /12"
+msgstr "Quantité Mensuelle Vendue = Quantité vendue N-1 /12"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Quilting"
+msgstr "Piquage"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.layout_footer_stock_value_category
+msgid "RC:"
+msgstr "-R.C:"
+
+#. module: stock_reporting
+#: field:move.analysis,loc_rack:0
+#: field:stock.analysis,loc_rack:0
+#: field:stock.date,loc_rack:0
+#: field:stock.date.analysis,loc_rack:0
+msgid "Rack"
+msgstr "Rayon"
+
+#. module: stock_reporting
+#: field:stock.date,loc_row:0
+msgid "Row"
+msgstr "Rangée"
+
+#. module: stock_reporting
+#: model:res.groups,name:stock_reporting.group_stock_move
+msgid "STOCK MOVE"
+msgstr "STOCK MOVE"
+
+#. module: stock_reporting
+#: model:res.groups,name:stock_reporting.group_stock_value
+msgid "STOCK VALUE"
+msgstr "STOCK VALUE"
+
+#. module: stock_reporting
+#: field:move.analysis,sale:0
+msgid "Sale"
+msgstr "Vente (BL+Facture)"
+
+#. module: stock_reporting
+#: help:stock.move,product_brand_id:0
+msgid "Select a brand for this product"
+msgstr "Select a brand for this product"
+
+#. module: stock_reporting
+#: field:move.analysis,state_id:0
+msgid "State"
+msgstr "Région"
+
+#. module: stock_reporting
+#: model:ir.model,name:stock_reporting.model_stock_analysis
+#: view:product.product:stock_reporting.view_stock_analysis_graph
+#: view:product.product:stock_reporting.view_stock_analysis_tree
+msgid "Stock Analysis"
+msgstr "Analyse du Stock"
+
+#. module: stock_reporting
+#: field:product.product,stock_min_qty:0
+msgid "Stock Minimum of Quantity"
+msgstr "Stock minimum en Quantité"
+
+#. module: stock_reporting
+#: help:product.product,stock_min_qty:0
+msgid "Stock Minimum of Quantity = Quantity monthly sold * Minimum stock in number of months"
+msgstr "Stock minimum en Quantité = Quantité Mensuelle Vendue * Stock minimum en nombre de mois"
+
+#. module: stock_reporting
+#: model:ir.model,name:stock_reporting.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: stock_reporting
+#: field:stock.analysis,stock_negative:0
+msgid "Stock Negative"
+msgstr "Stock Négatif"
+
+#. module: stock_reporting
+#: field:stock.analysis,stock_repture:0
+msgid "Stock Repture"
+msgstr "Stock Répture"
+
+#. module: stock_reporting
+#: code:addons/stock_reporting/wizard/stock_reporting.py:102
+#: model:ir.actions.act_window,name:stock_reporting.stock_analysis_act_window
+#: model:ir.ui.menu,name:stock_reporting.menu_action_stock_analysis
+#, python-format
+msgid "Stock Status"
+msgstr "ÉTAT DU STOCK"
+
+#. module: stock_reporting
+#: field:product.product,value:0
+msgid "Stock Value"
+msgstr "Valeur du Stock"
+
+#. module: stock_reporting
+#: model:ir.actions.report.xml,name:stock_reporting.action_report_stock_value_category
+msgid "Stock Value Category"
+msgstr "Stock Value Category"
+
+#. module: stock_reporting
+#: model:ir.ui.menu,name:stock_reporting.menu_action_stock_date
+msgid "Stock date"
+msgstr "Stock à une date"
+
+#. module: stock_reporting
+#: model:ir.model,name:stock_reporting.model_stock_date_analysis
+msgid "Stock date analysis"
+msgstr "Stock date analysis"
+
+#. module: stock_reporting
+#: code:addons/stock_reporting/wizard/stock_reporting.py:266
+#: model:ir.actions.act_window,name:stock_reporting.stock_date_window
+#: view:stock.date:stock_reporting.view_stock_date_search
+#: view:stock.date:stock_reporting.view_stock_date_tree
+#: view:stock.date.analysis:stock_reporting.stock_date_analysis_form_view
+#, python-format
+msgid "Stock in a date"
+msgstr "Stock à une date (les lignes en rouges n'ont pas de stock dans cette date)"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.layout_header_stock_value_category
+msgid "Stock values by category"
+msgstr "Valeurs de stock par catégorie"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "Supply"
+msgstr "Fourniture"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.layout_footer_stock_value_category
+msgid "Tax identification number"
+msgstr "Matricule Fiscal"
+
+#. module: stock_reporting
+#: field:move.analysis,to_date:0
+#: field:stock.analysis,to_date:0
+msgid "To"
+msgstr "ÀU"
+
+#. module: stock_reporting
+#: field:product.product,order_qty:0
+msgid "To Order in Quantity"
+msgstr "A commander en Quantité"
+
+#. module: stock_reporting
+#: help:product.product,order_qty:0
+msgid "To Order in Quantity = Stock Minimum of Quantity - Quantity in stock"
+msgstr "A commander en Quantité = Stock minimum en Quantité - Quantité en stock"
+
+#. module: stock_reporting
+#: field:product.product,order_value:0
+msgid "To Order in Value"
+msgstr "To Order in Value"
+
+#. module: stock_reporting
+#: help:product.product,order_value:0
+msgid "To Order in Value = To Order in Quantity * Cost"
+msgstr "A commander en Valeur = A commander en Quantité * Prix de revient (pondéré)"
+
+#. module: stock_reporting
+#: field:product.product,product_qty_in:0
+msgid "Total In"
+msgstr "Total Entrée"
+
+#. module: stock_reporting
+#: field:product.product,product_qty_out:0
+msgid "Total Out"
+msgstr "Total Sortie"
+
+#. module: stock_reporting
+#: view:product.product:stock_reporting.view_stock_analysis_tree
+msgid "Total Stock"
+msgstr "Total Stock"
+
+#. module: stock_reporting
+#: view:product.product:stock_reporting.view_stock_analysis_tree
+msgid "Total value"
+msgstr "Total Valeur"
+
+#. module: stock_reporting
+#: field:product.product,customer_nbr_n_1_n:0
+msgid "number of customer (N-1) +5"
+msgstr "number of customer (N-1) +5"
+
+#. module: stock_reporting
+#: field:product.product,nbr_order_year:0
+msgid "number of orders / years"
+msgstr "Nombre de commande par an"
+
+#. module: stock_reporting
+#: view:move.analysis:stock_reporting.move_analysis_form_view
+#: view:report.productqtybycateg:stock_reporting.report_productqtybycateg_view
+#: view:stock.analysis:stock_reporting.stock_analysis_form_view
+#: view:stock.date.analysis:stock_reporting.stock_date_analysis_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: stock_reporting
+#: view:stock.analysis:stock_reporting.stock_analysis_form_view
+msgid "print stock value"
+msgstr "Imprimer valeur de stock"
+
+#. module: stock_reporting
+#: help:stock.analysis,product_not_sold:0
+#: help:stock.analysis,stock_repture:0
+msgid "product width repture in stock."
+msgstr "product width repture in stock."
+
+#. module: stock_reporting
+#: model:res.groups,name:stock_reporting.group_stock_in_a_date
+msgid "stock in a date"
+msgstr "stock a une date"
+
+#. module: stock_reporting
+#: field:stock.date,stock_qty:0
+msgid "stock qty"
+msgstr "quantité de stock"
+
+#. module: stock_reporting
+#: field:stock.date,stock_qty_info:0
+msgid "stock quantity info"
+msgstr "info sur qty de stock"
+
+#. module: stock_reporting
+#: view:website:stock_reporting.stock_value_category
+msgid "stock value by categories in dinars:"
+msgstr "Valeur de stock par categories en dinars :"
+

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        
+
+        <record id="purchase_order_form" model="ir.ui.view">
+            <field name="name">purchase.order.form</field>
+            <field name="model">purchase.order</field>
+            <field name="inherit_id" ref="purchase.purchase_order_form"/>
+            <field name="arch" type="xml">  	
+                
+                <xpath expr="/form/header//button[@name='purchase_approve']" position="after">
+                	<field name="authorize" invisible="1"/>
+                    <button name="action_approve_authorize" attrs="{'invisible': ['|', ('authorize','=',True), ('state','!=', 'confirmed')]}" string="Allow" class="oe_highlight" type="object" groups="base.group_min_marge_negative"/>
+                </xpath>  
+                
+                 
+           </field>
+        </record> 
+
+       
+       
+
+       
+	
+      
+      
+       </data>
+</openerp>
+ 

@@ -1,0 +1,63 @@
+<openerp>
+    <data>
+        <record id="account_voucher_cancel_view" model="ir.ui.view">
+            <field name="name">account.voucher.cancel.form</field>
+            <field name="model">account.voucher.cancel</field>
+            <field name="arch" type="xml">
+                <form string="Cancel Selected Voucher" version="7.0">
+                    <footer>
+                        <button string="Cancel Voucher" name="cancel_voucher" type="object" default_focus="1" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_account_voucher_cancel" model="ir.actions.act_window">
+            <field name="name">Cancel Selected Vouchers</field>
+            <field name="res_model">account.voucher.cancel</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="account_voucher_cancel_view"/>
+            <field name="target">new</field>
+        </record>    
+        <act_window id="action_account_voucher_cancel"
+            multi="True"
+            key2="client_action_multi" name="Cancel Voucher"
+            res_model="account.voucher.cancel" src_model="account.voucher"
+            view_mode="form" target="new" view_type="form" />   
+
+
+        <!--  correct account in invoice and voucher -->
+        <record id="res_partner_correct_account_view" model="ir.ui.view">
+            <field name="name">res.partner.correct.account.form</field>
+            <field name="model">res.partner.correct.account</field>
+            <field name="arch" type="xml">
+                <form string="Correct account" version="7.0">
+                    <footer>
+                        <button string="Correct account" name="correct_account" type="object" default_focus="1" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_res_partner_correct_account" model="ir.actions.act_window">
+            <field name="name">Correct account</field>
+            <field name="res_model">res.partner.correct.account</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="res_partner_correct_account_view"/>
+            <field name="target">new</field>
+        </record>
+        <act_window id="action_res_partner_correct_account"
+            multi="True"
+            key2="client_action_multi" name="Correct account"
+            res_model="res.partner.correct.account" src_model="res.partner"
+            view_mode="form" target="new" view_type="form"
+            groups="account_invoice_cmc.group_correct_account"/>
+    </data>
+
+</openerp>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+
+
+      <!--stock picking form  -->
+      
+      <record id="view_cmc_picking_out_form" model="ir.ui.view">
+            <field name="name">stock.picking.form</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/header//button[@name='action_cancel']" position="replace">
+                    <button name="action_cancel" states="assigned,confirmed,partially_available,draft,waiting" string="Cancel Transfer" groups="stock_cmc.group_button_cancel" type="object"/>
+                    <button name="%(action_type_declaration)d"  string="Change type declaration" type='action' groups="stock_cmc.group_type_declaration"/>
+                </xpath>
+                <!--<xpath expr="/form/header//button[@name='do_enter_transfer_details']" position="replace">-->
+                    <!--<button name="do_enter_transfer_details"  string="Transfer"-->
+                            <!--attrs="{'invisible': [('picking_type_code', '!=', 'outgoing'),('state','not in',('assigned','partially_available'))]}"-->
+                            <!--groups="stock_cmc.group_stock_transfer" type="object" class="oe_highlight"/>-->
+                    <!--&lt;!&ndash;<button name="do_enter_transfer_details" string="Transfer"&ndash;&gt;-->
+                            <!--&lt;!&ndash;attrs="{'invisible': [('picking_type_code', '=', 'outgoing'),('state','not in',('assigned','partially_available'))]}"&ndash;&gt;-->
+                            <!--&lt;!&ndash;groups="stock.group_stock_user" type="object" class="oe_highlight"/>&ndash;&gt;-->
+
+                <!--</xpath>-->
+                <!--<xpath expr="/form/header//button[@name='do_enter_transfer_details']" position="before">-->
+                    <!--<button name="control_quatitative_validation"  string="Quantitative control" groups="stock_cmc.group_control_quantitative" type="object"-->
+                            <!--class="oe_highlight" attrs="{'invisible': [('flag_control', '=', True), ('state','in',('assigned', 'partially_available'))]}"/>-->
+                <!--</xpath>-->
+
+                    <field name="backorder_id" position="before">
+                         <!--<field name="flag_control"/>-->
+                    </field>
+
+                    <field name="origin" position="after">
+                         <field name="date_reprise"/>
+                         <field name="internal_number"/>
+                         <field name="currency_id" invisible="1"/>
+                    </field>
+                    <field name="partner_id" position="after">
+                         <field name="type_declaration" attrs="{'required':[('state','=','assigned'),('picking_type_code','=','outgoing')]}"/>
+                   </field>
+                   <field name="picking_type_id" position="after">
+                        <field name="nb_colis" />
+                        <field name="nb_colis_calculated"/>
+                        <field name="poids_brut_calculated"/>
+                        <field name="sending_date"/>
+                        <field name="customs_number"/>
+                   </field>
+
+                   <field name="picking_type_code" position="replace">
+                       <field name="picking_type_code" invisible="1"/>
+                   </field>
+                  <field name="move_lines" position="after">
+                     <group class="oe_subtotal_footer oe_right" colspan="2" name="pick_total">
+                                <label for="amount_total" attrs="{'invisible':['|',('picking_type_code','=','internal'),('picking_type_code','=','incoming')]}"/>
+                                <field name="amount_total" nolabel="1" widget="monetary" options="{'currency_field': 'currency_id'}" attrs="{'invisible':['|',('picking_type_code','=','internal'),('picking_type_code','=','incoming')]}"/>
+                     </group>
+                 </field>
+            </field>
+       </record>
+
+
+       <record id="view_cmc_stock_move_tree" model="ir.ui.view">
+            <field name="name">cmc.stock.move.tree</field>
+            <field name="model">stock.move</field>
+            <field name="inherit_id" ref="stock.view_move_picking_tree"/>
+            <field name="arch" type="xml">
+                 <field name="product_id" position="after">
+                     <field name="code_barre"/>
+                     <field name="picking_type_code" invisible="1"/>
+                 </field>
+                 <field name="product_uom" position="after">
+                    <field name="price" attrs="{'invisible':['|',('picking_type_code','=','internal'),('picking_type_code','=','incoming')]}"/>
+                    <field name="discount" attrs="{'invisible':['|',('picking_type_code','=','internal'),('picking_type_code','=','incoming')]}"/>
+                 </field>
+                 <field name="location_dest_id" position="replace"/>
+            </field>
+       </record>
+         <record model='ir.ui.view' id='view_cmc_picking_tree'>
+            <field name='name'>stock.picking.tree</field>
+            <field name='model'>stock.picking</field>
+            <field name='inherit_id' ref='stock.vpicktree'/>
+            <field name='arch' type='xml'>
+                <field name="state" position="before">
+                    <field name="internal_number"/>
+                    <field name="picking_type_code" invisible="1"/>
+                    <field name="amount_total"  sum="Total montant" attrs="{'invisible':['|',('picking_type_code','=','internal'),('picking_type_code','=','incoming')]}" string ="TOTAL"/>
+                </field>
+                <field name="date" position="after">
+                    <field name="date_done"/>
+                </field>
+            </field>
+        </record>
+        <record model='ir.ui.view' id='view_picking_out_cmc_search'>
+            <field name='name'>stock.picking.out.sequence</field>
+            <field name='model'>stock.picking</field>
+            <field name='inherit_id' ref='stock.view_picking_internal_search'/>
+            <field name='arch' type='xml'>
+                <field name="name" position="replace">
+                    <field name="name" string="Reference" filter_domain="['|','|',('origin','ilike',self),('name','ilike',self),('internal_number','ilike',self)]"/>
+                </field>
+                <!--<xpath expr="//field[@name='name']" position="after">-->
+                    <!--&lt;!&ndash;<field name="region" string="Region" filter_domain="['|','|',('origin','ilike',self),('name','ilike',self),('internal_number','ilike',self)]"/>&ndash;&gt;-->
+                <!--</xpath>-->
+                <filter string="Status" position="after">
+                    <filter name="partner_id" string="Partner" context="{'group_by':'partner_id'}"/>
+                </filter>
+            </field>
+        </record>     
+        
+         <record model="ir.ui.view" id="view_move_picking_from_stockcmc_inherit">
+            <field name="name">stock.move.form.stock_state</field>
+            <field name="model">stock.move</field>
+            <field name="inherit_id" ref="stock.view_move_picking_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='date_expected']" position="after">
+                    <field name="picking_type_code" sring="type"/>
+                    <field name="price_unit" string="cost price" attrs="{'invisible':['|',('picking_type_code','=','outgoing'),('picking_type_code','=','incoming')]}"/>
+                </xpath>
+                
+            </field>
+        </record>
+    
+        <record id="cmc_view_move_tree" model="ir.ui.view">
+            <field name="name">stock.move.tree</field>
+            <field name="model">stock.move</field>
+            <field name="inherit_id" ref="stock.view_move_tree"/>
+            <field name="arch" type="xml">
+                <field name="name" position="replace"/>
+                <field name="origin" position="replace"/>
+                <field name="date" position="replace"/>
+
+                <field name="picking_id" position="after">
+                    <field name="date"  />
+                    <field name="picking_type_code" invisible="1"/>
+                </field>
+                <field name="product_id" position="after">
+                     <field name="partner" />
+                     <field name="product_weight"/>
+                </field>
+                <field name="product_uom_qty" position="after">
+                    <field name="qty_stock_after_move" attrs="{'invisible':[('state','!=','done')]}"/>
+                </field>
+                <field name="state" position="before">
+                     <field name="price"  attrs="{'invisible':['|',('picking_type_code','=','internal'),('picking_type_code','=','incoming')]}"/>
+                     <field name="discount" attrs="{'invisible':['|',('picking_type_code','=','internal'),('picking_type_code','=','incoming')]}"/>
+                     <field name="categ_id"/> 
+                     <field name="classe"/> 
+                     <field name="loc_rack"/>                       
+                </field>
+                <field name="date_expected" position="replace"/>  
+                <button name="%(stock.move_scrap)d" position="replace"/> 
+                <button name="action_done" position="replace"/>      
+            </field>
+        </record> 
+
+         <record id="view_stock_enter_transfer_details_inherit" model="ir.ui.view">
+            <field name="name">Enter transfer details</field>
+            <field name="model">stock.transfer_details</field>
+            <field name="inherit_id" ref="stock.view_stock_enter_transfer_details"/>
+            <field name="arch" type="xml">
+                <field name="product_id" position="replace">
+                    <field name="product_id" readonly="1"/>
+                    <field name="packop_id" invisible="1"/>
+                </field>
+
+                 <field name="product_uom_id" position="replace">
+                    <field name="product_uom_id" readonly="1"/>
+                </field>
+                 <field name="sourceloc_id" position="replace">
+                    <field name="sourceloc_id" readonly="1"/>
+                </field>
+                 <field name="destinationloc_id" position="replace">
+                    <field name="destinationloc_id" readonly="1"/>
+                </field>
+                 <button name="put_in_pack" position="replace" />
+                 <button name="split_quantities"  position="replace" />
+            </field>
+        </record>
+
+        <!--<template id="assets_backend" name="stock_cmc_barcode_scanner" inherit_id="stock.assets_backend">-->
+
+           <!--<xpath expr="//script[@src='/stock/static/src/js/widgets.js']" position="replace">-->
+               <!--<script type="text/javascript"  src="/stock_cmc/static/src/js/widgets.js"></script>-->
+           <!--</xpath>-->
+
+        <!--</template>-->
+
+        <!--<template id="barcode_index" name="Barcode Scanner" inherit_id="stock.barcode_index">&lt;!DOCTYPE html&gt;-->
+        <!--<html>-->
+            <!--<xpath expr="//link[@href='/stock/static/src/css/barcode.css']" position="replace">-->
+
+                <!--<link rel="stylesheet"  href="/stock_cmc/static/src/css/barcode.css" />-->
+
+           <!--</xpath>-->
+
+        <!--</html>-->
+        <!--</template>-->
+
+        <report header='True' auto="False" id="report_receipt_bl_cmc" model="stock.picking" name="stock.bl.receipt" string="receipt" rml="stock_cmc/report/accuse_reception.rml"/> 
+        <report header='True' auto="False" id="report_bl_list" model="stock.picking" name="stock.bl.list" string="List BLs" rml="stock_cmc/report/bl_list.rml"/>
+    </data>
+</openerp>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_transfer_order_document">
+    <t t-call="payment_order.layout_transfer">
+
+    <div class="page">
+        <style type="text/css">
+             <t t-call="payment_order.style"/>
+        </style>
+        <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+
+
+            <br/><br/><br/><br/>
+             <span t-if="o.order_type in ('transfer_order_simple','transfer_order_financial_currency')">
+
+                 <table class="table_payment">
+                     <tr><td  class="td_payment">Paiement Effet</td>
+                         <td class="td_payment_checkbox"><input type="checkbox" />
+                            <span class="checkmark"> </span></td>
+                         <td  class="td_payment">Règlement Facture</td>
+                         <td class="td_payment_checkbox"><input type="checkbox" checked="checked"/>
+                             <span class="checkmark"> </span></td>
+                         <td  class="td_payment">Remise Documentaire</td>
+                         <td class="td_payment_checkbox"><input type="checkbox" />
+                            <span class="checkmark"> </span></td>
+                      </tr>
+                        <td colspan="2" class="td_payment2">N°</td><td colspan="2" class="td_payment2">N°</td><td colspan="2" class="td_payment2">N°</td>
+                 </table>
+                 <hr style=" border: 1px solid"/>
+             </span>
+            <table class="table_company">
+                <tr>
+                    <th class="th_company"><span t-field="o.company_id"/> <p class="span_company"><span  t-field="o.company_id.vat"/></p></th>
+                    <th class="th_company"><span t-field="o.mode.bank_id"/></th>
+                </tr>
+                <tr>
+                    <td class="td_company">DONNEUR D’ORDRE</td>
+                    <td class="td_company">N° DE COMPTE</td>
+                </tr>
+            </table>
+            <br/>
+            <p class="style_p">VEUILLEZ PAR LE DEBIT DE NOTRE COMPTE VIRER,</p>
+            <br/>
+            <table class="table_dev" align="right">
+                <tr><th class="th_dev">DEV</th>
+                    <th class="th_dev">MONTANT</th></tr>
+                <tr><td class="td_dev" ><span t-field="o.currency"/></td>
+                    <td class="td_dev"><span t-field="o.total_amount"/></td></tr>
+            </table>
+            <br/>
+            <br/>
+            <br/>
+            <br/>
+            <table class="tab_body">
+                <tr><td class="td_body" >La somme de: </td>
+                    <td class="td_body2"> <span t-esc="o.amount_to_text"/></td></tr>
+                <tr><td class="td_body" >En faveur: </td>
+                    <td class="td_body2"> <span t-field="o.partner_id"/></td></tr>
+                <span t-if="o.order_type in ('transfer_order_simple','transfer_order_financial_currency')">
+                    <tr><td class="td_body" >CHEZ: </td>
+                        <td class="td_body2"><span t-foreach="o.partner_id.bank_ids" t-as="b"><span t-field="b.bank_name"/></span> </td></tr>
+                    <tr><td class="td_body" >IBAN / ACCOUNT N°: </td>
+                        <td class="td_body2"> <span t-foreach="o.partner_id.bank_ids" t-as="b"><span t-field="b.acc_number"/></span></td></tr>
+                    <tr><td class="td_body" >SWIFT: </td>
+                        <td class="td_body2"><span t-foreach="o.partner_id.bank_ids" t-as="b"><span t-field="b.bank_bic"/></span></td></tr>
+                </span>
+            </table>
+              <span t-if="o.order_type in ('transfer_order_simple','transfer_order_financial_currency')">
+                  <h4 class="h4_style" >PIECES JOINTES: </h4>
+                  <ol>
+                      <li class="li">Factures n° :<span  t-foreach="o.line_ids" t-as="l"> <span t-field="l.move_line_id.name"/></span></li>
+                      <li class="li">Fiche d’information :</li>
+                  </ol>
+
+              </span>
+
+                    <span t-if="o.order_type=='transfer_order_intern'">
+                        <table>
+                            <tr><td style="text-decoration: underline; font-weight : bolder;">CHEZ:</td>
+                        <td><span t-foreach="o.partner_id.bank_ids" t-as="b"><span t-field="b.bank_name"/></span> </td></tr>
+                            <tr><td style="text-decoration: underline;font-weight : bolder;">RIB:</td>
+                        <td> <span t-foreach="o.partner_id.bank_ids" t-as="b"><span t-field="b.acc_number"/></span></td></tr>
+                            <tr><td style="text-decoration: underline;font-weight : bolder;">CODE SWIFT:</td>
+                        <td><span t-foreach="o.partner_id.bank_ids" t-as="b"><span t-field="b.bank_bic"/></span></td></tr>
+                        </table>
+                    </span>
+
+            <br/>
+            <br/>
+            <br/>
+            <br/>
+            <br/>
+            <h4 class="text-right">Tunis le <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></h4>
+            <h4 class="text-right h4_gerant">SIGNATURE DU GERANT</h4>
+            <br/>
+            <br/>
+            <br/>
+            <br/>
+         <table align="left" class="table_footer">
+            <tr>
+                <th class="th_footer">
+                    Réservé à succursale ou Agence Bon à exécuter Cachet et signature du chef d’agene
+                </th>
+            </tr>
+        </table>
+
+
+
+        </div>
+    </t>
+</template>
+<template id="report_transfer_order">
+    <t t-call="payment_order.layout_transfer">
+        <t t-foreach="docs" t-as="o">
+            <t t-call="payment_order.report_transfer_order_document"/>
+            <link rel='stylesheet' href="/payment_order/static/src/css/transfer_order.css"/>
+        </t>
+    </t>
+</template>
+
+</data>
+</openerp>

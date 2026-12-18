@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+	<record id="view_stock_picking" model="ir.ui.view">
+            <field name="name">stock.picking.form</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_form"/>
+            <field name="arch" type="xml">
+                    <xpath expr="/form/header//button[@string='Reverse Transfer']" position="replace">
+                       <button name="reverse_transfer" string="Reverse Transfer" states="done"  type="object" groups="base.group_user"/>
+                       
+                       <field name="auth_return" invisible="1"/>
+                       <!--field name="is_return" invisible="1"/-->
+			           <button name="action_autoriser_ret" string="Autoriser Retour"  class="oe_highlight" type="object" 
+			           attrs="{'invisible': ['|', ('auth_return','=',True), ('state','!=','done')]}" 
+			           groups="stock_return_authorize.group_authorize_return"/>                   
+                    </xpath>
+           
+            </field>
+       </record>
+   
+   
+  
+   
+</data>
+</openerp>

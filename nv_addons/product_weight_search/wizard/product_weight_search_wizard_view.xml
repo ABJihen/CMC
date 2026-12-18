@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+      <!-- product sale lower wizard  -->
+         <record id="product_weight_search_wizard_view" model="ir.ui.view">
+            <field name="name">product.weight.search.wizard.view</field>
+	        <field name="model">product.weight.search.wizard</field>
+            <field name="arch" type="xml">
+                <form>
+                    <group>
+                        <group>
+                        	<field name="class_id" domain="[('classe', '=', True)]"/>
+                        	<field name="categ_id" domain="[('classe', '=', False)]"/>
+                            <field name="weight"/>
+                        </group>
+                        
+                    </group>
+                    <footer>
+                        <button name="show" string="Search" type="object"  class="oe_highlight"  />
+                        ou
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+         </record>
+        <act_window name="Recherche Article Par Poids"
+            res_model="product.weight.search.wizard"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="product_weight_search_wizard_act_window"/>
+
+
+        <menuitem action="product_weight_search_wizard_act_window" id="menu_action_product_weight_search_wizard" name="Recherche Article Par Poids"
+                  sequence="1" parent="base.menu_product"/>
+       
+    </data>
+</openerp>

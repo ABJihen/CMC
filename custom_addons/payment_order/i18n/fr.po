@@ -1,0 +1,647 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* payment_order
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-12-24 10:48+0000\n"
+"PO-Revision-Date: 2019-12-24 10:48+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_file_tech
+msgid "(Partie à remplir par l'Intermédiaire Agrée)"
+msgstr "(Partie à remplir par l'Intermédiaire Agrée)"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "(Partie à remplir par l'opérateur)"
+msgstr "(Partie à remplir par l'opérateur)"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "..........................................................................................."
+msgstr "..........................................................................................."
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "A L’ATTENTION DE"
+msgstr "A L’ATTENTION DE"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "AMOUNT"
+msgstr "MONTANT"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_file_tech
+msgid "ANNEXE A LA CIRCULAIRE AUX I.A N° 97-02 DU 24/01/1997 1/2"
+msgstr "ANNEXE A LA CIRCULAIRE AUX I.A N° 97-02 DU 24/01/1997 1/2"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "ANNEXE1"
+msgstr "ANNEXE1"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_transfer
+msgid "AVEC NEGOCIATION"
+msgstr "AVEC NEGOCIATION"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Adresse:"
+msgstr "Adresse:"
+
+#. module: payment_order
+#: view:payment.order:payment_order.view_payment_order_inherit_form
+msgid "Amount"
+msgstr "Montant"
+
+#. module: payment_order
+#: view:payment.order:payment_order.view_payment_order_inherit_form
+msgid "Amount Total"
+msgstr "Amount Total"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Annexe(3)"
+msgstr "Annexe(3)"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_file_tech
+msgid "BANQUE CENTRALE DE TUNISIE"
+msgstr "BANQUE CENTRALE DE TUNISIE"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_transfer
+msgid "BANQUE INTERNATIONALE ARABE DE TUNISIE\n"
+"                        Société anonyme au capital de 100.000.000 Dinars\n"
+"                        Siège social :70-72 avenue Habib Bourguiba –Tunis\n"
+"                        Tél : 340-733*Telex : 12396*-13090-13091BIATUN\n"
+"                        RC Tunis 38.852-B.Postal 169- C.P. 1015"
+msgstr "BANQUE INTERNATIONALE ARABE DE TUNISIE\n"
+"                        Société anonyme au capital de 100.000.000 Dinars\n"
+"                        Siège social :70-72 avenue Habib Bourguiba –Tunis\n"
+"                        Tél : 340-733*Telex : 12396*-13090-13091BIATUN\n"
+"                        RC Tunis 38.852-B.Postal 169- C.P. 1015"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "BENEFICIAIRE"
+msgstr "BENEFICIAIRE"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "BIAT"
+msgstr "BIAT"
+
+#. module: payment_order
+#: field:payment.order,bank_ids:0
+msgid "Bank account"
+msgstr "Comptes bancaires"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Banque Internationale Arabe"
+msgstr "Banque Internationale Arabe"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "Beneficiary"
+msgstr "Bénéficiaire"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "Benefiting:"
+msgstr "Au profit de:"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "CHEZ:"
+msgstr "CHEZ:"
+
+#. module: payment_order
+#: field:hr.employee,cin_id:0
+msgid "CIN No"
+msgstr "CIN No"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "CODE SWIFT:"
+msgstr "CODE SWIFT:"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "COMPTE N°:"
+msgstr "COMPTE N°:"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_transfer
+msgid "CONTRE DOCUMENTS"
+msgstr "CONTRE DOCUMENTS"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Cachet et signature autorisée de l'intermédiaire agrée"
+msgstr "Cachet et signature autorisée de l'intermédiaire agrée"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Cachet et signature autorisée du demandeur"
+msgstr "Cachet et signature autorisée du demandeur"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Code Pays"
+msgstr "Code Pays"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Code bénéficiaire (5)"
+msgstr "Code bénéficiaire (5)"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Code demandeur (5)"
+msgstr "Code demandeur (5)"
+
+#. module: payment_order
+#: view:website:payment_order.layout_footer
+msgid "DATE"
+msgstr "DATE"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "DECLARATION SUR L'HONNEUR"
+msgstr "DECLARATION SUR L'HONNEUR"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "DEV"
+msgstr "DEV"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "DONNEUR D’ORDRE"
+msgstr "DONNEUR D’ORDRE"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "DOSSIER(S) DE REFERENCE(S)(3)"
+msgstr "DOSSIER(S) DE REFERENCE(S)(3)"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+#: view:website:payment_order.report_technique_file_document
+msgid "Date"
+msgstr "Date"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Date d'échéance (4)"
+msgstr "Date d'échéance (4)"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "Date, cachet et signature"
+msgstr "Date, cachet et signature"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "De Tunisie agence 51"
+msgstr "De Tunisie agence 51"
+
+#. module: payment_order
+#: field:payment.order,bank_id_destination:0
+msgid "Destination Bank Account"
+msgstr "Compte bancaire de destination"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "EXECUTION DE (S) TRANSFERT (S)"
+msgstr "EXECUTION DE (S) TRANSFERT (S)"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Echéance"
+msgstr "Echéance"
+
+#. module: payment_order
+#: model:ir.model,name:payment_order.model_hr_employee
+msgid "Employee"
+msgstr "Employé"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "En faveur:"
+msgstr "En faveur:"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_file_tech
+msgid "FICHE D'INFORMATION"
+msgstr "FICHE D'INFORMATION"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_transfer
+msgid "FINANCEMENT EN DEVISE"
+msgstr "FINANCEMENT EN DEVISE"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "Factures visées n° :"
+msgstr "Factures visées n° :"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Fax : 71351009"
+msgstr "Fax : 71351009"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "Fiche d’information :"
+msgstr "Fiche d’information :"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Fournisseur"
+msgstr "Fournisseur"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "Fournisseur:"
+msgstr "Fournisseur:"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "IBAN / ACCOUNT N°:"
+msgstr "IBAN / ACCOUNT N°:"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "Je soussigné Ms"
+msgstr "Je soussigné Ms"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Ksar Saïd le"
+msgstr "Ksar Saïd le"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "La somme de:"
+msgstr "La somme de:"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Le Gérant"
+msgstr "Le Gérant"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Libellés Natures d'Opération (10)"
+msgstr "Libellés Natures d'Opération (10)"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "MONTANT"
+msgstr "MONTANT"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Madame/Monsieur,"
+msgstr "Madame/Monsieur,"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Mode des réglements (9)"
+msgstr "Mode des réglements (9)"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Montant"
+msgstr "Montant"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Montant (7)"
+msgstr "Montant (7)"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "Montant:"
+msgstr "Montant:"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "NAME OR RS"
+msgstr "NOM OU RS"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Nationalité:"
+msgstr "Nationalité:"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Nom & Prénom ou dénomination sociale:"
+msgstr "Nom & Prénom ou dénomination sociale:"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Nous avons l’honneur de venir par la présente vous demander de bien vouloir nous accorder un financement en devises de"
+msgstr "Nous avons l’honneur de venir par la présente vous demander de bien vouloir nous accorder un financement en devises de"
+
+#. module: payment_order
+#: field:payment.order,nbr_month:0
+msgid "Number of month"
+msgstr "N° de mois"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Numéro"
+msgstr "Numéro"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "N°"
+msgstr "N°"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "N° DE COMPTE"
+msgstr "N° DE COMPTE"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "ORDER OF TRANSFER"
+msgstr "ORDRE DE VIREMENT"
+
+#. module: payment_order
+#: view:website:payment_order.layout_header_transfer
+msgid "ORDRE  DE VIREMENT POUR"
+msgstr "ORDRE  DE VIREMENT POUR"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Objet : Demande de financement en devises"
+msgstr "Objet : Demande de financement en devises"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "PIECES JOINTES:"
+msgstr "PIECES JOINTES:"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "Paiement Effet"
+msgstr "Paiement Effet"
+
+#. module: payment_order
+#: field:payment.order,partner_id:0
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: payment_order
+#: model:ir.actions.report.xml,name:payment_order.payment_order
+#: model:ir.model,name:payment_order.model_payment_order
+msgid "Payment Order"
+msgstr "Ordre de Paiement"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Pays de destination du transfert: ........................................"
+msgstr "Pays de destination du transfert: ........................................"
+
+#. module: payment_order
+#: view:payment.order:payment_order.view_payment_order_inherit_form
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "REASON FOR TRANSFER"
+msgstr "MOTIF DU VIREMENT"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "RIB"
+msgstr "RIB"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "RIB:"
+msgstr "RIB:"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "Remise Documentaire"
+msgstr "Remise Documentaire"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "Règlement Facture"
+msgstr "Règlement Facture"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "Réservé à succursale ou Agence Bon à exécuter Cachet et signature du chef d’agene"
+msgstr "Réservé à succursale ou Agence Bon à exécuter Cachet et signature du chef d’agene"
+
+#. module: payment_order
+#: view:website:payment_order.layout_footer
+msgid "SIGNATURE"
+msgstr "SIGNATURE"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "SIGNATURE DU GERANT"
+msgstr "SIGNATURE DU GERANT"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "SWIFT:"
+msgstr "SWIFT:"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Sources des réglements (8)"
+msgstr "Sources des réglements (8)"
+
+#. module: payment_order
+#: view:website:payment_order.layout_footer
+msgid "Stamp and visa agency"
+msgstr "Cachet et visa Agence"
+
+#. module: payment_order
+#: selection:payment.order,order_type:0
+msgid "Transfer Order Contradiction File"
+msgstr "ordre de virement contre document"
+
+#. module: payment_order
+#: selection:payment.order,order_type:0
+msgid "Transfer Order Contradiction File Financial Currency"
+msgstr "ordre de virement contre document financement en devise"
+
+#. module: payment_order
+#: selection:payment.order,order_type:0
+msgid "Transfer Order Financial Currency"
+msgstr "ordre de virement financement en devise"
+
+#. module: payment_order
+#: selection:payment.order,order_type:0
+msgid "Transfer Order Intern"
+msgstr "ordre de virement interne"
+
+#. module: payment_order
+#: selection:payment.order,order_type:0
+msgid "Transfer Order Simple"
+msgstr "ordre de virement simple"
+
+#. module: payment_order
+#: model:ir.actions.report.xml,name:payment_order.transfer_order
+msgid "Transfer order"
+msgstr "ordre de virement"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+#: view:website:payment_order.report_transfer_order_document
+msgid "Tunis le"
+msgstr "Tunis le"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "Type bénéficiaire (5)"
+msgstr "Type bénéficiaire (5)"
+
+#. module: payment_order
+#: field:payment.order,order_type:0
+msgid "Type operation"
+msgstr "Type operation"
+
+#. module: payment_order
+#: view:website:payment_order.report_transfer_order_document
+msgid "VEUILLEZ PAR LE DEBIT DE NOTRE COMPTE VIRER,"
+msgstr "VEUILLEZ PAR LE DEBIT DE NOTRE COMPTE VIRER,"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "Veuillez agréer, Madame, nos salutations les plus distinguées."
+msgstr "Veuillez agréer, Madame, nos salutations les plus distinguées."
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "Veuillez virer par le debit de notre compte"
+msgstr "Veuillez virer par le debit de notre compte"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "agissant en qualité de"
+msgstr "agissant en qualité de"
+
+#. module: payment_order
+#: field:payment.order,bank_name:0
+msgid "bank name"
+msgstr "nom du banque"
+
+#. module: payment_order
+#: field:payment.order,bank_service:0
+msgid "charged customer"
+msgstr "Chargé de clientèle"
+
+#. module: payment_order
+#: field:payment.order,currency:0
+msgid "currency"
+msgstr "currency"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "de l'Intermédiaire Agréé"
+msgstr "de l'Intermédiaire Agréé"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "de la société"
+msgstr "de la société"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "déclare par la présente que la société ne dispose pas de disponibilité dans ses\n"
+"        comptes professionnels en devises ouverts sur les livres des Intermédiaires\n"
+"        Agréés permettant l'exécution de la présente opération."
+msgstr "déclare par la présente que la société ne dispose pas de disponibilité dans ses\n"
+"        comptes professionnels en devises ouverts sur les livres des Intermédiaires\n"
+"        Agréés permettant l'exécution de la présente opération."
+
+#. module: payment_order
+#: field:payment.order,employee_id:0
+msgid "employee"
+msgstr "employee"
+
+#. module: payment_order
+#: model:ir.actions.report.xml,name:payment_order.financial_currency
+msgid "financial currency"
+msgstr "Demande de financement en devises"
+
+#. module: payment_order
+#: field:hr.employee,issue_date:0
+msgid "issue date"
+msgstr "issue date"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "matricule fiscale N°"
+msgstr "matricule fiscale N°"
+
+#. module: payment_order
+#: view:website:payment_order.report_financial_currency_document
+msgid "mois pour le virement suivant :"
+msgstr "mois pour le virement suivant :"
+
+#. module: payment_order
+#: field:payment.order,new_date_maturity:0
+msgid "new date maturity"
+msgstr "nouvelle date echeance"
+
+#. module: payment_order
+#: view:website:payment_order.report_technique_file_document
+msgid "numéro(3)"
+msgstr "numéro(3)"
+
+#. module: payment_order
+#: view:website:payment_order.report_payment_order_document
+msgid "reg"
+msgstr "rég"
+
+#. module: payment_order
+#: model:ir.actions.report.xml,name:payment_order.sworn_statement
+msgid "sworn statement"
+msgstr "Déclaration sur l'honneur"
+
+#. module: payment_order
+#: model:ir.actions.report.xml,name:payment_order.technique_file
+msgid "technique file"
+msgstr "technique file"
+
+#. module: payment_order
+#: view:website:payment_order.report_sworn_statement_document
+msgid "titulaire de la carte d'identité nationale N°"
+msgstr "titulaire de la carte d'identité nationale N°"
+
+#. module: payment_order
+#: field:payment.order,total_amount:0
+msgid "total amount"
+msgstr "Montant total"
+
+#. module: payment_order
+#: field:payment.order,with_negociation:0
+msgid "with negociation"
+msgstr "avec négociation"
+

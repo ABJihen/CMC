@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<openerp>
+<data>
+  <record id="edit_name_partner" model="res.groups">
+			<field name="name">MODIF NOM CLIENT</field>
+			
+		</record>
+     <!-- Partner -->
+    <record id="view_partner_tree_inherit" model="ir.ui.view">
+        <field name="name">res.partner.tree.inherit</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>          
+        <field name="arch" type="xml">              
+            <field name="display_name" position="replace">
+               <field name="name_etiquette" />               
+            </field>
+        </field>
+    </record>
+        
+   
+    <record model="ir.ui.view" id="view_partner_form1">
+        <field name="name">res.partner.form.inherit1</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <data>
+                <field name="name" position="replace">
+                    <div>
+                        <field name="name" default_focus="1" placeholder="Name" class="oe_inline" attrs="{'readonly': [('id', '!=', False)]}"/> 
+                        <field name="etiquette" class="oe_inline"/>
+                    </div>
+                 </field>
+
+                <field name="street" position="replace">
+
+                    <field name="street" placeholder="Street..." attrs="{'required': ['|',('customer','!=', False),('supplier','!=',False)]}" />
+                </field>
+
+                <field name="state_id" position="replace">
+                    <field name="state_id" string="State" class="oe_no_button" placeholder="State" style="width: 37%%" options='{"no_open": True}' on_change="onchange_state(state_id)" attrs="{'readonly': [('use_parent_address','=',True)], 'required': [('customer', '=', True)]}"/>
+                </field>
+                <field name="country_id" position="replace">
+                    <field name="country_id" placeholder="Country" class="oe_no_button" options="{&quot;no_open&quot;: True}" attrs="{'required': ['|',('customer','!=', False),('supplier','!=',False)]}"/>
+                    <field name="code" />
+                </field>
+                <field name="phone" position="replace">
+                    <field name="phone" placeholder="e.g. +32.81.81.37.00"  attrs="{'required': ['|',('customer','!=', False),('supplier','!=',False)]}"/>
+                    <field name="phone2"/>
+                </field>
+                <field name="fax" position="replace">
+                    <field name="fax" attrs="{'required': ['|',('customer','!=', False),('supplier','!=',False)]}"/>
+                </field>
+                 <field name="email" position="after">
+                     <field name="email_purchase"/>
+                </field>
+
+                <field name="title" position="replace">
+
+                    <field name="group_id"/>
+                    <field name="activity_segment"/>
+                    <field name="classification"/>
+
+                </field>
+                <field name="ref" position="replace"/>
+                    <page string="Internal Notes" position="before">
+                      <page string="Additional Information">
+                      <group>
+                        <group>
+                            <field name="customs_code" attrs="{'invisible': [('customer', '=', False)], 'required': [('customer', '=', True)]}"/>
+                            <field name="ref" string="Supplier reference" attrs="{'invisible': [('supplier', '=', False)]}"/>
+                            <field name="tax_number" />
+                            <field name="commercial_register" />
+                            <field name="nbr" string="number_employees"/>
+                            <field name="nbr_machine" attrs="{'invisible': [('customer', '=', False)]}"/>
+		                    <field name="partnership_agreement" attrs="{'invisible': [('supplier', '=', False)]}"/>
+                            <field name="belong_group"/>
+                        </group>
+                        <group>
+                            <field name="charge_of_recovery"/>
+                            <field name="autorisation"/>
+                            <field name="date_debut" attrs="{'invisible': [('customer', '=', False)]}"/>
+                            <field name="date_fin" attrs="{'invisible': [('customer', '=', False)]}"/>
+                            <field name="create_date" invisible="1"/>
+                            <field name="production_regime"/>
+                            <field name="capital"/>
+                        </group>
+                        <group>
+                            <field name="resident" attrs="{'required': [('customer', '=', True)]}"/>
+                            <field name="show_price_inv_currency"/>
+                           <!--field name="eur_digit"/-->
+                        </group>
+                        <group>
+                            <field name="insured" attrs="{'required': [('customer', '=', True)]}" />
+                             <field name="bl_price"/>
+                        </group>
+                       </group>
+                      </page>
+                    </page>
+
+                    <field name="active" position="replace">
+                        <field name="active" groups="partner_cmc.group_partner_activate"/>
+                    </field>
+                    <xpath expr="//field[@name='user_id']" position="after">
+                        <field name="nbr_orders_year" attrs="{'invisible': [('customer', '=', True), ('supplier', '=', False)]}"/>
+                        <field name="disable_bloc_purchase" attrs="{'invisible': [('customer', '=', True), ('supplier', '=', False)]}"/>
+                    </xpath>
+                    <form string="Contact" position="inside">
+                       <sheet>
+                            <group>
+                                <field name="customer" attrs="{'value': [('customer', '=', 0)]}" invisible="1"  />
+                                <field name="phone2"/>
+                                <field name="title"/>
+                            </group>
+                        </sheet>
+
+                    </form>
+                 <!--<page name="sales_purchases" position="after">-->
+                    <!--<page name="compte_customer" string="View compte customer" attrs="{'invisible': [('customer', '=', False)]}">-->
+                        <!--<sheet>-->
+                            <!--<group>-->
+                                <!--<field name="compte_customer"/>-->
+                                <!--<field name="compte_cheque"/>-->
+                                <!--<field name="compte_cheque_impayed"/>-->
+                                <!--<field name="compte_traite"/>-->
+                                <!--<field name="compte_traite_impayed"/>-->
+                                <!--<field name="compte_traite_escompte"/>-->
+                                <!--<field name="total_due"/>-->
+                            <!--</group>-->
+                        <!--</sheet>-->
+                    <!--</page>-->
+                <!--</page>-->
+            </data>
+      </field>
+    </record>
+  <record model="ir.ui.view" id="view_partner_form2">
+        <field name="name">res.partner</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="partner_cmc.view_partner_form1" />
+        <field name="groups_id" eval="[(6, 0, [ref('partner_cmc.edit_name_partner')])]"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="replace">
+                 <field name="name" default_focus="1" placeholder="Name" class="oe_inline"/>
+            </xpath>
+        </field>
+    </record>
+    
+       <record id="view_res_partner_filter_inherit" model="ir.ui.view">
+            <field name="name">res.partner.inherit.select</field>
+            <field name="model">res.partner</field>
+	    <field name="inherit_id" ref="base.view_res_partner_filter"/>
+            <field name="arch" type="xml">
+                <data>
+		  <filter name="supplier" position="after">
+		    <separator/>
+			<filter string="Local" name="local" domain="[('property_account_position','=',1)]" help="Local Partners"/>
+			<filter string="Foreign" name="foreign" domain="['|', ('property_account_position','=',2), ('property_account_position','=',3)]" help="Foreign Partners"/>			                       
+                  </filter>		
+              </data>
+	    </field>
+        </record>
+    <record id="action_partner_form1" model="ir.actions.act_window">
+       <field name="name">res.partner</field>
+       <field name="res_model">res.partner</field>
+       <field name="view_type">form</field>
+       <field name="view_mode">tree,form</field>
+    </record>
+
+
+</data>
+</openerp>
+

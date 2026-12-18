@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style_bl_mail">  
+			            table.mystyle{
+
+                                border:0px;
+                                font-family: Helvetica Neue,Helvetica,Arial,sans-serif; 
+			        font-size: 12px; 
+			        font-style: normal;
+                                }
+                        td{
+                                border-collapse:collapse;  
+                                border-right:1px solid #08298A; 
+				padding: 5px;
+                                }
+                        th{
+                                border-collapse:collapse;                               
+                                border-right:1px solid #08298A;                          
+                                border-bottom:1px solid #08298A;
+				padding: 5px;
+                                }
+                        div{
+                                border:1px solid #08298A;
+                                border-radius: 12px;
+                            }
+</template>
+<template id="report_blmail">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report_qweb_bl_template_b.layout_bl_mail">
+       <div class="page">
+	   <style type="text/css">
+             <t t-call="report_qweb_bl_template_b.style_bl_mail"/>
+	   </style>
+	   <t t-set="i" t-value="0"/>
+
+		<table width="100%" heigth="100%" class="mystyle">
+                        <thead>
+                            <tr >
+
+                                <th width="17%" style="text-align:center"><font color="#08298A"><b>REFERENCE</b></font></th>
+                                <th width="41%" colspan="2" style="text-align:center"><font color="#08298A"><b>DESIGNATION</b></font></th>
+				<th width="10%" style="text-align:center"><font color="#08298A"><b>U.V.</b></font></th>
+                                <th width="10%" style="text-align:center"><font color="#08298A"><b>QTE</b></font></th>
+                                <th width="10%" style="text-align:center"><font color="#08298A"><b>PU H.T.T</b></font></th>
+                                <th colspan="2" style="border-right:0px;text-align:center"><font color="#08298A"><b>MONTANT</b></font></th>
+                                
+                            </tr>
+                        </thead>
+                      <tbody>
+			
+			<span t-foreach="o.move_lines" t-as="move_lines">
+			   <tr>
+				    <td ><span t-field="move_lines.product_id.default_code"/></td>
+			            <td style="border-right:0px;"><span t-field="move_lines.product_id.name"/> </td>
+				    <td style="border-left: 0px;"><span t-esc="decimal(move_lines.product_weight)"/> kg </td>
+				    <td style="text-align:center;"><span t-esc="move_lines.product_uom.name"/></td>
+				    
+				    <td style="text-align:center"><span t-esc="decimal(move_lines.product_qty)"/></td>
+				   
+				   
+				    <td style="text-align:center"><span t-esc="formatLang(((move_lines.procurement_id.sale_line_id.price_unit * (100 - move_lines.procurement_id.sale_line_id.discount))/100 ) ,digits=2)"/></td>
+                       
+                                    <td style="text-align:center;border-right:0px"><span t-esc="formatLang(((move_lines.procurement_id.sale_line_id.price_unit * move_lines.product_qty * (100 - move_lines.procurement_id.sale_line_id.discount))/100),digits=2)"/></td>
+
+                                    
+			          
+				<t t-set="i" t-value="i+1"/>   
+                            </tr>
+		       </span>
+		    
+			<tr><td ><br/><br/></td>
+                            <td colspan="2"><br/><br/></td>
+			    <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td style="border-right:0px"><br/><br/></td>
+                            
+                        </tr>
+			
+                
+		  
+                   <tr>
+                     <td ></td>
+		     <td colspan="2"><b>Poids Brut : <span t-esc="decimal(o.poids_brut_calculated)"/><br/> 
+		     Nbre Colis : <span t-esc="decimal(o.nb_colis)"/></b></td>
+			    <td ></td>
+			    <td></td>
+                            <td></td>
+                            <td style="border-right:0px"> </td>
+                            
+                    </tr>
+		  <span t-foreach="xrange(20 - i)" t-as="j">
+                     <tr>
+                            <td><br/></td>
+                            <td colspan="2"></td>
+			    <td ></td>
+                            <td></td>
+                            <td></td>
+                            <td style="border-right:0px">  </td>
+                            
+                    </tr> 
+                  </span>
+		 </tbody>
+                </table>
+       </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 
+ 

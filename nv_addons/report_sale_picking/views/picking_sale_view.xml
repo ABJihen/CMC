@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+<!-- Turnover By Month -->   
+
+        <record id="view_report_pickings_turnover_tree" model="ir.ui.view">
+            <field name="name">report.pickings.turnover.tree</field>
+            <field name="model">report.pickings.turnover</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Category Turnover (BL)">
+		            <field name="date"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="state_id" string="State"/>
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="product_id"/>
+                    <field name="classe" />
+                    <field name="categ_id" />
+                    <field name="total" sum="total"/>
+                    <field name="cc_total" sum="cctotal"/>
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_pickings_turnover_filter" model="ir.ui.view">
+            <field name="name">report.pickings.turnover.select</field>
+            <field name="model">report.pickings.turnover</field>
+            <field name="arch" type="xml">
+                <search string="Search">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="state_id" string="State"/>
+                        <field name="classe" string="Classe"/>
+                        <field name="categ_id" string="Category"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="state_id" string="State" icon="terp-go-month" context="{'group_by':'state_id'}"/>
+                      <filter name="classe" string="Classe" icon="terp-go-month" context="{'group_by':'classe'}"/>
+                      <filter name="category" string="Category" icon="terp-go-month" context="{'group_by':'categ_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+    
+  <menuitem action="report_pickings_turnover_act_window" id="menu_action_report_pickings_turnover" name="Category Turnover (BL)" sequence="11" parent="account.menu_finance_reporting" groups="accounting_reporting.group_customer_turnover"/>
+
+
+</data>
+</openerp>

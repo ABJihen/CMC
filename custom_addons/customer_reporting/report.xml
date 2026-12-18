@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_customer_balance"
+            model="customer.balance"
+            string="Customer Solde"
+            report_type="qweb-pdf"
+            name="customer_reporting.customer_balance"
+            attachment_use="False"
+            file="customer_reporting.customer_balance"
+        />
+        <report 
+            id="action_report_customer_statement_region"
+            model="customer.balance"
+            string="Customer Blance By Region"
+            report_type="qweb-pdf"
+            name="customer_reporting.customer_statement_region"
+            attachment_use="False"
+	    menu="False"
+            file="customer_reporting.customer_statement_region"
+        />  
+	<report 
+            id="action_report_invoice_unpaid"
+            model="balance.invoice.unpaid"
+            string="Invoice Unpaid"
+            report_type="qweb-pdf"
+            name="customer_reporting.invoice_unpaid"
+            attachment_use="False"
+            file="customer_reporting.invoice_unpaid"
+        /> 
+    </data>
+</openerp>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <!-- Alert-related subtypes for messaging / Chatter -->
+        <record id="mt_alert_infraction_confirmed" model="mail.message.subtype">
+            <field name="name">Infraction - Confirmed</field>
+            <field name="res_model">hr.infraction</field>
+            <field name="description">Infraction submitted</field>
+        </record>
+        <record id="mt_alert_infraction_action" model="mail.message.subtype">
+            <field name="name">Infraction - Action Taken</field>
+            <field name="res_model">hr.infraction</field>
+            <field name="description">Action has been taken</field>
+        </record>
+
+        <record id="mt_alert_infraction_noaction" model="mail.message.subtype">
+            <field name="name">Infraction - No Action Taken</field>
+            <field name="res_model">hr.infraction</field>
+            <field name="description">No further action necessary</field>
+        </record>
+        
+        <!-- Employment Termination Reason -->
+        <record id="term_dismissal" model="hr.employee.termination.reason">
+            <field name="name">Dismissal</field>
+        </record>
+        
+    </data>
+</openerp>

@@ -1,0 +1,64 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* block_classification
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-22 15:46+0000\n"
+"PO-Revision-Date: 2025-04-22 15:46+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: block_classification
+#: view:stock.picking:block_classification.stock_picking_block_form
+#: field:stock.picking,classification_c5:0
+msgid "Autoriser Classification"
+msgstr "Autoriser C5"
+
+#. module: block_classification
+#: model:res.groups,name:block_classification.c5_autorise
+msgid "Autoriser Classification "
+msgstr "Autoriser C5"
+
+#. module: block_classification
+#: code:addons/block_classification/stock_picking_block.py:27
+#, python-format
+msgid "Erreur !"
+msgstr "Erreur !"
+
+#. module: block_classification
+#: code:addons/block_classification/stock_picking_block.py:28
+#, python-format
+msgid "L'autorisation est seulement possible pour les partenaires ayant la classification C5."
+msgstr "L'autorisation est seulement possible pour les partenaires ayant la classification C5."
+
+#. module: block_classification
+#: model:res.groups,name:block_classification.group_modifier_classification
+msgid "Modifier Classification "
+msgstr "Modifier Classification"
+
+#. module: block_classification
+#: code:addons/block_classification/stock_picking_block.py:42
+#, python-format
+msgid "Opération bloquée !!"
+msgstr "Opération bloquée !!"
+
+#. module: block_classification
+#: model:ir.model,name:block_classification.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: block_classification
+#: code:addons/block_classification/stock_picking_block.py:42
+#, python-format
+msgid "Vous ne pouvez pas confirmer cette sélection car le classement est C5,  !\n"
+"Vérifiez auprès du directeur !"
+msgstr "Vous ne pouvez pas confirmer ce bon car le classement du client est C5,  !\n"
+"Vérifiez auprès du directeur !"
+

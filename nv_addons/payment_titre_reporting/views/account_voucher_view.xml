@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+    
+    	<record model="ir.ui.view" id="view_account_voucher_tree">
+            <field name="name">Account Voucher</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="account_voucher.view_voucher_tree"/>
+            <field name="arch" type="xml">                
+                    <field name="partner_id" position="after"> 
+                    	<field name="resident" attrs="{'invisible': [('type', '=', 'payment')]}"/>
+                    </field> 
+            </field>
+    	</record>
+
+        <record id="view_account_voucher_form" model="ir.ui.view">
+            <field name="name">account.voucher.form</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="account_voucher.view_vendor_receipt_form"/>
+            <field name="arch" type="xml">
+             	<field name="name" position="after">
+             		<field name="origin_currency_id"/>
+             		<field name="origin_amount"/>
+             	</field>
+                
+            </field>
+        </record>
+
+		
+                
+               
+                
+
+
+         
+		
+
+    </data>
+</openerp>

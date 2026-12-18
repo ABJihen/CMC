@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+		<template id="extend_layout">
+			<t t-if="o and 'company_id' in o">
+				<t t-set="company" t-value="o.company_id" />
+			</t>
+			<t t-if="not o or not 'company_id' in o">
+				<t t-set="company" t-value="res_company" />
+			</t>
+			<t t-call="account_bank_statement_print.report_header" />
+			<t t-raw="0" />
+			<t t-call="report.external_layout_footer" />
+		</template>
+
+		<template id="report_header">
+			<t t-name="account_bank_statement_print.report_header">
+				<div class="header" style="line-height: 90px; ">
+					<div class="row"
+						style="line-height: 90px; !important;vertical-align: bottom !important;">
+						<div class="col-xs-3">
+							<img t-if="company.logo"
+								t-att-src="'data:image/png;base64,%s' % company.logo"
+								style="max-height: 90px;" />
+						</div>
+						<div class="pull-right">
+							<span style="font-size: 36px;">
+								<strong>
+									<span t-field="o.name" />
+								</strong>
+							</span>
+						</div>
+					</div>
+				</div>
+
+			</t>
+		</template>
+
+
+
+		<template id="report_bankstatement">
+
+			<t t-name="account_bank_statement_print.report_bankstatement">
+
+				<t t-call="report.html_container">
+					<t t-foreach="docs" t-as="o">
+						<t t-call="account_bank_statement_print.extend_layout">
+
+							<div class="page" style="font-family:Helvetica,Verdana,Arial,sans,Lucida Grande,Calibri;">
+								<div class="row">
+									<br />
+									<table class="table-condensed" style="width:80%;margin:auto;">
+										<tbody>
+											<tr style="height:30px;">
+												<td style="width:40px !important; border-right: 1px solid black !important;">
+													<strong>Journal</strong>
+												</td>
+												<td>
+													<span t-field="o.journal_id.display_name" />
+												</td>
+												<td style="width:40px  !important; border-right: 1px solid black !important;">
+													<strong>Date </strong>
+												</td>
+												<td>
+													<span t-field="o.date" />
+												</td>
+											</tr>
+											<tr style="height:30px;">
+												<td style="border-right: 1px solid black !important;">
+													<strong>Responsable </strong>
+												</td>
+												<td>
+													<span t-field="o.user_id.name" />
+												</td>
+												<td style="border-right: 1px solid black !important;">
+													<strong>Fermé le </strong>
+												</td>
+												<td>
+													<span t-field="o.closing_date" />
+												</td>
+											</tr>
+											<tr style="height:30px;">
+												<td><strong /></td>
+												<td><strong /></td>
+												<td style="border-right: 1px solid black !important;">
+													<strong>Période </strong>
+												</td>
+												<td>
+													<span t-field="o.period_id.name" />
+												</td>
+											</tr>
+										</tbody>
+									</table>
+									<br />
+								</div>
+								<div class="row"><div class="col-xs-5" /></div>
+								<br />
+								<br />
+								<table class="table table-condensed" style="width:100%;margin:auto;border: 1px solid black !important;height:300px !important;" t-if="o.line_ids">
+									<thead>
+										<tr style="background-color:#f0f8ff;">
+											<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+												<strong>Date</strong>
+											</th>
+											<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+												<strong>Communication</strong>
+											</th>
+											<!--th style="vertical-align:middle;text-align:center;border-right: 
+												1px solid black !important;"> <strong>Référence</strong> </th -->
+											<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+												<strong>Partenaire</strong>
+											</th>
+											<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+												<strong>N° Reçu</strong>
+											</th>
+											<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+												<strong>Montant</strong>
+											</th>
+											<th style="vertical-align:middle;text-align:center; border-right: 1px solid black !important;">
+												<strong>Solde Cumulé</strong>
+											</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr t-foreach="o.line_ids.sorted(key=lambda r: r.date)" t-as="line">
+											<td style="border-right: 1px solid black !important;height:40px;">
+												<span t-field="line.date" />
+											</td>
+											<td style="border-right: 1px solid black !important;">
+												<span t-field="line.name" />
+											</td>
+											<!--td style="border-right: 1px solid black !important;"> <strong><span 
+												t-field="line.ref"/></strong> </td -->
+											<td style="border-right: 1px solid black !important;">
+												<span t-field="line.partner_id.name" />
+											</td>
+											<td style="border-right: 1px solid black !important;">
+												<span t-field="line.receipt_number" />
+											</td>
+											<td style="text-align:right;border-right: 1px solid black !important;">
+												<span t-field="line.amount" />
+											</td>
+											<td style="text-align:right;border-right: 1px solid black !important;">
+												<span t-field="line.cumulative_balance" />
+											</td>
+										</tr>
+										<tr>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;" />
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;" />
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;" />
+											<!--td style="border-right: 1px solid black !important;border-top: 
+												0 !important;"/ -->
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;" />
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;" />
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;" />
+										</tr>
+									</tbody>
+								</table>
+								<br />
+								<br />
+								<br />
+								<table class="table-condensed" style="width:100%;margin: auto;">
+									<tbody>
+										<tr>
+											<td style="width:3%;">
+												<br />
+											</td>
+											<td style="width:40%;">
+												<table class="table-condensed" style="width:100%;margin: auto;">
+													<tbody>
+														<tr>
+															<td style="font-size: 20px;">
+																<strong>Solde d'ouverture</strong>
+															</td>
+															<td>
+																<strong>:</strong>
+															</td>
+															<td>
+																<strong>
+																	<span t-field="o.balance_start" />
+																	<span t-field="o.currency.symbol" />
+																</strong>
+															</td>
+														</tr>
+														<tr>
+															<td>Transaction</td>
+															<td>:</td>
+															<td>
+																<strong>
+																	<span t-esc="'%.3f'%(o.total_entry_encoding)" />
+																	<span t-field="o.currency.symbol" />
+																</strong>
+															</td>
+														</tr>
+														<tr>
+															<td>Solde de clôture théorique</td>
+															<td>:</td>
+															<td>
+																<strong>
+																	<span t-field="o.balance_end" />
+																	<span t-field="o.currency.symbol" />
+																</strong>
+															</td>
+														</tr>
+														<tr>
+															<td><br /></td>
+															<td />
+															<td />
+														</tr>
+													</tbody>
+												</table>
+											</td>
+											<td style="width:3%;">
+												<br />
+											</td>
+											<td style="width:40%;">
+												<table class="table-condensed" style="width:100%;margin: auto;">
+													<tbody>
+														<tr>
+															<td style="font-size: 20px;">
+																<strong>Solde de clôture réel</strong>
+															</td>
+															<td>
+																<strong>:</strong>
+															</td>
+															<td>
+																<strong>
+																	<span t-field="o.balance_end_real" />
+																	<span t-field="o.currency.symbol" />
+																</strong>
+															</td>
+														</tr>
+														<tr>
+															<td />
+															<td> <br /> </td>
+															<td />
+														</tr>
+														<tr>
+															<td />
+															<td> <br /> </td>
+															<td />
+														</tr>
+														<tr>
+															<td style="font-size: 20px;border-top: 1px solid black !important;">
+																<strong>Différence</strong>
+															</td>
+															<td style="border-top: 1px solid black !important;">
+																<strong>:</strong>
+															</td>
+															<td style="border-top: 1px solid black !important;">
+																<strong>
+																	<span t-esc="'%.3f'%(o.difference)" />
+																	<span t-field="o.currency.symbol" />
+																</strong>
+															</td>
+														</tr>
+												</tbody>
+												</table>
+											</td>
+											<td style="width:3%;">
+												<br />
+											</td>
+										</tr>
+									</tbody>
+								</table>
+								<br />
+							</div>
+						</t>
+					</t>
+				</t>
+			</t>
+		</template>
+	</data>
+</openerp>

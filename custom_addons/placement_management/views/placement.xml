@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_placement">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="placement_management.style"/>
+        </style>
+              <br/>
+              <h2> <font color= "#08298A">Society: <span t-field="company.name"/></font> </h2> <br/> <br/>     
+		<br/><br/> <br/>
+		<div style="text-align:left;margin:0;font-size:120%;">
+		  <b>Bank: <span t-esc="(get_bank_name(data))"/>  <br/>  <br/>Currency <span t-esc="(get_currency(data))"/></b></div> 
+		
+		
+		<br/> <br/><br/> <br/><br/>
+		<table>
+	          <thead>
+                    <tr>
+                        <th width="20%">Placement type</th>
+			<th width="20%">Amount</th>
+                        <th width="20%">Date</th>
+			<th width="20%">Rate</th>
+			<th width="10%">Nbr day</th>
+			<th width="10%">Fall</th>
+			
+		    </tr>
+              </thead>
+              <tbody>
+	        <t t-set="i" t-value="1"/>
+		<span t-foreach="get_placement(data).iteritems()" t-as="item">
+                    <tr>
+		      <span t-foreach="item[1]" t-as="a">
+			<td>
+			    <t t-if="(i%2 != 0)"><span t-esc="a"/></t>
+			    <t t-if="(i%2 == 0)"><span t-esc="a"/></t>
+			</td>
+			<t t-set="i" t-value="i+1"/>
+		      </span>  
+                    </tr>
+		</span>
+            </tbody>
+          </table>
+        </div>
+     </t>
+    </t>
+  </t>
+</template>
+<template id="report_interet_placement">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="placement_management.style"/>
+        </style>
+              <br/>
+              <div style="text-align:center;margin:0;font-size:120%;"><font color= "#08298A">Followed by interest on <span t-esc="(get_type_placement(data))"/><span t-esc="(get_date_start_of_period_id(data))"/><span t-esc="(get_date_stop_of_period_id(data))"/></font> </div>     
+		<br/> <br/>
+	
+		<div style="text-align:center;margin:0;font-size:120%;">
+		  <b>Month: <span t-esc="(get_period_id(data))"/></b>  <br/>  <br/> </div> 
+		
+		<table>
+	          <thead>
+                   <tr>
+                        <th rowspan="2" align="center" style="background-color:#FFB6C1;">Amount</th>
+                        <th rowspan="2" align="center" style="background-color:#FFB6C1;">Date</th>
+                        <th rowspan="2" align="center" style="background-color:#FFB6C1;">Day</th>
+			<th rowspan="2" align="center" style="background-color:#FFB6C1;">Rate</th>
+			<th colspan="3" align="center" style="background-color:#FFB6C1;">Theoritical Interest</th>
+                        <th colspan="3" align="center" style="background-color:#FFB6C1;">Interest Received</th>
+			<th colspan="3" align="center" style="background-color:#FFB6C1;">Gap</th>
+			<th rowspan="2" align="center" style="background-color:#FFB6C1;">Bank</th>
+		    </tr>
+		    <tr>
+			<th align="center" style="background-color:#FAFAD2;">Net</th>
+			<th align="center" style="background-color:#FAFAD2;">Gross</th>
+			<th align="center" style="background-color:#FAFAD2;">Rate</th>
+			<th align="center" style="background-color:#FAFAD2;">Net</th>
+			<th align="center" style="background-color:#FAFAD2;">Gross</th>
+			<th align="center" style="background-color:#FAFAD2;">Rate</th>
+			<th align="center" style="background-color:#FAFAD2;">In dinars net</th>
+			<th align="center" style="background-color:#FAFAD2;">In dinars Gross</th>
+			<th align="center" style="background-color:#FAFAD2;">In Rate</th>
+                        
+		    </tr>
+              </thead>
+              <tbody>
+	        <t t-set="i" t-value="1"/>
+		<span t-foreach="get_interet_placement(data).iteritems()" t-as="item">
+                    <tr>
+		      <span t-foreach="item[1]" t-as="a">
+			<td>
+			    <t t-if="(i%2 != 0)"><span t-esc="a"/></t>
+			    <t t-if="(i%2 == 0)"><span t-esc="a"/></t>
+			</td>
+			<t t-set="i" t-value="i+1"/>
+		      </span>  
+                    </tr>
+		</span>
+            </tbody>
+          </table>
+	  <div style="text-align:right;margin:0;font-size:90%;">
+	    <b>TMM for month  <span t-esc="(get_period_id(data))"/> : <span t-esc="(get_tmm(data))"/>  % </b><br/>  <br/> </div> 
+        </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 
+ 

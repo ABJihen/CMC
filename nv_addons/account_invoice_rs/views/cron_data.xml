@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<openerp>
+	
+	<data noupdate="1">
+		<record id="ir_cron_account_invoice_rs" model="ir.cron">
+			<field eval="&quot;&quot;&quot;send_alert_customer_invoices_rs&quot;&quot;&quot;" name="function"/>
+			<field eval="&quot;&quot;&quot;months&quot;&quot;&quot;" name="interval_type"/>
+			<field name="user_id" ref="base.user_root"/>
+			<field eval="&quot;&quot;&quot;FACTURES SANS RS&quot;&quot;&quot;" name="name"/>
+			<field eval="-1" name="numbercall"/>
+			<field eval="&quot;&quot;&quot;2021-05-31 23:59:00&quot;&quot;&quot;" name="nextcall"/>
+			<field eval="5" name="priority"/>
+			<field eval="0" name="doall"/>
+			<field eval="True" name="active"/>
+			<field eval="1" name="interval_number"/>
+			<field eval="&quot;&quot;&quot;account.invoice&quot;&quot;&quot;" name="model"/>
+		</record>
+	</data>
+</openerp>

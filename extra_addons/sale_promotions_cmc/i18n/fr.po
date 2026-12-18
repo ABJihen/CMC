@@ -1,0 +1,455 @@
+# Translation of OpenERP Server.
+# This file contains the translation of the following modules:
+#	* sale_promotions_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenERP Server 7.0-20130703-231023\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-01-02 09:14+0000\n"
+"PO-Revision-Date: 2014-01-02 09:14+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "expressions are"
+msgstr "les expressions sont"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,name:0
+msgid "Promo Name"
+msgstr "Nom Promo"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,shop:0
+msgid "Shop"
+msgstr "Magasin"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,stop_further:0
+msgid "Stop Checks"
+msgstr "Arrêtez les contrôles"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,coupon_code:0
+msgid "Coupon Code"
+msgstr "Code Coupon"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,coupon_used:0
+msgid "Number of Coupon Uses"
+msgstr "Nombre de coupon utilisé"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,uses_per_coupon:0
+msgid "Uses per Coupon"
+msgstr "Utilisation par Coupon"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,uses_per_partner:0
+msgid "Uses per Partner"
+msgstr "Utilisation par Partenaire"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,from_date:0
+msgid "From Date "
+msgstr "A partir de la date"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,to_date:0
+msgid "To Date "
+msgstr "jusqu'à la date"
+
+#. module: sale_promotions_cmc
+#: selection:promos.rules,logic:0
+msgid "All"
+msgstr "Tout"
+
+#. module: sale_promotions_cmc
+#: selection:promos.rules,logic:0
+msgid "Any"
+msgstr "Quelques"
+
+#. module: sale_promotions_cmc
+#: selection:promos.rules,expected_logic_result:0
+msgid "True"
+msgstr "Vrai"
+
+#. module: sale_promotions_cmc
+#: selection:promos.rules,expected_logic_result:0
+msgid "False"
+msgstr "Faux"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:64
+#, python-format
+msgid "greater than or equal to"
+msgstr "supérieur ou égal à"
+
+#. module: sale_promotions_cmc
+#: model:ir.actions.act_window,name:sale_promotions_cmc.act_promotion_rules
+#: model:ir.model,name:sale_promotions_cmc.model_promos_rules
+#: model:ir.ui.menu,name:sale_promotions_cmc.promos
+msgid "Promotion Rules"
+msgstr "Règles de promotion"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "Applicable Period"
+msgstr "Période applicable"
+
+#. module: sale_promotions_cmc
+#: model:ir.model,name:sale_promotions_cmc.model_promos_rules_conditions_exps
+msgid "Expressions for conditions"
+msgstr "Expressions de conditions"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,message_follower_ids:0
+#: field:promos.rules.actions,message_follower_ids:0
+#: field:promos.rules.conditions.exps,message_follower_ids:0
+msgid "Followers"
+msgstr "Abonnements"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:62
+#, python-format
+msgid "not equal to"
+msgstr "est différent de"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "Conditions"
+msgstr "Conditions"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "Description"
+msgstr "Description"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,message_unread:0
+#: field:promos.rules.actions,message_unread:0
+#: field:promos.rules.conditions.exps,message_unread:0
+msgid "Unread Messages"
+msgstr "Messages non lus"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,actions:0
+#: selection:promos.rules.conditions.exps,action_type:0
+msgid "Discount % on Sub Total"
+msgstr "%Remise sur sous-Total"
+
+#. module: sale_promotions_cmc
+#: help:promos.rules,message_unread:0
+#: help:promos.rules.actions,message_unread:0
+#: help:promos.rules.conditions.exps,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "Si elle est cochée, des nouveaux messages ont besoin de votre attention."
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,message_is_follower:0
+#: field:promos.rules.actions,message_is_follower:0
+#: field:promos.rules.conditions.exps,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Est un abonné"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:66
+#, python-format
+msgid "less than or equal to"
+msgstr "inférieur ou égal à"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "Coupon/Voucher Settings"
+msgstr "Paramètres Coupon/Voucher"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "Promotions"
+msgstr "Promotions"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,actions:0
+#: selection:promos.rules.conditions.exps,action_type:0
+msgid "Buy X get Y free"
+msgstr "Acheter X obtenir Y gratuitement"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,message_ids:0
+#: field:promos.rules.actions,message_ids:0
+#: field:promos.rules.conditions.exps,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:61
+#, python-format
+msgid "equals"
+msgstr "est égal à"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,message_summary:0
+#: field:promos.rules.actions,message_summary:0
+#: field:promos.rules.conditions.exps,message_summary:0
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:68
+#, python-format
+msgid "is not in"
+msgstr "n'est pas dans"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "Partner Categories"
+msgstr "Catégories de partenaires"
+
+#. module: sale_promotions_cmc
+#: model:ir.model,name:sale_promotions_cmc.model_promos_rules_actions
+msgid "Promotions actions"
+msgstr "Actions de promotions"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:63
+#, python-format
+msgid "greater than"
+msgstr "supérieur à"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:75
+#, python-format
+msgid "Fixed amount on Sub Total"
+msgstr "Fixer le montant à soustraire du Sous-total"
+
+#. module: sale_promotions_cmc
+#: help:promos.rules,message_ids:0
+#: help:promos.rules.actions,message_ids:0
+#: help:promos.rules.conditions.exps,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages et historique de communication"
+
+#. module: sale_promotions_cmc
+#: model:ir.model,name:sale_promotions_cmc.model_sale_order
+msgid "Sales Order"
+msgstr "Commande de ventes"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:67
+#, python-format
+msgid "is in"
+msgstr "est dans"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:65
+#, python-format
+msgid "less than"
+msgstr "moins que"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "Actions"
+msgstr "Actions"
+
+#. module: sale_promotions_cmc
+#: help:promos.rules,message_summary:0
+#: help:promos.rules.actions,message_summary:0
+#: help:promos.rules.conditions.exps,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Dit le résumé Chatter (nombre de messages, ...). Ce résumé est directement en format html pour être inséré dans une vue kanban."
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,actions:0
+#: selection:promos.rules.conditions.exps,action_type:0
+msgid "Discount % on Product"
+msgstr "%Remise sur le produit"
+
+#. module: sale_promotions_cmc
+#: code:addons/sale_promotions_cmc/models/rules.py:42
+#, python-format
+msgid "Untaxed Total"
+msgstr "Totale hors taxe"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+#: view:promos.rules.conditions.exps:0
+msgid "Expressions"
+msgstr "Expressions"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,actions:0
+#: selection:promos.rules.conditions.exps,action_type:0
+msgid "Fixed amount on Product"
+msgstr "Montant fixe à soutraire du produit"
+
+#. module: sale_promotions_cmc
+#: model:ir.model,name:sale_promotions_cmc.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Ligne de commandes de vente"
+
+#. module: sale_promotions_cmc
+#: view:promos.rules:0
+msgid "If"
+msgstr "Si"
+
+#. module: sale_promotions_cmc
+#: selection:promos.rules,attribute:0
+msgid "Product Quantity combination"
+msgstr "Combinaison Produit Quantité "
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: field:promos.rules.conditions.exps,comparator:0
+msgid "Comparator"
+msgstr "Comparateur"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: field:promos.rules.conditions.exps,value:0
+msgid "Value"
+msgstr "Valeur"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: field:promos.rules.conditions.exps,stop_further:0
+msgid "Stop further checks"
+msgstr "Arrêter contrôles supplémentaires"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: field:promos.rules.conditions.exps,attribute:0
+msgid "Attribute"
+msgstr "Attribut"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Untaxed Total"
+msgstr "Totale hors taxe"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Tax Amount"
+msgstr "Montant de taxe"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Total Amount"
+msgstr "Montant Total TTC"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Product Code in order"
+msgstr "Code produit dans l'ordre"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Product Quantity combination"
+msgstr "Combinaison Produit Quantité"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Product UnitPrice combination"
+msgstr "Combinaison Produit prix unitaire"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Product SubTotal combination"
+msgstr "Combinaison Produit Sous-Total"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Product Discount combination"
+msgstr "Combinaison Produit Remise"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Product Weight combination"
+msgstr "Combinaison Produit Poids"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Compute sub total of products"
+msgstr "Calculer Sous-total des produits"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Compute sub total excluding products"
+msgstr "Calculer Sous-total hors produits"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,attribute:0
+msgid "Custom domain expression"
+msgstr "Expression de domaine personnalisé"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "equals"
+msgstr "est égal à"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "not equal to"
+msgstr "est différent de"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "greater than"
+msgstr "supérieur à"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "greater than or equal to"
+msgstr "supérieur ou égal à"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "less than"
+msgstr "inférieur à"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "less than or equal to"
+msgstr "inférieur ou égal à"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "is in"
+msgstr "appartient à"
+
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,expressions:0
+#: selection:promos.rules.conditions.exps,comparator:0
+msgid "is not in"
+msgstr "n'appartient pas à"
+
+#. module: sale_promotions_cmc
+#: field:promos.rules,actions:0
+#: field:promos.rules.conditions.exps,product_code:0
+msgid "Product Code"
+msgstr "Code Produit"

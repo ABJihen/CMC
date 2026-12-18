@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <openerp>
+    <data>
+        <record id="view_purchase_synchro" model="ir.ui.view">
+            <field name="name">purchase.synchro.form</field>
+            <field name="model">purchase.synchro</field>
+            <field name="arch" type="xml">
+                <form string="Synchronize Purchase">
+                    <group>
+                         <group>
+                             <label string="Are you sure you want to synchronize this Purchase Order?" />
+                         </group>                       
+                    </group>
+                    <footer>
+                        <button string='Synchronize Purchase' name="purchase_synchro" type="object" class="oe_highlight" groups="purchase_synchronization.group_purchase_synchro"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+        <record id="action_purchase_synchro" model="ir.actions.act_window">
+            <field name="name">Synchronize Purchase</field>
+            <field name="res_model">purchase.synchro</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+           <field name="view_id" ref="view_purchase_synchro"/>
+           <field name="target">new</field>
+        </record>
+    </data>
+</openerp>

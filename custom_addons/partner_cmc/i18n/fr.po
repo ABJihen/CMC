@@ -1,0 +1,636 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* partner_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-12-23 15:10+0000\n"
+"PO-Revision-Date: 2019-12-23 15:10+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: partner_cmc
+#: model:ir.actions.report.xml,name:partner_cmc.action_report_print_account_partner
+msgid "\"View account customer"
+msgstr "\"View account customer"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "AUTRE"
+msgstr "AUTRE"
+
+#. module: partner_cmc
+#: model:ir.actions.act_window,name:partner_cmc.action_account_partner
+msgid "Account Partner"
+msgstr "Vue par compte collectif"
+
+#. module: partner_cmc
+#: model:ir.model,name:partner_cmc.model_account_partner
+msgid "Account partner"
+msgstr "Vue par compte collectif"
+
+#. module: partner_cmc
+#: field:res.partner,activity_segment:0
+msgid "Activity segment"
+msgstr "Segment d'activité"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "Additional Information"
+msgstr "Information Supplémentaire"
+
+#. module: partner_cmc
+#: selection:res.partner,insured:0
+msgid "Assure"
+msgstr "Assuré"
+
+#. module: partner_cmc
+#: field:res.partner,autorisation:0
+msgid "Autorisation"
+msgstr "Autorisation"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "BUREAU D’ETUDE"
+msgstr "BUREAU D’ETUDE"
+
+#. module: partner_cmc
+#: field:res.partner,belong_group:0
+msgid "Belong group"
+msgstr "appartient au groupe"
+
+#. module: partner_cmc
+#: model:res.groups,name:partner_cmc.group_belong_group
+msgid "Belong to group"
+msgstr "appartient au groupe"
+
+#. module: partner_cmc
+#: field:res.partner,bl_price:0
+msgid "Bl price"
+msgstr "Bl price"
+
+#. module: partner_cmc
+#: field:res.partner,blocked:0
+msgid "Blocked"
+msgstr "Client est bloqué"
+
+#. module: partner_cmc
+#: selection:res.partner,classification:0
+msgid "C0"
+msgstr "C0"
+
+#. module: partner_cmc
+#: selection:res.partner,classification:0
+msgid "C1"
+msgstr "C1"
+
+#. module: partner_cmc
+#: selection:res.partner,classification:0
+msgid "C2"
+msgstr "C2"
+
+#. module: partner_cmc
+#: selection:res.partner,classification:0
+msgid "C3"
+msgstr "C3"
+
+#. module: partner_cmc
+#: selection:res.partner,classification:0
+msgid "C4"
+msgstr "C4"
+
+#. module: partner_cmc
+#: selection:res.partner,classification:0
+msgid "C5"
+msgstr "C5"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "CHEMISE "
+msgstr "CHEMISE "
+
+#. module: partner_cmc
+#: view:account.partner:partner_cmc.view_account_partner
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: partner_cmc
+#: field:res.partner,capital:0
+msgid "Capital"
+msgstr "Capital"
+
+#. module: partner_cmc
+#: field:res.partner,charge_of_recovery:0
+msgid "Charge of recovery"
+msgstr "Chargé recouvrement"
+
+#. module: partner_cmc
+#: view:account.partner:partner_cmc.view_account_partner
+msgid "Choice date"
+msgstr "Choisir une date"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:60
+#, python-format
+msgid "Chèque de garantie"
+msgstr "Chèque de garantie"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:53
+#, python-format
+msgid "Chèques en coffre"
+msgstr "Chèques en coffre"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:56
+#, python-format
+msgid "Chèques impayés"
+msgstr "Chèques impayés"
+
+#. module: partner_cmc
+#: field:res.partner,classification:0
+msgid "Classification"
+msgstr "Classification"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:51
+#, python-format
+msgid "Client"
+msgstr "Client"
+
+#. module: partner_cmc
+#: field:res.partner,commercial_register:0
+msgid "Commercial register"
+msgstr "Registre commercial"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "Contact"
+msgstr "Contact"
+
+#. module: partner_cmc
+#: selection:res.partner,production_regime:0
+msgid "Contracting"
+msgstr "Co-traitance"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "Country"
+msgstr "Pays"
+
+#. module: partner_cmc
+#: field:account.partner,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: partner_cmc
+#: field:account.partner,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Credit limit"
+msgstr "Montant Assuré"
+
+#. module: partner_cmc
+#: field:res.partner,customs_code:0
+msgid "Customs code"
+msgstr "Code en douane"
+
+#. module: partner_cmc
+#: field:account.partner,date_account:0
+msgid "Date"
+msgstr "Date"
+
+#. module: partner_cmc
+#: field:res.partner,date_debut:0
+msgid "Date debut"
+msgstr "Date debut"
+
+#. module: partner_cmc
+#: field:res.partner,date_fin:0
+msgid "Date fin"
+msgstr "Date fin"
+
+#. module: partner_cmc
+#: field:res.partner,disable_bloc_purchase:0
+msgid "Disable bloc purchase"
+msgstr "Désactiver le blocage dans les achats"
+
+#. module: partner_cmc
+#: field:account.partner,display_name:0
+#: field:report.partner_cmc.report_account_partner,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: partner_cmc
+#: field:res.partner,email_purchase:0
+msgid "Email purchase"
+msgstr "Email achat/magasin"
+
+#. module: partner_cmc
+#: view:account.partner:partner_cmc.view_account_partner
+msgid "Export"
+msgstr "Export"
+
+#. module: partner_cmc
+#: selection:res.partner,production_regime:0
+msgid "Final Product"
+msgstr "Produit Fini"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_res_partner_filter_inherit
+msgid "Foreign"
+msgstr "Étranger"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_res_partner_filter_inherit
+msgid "Foreign Partners"
+msgstr "Partenaires étrangés"
+
+#. module: partner_cmc
+#: field:res.partner,group_id:0
+msgid "Group"
+msgstr "Groupe"
+
+#. module: partner_cmc
+#: field:account.partner,id:0
+#: field:report.partner_cmc.report_account_partner,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "Internal Notes"
+msgstr "Notes internes"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "JEANS"
+msgstr "JEANS"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "LINGERIE"
+msgstr "LINGERIE"
+
+#. module: partner_cmc
+#: field:account.partner,__last_update:0
+#: field:report.partner_cmc.report_account_partner,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: partner_cmc
+#: field:account.partner,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: partner_cmc
+#: field:account.partner,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_res_partner_filter_inherit
+msgid "Local"
+msgstr "Locale"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_res_partner_filter_inherit
+msgid "Local Partners"
+msgstr "Partenaires Locaux"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "MAILLE"
+msgstr "MAILLE"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:59
+#, python-format
+msgid "Montant Assuré"
+msgstr "Montant Assuré"
+
+#. module: partner_cmc
+#: field:res.partner,motif:0
+msgid "Motif"
+msgstr "Motif"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "Name"
+msgstr "Nom"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Name of customer"
+msgstr "Nom du client"
+
+#. module: partner_cmc
+#: selection:res.partner,resident:0
+msgid "Non Resident"
+msgstr "Non Resident"
+
+#. module: partner_cmc
+#: selection:res.partner,insured:0
+msgid "Non assure"
+msgstr "Non assuré"
+
+#. module: partner_cmc
+#: field:res.partner,nbr:0
+msgid "Number of Employees"
+msgstr "Nombre d'employés"
+
+#. module: partner_cmc
+#: help:res.partner,nbr:0
+msgid "Number of Employees in the company."
+msgstr "Nombre d'employés au sein du société."
+
+#. module: partner_cmc
+#: field:res.partner,nbr_machine:0
+msgid "Number of Machine"
+msgstr "Nombre de Machine"
+
+#. module: partner_cmc
+#: help:res.partner,nbr_machine:0
+msgid "Number of Machine in the company."
+msgstr "Nombre de machine au sein du société."
+
+#. module: partner_cmc
+#: field:res.partner,nbr_orders_year:0
+msgid "Number of orders / year"
+msgstr "Nombre de commande par an"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "PIECE A MANCHE"
+msgstr "PIECE A MANCHE"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "PLATFORME"
+msgstr "PLATFORME"
+
+#. module: partner_cmc
+#: model:ir.model,name:partner_cmc.model_res_partner
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: partner_cmc
+#: model:res.groups,name:partner_cmc.group_partner_activate
+msgid "Partner Activate"
+msgstr "Activer/Désactiver Client"
+
+#. module: partner_cmc
+#: model:res.groups,name:partner_cmc.group_partner_compte
+msgid "Partner collectif compte"
+msgstr "Vue par compte collectif"
+
+#. module: partner_cmc
+#: field:res.partner,partnership_agreement:0
+msgid "Partnership agreement"
+msgstr "N° agrement"
+
+#. module: partner_cmc
+#: field:res.partner,phone2:0
+msgid "Phone 2"
+msgstr "Tél. 2"
+
+#. module: partner_cmc
+#: view:account.partner:partner_cmc.view_account_partner
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: partner_cmc
+#: field:res.partner,production_regime:0
+msgid "Production regime"
+msgstr "Régime de production"
+
+#. module: partner_cmc
+#: field:res.partner,code:0
+msgid "RG"
+msgstr "RG"
+
+#. module: partner_cmc
+#: selection:res.partner,insured:0
+msgid "Refus"
+msgstr "Refus"
+
+#. module: partner_cmc
+#: field:res.partner,resident:0
+#: selection:res.partner,resident:0
+msgid "Resident"
+msgstr "Résident"
+
+#. module: partner_cmc
+#: field:res.partner,show_price_inv_currency:0
+msgid "Show price inv currency"
+msgstr "Prix facture en Devise société"
+
+#. module: partner_cmc
+#: field:res.partner,eur_digit:0
+msgid "Show EUR with 3 digits"
+msgstr "EUR 3 decimals"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:52
+#, python-format
+msgid "Solde Client"
+msgstr "Solde Client"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Solde au:"
+msgstr "Solde au:"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "State"
+msgstr "État"
+
+#. module: partner_cmc
+#: field:res.partner,insured:0
+msgid "Status"
+msgstr "Assuré"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "Street..."
+msgstr "Rue..."
+
+#. module: partner_cmc
+#: selection:res.partner,production_regime:0
+msgid "Subcontracting"
+msgstr "Sou-traitance"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "Supplier reference"
+msgstr "Référence fournisseur"
+
+#. module: partner_cmc
+#: selection:res.partner,insured:0
+msgid "Suspendu"
+msgstr "Suspendu"
+
+#. module: partner_cmc
+#: field:res.partner,tax_number:0
+msgid "Tax Number"
+msgstr "Matricule fiscale"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/partner_cmc.py:147
+#, python-format
+msgid "The customs_code of the partner must be unique !"
+msgstr "Le code en douane doit être unique !"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/partner_cmc.py:138
+#, python-format
+msgid "The name of the partner must be unique !"
+msgstr "Le nom du partenaire doit être unique !"
+
+#. module: partner_cmc
+#: help:res.partner,code:0
+msgid "The state code in max. three chars."
+msgstr "The state code in max. three chars."
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:61
+#, python-format
+msgid "Total Couverture"
+msgstr "Total Couverture"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Total Due"
+msgstr "Total Engagement"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:58
+#, python-format
+msgid "Total Engagement"
+msgstr "Total Engagement"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Total compte cheque"
+msgstr "Chèques en coffre"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Total compte cheque impayed"
+msgstr "Chèques impayés"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Total compte customer"
+msgstr "Solde Client"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Total compte traite"
+msgstr "Traites en coffre"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Total compte traite escompte"
+msgstr "Traites à l'escompte"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Total compte traite impayed"
+msgstr "Traites Impayés"
+
+#. module: partner_cmc
+#: field:res.partner,total_covert:0
+#: view:website:partner_cmc.report_account_partner
+msgid "Total couvert"
+msgstr "Total Couverture"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:57
+#, python-format
+msgid "Traites Impayés"
+msgstr "Traites Impayés"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:54
+#, python-format
+msgid "Traites en coffre"
+msgstr "Traites en coffre"
+
+#. module: partner_cmc
+#: code:addons/partner_cmc/report/report_account_partner_xls.py:55
+#, python-format
+msgid "Traites à l'escompte"
+msgstr "Traites à l'escompte"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "Tunis le:"
+msgstr "Tunis le:"
+
+#. module: partner_cmc
+#: selection:res.partner,activity_segment:0
+msgid "VETTEMENT TRAVAIL"
+msgstr "VETTEMENT TRAVAIL"
+
+#. module: partner_cmc
+#: model:ir.actions.report.xml,name:partner_cmc.action_report_account_partner
+msgid "View account customer"
+msgstr "Vue par compte collectif"
+
+#. module: partner_cmc
+#: view:website:partner_cmc.report_account_partner
+msgid "View compte customer"
+msgstr "Vue par compte collectif"
+
+#. module: partner_cmc
+#: field:res.partner,warranty_check:0
+#: view:website:partner_cmc.report_account_partner
+msgid "Warranty check"
+msgstr "Chèque de garantie"
+
+#. module: partner_cmc
+#: view:account.partner:partner_cmc.view_account_partner
+msgid "account Partner"
+msgstr "Vue par compte collectif"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "e.g. +32.81.81.37.00"
+msgstr "e.g. +32.81.81.37.00"
+
+#. module: partner_cmc
+#: field:res.partner,name_etiquette:0
+msgid "name partner"
+msgstr "Nom partenaire"
+
+#. module: partner_cmc
+#: view:res.partner:partner_cmc.view_partner_form1
+msgid "number_employees"
+msgstr "Nombre d'employées "
+
+#. module: partner_cmc
+#: view:account.partner:partner_cmc.view_account_partner
+msgid "or"
+msgstr "or"
+
+#. module: partner_cmc
+#: model:ir.actions.act_window,name:partner_cmc.action_partner_form1
+msgid "res.partner"
+msgstr "Partenaire"
+
+#. module: partner_cmc
+#: field:res.partner,etiquette:0
+msgid "tag partner"
+msgstr "Etiquette partenaire"
+

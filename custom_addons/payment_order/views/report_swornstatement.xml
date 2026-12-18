@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+    <template id="style">
+
+</template>
+<template id="report_sworn_statement_document">
+    <t t-call="payment_order.swornstatment">
+    <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+    <div class="page">
+        <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <p class="p_annexe">ANNEXE1</p>
+        <br/><br/>
+        <h3 class="h3_s">DECLARATION SUR L'HONNEUR </h3>
+        <br/><br/>
+        <p class="p_style">Je soussigné Ms <span t-field="o.user_id"/>
+        titulaire de la carte d'identité nationale N° <span t-field="o.employee_id.cin_id"/> du <span t-field="o.employee_id.issue_date"/>
+        agissant en qualité de <span t-field="o.employee_id.parent_id"/>
+        de la société <span t-field="o.company_id"/>
+        matricule fiscale N° <span  t-field="o.company_id.vat"/>
+        déclare par la présente que la société ne dispose pas de disponibilité dans ses
+        comptes professionnels en devises ouverts sur les livres des Intermédiaires
+        Agréés permettant l'exécution de la présente opération.
+        </p>
+        <br/>
+        <p class="p_style">Fournisseur: <span t-field="o.partner_id"/></p>
+        <p class="p_style">Montant:  <span t-field="o.total"/></p>
+        <br/><br/><br/>
+        <p class="p2">Date, cachet et signature</p>
+        <p class="p2"> Tunis le <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p>
+        <br/><br/><br/><br/><br/>
+        <p class="p3">Date, cachet et signature</p>
+        <p class="p3">de l'Intermédiaire Agréé</p>
+
+    </div>
+    </t>
+</template>
+<template id="report_sworn_statement">
+    <t t-call="payment_order.swornstatment">
+        <t t-foreach="docs" t-as="o">
+            <t t-call="payment_order.report_sworn_statement_document"/>
+            <link rel='stylesheet' href="/payment_order/static/src/css/transfer_order.css"/>
+        </t>
+    </t>
+</template>
+
+</data>
+</openerp>

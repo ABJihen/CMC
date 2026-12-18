@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_aged_open_invoices_report_xls_aged_open_invoices_report_xls,aged_open_invoices_report_xls.aged_open_invoices_report_xls,model_aged_open_invoices_report_xls_aged_open_invoices_report_xls,,1,0,0,0

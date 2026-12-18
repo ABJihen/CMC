@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+<!-- Turnover By Month -->   
+
+        <record id="view_report_voucher_titre_tree" model="ir.ui.view">
+            <field name="name">report.voucher.titre.tree</field>
+            <field name="model">report.voucher.titre</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Report Titre Voucher" >
+		            <field name="date"/>
+		            <field name="partner_id" string="Partner"/>
+		            <field name="voucher_id" string="Voucher"/>
+		            <field name="journal_id" invisible="1" />
+		            <field name="amount" />
+		            <field name="voucher_currency" />
+		            
+		            <field name="invoice_id" string="Invoice"/>
+                    <field name="invoice_date" />
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>                  
+                    <field name="amount_total" sum="total"/>
+                    <field name="cc_amount_total" sum="cctotal"/>    
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_voucher_titre_filter" model="ir.ui.view">
+            <field name="name">report.voucher.titre.select</field>
+            <field name="model">report.voucher.titre</field>
+            <field name="arch" type="xml">
+                <search string="Search">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="date"/>
+                        <field name="journal_id"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="journal_id" string="Journal" icon="terp-go-month" context="{'group_by':'journal_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+    
+
+
+</data>
+</openerp>

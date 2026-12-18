@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_technical_intervention,access.technical.intervention,model_technical_intervention,base.group_user,1,1,1,1
+access_type_intervention,access.type.intervention,model_type_intervention,base.group_user,1,1,1,1
+access_nature_intervention,access.nature.intervention,model_nature_intervention,base.group_user,1,1,1,1
+access_raison_intervention,access.raison.intervention,model_raison_intervention,base.group_user,1,1,1,1
+access_date_details,access.date.details,model_date_details,base.group_user,1,1,1,1
+access_intervention_book,access.intervention.book,model_intervention_book,sav_cmc.group_intervention_book,1,1,1,1

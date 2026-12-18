@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_slip_sent"
+            model="invoice.slip"
+            string="Bordereau Envoi"
+            report_type="qweb-pdf"
+            name="accounting_third.report_slipsent"
+            attachment_use="False"
+            file="accounting_third.report_slipsent"
+        />
+
+        
+     
+      <record id="paperformat_slip" model="report.paperformat">
+	  <field name="name">Slip Sent</field>
+	  <field name="default" eval="True"/>
+	 
+      </record>
+
+     
+      <record id="accounting_third.action_report_slip_sent" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="accounting_third.paperformat_slip" />
+     </record>
+     
+     
+     <report 
+            id="action_report_slip_approved"
+            model="invoice.slip"
+            string="SLIP APPROVED"
+            report_type="qweb-pdf"
+            name="accounting_third.report_slipapproved"
+            attachment_use="False"
+            file="accounting_third.report_slipapproved"
+        />
+
+        
+     
+      <record id="paperformat_approved" model="report.paperformat">
+	  <field name="name">Slip Approved</field>
+	  <field name="default" eval="True"/>
+	 
+      </record>
+
+     
+      <record id="accounting_third.action_report_slip_approved" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="accounting_third.paperformat_approved" />
+     </record>
+     
+     
+     
+
+
+        <report
+            id="action_report_outstandingsupplier"
+            model="account_invoice"
+            string="Outstanding supplier"
+            report_type="qweb-pdf"
+            name="accounting_third.report_outstandingsupplier"
+            attachment_use="False"
+            file="accounting_third.report_outstandingsupplier"
+        />
+
+
+
+      <record id="paperformat_outstandingsupplier" model="report.paperformat">
+	  <field name="name">Outstanding supplier</field>
+	  <field name="default" eval="True"/>
+
+      </record>
+
+
+      <record id="accounting_third.action_report_outstandingsupplier" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="accounting_third.paperformat_outstandingsupplier" />
+     </record>
+
+     
+     
+    </data>
+</openerp> 
+ 

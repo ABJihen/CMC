@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<openerp>
+	<data noupdate="1">
+        <record  id="parameter3" model="ir.config_parameter">
+               <field name="key">id.compte.cheque</field>
+               <field name="value">531200</field>
+            </record>
+        <record  id="parameter4" model="ir.config_parameter">
+               <field name="key">id.compte.cheque.impayed</field>
+               <field name="value">531290</field>
+            </record>
+        <record  id="parameter34" model="ir.config_parameter">
+               <field name="key">id.compte.cheque.eur</field>
+               <field name="value">531250</field>
+            </record>
+        <record  id="parameter43" model="ir.config_parameter">
+               <field name="key">id.compte.cheque.impayed.eur</field>
+               <field name="value">531295</field>
+            </record>
+        <record  id="parameter5" model="ir.config_parameter">
+               <field name="key">id.compte.traite</field>
+               <field name="value">413000</field>
+            </record>
+        <record  id="parameter6" model="ir.config_parameter">
+               <field name="key">id.compte.traite.impayed</field>
+               <field name="value">413900</field>
+            </record>
+        <record  id="parameter7" model="ir.config_parameter">
+               <field name="key">id.compte.traite.escompte</field>
+               <field name="value">531400</field>
+            </record>
+    </data>
+</openerp>

@@ -1,0 +1,55 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* product_weight_search
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-04-28 12:55+0000\n"
+"PO-Revision-Date: 2021-04-28 12:55+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_weight_search
+#: view:product.weight.search.wizard:product_weight_search.product_weight_search_wizard_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: product_weight_search
+#: field:product.weight.search.wizard,weight:0
+msgid "Poids"
+msgstr "Poids"
+
+#. module: product_weight_search
+#: field:product.weight.search.wizard,class_id:0
+msgid "Class"
+msgstr "Classe"
+
+#. module: product_weight_search
+#: field:product.weight.search.wizard,categ_id:0
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: product_weight_search
+#: model:ir.model,name:product_weight_search.model_product_weight_search_wizard
+msgid "Product Search By Weight Wizard"
+msgstr "Product Search By Weight Wizard"
+
+#. module: product_weight_search
+#: code:addons/product_weight_search/wizard/product_weight_search_wizard.py:72
+#: model:ir.actions.act_window,name:product_weight_search.product_weight_search_wizard_act_window
+#: model:ir.ui.menu,name:product_weight_search.menu_action_product_weight_search_wizard
+#, python-format
+msgid "Recherche Article Par Poids"
+msgstr "Recherche Article Par Poids"
+
+#. module: product_weight_search
+#: view:product.weight.search.wizard:product_weight_search.product_weight_search_wizard_view
+msgid "Search"
+msgstr "Recherche"
+

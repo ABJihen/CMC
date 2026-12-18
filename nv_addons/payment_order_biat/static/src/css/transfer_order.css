@@ -1,0 +1,365 @@
+ /* style header */
+
+ .table_img{
+ margin-top:5px
+ }
+.td_img{
+     width:60%;
+        color: darkred;
+        font-weight: bold;
+        text-align: center;
+        height: 130px;
+        vertical-align: middle;
+}
+        .table_header{
+        margin: 30px;
+        }
+        .td_header{
+        width:60%;
+        border: 6px double black;
+        color: darkred;
+        font-weight: bold;
+        text-align: center;
+        height: 130px;
+        vertical-align: middle;
+        }
+        .td2_header{
+        width:40%;
+        font-weight: bold;
+        text-align: center;
+        vertical-align: bottom;
+        height: 50px;
+        }
+        .td3_header{
+        width:40%;
+        font-weight: bold;
+        text-align: center;
+        vertical-align: middle;
+        height: 50px;
+        text-decoration: underline;
+        }
+        .th_header{
+        width:40%;
+        border: 4px double black;
+        text-align:center;
+        height: 70px;
+        vertical-align: middle;
+        font-size: 20px;
+        }
+ /* style footer*/
+        .table_footer{
+        width:30%;
+        border: 6px double black;
+        font-weight: bold;
+        margin-bottom: 200px;
+        bottom: 1000px;}
+        .th_footer{
+        width:40%;
+        border: 4px double black;
+        text-align:center;
+        height: 70px;
+        vertical-align: middle;}
+
+ /* style body */
+ /* Create a custom checkbox */
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background-color: #eee;
+        }
+    /* table payment */
+       .table_payment{
+        width:90%;
+        height: 20px;
+        border: none;
+        }
+        .td_payment_checkbox{
+        border: none;
+        width:15%;}
+
+        .td_payment{
+        font-size: 20px;
+        width:25%;
+        text-align:left;
+        border: none;
+        }
+        .td_payment2{
+        text-align:left;
+        border: none;}
+    /* table company */
+    .table_company{
+    width:100%;
+    border-collapse: collapse;
+    border: 1px solid black;
+    font-size: 20px;
+    }
+
+    .th_company{
+    border: 1px solid black;
+    font-size: 20px;
+    text-align:center;
+    height: 50px;
+    vertical-align: middle;}
+    span_company{
+    text-decoration: underline;
+    }
+
+    .td_company{
+    border: 1px solid black;
+    font-size: 20px;
+    text-align:center;
+    }
+    .style_p{
+    font-size: 20px;
+    }
+    /* table devise*/
+    .table_dev{
+    width:40%;
+    height:30%;
+    border: 4px solid black;
+    right: 30px;
+    }
+    .th_dev{
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    text-align: center;
+    font-weight: bold;
+    font-size:20px;
+    vertical-align: middle;
+    }
+    .td_dev{
+    border: 2px solid black;
+    text-align:center;
+    font-weight: bold;
+    font-size:20px;
+    vertical-align: middle;
+    }
+    .tab_body{
+    width:100%;
+    font-size: 20px;
+    font-weight: bold;
+
+    }
+    .td_body{
+    width:30%;
+    text-decoration: underline;
+    font-size: 20px;
+    font-weight: bold;
+    border:none;
+
+
+    }
+    .td_body2{
+    font-size: 20px;
+    font-weight: bold;
+    border:none;
+    text-transform: capitalize;
+    }
+    .h4_style{
+    text-decoration: underline;
+    font-size: 20px;
+    }
+    .h4_gerant{
+        text-decoration: underline;
+    }
+    /* css statement */
+    .h1_header{
+    text-align:center;
+    font-weight:border;
+    font-size:20px;
+    }
+    .tab1{
+    width=100%;
+    height=50%;
+    }
+    .td1{
+    width=40%;
+    }
+    .td2{
+    width:90%;
+    font-width:border;
+    font-size:20px;
+    text-align:center;
+    vertical-align: middle;
+    }
+    .p_style{
+    font-size:20px;
+    }
+    .p2{
+    font-size:20px;
+    font-width:border;
+    text-align:right;
+    }
+    .p3{
+    font-size:20px;
+    font-width:border;
+    }
+    /* css financial currency*/
+    .p_header_f{
+    position: fixed;
+    top:20px;
+    right: 5px;
+    text-align:right;
+    text-width:bold;
+    text-size:70%;
+    }
+    .h1_f{
+    text-width:bold;
+
+    text-align:left;
+    }
+    .h2_f{
+
+    text-align:left;
+    }
+    .h1_title{
+    text-width:bold;
+    text-decoration: underline;
+
+    text-align:center;
+    }
+    .p_style_f{
+    text-width:bold;
+    text-size:20px;
+    }
+    .p2_style_f{
+    text-width:bold;
+    text-size:20px;
+    margin-left:5%;
+    }
+    .p_f{
+    text-size:70px;
+    }
+    .h3_f{
+    text-decoration: underline;
+    text-align:right;
+    text-width:bold;
+    font-size:20px
+    }
+    .table_f{
+    width:100%;
+    border: 1px solid black;
+    align:center;
+    }
+    .tr_f{
+    width:25%;
+    font-size:20px;
+    border: 1px solid black;
+
+    }
+    .td_f{
+    width:25%;
+    font-size:20px;
+    border: 1px solid black;
+    text-align:center;
+    }
+    .th_f{
+      width:25%;
+    font-size:20px;
+    border: 1px solid black;
+    text-align:center;
+    }
+    .li{
+    font-weight:bold;
+    margin-left: 30px;}
+    .h3_s{
+    text-align:center;
+    text-width:bold;
+    }
+    .p_annexe{
+    text-align:right;
+    margin-right: 10px;
+    }
+    .h3_tech_header{
+        text-decoration: underline;
+        text-align:center;
+        text-width:bold;
+    }
+    .p_tech_header{
+        font-size:20px;
+        text-decoration: underline;
+    }
+    .h33_tech_header{
+        text-align:right;
+        margin-right: 25%;
+        font-weight:bold;
+
+    }
+    /* technique file*/
+.table{
+width:100%;
+}
+.td_1{
+width:30%;
+}
+.td_n3{
+border-bottom:1px solid;
+border-right:1px solid;
+border-left:1px solid;
+width:10px;
+height:10px;
+
+}
+.td_n3_1{
+border-style: none ;
+width:15px;
+height:10px;
+}
+.p_footer_tech{
+text-align:center;
+font-size:20px;
+}
+.td_n3_2{
+border-style: none ;
+}
+.td_1_tab_tech{
+border-width:2px;
+border-style:dashed;
+
+
+}
+.p_1_tech{
+text-decoration: underline;
+text-width:bold;
+font-size:25px;
+
+}
+.p_lay_header{
+text-width:bold;
+font-size:20px;
+
+}
+.p_2_tech{
+font-size:20px;
+}
+.td_t_2{
+font-size:20px;
+}
+.tab_n3{
+width:80%;
+}
+.tab_n3_1{
+width:80%;
+}
+.tab_n3_2{
+width:10%;
+}
+.tab_n3_3{
+width:70%;
+}
+.tab_n3_4{
+width:50%;
+}
+.tab_n3_5{
+width:100%;
+}
+.tr_tab{
+border:none;
+}
+.p_vat{
+text-width:bold;
+}

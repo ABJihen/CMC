@@ -1,0 +1,449 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* transit_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-02-13 08:00+0000\n"
+"PO-Revision-Date: 2019-02-13 08:00+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Amount"
+msgstr "Montant"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: transit_cmc
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:94
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:242
+#: view:code.ngp:transit_cmc.code_ngp_tree_view
+#: view:code.ngp:transit_cmc.view_code_ngp_form
+#: field:code.ngp,code_ngp:0
+#: model:ir.actions.act_window,name:transit_cmc.action_code_ngp
+#: model:ir.ui.menu,name:transit_cmc.menu_code_ngp
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+#, python-format
+msgid "Code NGP"
+msgstr "Code NGP"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Comparative report :"
+msgstr "État comparatif :"
+
+#. module: transit_cmc
+#: model:ir.actions.report.xml,name:transit_cmc.action_comparative_report
+msgid "Comparative_report"
+msgstr "Comparative_report"
+
+#. module: transit_cmc
+#: field:account.transit,create_uid:0
+#: field:code.ngp,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: transit_cmc
+#: field:account.transit,create_date:0
+#: field:code.ngp,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Customer :"
+msgstr "Client :"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "DELIVERY MODE: CF"
+msgstr "MODE LIVRAISON= CF"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Date"
+msgstr "Date de souscription"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Date invoice"
+msgstr "Date facture"
+
+#. module: transit_cmc
+#: help:code.ngp,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date de dernier message envoyé pour cet objet."
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Dated:"
+msgstr "Date Du:"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Designation Article"
+msgstr "Désignation Article"
+
+#. module: transit_cmc
+#: field:account.transit,display_name:0
+#: field:code.ngp,display_name:0
+#: field:report.transit_cmc.comparative_report_template,display_name:0
+#: field:report.transit_cmc.report_factureglobalepartner,display_name:0
+#: field:report.transit_cmc.report_factureglobaletransit,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Ecart"
+msgstr "Ecarts"
+
+#. module: transit_cmc
+#: model:ir.model,name:transit_cmc.model_code_ngp
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "Export Excel"
+msgstr "Exporter En Excel"
+
+#. module: transit_cmc
+#: model:ir.actions.report.xml,name:transit_cmc.action_report_facture_globale_transit
+msgid "Facture Globale"
+msgstr "Facture Globale"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "Filters"
+msgstr "Filtres"
+
+#. module: transit_cmc
+#: field:code.ngp,message_follower_ids:0
+msgid "Followers"
+msgstr "Abonnées"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "From :"
+msgstr "Du :"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "GROSS WEIGHT:"
+msgstr "POIDS BRUT="
+
+#. module: transit_cmc
+#: help:code.ngp,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: transit_cmc
+#: field:account.transit,id:0
+#: field:code.ngp,id:0
+#: field:report.transit_cmc.comparative_report_template,id:0
+#: field:report.transit_cmc.report_factureglobalepartner,id:0
+#: field:report.transit_cmc.report_factureglobaletransit,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: transit_cmc
+#: help:code.ngp,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: transit_cmc
+#: field:account.transit,invoice_id:0
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: transit_cmc
+#: model:ir.actions.act_window,name:transit_cmc.action_transit
+#: model:ir.ui.menu,name:transit_cmc.menu_facture_globale
+msgid "Invoice Globale"
+msgstr "Facture Globale"
+
+#. module: transit_cmc
+#: model:ir.actions.report.xml,name:transit_cmc.action_report_facture_globale_partner
+msgid "Invoice Globale Per Partner"
+msgstr "Facture Globale Par client"
+
+#. module: transit_cmc
+#: field:code.ngp,message_is_follower:0
+msgid "Is a Follower"
+msgstr "suivi par"
+
+#. module: transit_cmc
+#: field:code.ngp,message_last_post:0
+msgid "Last Message Date"
+msgstr "Date de dernier message"
+
+#. module: transit_cmc
+#: field:account.transit,__last_update:0
+#: field:code.ngp,__last_update:0
+#: field:report.transit_cmc.comparative_report_template,__last_update:0
+#: field:report.transit_cmc.report_factureglobalepartner,__last_update:0
+#: field:report.transit_cmc.report_factureglobaletransit,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: transit_cmc
+#: field:account.transit,write_uid:0
+#: field:code.ngp,write_uid:0
+msgid "Last Updated by"
+msgstr "Derniére mise à jour par"
+
+#. module: transit_cmc
+#: field:account.transit,write_date:0
+#: field:code.ngp,write_date:0
+msgid "Last Updated on"
+msgstr "Derniére mise à jour en"
+
+#. module: transit_cmc
+#: field:code.ngp,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: transit_cmc
+#: help:code.ngp,message_ids:0
+msgid "Messages and communication history"
+msgstr "Historique messages et communication"
+
+#. module: transit_cmc
+#: field:code.ngp,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Non resident"
+msgstr "Non résident"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Not Resident"
+msgstr "Non Résident"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Number"
+msgstr "Nombre"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "PARCEL NUMBER:"
+msgstr "NBRE COLIS="
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "PAYMENT: VIREMENT BANCAIRE A VUE"
+msgstr "PAIEMENT= VIREMENT BANCAIRE A VUE"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "PU (EUR)"
+msgstr "PU (EUR)"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "PU (TND)"
+msgstr "PU (TND)"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Partner :"
+msgstr "Client :"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "Print Comparative report"
+msgstr "Imprimer état comparatif"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "Print Invoice Per Partner"
+msgstr "Imprimer Facture Global Par Client"
+
+#. module: transit_cmc
+#: field:code.ngp,categ_id:0
+msgid "Product Category"
+msgstr "Catégorie de produit"
+
+#. module: transit_cmc
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:95
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:243
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+#, python-format
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Region:"
+msgstr "Région:"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "Report"
+msgstr "Report"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Resident"
+msgstr "Résident"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "STOPPED THIS BILL IN THE SUM OF:"
+msgstr "ARRÊTÉE LA PRÉSENTE FACTURE À LA SOMME DE:"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "State :"
+msgstr "Région :"
+
+#. module: transit_cmc
+#: field:code.ngp,message_summary:0
+msgid "Summary"
+msgstr "Conclusion"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "TOTAL DISCOUNT:"
+msgstr "TOTAL REMISE="
+
+#. module: transit_cmc
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:93
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:241
+#, python-format
+msgid "Title NGP"
+msgstr "Intitulé NGP"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "To:"
+msgstr "Au: "
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Total Bl"
+msgstr "Total Bl"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Total inv"
+msgstr "Total factures"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Total:"
+msgstr "Total :"
+
+#. module: transit_cmc
+#: model:ir.ui.menu,name:transit_cmc.menu_finance_transit
+msgid "Transit"
+msgstr "Transit"
+
+#. module: transit_cmc
+#: model:res.groups,name:transit_cmc.group_transit_user_cmc
+msgid "Transit User"
+msgstr "Transit User"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.comparative_report_template
+msgid "Type"
+msgstr "Type"
+
+#. module: transit_cmc
+#: field:code.ngp,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Until :"
+msgstr "Au :"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Value (EUR)"
+msgstr "Valeur (EUR)"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "Value (TND)"
+msgstr "Valeur (TND)"
+
+#. module: transit_cmc
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:96
+#, python-format
+msgid "Value compagny currency"
+msgstr "Valeur TND"
+
+#. module: transit_cmc
+#: code:addons/transit_cmc/report/invoiceGlobalXLS.py:244
+#, python-format
+msgid "Value invoice currency"
+msgstr "Value EUR"
+
+#. module: transit_cmc
+#: view:website:transit_cmc.report_factureglobalepartner
+#: view:website:transit_cmc.report_factureglobaletransit
+msgid "WEIGHT (KG)"
+msgstr "Poids (KG)"
+
+#. module: transit_cmc
+#: field:code.ngp,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: transit_cmc
+#: help:code.ngp,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+
+#. module: transit_cmc
+#: view:account.transit:transit_cmc.account_transit_view
+msgid "or"
+msgstr "ou"
+

@@ -1,0 +1,193 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* report_qweb_purchase_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-11-15 15:38+0000\n"
+"PO-Revision-Date: 2016-11-15 15:38+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: report_qweb_purchase_cmc
+#: code:addons/report_qweb_purchase_cmc/report/instanceXLS.py:87
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+#, python-format
+msgid "Article"
+msgstr "Article"
+
+#. module: report_qweb_purchase_cmc
+#: model:ir.actions.report.xml,name:report_qweb_purchase_cmc.action_report_instance_cmc
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+msgid "Card Balance"
+msgstr "Fiche Instance"
+
+#. module: report_qweb_purchase_cmc
+#: model:res.groups,name:report_qweb_purchase_cmc.group_instance_xls
+msgid "Card Balance XLS"
+msgstr "Fiche Instance en XLS"
+
+#. module: report_qweb_purchase_cmc
+#: model:ir.actions.report.xml,name:report_qweb_purchase_cmc.action_report_fiche_ecart_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Card Gap"
+msgstr "Fiche Écart"
+
+#. module: report_qweb_purchase_cmc
+#: model:ir.actions.report.xml,name:report_qweb_purchase_cmc.action_report_ecart_order_cmc
+msgid "Card Gap Order"
+msgstr "Fiche Écart BC"
+
+#. module: report_qweb_purchase_cmc
+#: code:addons/report_qweb_purchase_cmc/report/instanceXLS.py:86
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+#, python-format
+msgid "Customer"
+msgstr "Client"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "DESIGNATION"
+msgstr "DÉSIGNATION"
+
+#. module: report_qweb_purchase_cmc
+#: code:addons/report_qweb_purchase_cmc/report/instanceXLS.py:85
+#, python-format
+msgid "Date"
+msgstr "Date"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+msgid "Date Balance"
+msgstr "Date Instance"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+msgid "Date Card Balance"
+msgstr "Date de la fiche instance"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Date Card Gap"
+msgstr "Date Fiche Écart"
+
+#. module: report_qweb_purchase_cmc
+#: view:account.invoice:report_qweb_purchase_cmc.view_account_inherit_form1
+msgid "Export Excel Card Balance"
+msgstr "Export Fiche Instance en Excel"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "GAP"
+msgstr "ÉCART"
+
+#. module: report_qweb_purchase_cmc
+#: field:report.report_qweb_purchase_cmc.report_ecartordercmc,id:0
+#: field:report.report_qweb_purchase_cmc.report_ficheecartcmc,id:0
+#: field:report.report_qweb_purchase_cmc.report_instancecmc,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: report_qweb_purchase_cmc
+#: model:ir.model,name:report_qweb_purchase_cmc.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Name 1"
+msgstr "Nom 1"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Name 2"
+msgstr "Nom 2"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+msgid "Num Balance"
+msgstr "Num Instance"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+msgid "Num Invoice"
+msgstr "N° de Facture"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+msgid "Num incoming ship"
+msgstr "N° du bon de réception"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Num invoice"
+msgstr "Num Facture"
+
+#. module: report_qweb_purchase_cmc
+#: code:addons/report_qweb_purchase_cmc/report/instanceXLS.py:84
+#, python-format
+msgid "Number"
+msgstr "Numéro"
+
+#. module: report_qweb_purchase_cmc
+#: code:addons/report_qweb_purchase_cmc/report/instanceXLS.py:88
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+#, python-format
+msgid "Q.CMDEE"
+msgstr "Q.CMDEE"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Q.CONST"
+msgstr "Q.CONST"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Q.Invoice"
+msgstr "Q.FACT"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "REFERENCE"
+msgstr "RÉFÉRENCE"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Supllier"
+msgstr "Fournisseur"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_instancecmc
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "The list of Good Reception:"
+msgstr "La liste des Bon de Reception:"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ecartordercmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Unit"
+msgstr "Unité"
+
+#. module: report_qweb_purchase_cmc
+#: view:website:report_qweb_purchase_cmc.report_ficheecartcmc
+msgid "Positive GAP"
+msgstr "ÉCART POSITIF"

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+    
+    	 <record id="report_voucher_titre_wizard_form_view" model="ir.ui.view">
+            <field name="name">report.voucher.titre.wizard.form</field>
+            <field name="model">report.voucher.titre.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Report" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+<act_window name="Report Titre Voucher"
+            res_model="report.voucher.titre.wizard"
+            src_model="report.voucher.titre"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_voucher_wizard_act_window"/>		
+                
+               
+ <menuitem action="report_voucher_wizard_act_window" id="menu_action_voucher" name="Voucher Reporting" sequence="11" parent="account.menu_finance_reporting" groups="accounting_reporting.group_customer_turnover"/>
+                
+
+
+         
+		
+
+    </data>
+</openerp>

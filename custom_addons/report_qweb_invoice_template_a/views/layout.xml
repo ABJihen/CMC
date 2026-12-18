@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style_invoice">  
+  			table, td, div {
+			    font-family: Helvetica Neue,Helvetica,Arial,sans-serif; 
+			    font-size: 17px; 
+			    font-style: normal;
+                            margin:0;
+			            }
+			.header {
+				margin:0;				
+			        }
+			table {
+                           
+                            table-layout:fixed; 
+              
+                            }
+			td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                           #     overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }  
+</template>
+
+<!--layout HEADEAR and fOOTER for Invoice -->
+<template id="layout_invoice">
+<t t-name="report_qweb_invoice_template_a.invoice">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="report_qweb_invoice_template_a.layout_header_invoice"/> 
+    <t t-raw="0"/> 
+  <t t-call="report_qweb_invoice_template_a.layout_footer_invoice"/> 
+</t>
+</template>
+
+<!--layout HEADEAR Invoice-->
+<template id="layout_header_invoice">
+<t t-name="report_qweb_invoice_template_a.layout_header_invoice">
+   <div class="header"> 
+             <style type="text/css">
+		      <t t-call="report_qweb_invoice_template_a.style_invoice"/>
+	       </style>
+               <table width="100%">
+			        <tr>
+                                    <td width="50%"></td>
+                                    <td width="34%"></td>
+                                    <td style="text-align:center;vertical-align:bottom;width=16%">
+				      <span t-esc="formatLang(o.date_invoice,date=True)"/>      
+                                    </td>
+                                </tr>
+                </table>
+                     <br/>
+                <table width="100%">			          
+                               <tr>
+                                    <td width="62%"></td>
+                                    <td style="text-align:center; width=38%">                                                                        
+					  <span t-field="o.number"/>
+					  <span t-if="o.partner_id.resident == 'R'"> R</span>
+					  <span t-if="o.partner_id.resident == 'N'"> N</span><br/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align:center;vertical-align:bottom;width=54%"></td>
+                                    <td width="46%" class="td_f10" style="text-align:center;">                                  
+				      <span t-field="o.partner_id.name"/><br />
+				      <span t-field="o.partner_id.street"/> <span t-field="o.partner_id.city"/><br />
+				      <span t-field="o.partner_id.state_id.code"/> <span t-field="o.partner_id.state_id.name"/> <span t-field="o.partner_id.zip"/><br />                                   
+                                        <span t-if="o.partner_id.tax_number">
+					  M.F<span t-field="o.partner_id.tax_number"/>
+                                        </span>
+					<span t-if="not o.partner_id.tax_number">
+                                            <br />
+                                        </span>
+                                    </td>
+                                </tr>
+                 </table>
+                 <table width="100%">			          
+                                <tr>
+                                    <td style="text-align:center;width=10%"></td>
+                                    <td style="text-align:left;width=45%">                                        
+                                        <span t-if="o.partner_id.customs_code">
+					  <span t-field="o.partner_id.customs_code"/>
+					</span>
+				    </td>
+                                    <td style="text-align:left;width=15%">
+                                        Page: <span class="page"></span> / <span class="topage"></span> 
+                                    </td>
+                                    <td width="30%" style="text-align:center;"></td>
+                                    <td></td>
+                                </tr>
+                 </table>           		                    
+   </div>
+</t>
+</template>
+
+
+<!--layout FOOTER Invoice-->
+<template id="layout_footer_invoice">
+<t t-name="report_qweb_invoice_template_a.layout_footer_invoice">
+    <div class="footer">
+             <style type="text/css">
+		      <t t-call="report_qweb_invoice_template_a.style_invoice"/>
+	       </style>
+                <script>
+				  window.onload = function() {
+				      var vars = {};
+				      var x = document.location.search.substring(1).split('&amp;');
+				      for (var i in x) {
+				          var z = x[i].split('=', 2);
+				          vars[z[0]] = unescape(z[1]);
+				      }
+				      //if current page number == last page number
+				      if (vars['page'] != vars['topage']) {
+					document.getElementById('body').innerHTML = "<div></div>";
+				      }
+				  };
+                </script> 
+		<div id="body">
+                        <table  width=" 100%">      
+                                    <tr>
+				          <td width="50%" style="text-align:center;"><span t-esc="o.amount_to_text"/></td>
+                                          <td width="13%"></td>
+					  <td width="22%">TOTAL <span t-field="o.currency_id.name"/></td>
+					  <td width="3%">:</td>
+					  <span t-if="(o.type=='out_invoice')">
+					    <td width="12%"><span t-esc="formatLang(o.amount_total, digits=2)"/></td>
+					  </span>
+					  <span t-if="(o.type=='out_refund')">
+					    <td width="12%"><span t-esc="formatLang(-1 * o.amount_total, digits=2)"/></td>
+					  </span>
+				      </tr>
+				      <tr>
+					<td width="50%" style="text-align:center;">
+                        <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">
+                            <span t-esc="o.cc_amount_to_text"/>
+                        </span>
+
+                    </td>
+                                          <td width="13%"></td>
+					  <td width="22%">
+                          <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">
+                          TOTAL DINARS C.
+                          </span>
+                      </td>
+					  <td width="3%">
+                          <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">:</span></td>
+					  <span t-if="(o.type=='out_invoice')">
+					    <td width="12%">
+                            <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">
+                                <span t-esc="formatLang(o.cc_amount_total, digits=3)"/>
+                            </span></td>
+					  </span>
+					  <span t-if="(o.type=='out_refund')">
+					    <td width="12%">
+                            <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">
+                                <span t-esc="formatLang(-1 * o.cc_amount_total, digits=3)"/>
+                            </span></td>
+					 </span>
+				      </tr>                              
+                                      <tr>
+                                            <td width="50%" style="text-align:center;padding-left:10px;">
+                                               <span t-if="o.payment_term.name">        
+                                                    MODE DE REGLEMENT: <span t-field="o.payment_term.name"/>
+                                                </span>                                                      
+                                                <span t-if="o.incoterm.code">        
+                                                    MODE DE LIVRAISON: <span t-field="o.incoterm.code"/>
+                                                </span>   
+                                            </td>
+                                            <td colspan="4"></td>                                            
+				      </tr>
+                                      <tr>
+					  <td width="50%" style="text-align:center;padding-left:10px;">
+                                               <span t-if="o.provenance">        
+                                                    PROVENANCE: <span t-field="o.provenance"/>
+                                                </span>
+                                                <span t-if="o.origine">
+                                                    ORIGINE: <span t-field="o.origine"/>
+                                                </span>
+                                            </td>
+                                            <td colspan="4"></td>
+				      </tr>
+	                </table> 
+	        </div>   	
+    </div>      
+</t>
+</template>
+
+</data>
+</openerp> 

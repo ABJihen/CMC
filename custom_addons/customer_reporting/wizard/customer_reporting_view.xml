@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+         <record id="customer_statement_form_view" model="ir.ui.view">
+            <field name="name">customer.statement.form</field>
+            <field name="model">customer.statement</field>
+            <field name="arch" type="xml">
+                <form string="Properties categories" version="7.0" >
+                    <group col="4" string="General Information">                                     
+                        <field name="from_date"/>
+                        <field name="to_date"/> 
+                        <field name="partner_id" domain="[('customer', '=', True)]"/> 
+                        <field name="state_id" /> 
+
+                        <field name="category_id" widget="many2many_tags" placeholder="Tags..."/>
+                        <field name="exl_inc"/>
+                        <field name="actif" />
+
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object"  class="oe_highlight"/>
+			            <button name="check_report" string="Imprimer Balance Par Region" type="object" class="oe_highlight"/>
+                        <button icon="gtk-execute" name="xls_export" string="Export Balance Excel" type="object" context="{'xls_export':1}" colspan="2"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+        <act_window name="Customer Statement"
+            res_model="customer.statement"
+            src_model="customer.balance"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="customer_statement_act_window"/>
+	    
+  <!-- extrait compte fournisseur -->       
+  
+         <record id="supplier_statement_form_view" model="ir.ui.view">
+            <field name="name">supplier.statement.form</field>
+            <field name="model">supplier.statement</field>
+            <field name="arch" type="xml">
+                <form string="Properties categories" version="7.0" >
+                    <group col="4" string="General Information">                                     
+                        <field name="from_date"/>
+                        <field name="to_date"/> 
+                        <field name="partner_id" domain="[('supplier', '=', True)]"/> 
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object"  class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+        <act_window name="Supplier Statement"
+            res_model="supplier.statement"
+            src_model="supplier.balance"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="supplier_statement_act_window"/> 
+	    
+     <!--<menuitem icon="STOCK_JUSTIFY_FILL" action="supplier_statement_act_window" id="menu_action_supplier_statement" name="SUPPLIER STATEMENT" sequence="18" parent="base.next_id_73" groups="group_customer_reporting"/>-->
+  <!--  -->        
+         <record id="customer_invoice_unpaid_form_view" model="ir.ui.view">
+            <field name="name">customer.invoice.unpaid.form</field>
+            <field name="model">customer.unpaid.invoice</field>
+            <field name="arch" type="xml">
+                <form string="Properties categories" version="7.0" >
+                    <group col="4" string="General Information">                                     
+                        <field name="from_date" />
+                        <field name="to_date" /> 
+                        <field name="partner_id" domain="[('customer', '=', True)]"/> 
+
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object"  class="oe_highlight"  />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+        <act_window name="Customer Unpaid Invoice"
+            res_model="customer.unpaid.invoice"
+            src_model="balance.invoice.unpaid"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="customer_unpaid_invoice_act_window"/>
+
+        <!--<menuitem id="base.next_id_64" name="Sale" parent="base.menu_reporting" sequence="8"/>-->
+        <!--<menuitem icon="STOCK_JUSTIFY_FILL" action="customer_statement_act_window" id="menu_action_customer_statement" name="CUSTOMER STATEMENT" sequence="18" parent="base.next_id_64" groups="group_customer_reporting"/>-->
+        <!--<menuitem icon="STOCK_JUSTIFY_FILL" action="customer_unpaid_invoice_act_window" id="menu_action_customer_unpaid_invoice" name="CUSTOMER UNPAID INVOICE" sequence="20" parent="base.next_id_64" groups="group_customer_reporting"/>-->
+       
+
+
+    </data>
+</openerp>

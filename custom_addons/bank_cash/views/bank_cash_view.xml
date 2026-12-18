@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <openerp>
+        <data>
+
+            <record id="view_bank_statement_cash_form" model="ir.ui.view">
+                <field name="name">account.bank.statement.cash.form</field>
+                <field name="model">account.bank.statement</field>
+                <field name="inherit_id" ref="account.view_bank_statement_form2"/>
+                <field name="priority">2</field>
+                <field name="arch" type="xml">
+                    <xpath expr="//field[@name='line_ids']/tree/field[@name='amount']" position="replace">
+                        <field name="amount" attrs="{'readonly' : [('journal_entry_id', '!=', False)] }" on_change="on_change_amount(amount)"/>
+                    </xpath>
+
+                    <xpath expr="//field[@name='line_ids']/tree/field[@name='amount']" position="after">
+                        <field name="cumulative_balance"/>
+                        <button name="print_cash_voucher" class="text-right" icon="STOCK_PRINT" type="object"/>
+                    </xpath>
+                    <xpath expr="//field[@name='line_ids']/tree/field[@name='amount']" position="before">
+                        <field name="receipt_number"/>
+                    </xpath>
+                </field>
+            </record>
+
+
+
+            <record id="bank_statement_cash_draft_form_inherit" model="ir.ui.view">
+            <field name="name">bank.statement.cash.draft.form.inherit</field>
+            <field name="model">account.bank.statement</field>
+            <field name="inherit_id" ref="account_cancel.bank_statement_draft_form_inherit2"/>
+            <field name="arch" type="xml">
+                <xpath expr="//button[@name='button_draft']" position="replace">
+                        <button name="button_draft" states="confirm" string="Reset to New" type="object" groups="bank_cask.reset_new_bank_cash"/>
+                </xpath>
+            </field>
+        </record>
+
+        </data>
+    </openerp>
+

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+    
+    <template id="extend_layout">
+        <t t-if="o and o.company_id">
+     		<t t-set="company" t-value="o.company_id"/>
+		</t>
+		<t t-if="not o or not o.company_id">
+    		<t t-set="company" t-value="res_company"/>
+		</t>
+
+        <t t-call="demande_achat_ngp.report_header"/>
+        <t t-raw="0"/>
+        <t t-call="demande_achat_ngp.report_footer"/>
+    </template>
+
+    <template id="report_header">
+        <div class="header">
+            <div class="row">
+                <div class="col-xs-4" style="text-align:center;">
+                    <img t-if="company.logo"
+                         t-att-src="'data:image/png;base64,%s' % company.logo"
+                         style="max-height:90px;"/>
+                </div>
+            </div>
+        </div>
+    </template>
+
+   
+    <template id="report_footer">
+        <div class="footer">
+            <div class="text-center">
+                <span></span>
+            </div>
+        </div>
+    </template>
+
+    
+    <template id="report_demandeachatngp">
+        <t t-call="report.html_container">
+            <t t-foreach="docs" t-as="o">
+
+                
+                <t t-set="data" t-value="get_ngp(o)"/>
+                <t t-set="lines" t-value="data[0]"/>
+                <t t-set="total" t-value="data[1]"/>
+
+                <t t-call="demande_achat_ngp.extend_layout">
+
+                    <div class="page">
+
+                        <p class="text-right">
+                            Tunis le:
+                            <span t-esc="time.strftime('%d/%m/%Y')"/>
+                        </p>
+
+                        <h2>
+                            Demande achat N:
+                            <span t-field="o.name"/>
+                        </h2>
+
+                        <br/>
+
+                        <table>
+							<tr>
+                                <td><strong>Facture Fournisseur </strong></td>
+                                <td> : <span t-field="o.partner_ref"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Responsable </strong></td>
+                                <td> : <span t-field="o.create_uid"/></td>
+                            </tr>
+                        </table>
+
+                        <br/>
+
+                        <table class="table table-condensed"
+                               style="width:80%;margin:auto;border:1px solid black;">
+                            <thead>
+                                <tr>
+                                    <th style="border:1px solid black;">NGP</th>
+                                    <th style="border:1px solid black;">Classe</th>
+                                    <th style="border:1px solid black;">Quantité</th>
+                                    <th style="border:1px solid black;">Unité</th>
+                                    <th style="border:1px solid black;">
+                                        Prix (<span t-field="o.currency_id.name"/>)
+                                    </th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <t t-foreach="lines" t-as="line">
+                                    <tr>
+                                        <td style="border:1px solid black;">
+                                            <span t-esc="line['ngp']"/>
+                                        </td>
+                                        <td style="border:1px solid black;">
+                                            <span t-esc="line['classe']"/>
+                                        </td>
+                                        <td style="border:1px solid black;text-align:right;">
+                                            <span t-esc="line['qty']"/>
+                                            
+                                        </td>
+                                        <td style="border:1px solid black;">
+                                            <span t-esc="line['uos']"/>
+                                        </td>
+                                        <td style="border:1px solid black;text-align:right;">
+                                            <span t-esc="line['price']"/>
+                                            <span t-field="o.currency_id.symbol"/>
+                                        </td>
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+
+                       
+                        <table style="width:40%;float:right;margin-top:20px;border:1px solid black;">
+                            <tr>
+                                <td style="border:1px solid black;">
+                                    <strong>Total</strong>
+                                </td>
+                                <td style="border:1px solid black;text-align:right;">
+                                    <span t-esc="'%.2f' % (total or 0.0)"/>
+                                    <span t-field="o.currency_id.symbol"/>
+                                </td>
+                            </tr>
+                        </table>
+
+                    </div>
+
+                </t>
+            </t>
+        </t>
+    </template>
+
+</data>
+</openerp>

@@ -1,0 +1,413 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* transit_titre_attach
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-28 09:06+0000\n"
+"PO-Revision-Date: 2025-08-28 09:06+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: transit_titre_attach
+#: view:titre.attach.wizard:transit_titre_attach.view_titre_attach_wizard
+msgid "Apply"
+msgstr "Appliquer"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach.wizard,attachments:0
+msgid "Attach Complete"
+msgstr "Pièces Jointes Complètes"
+
+#. module: transit_titre_attach
+#: code:addons/transit_titre_attach/models/transit_titre.py:47
+#: model:ir.actions.act_window,name:transit_titre_attach.action_titre_attach_wizard
+#: view:transit.titre:transit_titre_attach.view_transit_titre_tree
+#, python-format
+msgid "Attach File"
+msgstr "Pièces Jointes"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach.wizard,attachments:0
+msgid "Attach Incomplete"
+msgstr "Pièces Jointes Incomplètes"
+
+#. module: transit_titre_attach
+#: field:titre.attach.wizard,attachment_id:0
+#: field:titre.attach.wizard,datas:0
+msgid "Attachment"
+msgstr "Pièces Jointes"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach.wizard,attachments:0
+#: view:transit.titre:transit_titre_attach.view_transit_titre_form
+msgid "Attachments"
+msgstr "Pièces Jointes"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "August"
+msgstr "Août"
+
+#. module: transit_titre_attach
+#: field:transit.titre,vert_file:0
+msgid "Bon Vert"
+msgstr "Bon Vert"
+
+#. module: transit_titre_attach
+#: field:transit.titre,vert_attachment_id:0
+msgid "Bon Vert File"
+msgstr "Fichier Bon Vert"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,cx5_file:0
+#: selection:titre.attach.wizard,type:0
+#: field:transit.titre,cx5_file:0
+msgid "CX5"
+msgstr "CX5"
+
+#. module: transit_titre_attach
+#: field:titre.attach.save.wizard,cx5_attachment_id:0
+#: field:titre.attach.save.wizard,cx5_datas:0
+#: field:transit.titre,cx5_attachment_id:0
+msgid "CX5 File"
+msgstr "Fichier CX5"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach.wizard:transit_titre_attach.report_titre_attach_wizard_form_view
+#: view:titre.attach.wizard:transit_titre_attach.view_titre_attach_wizard
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach.wizard,create_uid:0
+#: field:titre.attach.save.wizard,create_uid:0
+#: field:titre.attach.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach.wizard,create_date:0
+#: field:titre.attach.save.wizard,create_date:0
+#: field:titre.attach.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,declaration_file:0
+#: selection:titre.attach.wizard,type:0
+#: field:transit.titre,declaration_file:0
+msgid "Declaration"
+msgstr "Déclaration"
+
+#. module: transit_titre_attach
+#: field:titre.attach.save.wizard,declaration_attachment_id:0
+#: field:titre.attach.save.wizard,declaration_datas:0
+#: field:transit.titre,declaration_attachment_id:0
+msgid "Declaration File"
+msgstr "Fichier Déclaration"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,display_name:0
+#: field:report.titre.attach.wizard,display_name:0
+#: field:titre.attach.save.wizard,display_name:0
+#: field:titre.attach.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_filter
+msgid "Extended Filters..."
+msgstr "Filtres..."
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: transit_titre_attach
+#: field:titre.attach.save.wizard,cx5_datas_fname:0
+#: field:titre.attach.save.wizard,declaration_datas_fname:0
+#: field:titre.attach.save.wizard,titre_datas_fname:0
+#: field:titre.attach.save.wizard,vert_datas_fname:0
+#: field:titre.attach.wizard,datas_fname:0
+msgid "File Name"
+msgstr "Nom Fichier"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach.wizard,from_date:0
+msgid "From"
+msgstr "De"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach.wizard:transit_titre_attach.report_titre_attach_wizard_form_view
+msgid "General Information"
+msgstr "Informations Générales"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,id:0
+#: field:report.titre.attach.wizard,id:0
+#: field:titre.attach.save.wizard,id:0
+#: field:titre.attach.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,__last_update:0
+#: field:report.titre.attach.wizard,__last_update:0
+#: field:titre.attach.save.wizard,__last_update:0
+#: field:titre.attach.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach.wizard,write_uid:0
+#: field:titre.attach.save.wizard,write_uid:0
+#: field:titre.attach.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach.wizard,write_date:0
+#: field:titre.attach.save.wizard,write_date:0
+#: field:titre.attach.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_filter
+#: field:report.titre.attach,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: transit_titre_attach
+#: code:addons/transit_titre_attach/models/transit_titre.py:77
+#, python-format
+msgid "No file saved."
+msgstr "Aucun fichier enregistré."
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,resident:0
+#: selection:report.titre.attach.wizard,resident:0
+msgid "Non Resident"
+msgstr "Non Résident"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: transit_titre_attach
+#: view:transit.titre:transit_titre_attach.view_transit_titre_form
+msgid "Old Allocations"
+msgstr "Anciennes affectations"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach.wizard:transit_titre_attach.report_titre_attach_wizard_form_view
+msgid "Open Report"
+msgstr "Ouvrir"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_filter
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_tree
+msgid "Partner"
+msgstr "Client"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,partner_id:0
+msgid "Partner id"
+msgstr "Client id"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach.wizard:transit_titre_attach.report_titre_attach_wizard_form_view
+msgid "Properties Account"
+msgstr "Properties Account"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_tree
+msgid "Report"
+msgstr "Rapport"
+
+#. module: transit_titre_attach
+#: code:addons/transit_titre_attach/wizard/titre_attach_reporting_wizard.py:73
+#: model:ir.actions.act_window,name:transit_titre_attach.report_titre_attach_act_window
+#: model:ir.model,name:transit_titre_attach.model_report_titre_attach
+#, python-format
+msgid "Report Titre Attach"
+msgstr "Rapport Pièces Jointes Titres"
+
+#. module: transit_titre_attach
+#: model:ir.model,name:transit_titre_attach.model_report_titre_attach_wizard
+msgid "Report Titre Attach Wizard"
+msgstr "Rapport Pièces Jointes Titres"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_filter
+#: field:report.titre.attach,resident:0
+#: selection:report.titre.attach,resident:0
+#: field:report.titre.attach.wizard,resident:0
+#: selection:report.titre.attach.wizard,resident:0
+msgid "Resident"
+msgstr "Résident"
+
+#. module: transit_titre_attach
+#: view:titre.attach.save.wizard:transit_titre_attach.view_titre_attach_save_wizard
+#: view:titre.attach.wizard:transit_titre_attach.view_titre_attach_wizard
+#: view:transit.titre:transit_titre_attach.view_transit_titre_tree
+msgid "Save"
+msgstr "Enregistrer"
+
+#. module: transit_titre_attach
+#: code:addons/transit_titre_attach/models/transit_titre.py:65
+#: model:ir.actions.act_window,name:transit_titre_attach.action_titre_attach_save_wizard
+#, python-format
+msgid "Save File"
+msgstr "Enregistrer Fichier"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_filter
+msgid "Search Report"
+msgstr "Recherche"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: transit_titre_attach
+#: field:ir.attachment,titre_id:0
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_filter
+#: view:report.titre.attach:transit_titre_attach.view_report_titre_attach_tree
+#: field:report.titre.attach,titre_file:0
+#: field:titre.attach.wizard,titre_id:0
+#: selection:titre.attach.wizard,type:0
+#: field:transit.titre,titre_file:0
+msgid "Titre"
+msgstr "Titre"
+
+#. module: transit_titre_attach
+#: model:ir.ui.menu,name:transit_titre_attach.menu_action_report_titre_attach
+msgid "Titre Attachments"
+msgstr "Pièces Jointes Titre"
+
+#. module: transit_titre_attach
+#: field:titre.attach.save.wizard,titre_attachment_id:0
+#: field:titre.attach.save.wizard,titre_datas:0
+#: field:transit.titre,titre_attachment_id:0
+msgid "Titre File"
+msgstr "Fichier Titre"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,titre_id:0
+msgid "Titre id"
+msgstr "Titre"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach.wizard,to_date:0
+msgid "To"
+msgstr "à"
+
+#. module: transit_titre_attach
+#: model:ir.ui.menu,name:transit_titre_attach.menu_indicators_transit
+msgid "Transit"
+msgstr "Transit"
+
+#. module: transit_titre_attach
+#: model:ir.model,name:transit_titre_attach.model_transit_titre
+msgid "Transit titre"
+msgstr "Titre Transit"
+
+#. module: transit_titre_attach
+#: field:titre.attach.wizard,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,vert_file:0
+#: selection:titre.attach.wizard,type:0
+msgid "Vert"
+msgstr "Vert"
+
+#. module: transit_titre_attach
+#: field:titre.attach.save.wizard,vert_attachment_id:0
+#: field:titre.attach.save.wizard,vert_datas:0
+msgid "Vert File"
+msgstr "Fichier Vert"
+
+#. module: transit_titre_attach
+#: code:addons/transit_titre_attach/models/transit_titre.py:77
+#, python-format
+msgid "Warning!"
+msgstr "Attention!"
+
+#. module: transit_titre_attach
+#: selection:report.titre.attach.wizard,attachments:0
+msgid "Without Attach"
+msgstr "Sans Fichiers Attachés"
+
+#. module: transit_titre_attach
+#: field:report.titre.attach,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: transit_titre_attach
+#: view:report.titre.attach.wizard:transit_titre_attach.report_titre_attach_wizard_form_view
+msgid "or"
+msgstr "ou"
+

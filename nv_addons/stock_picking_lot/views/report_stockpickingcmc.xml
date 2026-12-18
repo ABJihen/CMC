@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+     <record id="report_blb" model="ir.ui.view">
+			<field name="name">stock_picking_lot.report_blb</field>
+			<field name="inherit_id" ref="report_qweb_bl_template_c.report_bla" />
+			<field eval="10" name="priority" />
+			<field name="type">qweb</field>
+			<field name="arch" type="xml">
+				<data>
+					<xpath expr="//div[contains(@class, 'page')]/table[1]" position="replace">		    
+	      				<table width="100%">
+								<span t-foreach="o.move_lines" t-as="move_line">
+									<span t-if="(move_line.state!='cancel')">
+										<tr>
+											<!-- REFERENCE + NOM -->
+											<td width="10%">
+												<div style="text-align:left;padding:5px;">
+													<span t-field="move_line.product_id.default_code" />
+													<t t-set="lots" t-value="0"/>
+													<span t-foreach="move_line.linked_move_operation_ids" t-as="move_link">
+														<span t-if="move_link.operation_id.lot_id">
+															<span t-if="lots!=0"><t t-set="lots" t-value="lots+'/'+move_link.operation_id.lot_id.name"/></span>
+															<span t-if="lots==0"><t t-set="lots" t-value="move_link.operation_id.lot_id.name"/></span>
+														</span>					
+													</span>	
+												</div>
+											</td>
+											<td width="22%">
+												<div style="text-align:left;padding:5px;">
+													<span t-field="move_line.product_id.name" />
+													<span t-if="lots!=0"><br/>NS: <span t-esc="lots"/></span>
+												</div>
+											</td>
+											<!-- NB COLIS -->
+											<td width="7%" />
+											<!-- PU -->
+											<td width="12%">
+											<!--span t-if="o.partner_id.bl_price==True"-->
+												<span>
+													<div style="text-align:center;padding:5px;">
+														<span
+															t-esc="formatLang(((move_line.procurement_id.sale_line_id.price_unit * (100 - move_line.procurement_id.sale_line_id.discount))/100 ),digits=3)" />
+													</div>
+												</span>
+											</td>
+											<!-- QTE -->
+											<td width="12%">
+												<div style="text-align:center;padding:5px;">
+													<span t-esc="move_line.product_qty" />
+												</div>
+											</td>
+											<!-- POIDS -->
+											<td width="7%" />
+
+
+											<!-- VALEUR -->
+											<td width="11%">
+											<!--span t-if="o.partner_id.bl_price==True"-->
+												<span>
+													<div
+														style="text-align:center;padding:5px;padding-left:3px">
+														<span
+															t-esc="formatLang(((move_line.procurement_id.sale_line_id.price_unit * move_line.product_qty * (100 - move_line.procurement_id.sale_line_id.discount))/100),digits=3)" />
+													</div>
+												</span>
+											</td>
+											<!-- DECLARATION -->
+											<td />
+										</tr>
+									</span>
+								</span>
+							</table>
+			            
+					</xpath>
+					
+				</data>
+			</field>
+		</record>
+     
+
+
+
+</data>
+</openerp>

@@ -1,0 +1,293 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* insurance_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170505\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-08-08 09:17+0000\n"
+"PO-Revision-Date: 2018-08-08 09:17+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: insurance_cmc
+#: model:ir.ui.menu,name:insurance_cmc.menu_finance_assurance
+msgid "Assurance"
+msgstr "Assurance"
+
+#. module: insurance_cmc
+#: model:res.groups,name:insurance_cmc.group_insurance_user_cmc
+msgid "Assurance Use"
+msgstr "Assurance Use"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_search
+msgid "CODE"
+msgstr "CODE"
+
+#. module: insurance_cmc
+#: model:ir.model,name:insurance_cmc.model_commercial_balance
+msgid "COMMERCIAL BALANCE"
+msgstr "COMMERCIAL BALANCE"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+#: view:invoice.insurance:insurance_cmc.insurance_invoice_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_tree
+msgid "Code Inusrance"
+msgstr "Code Assurance"
+
+#. module: insurance_cmc
+#: field:account.assurance,create_uid:0
+#: field:invoice.insurance,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: insurance_cmc
+#: field:account.assurance,create_date:0
+#: field:invoice.insurance,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:57
+#: report:recap.facture:0
+#, python-format
+msgid "Customer"
+msgstr "Client"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+msgid "Dates"
+msgstr "Dates"
+
+#. module: insurance_cmc
+#: field:account.assurance,display_name:0
+#: field:commercial.balance,display_name:0
+#: field:invoice.insurance,display_name:0
+#: field:paiement.confirmed,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+msgid "Export"
+msgstr "Exporter"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_search
+msgid "Extended Filters..."
+msgstr "Recherche avancée"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+msgid "Filters"
+msgstr "Filtres"
+
+#. module: insurance_cmc
+#: view:invoice.insurance:insurance_cmc.insurance_invoice_form_view
+msgid "General Information"
+msgstr "Information générale"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_search
+msgid "Group By..."
+msgstr "Grouper par"
+
+#. module: insurance_cmc
+#: field:account.assurance,id:0
+#: field:invoice.insurance,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_search
+msgid "Invocie"
+msgstr "Facture"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_tree
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/wizard/insurance_cmc.py:88
+#: model:ir.actions.act_window,name:insurance_cmc.action_insurance_invoice
+#: model:ir.model,name:insurance_cmc.model_invoice_insurance
+#, python-format
+msgid "Invoice Insurance"
+msgstr "Facture Assurance"
+
+#. module: insurance_cmc
+#: model:ir.ui.menu,name:insurance_cmc.menu_invoice_insurance
+msgid "Invoice insurance"
+msgstr "Facture Assurance"
+
+#. module: insurance_cmc
+#: field:account.assurance,__last_update:0
+#: field:commercial.balance,__last_update:0
+#: field:invoice.insurance,__last_update:0
+#: field:paiement.confirmed,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: insurance_cmc
+#: field:account.assurance,write_uid:0
+#: field:invoice.insurance,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: insurance_cmc
+#: field:account.assurance,write_date:0
+#: field:invoice.insurance,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: insurance_cmc
+#: report:recap.facture:0
+msgid "NOT RESIDENTS CUSTOMERS"
+msgstr "CLIENTS NON RÉSIDENTS"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_tree
+msgid "Number Invoice"
+msgstr "Numéro Facture"
+
+#. module: insurance_cmc
+#: view:invoice.insurance:insurance_cmc.insurance_invoice_form_view
+msgid "Open Result"
+msgstr "Résultat"
+
+#. module: insurance_cmc
+#: model:ir.model,name:insurance_cmc.model_paiement_confirmed
+msgid "PAIEMENT CONFIRMED"
+msgstr "PAIEMENT CONFIRMED"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_search
+msgid "Partner"
+msgstr "Client"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: insurance_cmc
+#: view:invoice.insurance:insurance_cmc.insurance_invoice_form_view
+msgid "Properties categories"
+msgstr "Properties categories"
+
+#. module: insurance_cmc
+#: report:recap.facture:0
+msgid "RESIDENTS CUSTOMERS"
+msgstr "CLIENTS RÉSIDENTS"
+
+#. module: insurance_cmc
+#: model:ir.actions.report.xml,name:insurance_cmc.recap_facture
+msgid "Recap Facture"
+msgstr "Récapitulatif Facture"
+
+#. module: insurance_cmc
+#: model:ir.actions.act_window,name:insurance_cmc.action_assurance
+msgid "Recap facture"
+msgstr "Récapitulatif facture"
+
+#. module: insurance_cmc
+#: model:ir.ui.menu,name:insurance_cmc.menu_recap_facture
+msgid "Recapitulatif des factures"
+msgstr "Récapitulatif des factures"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:56
+#: report:recap.facture:0
+#, python-format
+msgid "Ref"
+msgstr "Réf"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+msgid "Report"
+msgstr "Report"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+msgid "Resident"
+msgstr "Résident"
+
+#. module: insurance_cmc
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_tree
+msgid "Residual"
+msgstr "Residual"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:60
+#: report:recap.facture:0
+#, python-format
+msgid "Rest"
+msgstr "Reste"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:59
+#: report:recap.facture:0
+#, python-format
+msgid "Rules"
+msgstr "Rules"
+
+#. module: insurance_cmc
+#: report:recap.facture:0
+msgid "Summary insured bills:"
+msgstr "Récapitulatif des factures assurées du:"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:58
+#: view:commercial.balance:insurance_cmc.view_invoice_insurance_tree
+#: report:recap.facture:0
+#, python-format
+msgid "Total"
+msgstr "Total net"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:77
+#: report:recap.facture:0
+#, python-format
+msgid "Totals"
+msgstr "Totaux"
+
+#. module: insurance_cmc
+#: report:recap.facture:0
+msgid "Until:"
+msgstr "Au:"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:36
+#, python-format
+msgid "from:"
+msgstr "du:"
+
+#. module: insurance_cmc
+#: view:invoice.insurance:insurance_cmc.insurance_invoice_form_view
+msgid "insured"
+msgstr "Assuré"
+
+#. module: insurance_cmc
+#: view:account.assurance:insurance_cmc.account_assurance_view
+#: view:invoice.insurance:insurance_cmc.insurance_invoice_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: insurance_cmc
+#: code:addons/insurance_cmc/report/recap_facture_xls.py:36
+#, python-format
+msgid "to:"
+msgstr "au:"
+

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data noupdate="1">
+
+
+		<record id="category_access_administration" model="ir.module.category">
+                <field name="name">Menus Access Administration</field>
+                <field name="sequence" eval="100"/>
+            </record>           
+            
+        <record id="group_supplier_menu" model="res.groups">
+            <field name="name">Comptability Supplier Menu</field>
+            <field name="category_id" ref="category_access_administration"/>
+        <!--field name="category_id" ref="base.module_category_warehouse_management"/-->
+	    <!--field name="users" eval="[(4, ref('base.user_root'))]"/-->
+        </record>
+        
+        <record id="group_client_menu" model="res.groups">
+            <field name="name">Comptability Client Menu</field>
+            <field name="category_id" ref="category_access_administration"/>
+        <!--field name="category_id" ref="base.module_category_warehouse_management"/-->
+	    <!--field name="users" eval="[(4, ref('base.user_root'))]"/-->
+        </record>
+        
+        <!-- record id="group_saleman_invoice_menu" model="res.groups">
+            <field name="name">Comptability Saleman Client Menu</field>
+            <field name="category_id" ref="category_access_administration"/>
+        </record-->
+        
+        <record id="group_wharehouse_menu" model="res.groups">
+            <field name="name">Wharehouse Menu</field>
+            <field name="category_id" ref="category_access_administration"/>
+        <!--field name="category_id" ref="base.module_category_warehouse_management"/-->
+	    <!--field name="users" eval="[(4, ref('base.user_root'))]"/-->
+        </record>
+        
+</data>
+</openerp>

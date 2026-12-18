@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report. -->
+<openerp>
+	<data>
+		<template id="transit_cmc.report_factureglobalepartner">
+			<t t-call="report.html_container">
+				<t t-call="report.external_layout">
+					<div class="page">
+						
+						<style type="text/css">
+							<t t-call="transit_cmc.style"/>
+						</style>
+						<br/>
+
+						<span t-foreach="partner(data)" t-as="p">
+							<p><br/>
+								<span style="font-size: 38px !important;" t-att-style="get_view_invoices(data) != True and 'display: none' or ''">
+										<b>Factures:</b>										
+											<span t-if="get_invoices(data, p[3])">
+												<strong><span style="font-size: 38px !important;" t-esc="get_invoices(data, p[3])"/></strong>													
+											</span>										
+								</span>
+								<br/>
+								<b>Dated:</b>
+								<span t-esc="get_start_date(data)"/>
+								<b>Until :</b>
+								<span t-esc="get_end_date(data)"/>
+								<br/>
+								<!--b>Region:</b>
+								<span t-esc="p[1]"/-->
+								<b>
+									Customer :
+									<span t-esc="p[0]"/>
+								</b>
+								<b>
+									(
+									<span t-if="p[2]== 'R'"> Résident</span>
+									<span t-if="p[2]== 'N'"> Non Résident</span>
+									)
+								</b>
+								<br/>
+								
+							</p>
+							<br/>
+								
+							<table>
+								<thead>
+									<tr>
+										<th width="5%">Quantity</th>
+										<th width="5%">Unité</th>
+										<th width="25%">Designation Article</th>
+										<th width="12%">Code NGP</th>
+										<th width="8%">PU (EUR) </th>
+										<th width="10%">Value (EUR) </th>
+										<th width="8%">PU (TND)</th>
+										<th width="12%">Value (TND)</th>
+										<th width="12%">WEIGHT (KG)</th>
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<t t-set="total_eur" t-value="0" />
+									<t t-set="total_tnd" t-value="0" />
+									<t t-set="total_poids" t-value="0" />
+									
+									<span t-foreach="get_ngp(data, p[3])" t-as="ngp">	
+									
+											<t t-set="qty_ngp" t-value="0" />
+											<t t-set="total_poids_ngp" t-value="0" />
+											<t t-set="total_eur_ngp" t-value="0" />
+											<t t-set="total_tnd_ngp" t-value="0" />
+									
+										<span t-foreach="get_ngp_lines(data, p[3],ngp)" t-as="line">										
+											<!-- LIGNES NGP -->	
+											<t t-set="qty_ngp" t-value="qty_ngp+line[0]" />
+											<t t-set="total_poids_ngp" t-value="total_poids_ngp+line[6]" />
+											<t t-set="total_eur_ngp" t-value="total_eur_ngp+line[3]" />
+											<t t-set="total_tnd_ngp" t-value="total_tnd_ngp+line[5]" />									
+											<tr>
+													<td><span t-esc="line[0]"/></td>
+													<td><span t-esc="line[7]"/></td>
+													<td><span t-esc="line[1]"/></td>
+													<td><span t-esc="ngp[0]"/></td>
+													<td><span t-esc="formatLang(line[2], digits=2)"/></td>
+													<td><span t-esc="formatLang(line[3], digits=2)"/></td>
+													<td><span t-esc="formatLang(line[4], digits=3)"/></td>
+													<td><span t-esc="formatLang(line[5], digits=3)"/></td>
+													<td><span t-esc="formatLang(line[6], digits=2)"/></td>
+													
+												</tr>										
+											</span>
+											<!--span t-foreach="get_ngp_total(data, p[3],ngp)" t-as="line"-->										
+											<!-- LIGNE TOTAL NGP -->
+											<t t-if="qty_ngp>0">
+												<tr>
+													<t t-set="total_eur" t-value="total_eur+total_eur_ngp" />
+													<t t-set="total_tnd" t-value="total_tnd+total_tnd_ngp" />
+													<t t-set="total_poids" t-value="total_poids+total_poids_ngp" />
+													<td><b><span t-esc="qty_ngp" /></b></td>
+													<td />
+													<td><b><span t-esc="get_ngp_name(ngp)"/></b></td>
+													<td><b><span t-esc="ngp[0]" /></b></td>
+													<td><b><span t-esc="formatLang(total_eur_ngp/qty_ngp, digits=2)" /></b></td>
+													<td><b><span t-esc="formatLang(total_eur_ngp, digits=2)" /></b></td>
+													<td><b><span t-esc="formatLang(total_tnd_ngp/qty_ngp, digits=3)" /></b></td>
+													<td><b><span t-esc="formatLang(total_tnd_ngp, digits=3)" /></b></td>
+													<td><b><span t-esc="formatLang(total_poids_ngp, digits=2)" /></b></td>
+	
+												</tr>
+											</t>										
+												<!--tr>
+													
+													<td><b><span t-esc="line[0]"/></b></td>
+													<td></td>
+													<td><b><span t-esc="line[1]"/></b></td>
+													<td><b><span t-esc="ngp[0]"/></b></td>
+													<td><b><span t-esc="formatLang(line[2], digits=2)"/></b></td>
+													<td><b><span t-esc="formatLang(line[3], digits=2)"/></b></td>
+													<td><b><span t-esc="formatLang(line[4], digits=3)"/></b></td>
+													<td><b><span t-esc="formatLang(line[5], digits=3)"/></b></td>
+													<td><b><span t-esc="formatLang(line[6], digits=2)"/></b></td>
+													
+												</tr-->										
+											<!--/span-->									
+									</span>
+								
+									
+									<!-- LIGNE TOTAL -->
+									<tr>
+										<td>
+											<b>Total:</b>
+										</td>
+										
+										<td/>
+										<td/>
+										<td/>
+										<td/>
+										<td>
+											<b>
+												<u>
+													<span t-esc="formatLang(total_eur,digits=2)" />
+												</u>
+											</b>
+										</td>
+										<td/>
+										<td>
+											<b>
+												<u>
+													<span t-esc="formatLang(total_tnd,digits=3)" />
+												</u>
+											</b>
+										</td>
+										<td/>
+									</tr>
+
+								</tbody>
+							</table>
+							<br/>
+							<p>
+								<br/>STOPPED THIS BILL IN THE SUM OF: 
+								<span t-if="p[2]== 'R'"> 
+									<span t-esc="get_amount_to_text_tnd(total_tnd)"/></span>
+								<span t-if="p[2]== 'N'">
+									<span t-esc="get_amount_to_text_eur(total_eur)"/></span> 								
+								<br/>GROSS WEIGHT:<span t-esc="total_poids" />
+								<br/>PARCEL NUMBER:<span t-esc="get_nb_colis(data,p[3])" />
+								<br/>PAYMENT: VIREMENT BANCAIRE A VUE
+								<br/>DELIVERY MODE: CF
+								<br/>TOTAL DISCOUNT:<span t-esc="formatLang(get_total_remise(data,p[3]),digits=3)" />
+								
+							</p>
+							<p style="page-break-after:always;"/>
+						</span>
+
+
+					</div>
+				</t>
+			</t>
+
+		</template>
+	</data>
+</openerp>
+

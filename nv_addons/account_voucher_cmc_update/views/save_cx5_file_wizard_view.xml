@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+        <record id="view_save_cx5_file_wizard" model="ir.ui.view">
+        <field name="name">view_save_cx5_file_wizard</field>
+        <field name="model">save.cx5.file.wizard</field>
+        <field name="arch" type="xml">
+        <form string="Save">              
+                <group>
+                        <group>
+                                <field name="attachment_id" invisible="1" readonly="1"/>
+                                <field name="datas" filename="datas_fname" readonly="1"/>
+                           		<field name="datas_fname" invisible="1" readonly="1"/>
+                        </group>
+                </group>
+                <footer>
+                        <!--button name="change_location" 
+                                string="Apply" 
+                                type="object" 
+                                class="btn-primary"/-->
+                        <button string="OK" class="btn-default" special="cancel" />
+                </footer>
+        </form>
+        </field>
+        </record>
+
+        <record id="action_save_cx5_file_wizard" model="ir.actions.act_window">
+	        <field name="name">Save File</field>
+	        <field name="res_model">save.cx5.file.wizard</field>
+	        <field name="view_type">form</field>
+	        <field name="view_mode">form</field>
+	        <field name="view_id" ref="view_save_cx5_file_wizard"/>
+	        <field name="target">new</field>
+        </record>
+
+	</data>
+</openerp>
+ 

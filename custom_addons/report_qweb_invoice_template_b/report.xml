@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_account_invoices"
+            model="account.invoice"
+            string="FACT\AVR NORMALE"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_b.report_accountinvoice"
+            attachment_use="False"
+            file="report_qweb_invoice_template_b.report_accountinvoice"
+        />
+        <report 
+            id="action_report_account_invoices_directe"
+            model="account.invoice"
+            string="FACT\AVR DIRECTE"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_b.report_accountinvoicesdirecte"
+            attachment_use="False"
+            file="report_qweb_invoice_template_b.report_accountinvoicesdirecte"
+        />
+	
+        <report 
+            id="action_report_account_invoices_simple"
+            model="account.invoice"
+            string="FACT\AVR SIMPLE"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_b.report_accountinvoicessimple"
+            attachment_use="False"
+            file="report_qweb_invoice_template_b.report_accountinvoicessimple"
+        /> 
+
+	<report 
+            id="action_report_account_mail_invoice"
+            model="account.invoice"
+            string="FACTURE MAIL"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_b.report_accountmailinvoice"
+            attachment_use="False"
+            file="report_qweb_invoice_template_b.report_accountmailinvoice"
+        />
+	
+	<report 
+            id="action_report_account_mail_refund"
+            model="account.invoice"
+            string="AVR FINANCIAL MAIL"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_b.report_accountmailrefund"
+            attachment_use="False"
+            file="report_qweb_invoice_template_b.report_accountmailrefund"
+        />
+
+      <record id="paperformat_invoice" model="report.paperformat">
+	  <field name="name">Invoice Template B</field>
+	  <field name="default" eval="True"/>
+	  <field name="format">custom</field>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+      <record id="paperformat_invoice_mail" model="report.paperformat">
+	  <field name="name">Invoice mail Template B</field>
+	  <field name="default" eval="True"/>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+      
+       <record id="paperformat_financial_invoice_mail" model="report.paperformat">
+	  <field name="name"> financial Invoice mail Template B</field>
+	  <field name="default" eval="True"/>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+       
+      <record id="report_qweb_invoice_template_b.action_report_account_invoices" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_b.paperformat_invoice" />
+     </record>
+
+      <record id="report_qweb_invoice_template_b.action_report_account_invoices_directe" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_b.paperformat_invoice" />
+     </record>
+     
+     <record id="report_qweb_invoice_template_b.action_report_account_invoices_simple" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_b.paperformat_invoice" />
+     </record>  
+     
+     <record id="report_qweb_invoice_template_b.action_report_account_mail_invoice" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_b.paperformat_invoice_mail" />
+     </record> 
+     
+      <record id="report_qweb_invoice_template_b.action_report_account_mail_refund" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_b.paperformat_financial_invoice_mail" />
+     </record>                        
+     
+    </data>
+</openerp> 

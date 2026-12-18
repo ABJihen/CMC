@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+  <data>
+
+        
+        <record id="action_close_cash_statement" model="ir.actions.server">
+	        <field name="name">Close Cash Statements</field>
+	        <field name="model_id" ref="account.model_account_bank_statement"/>
+	        <field name="state">code</field>
+	        <field name="condition">True</field>
+	        <field name="code">if object: self.pool.get('account.bank.statement').close_cash_bank(cr, uid, [], context=None)</field>
+	</record>
+
+
+     <!-- .browse(cr,uid,context.get('active_ids', [])). -->
+  </data>
+</openerp>

@@ -1,0 +1,143 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* product_image_to_filestore
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-27 08:22+0000\n"
+"PO-Revision-Date: 2021-10-27 08:22+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_image_to_filestore
+#: view:image.transform.wizard:product_image_to_filestore.image_transform_wizard_view
+msgid "Are you sure you want to synchronize this Product ?"
+msgstr "Êtes-vous sûr de vouloir transformer les images ?"
+
+#. module: product_image_to_filestore
+#: code:addons/product_image_to_filestore/wizard/image_transform.py:88
+#: model:ir.actions.act_window,name:product_image_to_filestore.image_transform_wizard_act_window
+#, python-format
+msgid "Articles"
+msgstr "Articles"
+
+#. module: product_image_to_filestore
+#: view:image.transform.wizard:product_image_to_filestore.image_transform_wizard_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,categ_id:0
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,class_id:0
+msgid "Class"
+msgstr "Classe"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: product_image_to_filestore
+#: model:ir.model,name:product_image_to_filestore.model_image_transform_wizard
+msgid "Image Transform Wizard"
+msgstr "Image Transform Wizard"
+
+#. module: product_image_to_filestore
+#: field:product.product,image_variant_attachment_id:0
+msgid "Image Variant attachment"
+msgstr "Image Variant attachment"
+
+#. module: product_image_to_filestore
+#: field:product.product,image_attachment_id:0
+#: field:product.template,image_attachment_id:0
+msgid "Image attachment"
+msgstr "Image attachment"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: product_image_to_filestore
+#: field:image.transform.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: product_image_to_filestore
+#: field:product.product,image_medium_attachment_id:0
+#: field:product.template,image_medium_attachment_id:0
+msgid "Medium-sized Image  attachment"
+msgstr "Image Medium attachment"
+
+#. module: product_image_to_filestore
+#: model:ir.model,name:product_image_to_filestore.model_product_product
+msgid "Product"
+msgstr "Article"
+
+#. module: product_image_to_filestore
+#: model:ir.model,name:product_image_to_filestore.model_product_template
+msgid "Product Template"
+msgstr "Modèle d'article"
+
+#. module: product_image_to_filestore
+#: field:product.product,image_small_attachment_id:0
+#: field:product.template,image_small_attachment_id:0
+msgid "Small-sized Image  attachment"
+msgstr "Image Small attachment"
+
+#. module: product_image_to_filestore
+#: model:res.groups,name:product_image_to_filestore.transform_image
+msgid "TRANSFORMER ARTICLES PHOTOS"
+msgstr "TRANSFORMER ARTICLES PHOTOS"
+
+#. module: product_image_to_filestore
+#: help:product.product,image_attachment_id:0
+#: help:product.product,image_medium_attachment_id:0
+#: help:product.product,image_small_attachment_id:0
+#: help:product.product,image_variant_attachment_id:0
+#: help:product.template,image_attachment_id:0
+#: help:product.template,image_medium_attachment_id:0
+#: help:product.template,image_small_attachment_id:0
+msgid "Technical field to store image in filestore"
+msgstr "Technical field to store image in filestore"
+
+#. module: product_image_to_filestore
+#: view:image.transform.wizard:product_image_to_filestore.image_transform_wizard_view
+msgid "Transform"
+msgstr "Transformer"
+
+#. module: product_image_to_filestore
+#: model:ir.ui.menu,name:product_image_to_filestore.menu_action_image_transform_wizard
+msgid "Transformer Articles Photos"
+msgstr "Transformer Articles Photos"
+

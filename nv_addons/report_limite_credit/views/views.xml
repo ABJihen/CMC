@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <record id="view_indicator_turnover_insurance_tree_inherit" model="ir.ui.view">
+		    <field name="name">indicator.turnover.insurance.tree.inherit</field>
+		    <field name="model">indicator.turnover.insurance</field>
+		    <field name="inherit_id" ref="indicators.view_indicator_turnover_insurance_tree"/>
+		    <field name="arch" type="xml">
+		        <xpath expr="//tree" position="inside">
+		            <button name="print_turnover_report"
+		                    string="Imprimer"
+		                    type="object"
+		                    icon="gtk-print"/>
+		        </xpath>
+		    </field>
+		</record>
+
+
+    </data>
+</openerp>
+

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+	
+	
+	<record model="ir.ui.view" id="sale_order_line_form1">
+			<field name="name">sale.order.line.view</field>
+			<field name="inherit_id" ref="sale_form_mail.sale_form_form_view"/>
+			<field name="model">sale.order.line</field>
+			
+			<field name="arch" type="xml">
+				<xpath expr="//button[@name='send_by_mail']" attrs="{'invisible':[('mark_so_as_sent','=',True)]}" position="replace"/>
+				<xpath expr="//button[@name='send_by_mail']" attrs="{'invisible':[('mark_so_as_sent','=',False)]}" position="replace"/>																						
+			</field>
+		</record>
+		
+		<record model="ir.ui.view" id="sale_order_line_form2">
+			<field name="name">sale.order.line.view</field>
+			<field name="inherit_id" ref="sale_form.sale_form_form_view"/>
+			<field name="model">sale.order.line</field>
+			
+			<field name="arch" type="xml">				
+				<xpath expr="//button[@name='sale_form_print']" position="after">
+					<field name="valid" invisible="1"/>					
+					<button name="send_by_mail" string="Envoyer par email" attrs="{'invisible':['|','|', ('state', 'in', ['cancel']), ('valid','=',True),('mark_so_as_sent','=',True)]}" class="oe_highlight" type="object" groups="sale_form_mail.group_sale_form_mail"/>				
+					<button name="validate" string="Valider" attrs="{'invisible': ['|', ('state', 'in', ['cancel']), ('valid','=',True)]}" type="object" class="oe_highlight" groups="sale_sheet.validate"/>
+				</xpath>
+				
+				 <field name="special_payment_term">
+				 	<field name="special_payment_term" colspan="4" attrs="{'readonly':[('valid','=',True)]}"/>				 	
+				 </field>
+				 
+				 <field name="mrp_production_id">
+				 	<field name="mrp_production_id" on_change="onchange_mrp_production_id(mrp_production_id)" domain="[('partner_id','=',order_partner_id),('product_id','=',product_id),('state','!=','cancel')]" attrs="{'readonly':[('valid','=',True)]}"/>
+				 </field>
+				 
+				 <field name="last_purchase_cost_price">	
+				 	<field name="last_purchase_cost_price" groups="sale_form.group_sale_form_price" attrs="{'readonly':[('valid','=',True)]}"/>
+				 </field>
+				 
+				 <field name="supplier_warrenty_date">	
+				 	<field name="supplier_warrenty_date" attrs="{'readonly':[('valid','=',True)]}"/>
+				 </field>
+				 
+				 <field name="company_warrenty_date">
+                    <field name="company_warrenty_date" attrs="{'readonly':[('valid','=',True)]}"/>
+                 </field>
+                 
+                 <field name="salesman_order_line_id">
+                    <field name="salesman_order_line_id" domain="[('salesman','=',True)]" attrs="{'readonly':[('valid','=',True)]}"/>
+                 </field>
+                 
+                 <field name="voucher_assembly_id">
+                    <field name="voucher_assembly_id" on_change="onchange_voucher_assembly_id(voucher_assembly_id)" domain="[('partner_id','=',order_partner_id)]" attrs="{'readonly':[('valid','=',True)]}"/>
+				 </field>	
+				
+				<!--  
+				<button  string="Imprimer" position="replace" />
+				<field name="state" position="before" >
+					<field name="valid" invisible="0"/>
+					
+					<button name="validate" string="Valider" attrs="{'invisible': ['|', ('state', 'not in', ['draft']), ('valid','=',True)]}" type="object" class="oe_highlight" groups="after_sale_services_notification_bis.validate"/>
+				</field>
+				-->
+				
+												
+			</field>
+		</record>
+		
+		
+		<record id="sale_form.sale_form_action" model="ir.actions.act_window">
+            <field name="name">Sale form</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">sale.order.line</field>
+            <field name="view_type">form</field>
+            <field name="domain">[('state','!=','cancel'),('product_id.classe.name','=','Equipements'), ('price_unit','>=','600')]</field>
+            <field name="view_id" ref="sale_form.sale_form_tree_view"/>
+            <field name="view_mode">tree,form</field>
+         </record>
+
+	</data>
+</openerp>

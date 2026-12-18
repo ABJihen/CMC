@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<openerp>
+	<data>
+
+
+		<!-- Account Voucher -->
+		<record id="inherit_account_voucher_form" model="ir.ui.view">
+			<field name="name">account.voucher</field>
+			<field name="model">account.voucher</field>
+			<field name="inherit_id"
+				ref="customer_portfolio_cmc.inherit_account_voucher_form" />
+			<field name="arch" type="xml">
+				<button name="action_cancel_draft" position="after">
+					<button name="cal_company_currency_amount" type="object"
+						string="Recompute TOTAL"
+						groups="customer_portfolio_update.group_recompute_total_currency" />
+				</button>
+			</field>
+		</record>
+
+		<!-- Account Voucher supplier -->
+		<record id="inherit_view_vendor_payment_form"
+			model="ir.ui.view">
+			<field name="name">account.voucher</field>
+			<field name="model">account.voucher</field>
+			<field name="inherit_id"
+				ref="customer_portfolio_cmc.inherit_view_vendor_payment_form" />
+			<field name="arch" type="xml">
+				<button name="action_cancel_draft" position="after">
+					<button name="cal_company_currency_amount" type="object"
+						string="Recompute TOTAL"
+						groups="customer_portfolio_update.group_recompute_total_currency" />
+				</button>
+			</field>
+		</record>
+		
+		<!--record id="button_click_action" model="ir.actions.server">
+			<field name="name">Recompute TOTAL</field>
+			<field name="binding_model_id"
+				ref="customer_portfolio_update.model_account_voucher" />
+			<field name="model_id" ref="customer_portfolio_update.model_account_voucher" />
+			<field name="state">code</field>
+			<field name="code">action = model.cal_company_currency_amount()</field>
+			<field name="res_model">account.voucher</field>
+		</record-->
+		<record id="recompute_action" model="ir.actions.server">
+	        <field name="name">Recompute TOTAL</field>
+	        <field name="model_id" ref="model_account_voucher"/>
+	        <field name="state">code</field>
+	        <field name="condition">True</field>
+	        <field name="code">if object: self.browse(cr,uid,context.get('active_ids', [])).cal_company_currency_amount()</field>
+	</record>
+	</data>
+</openerp>
+
+
+
+

@@ -1,0 +1,163 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* report_aged_partner_xls
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170505\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-06-30 13:23+0000\n"
+"PO-Revision-Date: 2017-06-30 13:23+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:83
+#, python-format
+msgid "Accounts Filter"
+msgstr "Filtre des comptes"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:146
+#, python-format
+msgid "Active"
+msgstr "Actif"
+
+#. module: report_aged_partner_xls
+#: model:ir.model,name:report_aged_partner_xls.model_account_aged_trial_balance_webkit
+msgid "Aged partner balanced"
+msgstr "Balance agée des tiers"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:144
+#, python-format
+msgid "Area"
+msgstr "Zone"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:148
+#, python-format
+msgid "Balance"
+msgstr "Balance"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:145
+#, python-format
+msgid "Charge of recovery"
+msgstr "Chargé recouvrement"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:78
+#, python-format
+msgid "Chart of Account"
+msgstr "Charte d'utilisation"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:82
+#, python-format
+msgid "Clearance Date"
+msgstr "Date d'autorisation"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:147
+#, python-format
+msgid "Code"
+msgstr "Code"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:49
+#, python-format
+msgid "Computed"
+msgstr "Calculé"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:81
+#, python-format
+msgid "Dates Filter"
+msgstr "Filtre des dates"
+
+#. module: report_aged_partner_xls
+#: view:account.aged.trial.balance.webkit:report_aged_partner_xls.aged_partner_balance_webkit_xls_wizard_view
+msgid "Export"
+msgstr "Exporter"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:79
+#, python-format
+msgid "Fiscal Year"
+msgstr "Exercice fiscal"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:98
+#, python-format
+msgid "From"
+msgstr "Du"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:143
+#, python-format
+msgid "Group"
+msgstr "Groupe"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:51
+#, python-format
+msgid "No"
+msgstr "Non"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:50
+#, python-format
+msgid "Opening Entries"
+msgstr "Entrées d'ouverture"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:142
+#, python-format
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:232
+#, python-format
+msgid "Percents"
+msgstr "Pourcentages"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:81
+#, python-format
+msgid "Periods Filter"
+msgstr "Filtre des périodes"
+
+#. module: report_aged_partner_xls
+#: view:account.aged.trial.balance.webkit:report_aged_partner_xls.aged_partner_balance_webkit_xls_wizard_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:84
+#, python-format
+msgid "Target Moves"
+msgstr "Mouvements cibles"
+
+#. module: report_aged_partner_xls
+#: view:account.aged.trial.balance.webkit:report_aged_partner_xls.aged_partner_balance_webkit_xls_wizard_view
+msgid "This report allows you to generate a pdf or xls of your aged partner balance with details of all your account journals"
+msgstr "Ce rapport vous permet de générer un pdf ou xls de votre solde de partenaire âgé avec les détails de tous vos journaux de compte"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:103
+#, python-format
+msgid "To"
+msgstr "Au"
+
+#. module: report_aged_partner_xls
+#: code:addons/report_aged_partner_xls/report/aged_partner_balance_xls.py:221
+#, python-format
+msgid "Total"
+msgstr "Total"
+

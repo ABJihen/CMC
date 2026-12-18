@@ -1,0 +1,168 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* supplier_invoice_attachments
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-04 09:46+0000\n"
+"PO-Revision-Date: 2026-11-04 09:46+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: supplier_invoice_attachments
+#: view:declaration.attachment.wizard:supplier_invoice_attachments.view_declaration_attachment_wizard
+msgid "All declarations attachments falling between the two dates will be grouped into a ZIP file."
+msgstr "Toutes les pièces jointes des déclarations d'achat comprises entre les deux dates seront regroupées dans un fichier ZIP."
+
+#. module: supplier_invoice_attachments
+#: view:supplier.invoice.attachment.wizard:supplier_invoice_attachments.view_supplier_invoice_attachment_wizard
+msgid "All supplier invoice attachments falling between the two dates will be grouped into a ZIP file."
+msgstr "Toutes les pièces jointes des factures fournisseurs comprises entre les deux dates seront regroupées dans un fichier ZIP."
+
+#. module: supplier_invoice_attachments
+#: view:declaration.attachment.wizard:supplier_invoice_attachments.view_declaration_attachment_wizard
+#: view:supplier.invoice.attachment.wizard:supplier_invoice_attachments.view_supplier_invoice_attachment_wizard
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,create_uid:0
+#: field:supplier.invoice.attachment.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,create_date:0
+#: field:supplier.invoice.attachment.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: supplier_invoice_attachments
+#: view:declaration.attachment.wizard:supplier_invoice_attachments.view_declaration_attachment_wizard
+msgid "Declarations"
+msgstr "Déclarations"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,display_name:0
+#: field:supplier.invoice.attachment.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: supplier_invoice_attachments
+#: view:declaration.attachment.wizard:supplier_invoice_attachments.view_declaration_attachment_wizard
+#: model:ir.actions.act_window,name:supplier_invoice_attachments.action_declaration_attachment_wizard
+#: model:ir.actions.act_window,name:supplier_invoice_attachments.action_supplier_invoice_attachment_wizard
+#: view:supplier.invoice.attachment.wizard:supplier_invoice_attachments.view_supplier_invoice_attachment_wizard
+msgid "Download attachments"
+msgstr "Télécharger pièces jointes"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,date_to:0
+#: field:supplier.invoice.attachment.wizard,date_to:0
+msgid "End Date"
+msgstr "Date Fin"
+
+#. module: supplier_invoice_attachments
+#: model:ir.model,name:supplier_invoice_attachments.model_declaration_attachment_wizard
+msgid "Export declaration attachments"
+msgstr "Exporter déclarations achat"
+
+#. module: supplier_invoice_attachments
+#: model:ir.ui.menu,name:supplier_invoice_attachments.menu_declaration_attachment
+msgid "Export declarations"
+msgstr "Exporter déclarations"
+
+#. module: supplier_invoice_attachments
+#: model:ir.ui.menu,name:supplier_invoice_attachments.menu_supplier_invoice_attachment
+msgid "Export supplier invoices"
+msgstr "Exporter factures fournisseurs"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,id:0
+#: field:supplier.invoice.attachment.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,__last_update:0
+#: field:supplier.invoice.attachment.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,write_uid:0
+#: field:supplier.invoice.attachment.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,write_date:0
+#: field:supplier.invoice.attachment.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: supplier_invoice_attachments
+#: code:addons/supplier_invoice_attachments/models/wizard.py:181
+#, python-format
+msgid "No declarations found between the two dates."
+msgstr "Aucune déclaration trouvée entre les deux dates."
+
+#. module: supplier_invoice_attachments
+#: code:addons/supplier_invoice_attachments/models/wizard.py:41
+#, python-format
+msgid "No supplier invoice found between the two dates."
+msgstr "Aucune facture fournisseur trouvée entre les deux dates."
+
+#. module: supplier_invoice_attachments
+#: view:declaration.attachment.wizard:supplier_invoice_attachments.view_declaration_attachment_wizard
+#: view:supplier.invoice.attachment.wizard:supplier_invoice_attachments.view_supplier_invoice_attachment_wizard
+msgid "Period"
+msgstr "Période"
+
+#. module: supplier_invoice_attachments
+#: field:declaration.attachment.wizard,date_from:0
+#: field:supplier.invoice.attachment.wizard,date_from:0
+msgid "Start Date"
+msgstr "Date Début"
+
+#. module: supplier_invoice_attachments
+#: view:supplier.invoice.attachment.wizard:supplier_invoice_attachments.view_supplier_invoice_attachment_wizard
+msgid "Supplier Invoices"
+msgstr "Factures Fournisseurs"
+
+#. module: supplier_invoice_attachments
+#: code:addons/supplier_invoice_attachments/models/wizard.py:244
+#, python-format
+msgid "The declarations found do not contain any attachments."
+msgstr "Les déclarations ne contiennent aucune pièce jointe."
+
+#. module: supplier_invoice_attachments
+#: code:addons/supplier_invoice_attachments/models/wizard.py:102
+#, python-format
+msgid "The invoices found do not contain any attachments."
+msgstr "Les factures trouvées ne contiennent aucune pièce jointe."
+
+#. module: supplier_invoice_attachments
+#: code:addons/supplier_invoice_attachments/models/wizard.py:29
+#: code:addons/supplier_invoice_attachments/models/wizard.py:171
+#, python-format
+msgid "The start date must be earlier than or equal to the end date."
+msgstr "La date de début doit être antérieure ou égale à la date de fin."
+
+#. module: supplier_invoice_attachments
+#: model:ir.model,name:supplier_invoice_attachments.model_supplier_invoice_attachment_wizard
+msgid "Téléchargement des pièces jointes des factures fournisseurs"
+msgstr "Téléchargement des pièces jointes des factures fournisseurs"
+
+#. module: supplier_invoice_attachments
+#: view:declaration.attachment.wizard:supplier_invoice_attachments.view_declaration_attachment_wizard
+#: view:supplier.invoice.attachment.wizard:supplier_invoice_attachments.view_supplier_invoice_attachment_wizard
+msgid "download ZIP"
+msgstr "Télécharger ZIP"
+

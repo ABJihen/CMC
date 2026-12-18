@@ -1,0 +1,54 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* purchase_cost_price_update
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-05 10:06+0000\n"
+"PO-Revision-Date: 2024-12-05 10:06+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: purchase_cost_price_update
+#: code:addons/purchase_cost_price_update/model/stock_change_purchase_cost_price.py:48
+#, python-format
+msgid "Active ID is not set in Context."
+msgstr "Active ID is not set in Context."
+
+#. module: purchase_cost_price_update
+#: model:ir.model,name:purchase_cost_price_update.model_stock_change_purchase_cost_price
+msgid "Change Purchase Cost Price"
+msgstr "Changer Prix de revient Pondéré"
+
+#. module: purchase_cost_price_update
+#: code:addons/purchase_cost_price_update/model/stock_change_purchase_cost_price.py:61
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: purchase_cost_price_update
+#: model:ir.model,name:purchase_cost_price_update.model_product_product
+msgid "Product"
+msgstr "Article"
+
+#. module: purchase_cost_price_update
+#: field:product.product,sub_class:0
+msgid "Sub Class"
+msgstr "Sub Class"
+
+#. module: purchase_cost_price_update
+#: code:addons/purchase_cost_price_update/model/stock_change_purchase_cost_price.py:61
+#, python-format
+msgid "You cannot reduce the purchase cost price, \n"
+" please send mail to your administrator for this request \n"
+" (support.dsi@cmctunisia.com)"
+msgstr "Vous ne pouvez pas réduire le prix du coût d'achat. \ n"
+"Veuillez envoyer un mail à votre administrateur pour cette demande \n"
+"(support.dsi@cmctunisia.com)"
+

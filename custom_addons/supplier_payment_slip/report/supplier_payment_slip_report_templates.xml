@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <template id="style">
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+
+			table {
+    			border-collapse:collapse;
+    			width:100%;
+			}
+
+			th, td {
+    			border:1px solid black;
+    			padding: 5px;
+			}
+
+			hr {
+                border:1px solid black;
+                width:50%;
+                margin-left:0;
+                text-align:left;
+			}
+
+            td {
+                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                vertical-align:top;
+            }
+        </template>
+
+        <template id="report_supplierpaymentslip">
+            <t t-call="report.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <div class="header">
+                        <table width= "100%" style="border:0;">
+                        <tr>
+                            <td width="35%" style="text-align:center;font-size:100%;border:0px;">
+                                <img t-if="company.logo" t-att-src="'data:image/png;base64,%s' % company.logo" style="max-height:100px;"/><br/>
+                            </td>
+                            <td  width="45%" style="border:0px;"></td>
+                            <td style="text-align:left;vertical-align:bottom;border:0px; width=20%">
+                                <font color= "#08298A">On:</font><span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/>
+                            </td>
+                        </tr>
+                        </table>
+                    </div>                    
+                    <div class="page">
+                        <style type="text/css">
+                            <t t-call="supplier_payment_slip.style"/>
+                        </style>
+
+                        <p><center><h3>Supplier payment slip: <span t-field="o.receipt_book.seq_number"/></h3></center></p>
+                        <br /><br />
+                        <table width="100%">
+                            <tr>
+                                <th align="left" width="20%" style="border:0px">Supplier:</th>
+                                <td width="20%"><span t-field="o.partner_id.name"/></td>
+                                <td width="20%" style="border:0px"></td>
+                                <th align="left" width="20%" style="border:0px">Date:</th>
+                                <td width="20%"><span t-field="o.date"/></td>
+                            </tr>
+                            <tr>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                            </tr>
+                            <tr>
+                                <th align="left" style="border:0px">Amount Payed:</th>
+                                <td><span t-field="o.amount" t-field-options='{"widget": "monetary", "display_currency": "o.currency_id"}'/></td>
+                                <td style="border:0px"></td>
+                                <th align="left" style="border:0px">Reference voucher:</th>
+                                <td><span t-field="o.reference"/></td>
+                            </tr>
+                            <tr>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                            </tr>
+                            <tr>
+                                <th align="left" style="border:0px">Method payment:</th>
+                                <td><span t-field="o.journal_id.name"/></td>
+                                <td style="border:0px"></td>
+                                <th align="left" style="border:0px">Memo:</th>
+                                <td><span t-field="o.name"/></td>
+                            </tr>
+                            <tr>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                                <td style="border:0px"></td>
+                            </tr>
+                            <tr>
+                                <th align="left" style="border:0px">Date due:</th>
+                                <td><span t-field="o.date_due"/></td>
+                                <td style="border:0px"></td>
+                                <th align="left" style="border:0px">Bank transmitter:</th>
+                                <td><span t-field="o.bank_transmitter"/></td>
+                            </tr>
+                        </table>
+                        <br/><br/>
+                        <table width="100%" style="border:1">
+                            <tr>
+                                <th colspan="9" align="left">Debits</th>
+                            </tr>
+                            <tr>
+                                <th>Journal Item</th>
+                                <th>Date</th>
+                                <th>Original Invoice Amount</th>
+                                <th>Open Invoice Balance</th>
+                                <th>Currency</th>
+                                <th>Original Amount</th>
+                                <th>Open Balance</th>
+                                <th>Full Reconcile</th>
+                                <th>Amount</th>
+                            </tr>
+                            <t t-if="o.line_dr_ids">
+                                <t t-foreach="o.line_dr_ids" t-as="line">
+                                    <tr>
+                                        <td><span t-field="line.move_line_id"/></td>
+                                        <td><span t-field="line.date_original"/></td>
+                                        <td><span t-field="line.amount_inv_original"/></td>
+                                        <td><span t-field="line.amount_inv_unreconciled"/></td>
+                                        <td><span t-field="line.currency_id"/></td>
+                                        <td><span t-field="line.amount_original"/></td>
+                                        <td><span t-field="line.amount_unreconciled"/></td>
+                                        <td>
+                                            <t t-if="line.reconcile == True">
+                                                Yes
+                                            </t>
+                                            <t t-else="">
+                                                No
+                                            </t>
+                                        </td>
+                                        <td><span t-field="line.amount"/></td>
+                                    </tr>
+                                </t>                                
+                            </t>
+                        </table>
+                        <br/><br/>
+                        <table width="100%" style="border:1">
+                            <tr>
+                                <th colspan="9" align="left">Credits</th>
+                            </tr>
+                            <tr>
+                                <th>Journal Item</th>
+                                <th>Date</th>
+                                <th>Original Invoice Amount</th>
+                                <th>Open Invoice Balance</th>
+                                <th>Currency</th>
+                                <th>Original Amount</th>
+                                <th>Open Balance</th>
+                                <th>Full Reconcile</th>
+                                <th>Amount</th>
+                            </tr>
+                            <t t-if="o.line_cr_ids">
+                                <t t-foreach="o.line_cr_ids" t-as="line">
+                                    <tr>
+                                        <td><span t-field="line.move_line_id"/></td>
+                                        <td><span t-field="line.date_original"/></td>
+                                        <td><span t-field="line.amount_inv_original"/></td>
+                                        <td><span t-field="line.amount_inv_unreconciled"/></td>
+                                        <td><span t-field="line.currency_id"/></td>
+                                        <td><span t-field="line.amount_original"/></td>
+                                        <td><span t-field="line.amount_unreconciled"/></td>
+                                        <td>
+                                            <t t-if="line.reconcile == True">
+                                                Yes
+                                            </t>
+                                            <t t-else="">
+                                                No
+                                            </t>
+                                        </td>
+                                        <td><span t-field="line.amount"/></td>
+                                    </tr>
+                                </t>                                
+                            </t>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </template>
+    </data>
+</openerp>

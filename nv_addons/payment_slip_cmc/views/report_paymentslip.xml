@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report. -->
+<openerp>
+	<data>
+		<template id="customer_portfolio_cmc.report_paymentslip">
+			<t t-call="report.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <div class="page">
+                        <style type="text/css">
+                            <t t-call="customer_portfolio_cmc.style"/>
+                        </style>
+                        <table width="100%">
+                            <tr>
+                                <td width="15%" style="border:0px"/>
+                                <td width="20%" style="border:0px"><b/></td>
+                                <td width="16%" style="border:0px"/>
+                                <td width="17%" style="border:0px"/>
+                                <td width="12%" style="border:0px"/>
+                                <td width="12%" style="border:0px"/>
+                            </tr>
+                            <tr>
+                                <span t-if="o.type_payment_slip == 'cashing_check'">
+                                    <td width="68%" colspan="4" style="border:0px"><b>Cashing Check N° <span t-field="o.slip_no"/></b></td>
+                                </span>
+                                <span t-if="o.type_payment_slip == 'cashing_bill'">
+                                    <td width="68%" colspan="4" style="border:0px"><b>Cashing Bill N° <span t-field="o.slip_no"/></b></td>
+                                </span>
+                                <span t-if="o.type_payment_slip == 'discounting_bill'">
+                                    <td width="68%" colspan="4" style="border:0px"><b>Discounting Bill N° <span t-field="o.slip_no"/></b></td>
+                                </span>
+                                <td width="12%" style="border:0px" align="right"><b>On:</b></td>
+                                <td width="12%" style="border:0px" align="left"><b><span t-field="o.date_slip"/></b></td>
+                            </tr>
+                            <tr>
+                                <td width="15%" style="border:0px"><u>Made by</u></td>
+                                <td width="20%" style="border:0px" align="center"><span t-field="o.res_partner_bank_id.partner_id"/></td>
+                                <td width="6%" style="border:0px"/>
+                                <td width="27%" style="border:0px" align="left"><b>Account Number</b></td>
+                                <td width="12%" style="border:0px"/>
+                                <td width="12%" style="border:0px"/>
+                            </tr>
+                            <tr>
+                                <td width="15%" style="border:0px"/>
+                                <td width="20%" style="border:0px"/>
+                                <td width="6%" style="border:0px"/>
+                                <td width="27%" align="right"><span t-field="o.res_partner_bank_id.acc_number"/></td>
+                                <td width="12%" style="border:0px"/>
+                                <td width="12%" style="border:0px"/>
+                            </tr>
+                            <tr>
+                                <td width="15%" style="border-right:0px"><u>Amount to</u></td>
+                                <td width="20%" style="border-left:0px" align="right">
+                                    <t t-set="total" t-value="0"/>
+                                    <t t-foreach="o.voucher_ids" t-as="voucher">
+                                        <t t-set="total" t-value="total+voucher.amount"/>
+                                    </t>
+                                    <t t-esc="total"/></td>
+                                    <td width="16%" style="border:0px"/>
+                                    <td width="17%" style="border:0px"/>
+                                    <td width="12%" style="border:0px"/>
+                                    <td width="12%" style="border:0px"/>
+                            </tr>
+                        </table>
+                        <br/>
+                        <span t-if="o.type_payment_slip == 'cashing_check'">
+                            <table>
+                                <tr>
+                                    <!--td width="10%" style="border:0px"/-->
+                                    <td width="10%" align="center"><b>N°</b></td>
+                                    <td width="20%" align="center"><b>Num CHEQUE</b></td>
+                                    <td width="17%" align="center"><b>shooter</b></td>
+                                    <td width="16%" align="center"><b>bank</b></td>
+                                    <td width="12%" align="center"><b>Titre</b></td>
+                                    <td width="12%" align="center"><b>Amount</b></td>
+
+                                </tr>
+                                <t t-set="total" t-value="0"/>
+                                <t t-set="j" t-value="1"/>
+                                <span t-foreach="o.voucher_ids" t-as="voucher">
+                                    <tr>
+                                        <!--td width="10%" style="border:0px"/-->
+                                        <td width="10%" align="center"><t t-esc="j"/></td>
+                                        <td width="20%" align="center"><span t-field="voucher.reference"/></td>
+                                        <td width="17%" align="center"><span t-field="voucher.name_transmitter"/></td>
+                                        <td width="16%" align="center"><span t-field="voucher.partner_id.bank_domicilation_id"/></td>
+                                        <td width="12%" align="center"><span t-field="voucher.titre"/></td>
+                                        <td width="12%" align="right"><span t-field="voucher.amount"/></td>
+                                    </tr>
+                                    <t t-set="total" t-value="total+voucher.amount"/>
+                                    <t t-set="j" t-value="j+1"/>
+                                </span>
+                                <tr>
+                                    <!--td width="10%" style="border:0px"/-->
+                                    <td width="10%" style="border:0px"/>
+                                    <td width="20%" style="border:0px"/>
+                                    <td width="17%" style="border:0px"/>
+                                    <td width="16%" style="border:0px"/>
+                                    <td width="12%" align="center"><b>Total</b></td>
+                                    <td width="12%" align="right"><t t-esc="total"/></td>
+                                </tr>
+
+                            </table>
+                            
+                            <br/><br/>
+                            <t t-if="get_titres(o)">
+	                            <table>
+	                                <tr>
+	                                    <td width="20%" align="center"><b>Titre</b></td>
+	                                    <td width="20%" align="center"><b>Invoice</b></td>
+	                                    <td width="20%" align="center"><b>Invoice Amount (€)</b></td>
+	                                    <td width="20%" align="center"><b>Appured Amount (€)</b></td>
+	                                    <td width="20%" align="center"><b>Appured Amount (TND)</b></td>
+	
+	                                </tr>
+	                                <span t-foreach="get_titres(o)" t-as="titre">
+	                                    <tr>
+	                                        <td width="20%" align="center"><span t-esc="titre['titre']" /></td>
+	                                        <td width="20%" align="center"><span t-esc="titre['invoice']" /></td>
+	                                        <td width="20%" align="right"><span t-esc="formatLang(titre['amount'], digits=2)" /></td>
+	                                        <td width="20%" align="right"><span t-esc="formatLang(titre['appured_amount'], digits=2)" /></td>
+	                                        <td width="20%" align="right"><span t-esc="formatLang(titre['cc_appured_amount'], digits=3)" /></td>
+	                                    </tr>
+	                                </span>                             
+	
+	                            </table>
+                            </t>
+                            
+                            
+                         </span>
+
+                         <span t-if="o.type_payment_slip == 'cashing_bill' or o.type_payment_slip == 'discounting_bill'">
+                            <table>
+                                <tr>
+                                    <td width="10%" align="center"><b>N°</b></td>
+                                    <td width="20%" align="center"><b>Num TRAITE</b></td>
+                                    <td width="16%" align="center"><b>Due</b></td>
+                                    <td width="17%" align="center"><b>shooter</b></td>
+                                    <td width="12%" align="center"><b>Bank</b></td>
+                                    <td width="12%" align="center"><b>Amount</b></td>
+
+                                </tr>
+                                <t t-set="total" t-value="0"/>
+                                <t t-set="i" t-value="1"/>
+                                <span t-foreach="o.voucher_ids" t-as="voucher">
+                                    <tr>
+                                        <td width="10%" align="center"><t t-esc="i"/></td>
+                                        <td width="20%" align="center"><span t-field="voucher.reference"/></td>
+                                        <td width="16%" align="center"><span t-field="voucher.date_due"/></td>
+                                        <td width="17%" align="center"><span t-field="voucher.name_transmitter"/></td>
+                                        <td width="12%" align="center"><span t-field="voucher.bank_transmitter.name"/></td>
+                                        <td width="12%" align="right"><span t-field="voucher.amount"/></td>
+                                    </tr>
+                                    <t t-set="total" t-value="total+voucher.amount"/>
+                                    <t t-set="i" t-value="i+1"/>
+                                </span>
+                                <tr>
+                                    <td width="10%" style="border:0px"/>
+                                    <td width="20%" style="border:0px"/>
+                                    <td width="16%" style="border:0px"/>
+                                    <td width="17%" style="border:0px"/>
+                                    <td width="12%" align="center"><b>Total</b></td>
+                                    <td width="12%" align="right"><t t-esc="total"/></td>
+                                </tr>
+
+                            </table>
+                        </span>
+                        <br/><br/>
+                        <table width="100%">
+                            <tr>
+                                <td width="50%" style="border:0px"><b>Signature of the applicant</b></td>
+                                <td width="50%" style="border:0px"><b>Bank signature</b></td>
+                            </tr>
+                            <tr>
+                                <td width="50%"><br/><br/><br/><br/></td>
+                                <td width="50%"><br/><br/><br/><br/></td>
+                            </tr>
+                        </table>
+                   </div>
+                </t>
+            </t>
+		</template>
+	</data>
+</openerp>

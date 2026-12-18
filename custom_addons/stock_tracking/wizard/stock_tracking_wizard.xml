@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+      <!-- product sale lower wizard  -->
+         <record id="product_sale_lower_wizard_form_view" model="ir.ui.view">
+            <field name="name">product.sale.lower.wizard.form</field>
+	        <field name="model">product.sale.lower.wizard</field>
+            <field name="arch" type="xml">
+                <form>
+                    <group>
+                        <group>
+                            <field name="partner_id" domain="[('customer', '=', True)]"/>
+                            <field name="product_id" />
+                        </group>
+                        <group>
+                            <field name="categ_id"/>
+                            <field name="salesman_id"/>
+                        </group>
+                    </group>
+                    <footer>
+                        <button name="show_product_lower_sale" string="Product lower sale" type="object"  class="oe_highlight"  />
+                        <button name="show_product_non_sale" string="Product non sale" type="object"  class="oe_highlight"  />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+         </record>
+        <act_window name="Product Followed"
+            res_model="product.sale.lower.wizard"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="product_sale_order_wizard_act_window"/>
+
+
+        <menuitem action="product_sale_order_wizard_act_window" id="menu_action_product_sale_order_wizard" name="Product Followed"
+                  sequence="120" parent="base.next_id_64"/>
+    </data>
+</openerp>

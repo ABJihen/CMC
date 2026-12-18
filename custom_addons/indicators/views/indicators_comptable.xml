@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <!-- indicator_turnover_insurance-->
+         <record id="turnover_insurance_form_view" model="ir.ui.view">
+            <field name="name">turnover.insurance.form</field>
+            <field name="model">turnover.insurance</field>
+            <field name="arch" type="xml">
+                <form>
+                    <group col="4" string="General Information">
+                        <field name="partner_id"/>
+                        <field name="charge_of_recovery"/>
+                        <field name="state_id"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Indicator turnover insurance"
+            res_model="turnover.insurance"
+            src_model="indicator.turnover.insurance"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="turnover_insurance_act_window"/>
+
+       <record id="view_indicator_turnover_insurance_tree" model="ir.ui.view">
+            <field name="name">indicator.turnover.insurance.tree</field>
+            <field name="model">indicator.turnover.insurance</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Indicator turnover insurance">
+                     <field name="name"/>
+                     <field name="partner_id" invisible="1"/>
+                     <field name="charge_of_recovery" invisible="1"/>
+                     <field name="state_id" invisible="1"/>
+                     <field name="turnover"/>
+                     <field name="turnover_1"/>
+                     <field name="turnover_2"/>
+                     <field name="solde"/>
+                     <field name="solde_1"/>
+                     <field name="risk_insurance_code"/>
+                     <field name="insurance_credit_limit"/>
+                     <field name="company_credit_limit"/>
+                     <field name="property_payment_term"/>
+                 </tree>
+            </field>
+        </record>
+
+       <record id="indicator_turnover_insurance_filter" model="ir.ui.view">
+                <field name="name">indicator.turnover.insurance.select</field>
+                <field name="model">indicator.turnover.insurance</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <field name="name" filter_domain="[('name', 'ilike', self)]"/>
+                    </search>
+                </field>
+        </record>
+
+    <menuitem action="turnover_insurance_act_window" id="menu_indicator_turnover_insurance" parent="menu_indicators_comptable" sequence="1" groups="group_indicators_comptable_user_cmc"/>
+
+    <!-- indicator_invoice_echu-->
+ <!--
+
+         <record id="invoice_echu_form_view" model="ir.ui.view">
+            <field name="name">invoice.echu.form</field>
+            <field name="model">invoice.echu</field>
+            <field name="arch" type="xml">
+                <form>
+                    <group col="4" string="General Information">
+                        <field name="partner_id"/>
+                        <field name="charge_of_recovery"/>
+                        <field name="state_id"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Indicator Invoice Echu"
+            res_model="invoice.echu"
+            src_model="indicator.invoice.echu"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="invoice_echu_act_window"/>
+
+       <record id="view_indicator_invoice_echu_tree" model="ir.ui.view">
+            <field name="name">indicator.invoice.echu.tree</field>
+            <field name="model">indicator.invoice.echu</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Indicator Invoice Echu">
+                     <field name="name"/>
+                     <field name="partner_id" invisible="1"/>
+                     <field name="charge_of_recovery" invisible="1"/>
+                     <field name="state_id" invisible="1"/>
+                     <field name="property_payment_term"/>
+                     <field name="solde_commercial"/>
+                     <field name="due_sup_540"/>
+                     <field name="due_360_540"/>
+                     <field name="due_180_360"/>
+                     <field name="due_90_180"/>
+                     <field name="due_60_90"/>
+                     <field name="due_30_60"/>
+                     <field name="due_0_30"/>
+                     <field name="due_in_0_30"/>
+                     <field name="due_in_30_60"/>
+                     <field name="due_in_60_90"/>
+                     <field name="due_in_sup_90"/>
+                 </tree>
+            </field>
+        </record>
+
+       <record id="indicator_invoice_echu_filter" model="ir.ui.view">
+                <field name="name">indicator.invoice.echu.select</field>
+                <field name="model">indicator.invoice.echu</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <field name="name" filter_domain="[('name', 'ilike', self)]"/>
+                    </search>
+                </field>
+        </record>
+
+        <menuitem action="invoice_echu_act_window" id="menu_indicator_invoice_echu" parent="menu_indicators_comptable" sequence="2" groups="group_indicators_comptable_user_cmc"/>
+-->
+    </data>
+</openerp>

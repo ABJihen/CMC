@@ -1,0 +1,303 @@
+<?xml version="1.0" ?>
+<openerp>
+    <data>
+         
+  <!-- slip invoice-->        
+      
+       <record model="ir.ui.view" id="view_invoice_slip_form">
+            <field name="name">Invoice Slip</field>
+            <field name="model">invoice.slip</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	       <form string="Invoice Slip" version="7.0">
+		  <header>
+		      <button name="action_partialy" string="Partialy Approved" states="draft" type="object" class="oe_highlight" attrs="{'invisible':[('state', '!=', 'draft')]}"/>
+                      <button name="action_approved" string="Approved" states="draft,partially" type="object" class="oe_highlight" attrs="{'invisible':[('state', '!=', ['draft','approved'])]}"/>
+                      <button name="action_cancel" string="Cancel" states="draft,partially,approved" type="object" class="oe_highlight" />
+		     <field name="state" widget="statusbar" clickabe="True" statusbar_visible="draft,partially,approved,cancel" statusbar_colors='{"appoved":"red"}'/>
+		  </header>
+		  <sheet>
+                    <h1>
+			<field name="slip_invoice_num" class="oe_inline" readonly="1"/>
+                    </h1>
+		    <group>
+                       <group> 
+                         <field name="date_slip" required="1" />
+                         <field name="recepie_id" required="1" />
+                         <field name="user_id" required="1" />
+			</group>
+                      
+                     </group>
+                    <notebook>
+                        <page string="Invoice Supplier">
+                             <field name="invoice_ids" domain="[('state_approved', '=', False),('type','in',['in_invoice','in_refund']),('state','=','open')]">
+                                        <tree editable="bottom">
+					    <field name="supplier_invoice_number" string="ident invoice"/>
+					    <field name="number" string="number invoice"/>
+					    <field name="partner_id" string="Supplier" />
+					    <field name="state" invisible="1"/>
+                                            <field name="analytic_account" string="Analytic Acoount"/>
+                                            <field name="date_sent" string="Sent Date"/>
+                                            <field name="state_approved" string="Approved"/>
+                                            <field name="comment" string="Note"/>
+                                            
+                                        </tree>
+                            </field>       
+                        </page>
+                    </notebook>	
+		  </sheet>			
+		  <div class="oe_chatter">
+                          <field name="message_follower_ids" widget="mail_followers"/>
+                          <field name="message_ids" widget="mail_thread"/>
+                  </div>   
+               </form>
+            </field>
+    </record>
+       
+        <record id="approvel_supplier_invoice_tree_view" model="ir.ui.view">
+            <field name="name">approvel.supplier.invoice.tree</field>
+            <field name="model">invoice.slip</field>
+	    <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Approvel supplier invoice" >   
+                 
+		      <field name="slip_invoice_num"/>
+                      <field name="date_slip"/>
+		      <field name="state"/>
+                   
+		</tree>       
+            </field>
+       </record>
+       
+       
+   
+        <record id="action_slip_approvel_supplier_inv" model="ir.actions.act_window">
+            <field name="name">Invoice Approval slip supplier</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">invoice.slip</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            
+            
+        </record>
+
+        <menuitem id="menu_report_accounting_third" name="Accounting Third" parent="account.menu_finance" sequence="9" groups="group_accounting_third_cmc"/>
+        <menuitem id="menu_report_accounting_third_customer" name="Customer" parent="menu_report_accounting_third" sequence="1" groups="group_accounting_third_cmc"/>
+        <menuitem id="menu_report_accounting_third_supplier" name="Supplier" parent="menu_report_accounting_third" sequence="2" groups="group_accounting_third_cmc"/>
+	<menuitem id="menu_approved_supplier" name="Approbation Frs" parent="menu_report_accounting_third_supplier" sequence="1" groups="group_accounting_third_cmc"/>
+	<menuitem id="menu_payment_supplier" name="Reglement Frs" parent="menu_report_accounting_third_supplier" sequence="2" groups="group_accounting_third_cmc"/>	
+        <menuitem id="menu_report_slip_supplier_invoice" name="Approvel supplier Invoice" parent="menu_approved_supplier" action="action_slip_approvel_supplier_inv" sequence="1" groups="group_accounting_third_cmc"/>
+      
+  <!-- Report supplier invoice-->    
+    
+    <record id="report_supplier_invoice_tree_edi_view" model="ir.ui.view">
+            <field name="name">report.supplier.invoice.tree.edi.view</field>
+            <field name="model">report.supplier.invoice</field>
+	    <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Report supplier invoice" create="false" delete="false">   
+                         <field name='reference'/>
+                        <field name='partner_id'/>
+                        <field name='supplier_invoice_number'/>
+                        <field name='number'/>
+                        <field name='date_invoice'/>
+                        <field name='analytic_account'/>
+                        <field name='cc_amount_untaxed' />
+                        <field name='cc_amount_tax' />
+                        <field name='cc_amount_total' />
+                        <field name='cc_reglement' />
+                        <field name='cc_residual' /> 
+		</tree>       
+            </field>
+       </record>
+   
+      <record id="report_supplier_invoice_edi_filter" model="ir.ui.view">
+            <field name="name">report.supplier.invoice.edi.filte</field>
+            <field name="model">report.supplier.invoice</field>
+            <field name="arch" type="xml">
+                <search string="Search invoice">
+                    <group expand="0" string="Extended Filters...">
+                    <field name="partner_id" />
+                    <field name="supplier_invoice_number"/>
+                    <field name="date_invoice"/>
+                   </group> 
+	           <group expand="0" string="Group By..."> 
+                    <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>	     	      
+                   </group>
+	        </search>
+            </field>
+        </record>  
+   
+        <record id="action_report_supplier_invoice_tree_edi_view" model="ir.actions.act_window">
+            <field name="name">Report Supplier Invoice</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.supplier.invoice</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            <field name="view_id" ref="report_supplier_invoice_tree_edi_view"/>
+            
+        </record>
+
+        <menuitem id="menu_report_supplier_invoice_edi" name="report supplier Invoice" parent="menu_payment_supplier" action="action_report_supplier_invoice_tree_edi_view" sequence="1" groups="group_accounting_third_cmc"/>
+    
+    
+    
+    <!-- Report bill cashing-->    
+    
+    <record id="report_bill_cashing_graph_view" model="ir.ui.view">
+            <field name="name">report.bill.cashing.tree.view</field>
+            <field name="model">report.bill.cashing</field>
+            <field name="arch" type="xml">
+                 <graph string="Report bill cashing" type="pivot" stacked="True">   
+                        <field name='bank_transmitter' type="row"/>
+                        <field name='date' interval="month" type="col"/>
+                        <field name="amount" type="measure"/>
+                        
+		</graph>       
+            </field>
+       </record>
+   
+      <record id="report_bill_cashing_filter" model="ir.ui.view">
+            <field name="name">report.bill.cashing.filte</field>
+            <field name="model">report.bill.cashing</field>
+            <field name="arch" type="xml">
+                <search string="Search bill">
+                    <group expand="0" string="Extended Filters...">
+                    <field name="bank_transmitter" />
+                    <field name="month"/>
+                    <field name="year"/>
+                   </group> 
+	           <group expand="0" string="Group By..."> 
+                    <filter name="bank_transmitter" string="Bank" icon="terp-go-month" context="{'group_by':'bank_transmitter'}"/>
+                    <filter name="year" string="Year" icon="terp-go-month" context="{'group_by':'year'}"/>
+                    <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                   </group>
+	        </search>
+            </field>
+        </record>  
+	
+	
+   
+        <record id="action_report_bill_cashing_tree_view" model="ir.actions.act_window">
+            <field name="name">Report bill cashing</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.bill.cashing</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">graph</field>
+	    <field name="search_view_id" ref="report_bill_cashing_filter"/>
+            <field name="view_id" ref="report_bill_cashing_graph_view"/>
+            <field name="context">{'search_default_Sales':1, 'group_by_no_leaf':1,'group_by':[]}</field>
+            
+        </record>
+
+        <menuitem id="menu_report_slip_cashing" name="bill Cashing" parent="menu_report_accounting_third_customer" action="action_report_bill_cashing_tree_view" sequence="11" groups="group_accounting_third_cmc"/>
+    
+  <!-- Report bill supplier-->    
+    
+    <record id="report_bill_supplier_graph_view" model="ir.ui.view">
+            <field name="name">report.bill.supplier.tree.view</field>
+            <field name="model">report.bill.supplier</field>
+            <field name="arch" type="xml">
+                 <graph string="Report bill supplier" type="pivot" stacked="True">   
+                        <field name='bank_transmitter' type="row"/>
+                        <field name='date' interval="month" type="col"/>
+                        <field name="amount" type="measure"/>
+                        
+		</graph>       
+            </field>
+       </record>
+   
+      <record id="report_bill_supplier_filter" model="ir.ui.view">
+            <field name="name">report.bill.supplier.filte</field>
+            <field name="model">report.bill.supplier</field>
+            <field name="arch" type="xml">
+                <search string="Search bill">
+                    <group expand="0" string="Extended Filters...">
+                    <field name="bank_transmitter" />
+                    <field name="month"/>
+                    <field name="year"/>
+                   </group> 
+	           <group expand="0" string="Group By..."> 
+                    <filter name="bank_transmitter" string="Bank" icon="terp-go-month" context="{'group_by':'bank_transmitter'}"/>
+                    <filter name="year" string="Year" icon="terp-go-month" context="{'group_by':'year'}"/>
+                    <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                   </group>
+	        </search>
+            </field>
+        </record>  
+	
+	
+   
+        <record id="action_report_bill_supplier_tree_view" model="ir.actions.act_window">
+            <field name="name">Report bill supplier</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.bill.supplier</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">graph</field>
+	    <field name="search_view_id" ref="report_bill_supplier_filter"/>
+            <field name="view_id" ref="report_bill_supplier_graph_view"/>
+            <field name="context">{'search_default_Sales':1, 'group_by_no_leaf':1,'group_by':[]}</field>
+            
+        </record>
+
+        <menuitem id="menu_report_slip_supplier" name="bill supplier" parent="menu_payment_supplier" action="action_report_bill_supplier_tree_view" sequence="8" groups="group_accounting_third_cmc"/>
+      
+  <!-- Report comittment-->    
+    
+    <record id="report_committment_graph_view" model="ir.ui.view">
+            <field name="name">report.committment.tree.view</field>
+            <field name="model">report.commitment.receipe</field>
+            <field name="arch" type="xml">
+                 <graph string="Report committment recipie" type="pivot" stacked="True">   
+                        
+                        <field name='designation' type="row"/>
+                        <field name='date' interval="year" type="col"/>
+                        <field name="total" type="measure"/>
+                        
+                        
+		</graph>       
+            </field>
+       </record>
+   
+      <record id="report_committment_filter" model="ir.ui.view">
+            <field name="name">report.committment.filte</field>
+            <field name="model">report.commitment.receipe</field>
+            <field name="arch" type="xml">
+                <search string="Search slip">
+                    <group expand="0" string="Extended Filters...">
+                    <field name="designation" />
+                    <field name="date"/>
+                   
+                   </group> 
+	           <group expand="0" string="Group By..."> 
+                    <filter name="designation" string="designation" icon="terp-go-month" context="{'group_by':'designation'}"/>
+                    <filter name="date" string="date" icon="terp-go-month" context="{'group_by':'date'}"/>
+                    <filter name="year" string="year" icon="terp-go-month" context="{'group_by':'year'}"/>
+                    <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                   </group>
+	        </search>
+            </field>
+        </record>  
+	
+	
+   
+        <record id="action_report_committment_view" model="ir.actions.act_window">
+            <field name="name">Report comittment</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.commitment.receipe</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">graph</field>
+	    <field name="search_view_id" ref="report_committment_filter"/>
+            <field name="view_id" ref="report_committment_graph_view"/>
+            <field name="context">{'search_default_Sales':1, 'group_by_no_leaf':1,'group_by':[]}</field>
+            
+        </record>
+
+        <menuitem id="menu_report_slip_committment" name="Committment Recipie" parent="menu_payment_supplier" action="action_report_committment_view" sequence="2" groups="group_accounting_third_cmc"/>    
+    </data>    
+</openerp>
+
+
+
+
+

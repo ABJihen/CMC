@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_account_invoices"
+            model="account.invoice"
+            string="INVOICE REFUND NORMAL"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_c.report_accountinvoice"
+            attachment_use="False"
+            file="report_qweb_invoice_template_c.report_accountinvoice"
+        />
+        <report 
+            id="action_report_account_invoices_directe"
+            model="account.invoice"
+            string="INVOICE REFUND DIRECT"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_c.report_accountinvoicesdirecte"
+            attachment_use="False"
+            file="report_qweb_invoice_template_c.report_accountinvoicesdirecte"
+        />
+	
+        <report 
+            id="action_report_account_invoices_simple"
+            model="account.invoice"
+            string="INVOICE REFUND SIMPLE"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_c.report_accountinvoicessimple"
+            attachment_use="False"
+            file="report_qweb_invoice_template_c.report_accountinvoicessimple"
+        /> 
+
+      <record id="paperformat_invoice" model="report.paperformat">
+	  <field name="name">Invoice Template C</field>
+	  <field name="default" eval="True"/>
+	  <field name="format">custom</field>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+
+      <record id="report_qweb_invoice_template_c.action_report_account_invoices" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_c.paperformat_invoice" />
+     </record>
+
+      <record id="report_qweb_invoice_template_c.action_report_account_invoices_directe" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_c.paperformat_invoice" />
+     </record>
+     
+      <record id="report_qweb_invoice_template_c.action_report_account_invoices_simple" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_c.paperformat_invoice" />
+     </record>
+     
+    </data>
+</openerp> 

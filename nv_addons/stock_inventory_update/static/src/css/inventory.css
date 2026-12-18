@@ -1,0 +1,3 @@
+.radio_y_n span {overflow: auto; white-space:nowrap;}
+
+.radio_y_n span div {display: inline-block;margin-right: 10px;}

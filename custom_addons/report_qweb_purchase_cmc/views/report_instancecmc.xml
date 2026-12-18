@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report.-->
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_instancecmc">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="report_qweb_purchase_cmc.style"/>
+        </style>
+              <h2><center>Card Balance</center></h2>
+		<table>
+                        <tr>
+                            <th width="30%" align="center">Num incoming ship</th>
+                            <th width="50%" align="center">Supplier</th>
+                            <th width="20%" align="center">Date Card Balance</th>
+			</tr>
+		
+                        <tr>
+                            <td width="30%" align="center"><span t-field="o.name"/></td>
+                            <td width="50%" align="center"><span t-field="o.partner_id.name"/></td>
+                            <td width="20%" align="center"><span t-esc="time.strftime('%d-%m-%Y')"/></td>
+			</tr>    			
+		</table>
+                
+              	
+   
+		<br/><br/><br/>	
+	        <table>
+	          <thead>
+                        <tr>
+                            <th width="15%">Num Balance</th>
+                            <th width="15%">Date Balance</th>
+                            <th width="25%">Customer</th>
+                            <th width="30%">Article</th>
+                            <th width="15%">Q.CMDEE</th>
+			</tr>
+		  </thead>
+		  <tbody>
+		        <span t-foreach="lines(o.id)" t-as="a"> 
+                      <tr>
+                           
+                           <td width="15%" > <span t-esc="a[0]"/> </td>
+                           <td width="15%" > <span t-esc="get_date(a[1])"/> </td>
+                           <td width="25%" > <span t-esc="a[2]"/> </td>
+                           <td width="25%" > <span t-esc="a[3]"/> </td>
+                           <td width="25%" > <span t-esc="a[4]"/> </td>    
+                           
+                          
+                         </tr>
+                      </span>
+		</tbody>
+		</table>
+		
+		<br />
+           </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

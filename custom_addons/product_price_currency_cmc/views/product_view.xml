@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+          <!-- Product Product Views -->	
+	
+        <record id="product_price_currency_form_view" model="ir.ui.view">
+            <field name="name">product_price_currency.normal_form_view</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_normal_form_view" />
+            <field name="type">form</field>      
+            <field name="arch" type="xml">
+	        <field name="lst_price" position="replace">
+                <field name="lst_price" invisible="1"/>
+		<field name="currency_id"  invisible="1"/>
+                <field name="currency_list_price" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+              </field>
+            </field>
+        </record>
+
+	<record id="product_price_currency_tree_view" model="ir.ui.view">
+            <field name="name">product_price_currency.tree</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_product_tree_view" />
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <field name="lst_price" position="replace">
+                    <field name="lst_price" invisible="1"/>
+                    <field name="currency_list_price"/> 
+                </field>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="product_price_currency_kanban_view">
+            <field name="name">Product Price Kanban</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_kanban_view"/>
+            <field name="arch" type="xml">
+                <ul position="replace">
+                    <ul>
+                        <li t-if="record.type.raw_value != 'service'">Price (EUR):  <field name="currency_list_price" /></li>
+                    </ul>
+                </ul>
+            </field>
+        </record>
+
+	   
+  <!-- Product Template Views -->
+        <record id="product_template_kanban_view" model="ir.ui.view">
+            <field name="name">product_price_currency.kanban</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_kanban_view" />
+            <field name="arch" type="xml">
+                <ul position="replace">
+                    <ul>
+                        <li t-if="record.type.raw_value != 'service'">Price (EUR):  <field name="currency_list_price" /></li>
+                        <li t-if="record.type.raw_value != 'service'">Rayon:  <field name="loc_rack" /></li>
+                    </ul>
+                </ul>
+            </field>
+        </record>
+        <record id="product_template_only_form_view" model="ir.ui.view">
+            <field name="name">product_price_currency.form</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_only_form_view" />
+            <field name="arch" type="xml">
+                <field name="list_price" position="replace">
+                    <field name="list_price" invisible="1"/>
+                    <field name="currency_id" invisible="1"/>
+                    <field name="currency_list_price" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                </field>
+            </field>
+        </record>
+
+        <record id="product_template_tree_view" model="ir.ui.view">
+            <field name="name">product.template.product.tree</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_tree_view" />
+            <field name="arch" type="xml">
+
+                   <field name="uom_id" position="after">
+                       <field name="currency_list_price"/>
+                   </field>
+            </field>
+        </record>
+	
+
+    </data>
+</openerp>

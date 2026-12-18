@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_accountinvoice">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report_qweb_invoice_template_a.layout_invoice">
+       <div class="page">
+	 <style type="text/css">
+            <t t-call="report_qweb_invoice_template_a.style_invoice"/>
+        </style>
+             <table width="100%">
+                  <span t-if="o.partner_id.resident=='R'">
+                     <tr>
+                        <td width="15%"></td>
+                        <td width="41%"></td>
+                        <td width="7%"></td>
+                        <td width="19%"></td>
+                        <td width="7%" style="text-align:right;font-size:14px">EUROS</td>
+                        <td width="7%" style="text-align:right;font-size:14px">DINARS</td>
+                        <td width="4%"></td>
+                    </tr>
+		  </span>
+                    <span t-foreach="o.picking_ids" t-as="picking">                                         
+                        <tr>                             
+                            <td width="15%" style="text-align:left;">**************</td>
+                            <td width="41%">
+			      <div style="page-break-inside:avoid;">BL No: 
+				<span t-field="picking.name"/> DU: 
+			      <span t-field="o.number"/><span t-esc="time.strftime('%d-%m-%Y', time.strptime(picking.date_done, '%Y-%m-%d %H:%M:%S'))"/>, BC No:
+			      <span t-field="picking.sale_id.client_order_ref"/>
+			      </div></td>
+                            <td width="7%"></td>
+                            <td width="19%"></td>
+                            <td width="14%"></td>
+			    <td width="4%"></td>
+			</tr>
+			<span t-foreach="picking.move_lines" t-as="move_lines">
+			    <tr>
+				    <td width="15%"><div style="page-break-inside:avoid;text-align:left;"><span t-field="move_lines.product_id.default_code"/></div></td>
+				    <td width="41%"><div style="page-break-inside:avoid;text-align:left;"><span t-field="move_lines.product_id.name"/></div></td>		    
+				    <span t-if="o.type=='out_invoice'">
+				       <td width="7%"><div style="page-break-inside:avoid;text-align:right;"><span t-esc="decimal(move_lines.product_qty)"/></div></td>
+				    </span>
+				    <span t-if="o.type=='out_refund'">
+				       <td width="7%"><div style="page-break-inside:avoid;text-align:right;"><span t-esc="decimal(move_lines.invoice_line_id.quantity * (-1))"/></div></td>
+				    </span>
+				    
+				    <td width="19%"><div style="page-break-inside:avoid;text-align:center;"><span t-esc="formatLang(move_lines.invoice_line_id.price_unit,digits=3)"/></div></td>
+				    
+                                    <span t-if="o.type=='out_invoice'">
+                                        <span t-if="o.partner_id.resident=='R'">
+                                            <td width="7%"><div style="page-break-inside:avoid;text-align:right;font-size:14px"><span t-esc="formatLang((move_lines.invoice_line_id.price_unit * move_lines.product_qty), digits=3)"/></div></td>
+                                            <td width="7%"><div style="page-break-inside:avoid;text-align:right;font-size:14px"><span t-esc="formatLang(sub_amount_currency(o.id, move_lines.invoice_line_id.price_unit , move_lines.product_qty), digits=3)"/></div></td>
+                                        </span>
+					<span t-if="o.partner_id.resident!='R'">
+                                             <td width="14%"><div style="page-break-inside:avoid;text-align:center;"><span t-esc="formatLang((move_lines.invoice_line_id.price_unit * move_lines.product_qty), digits=3)"/></div></td>
+                                        </span>
+                                    </span>
+				    <span t-if="o.type=='out_refund'">
+                                        <span t-if="o.partner_id.resident=='R'">
+                                            <td  width="7%"><div style="page-break-inside:avoid;text-align:right;font-size:14px"><span t-esc="formatLang((-1* move_lines.invoice_line_id.price_unit * move_lines.product_qty), digits=3)"/></div></td>
+                                            <td  width="7%"><div style="page-break-inside:avoid;text-align:right;font-size:14px"><span t-esc="formatLang((-1* sub_amount_currency(o.id, move_lines.invoice_line_id.price_unit , move_lines.product_qty)), digits=3)"/></div></td>
+                                        </span>
+					<span t-if="o.partner_id.resident!='R'"> 
+                                            <td width="14%"><div style="page-break-inside:avoid;text-align:center;"><span t-esc="formatLang((-1* move_lines.invoice_line_id.price_unit * move_lines.product_qty), digits=3)"/></div></td>
+                                       </span>
+                                   </span>
+				    <span t-if="(move_lines.invoice_line_id.discount) > 0.0">
+				        <td width="4%"><div style="page-break-inside:avoid;text-align:right;font-size:12px;"><span t-esc="formatLang(move_lines.invoice_line_id.discount)"/>%</div></td>
+				    </span>
+				    <span t-if="not ((move_lines.invoice_line_id.discount) > 0.0)">
+                                       <td width="4%"></td>
+			            </span>
+                            </tr>
+			</span>
+		   </span>
+                <br />
+                </table>  
+                <br />
+                <table width=" 100%">
+                    <span t-foreach="remise(o.id)" t-as="re">
+                        <tr>
+                            <td width="15%"></td>
+                            <td width="18%"><div style="page-break-inside:avoid;padding-left:18px;padding:5px;">REMISE= <span t-esc="formatLang(re[0])"/>%</div></td>
+                            <span t-if="o.type=='out_invoice'">
+			    <td width="20%"><div style="page-break-inside:avoid;padding:5px;">BASE= <span t-esc="formatLang(re[1])"/></div></td>
+			    </span>
+			    <span t-if="o.type=='out_refund'">
+			    <td width="20%" ><div style="page-break-inside:avoid;padding:5px;">BASE= <span t-esc="formatLang(-1 * re[1])"/></div></td>
+			    </span>
+                            <td width="35%"></td>
+                           
+                            <span t-if="o.type=='out_invoice'">
+			    <td width="16%" ><div style="page-break-inside:avoid;text-align:center;padding:5px;"><span t-esc="formatLang(-1* (re[1]) *(re[0]) / 100)"/></div></td>
+			    </span>
+			    <span t-if="o.type=='out_refund'">
+			    <td width="16%"><div style="page-break-inside:avoid;text-align:center;padding:5px;"><span t-esc="formatLang((re[1]) *(re[0]) / 100)"/></div></td>
+			    </span>
+                            <td width="4%"></td>
+			</tr>
+                    </span>
+                        <tr>
+                            <td width="15%"></td>
+                            <td width="20%">
+                                <div style="page-break-inside:avoid;padding-left:18px;padding:5px;">POIDS BRUT= 
+                                    <span t-if="o.poids_brut > 0">
+                                       <span t-field="o.poids_brut"/>
+				    </span>
+				    <span t-if="not (o.poids_brut > 0)">
+                                       <span t-field="o.poids_brut_calculated"/>
+				    </span>
+                                    Kg
+                                 </div>
+                            </td>
+                            <td width="20%">
+                                <div style="page-break-inside:avoid;padding:5px;"> NB.COLIS= 
+                                    <span t-if="o.nb_colis > 0">
+                                         <span t-field="o.nb_colis"/>
+				   </span>	 
+				   <span t-if="not (o.nb_colis > 0)">
+                                         <span t-field="o.nb_colis_calculated"/>
+                                   </span>
+                                 </div>
+                            </td>
+			    <td width="45%"></td>
+                        </tr>
+                 </table> 
+           </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 

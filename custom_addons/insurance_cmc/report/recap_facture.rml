@@ -1,0 +1,100 @@
+<?xml version="1.0"?>
+<document filename="Partner Balance.pdf">
+  <template title="Partner Balance" author="OpenERP S.A.(sales@openerp.com)" allowSplitting="20">
+    <pageTemplate id="first">
+      <frame id="first" x1="57.0" y1="57.0" width="481" height="728"/>
+    </pageTemplate>
+  </template>
+  <stylesheet>
+    
+   
+    <blockTableStyle id="Table1">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+    </blockTableStyle>
+    
+    <blockTableStyle id="Table2">
+      <lineStyle kind="LINEBELOW" colorName="#000000" start="0,0" stop="-1,0"/>
+	  <lineStyle kind="LINEBELOW" colorName="#000000" start="0,1" stop="-1,1"/>
+	  <lineStyle kind="LINEBELOW" colorName="#000000" start="0,2" stop="-1,2"/>
+	  <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="0,3" stop="-1,-1"/>
+    <blockValign value="TOP"/>
+    <blockAlignment value="RIGHT" start="2,1" stop="-1,-1"/>
+    </blockTableStyle>
+    
+    <blockTableStyle id="Table3">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+           <lineStyle kind="LINEBEFORE" colorName="#cccccc" start="1,0" stop="1,-1"/>
+    </blockTableStyle>
+    
+  
+     
+
+
+    <initialize>
+      <paraStyle name="all" alignment="justify"/>
+    </initialize>
+
+    <paraStyle name="P12a" fontName="DejaVuSans-Bold" fontSize="9.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="P14" rightIndent="17.0" leftIndent="-0.0" fontName="Times-Bold" fontSize="8.0" leading="10" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_header_Centre" fontName="DejaVuSans-Bold" fontSize="15.0" leading="19" alignment="CENTER" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_Centre_9" fontName="DejaVuSans" fontSize="9.0" leading="11" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_8" fontName="DejaVuSans" fontSize="8.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+   <paraStyle name="terp_default_Centre_8" fontName="DejaVuSans" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_tblheader_General_Centre" fontName="DejaVuSans-Bold" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_Details_Centre" fontName="DejaVuSans-Bold" fontSize="8.0" leading="11" alignment="CENTER" spaceBefore="6.0" spaceAfter="6.0"/>
+  </stylesheet>
+
+  <story>
+      <pto>
+    
+          <para style="terp_tblheader_General_Centre">
+              <b>Summary insured bills: [[ get_start_date(data)]] Until: [[ get_end_date(data)]]</b> </para>
+         <para style="terp_tblheader_General_Centre">[[ (get_resident(data)== 'R' or removeParentNode('para')) and '' ]]<b> RESIDENTS CUSTOMERS</b> </para>
+         <para style="terp_tblheader_General_Centre">[[ (get_resident(data)== 'N' or removeParentNode('para')) and '' ]]<b> NOT RESIDENTS CUSTOMERS</b> </para>
+    <para style="terp_default_8">
+      <font color="white"> </font>
+    </para>
+    
+    <blockTable colWidths="80,215.0,80.0,80.0,80.0" style="Table2" repeatRows="1">
+      <tr noRowsplits="1">
+        <td><para style="P12a">Ref</para></td>
+        <td><para style="P12a">Customer</para></td>
+        <td><para style="P12a">Total</para></td>
+        <td><para style="P12a">Rules</para></td>
+        <td><para style="P12a">Rest</para></td>
+      </tr>
+    </blockTable>
+    <section> 
+  <para style="P14">[[ repeatIn(lines(data), 'a') ]]</para>
+  <blockTable colWidths="80,215.0,80.0,80.0,80.0" style="Table1" repeatRows="1">
+      <tr>
+        <td><para style="P14">[[ a[3] ]]</para></td>
+        <td><para style="P14">[[ a[2] ]]</para></td>
+        <td><para style="P14">[[ formatLang(a[0] , digits=3) ]]</para>    
+        </td>
+        <td><para style="P14">[[ formatLang((a[0]-a[1]) , digits=3) ]]</para>
+        </td>
+        <td><para style="P14">[[ formatLang(a[1] , digits=3) ]]</para></td>   
+      </tr>
+    </blockTable>
+    </section> 
+     <para style="terp_default_8">
+     
+     </para>   
+    <blockTable colWidths="80,215.0,80.0,80.0,80.0" style="Table2" repeatRows="1">
+      <tr>
+        <td><para style="P12a">Totals</para></td>
+        <td><para style="P14"></para></td>
+        <td><para style="P14">[[ total(data)]]</para></td>
+        <td><para style="P14">[[ total_regl(data)]]</para></td>
+        <td><para style="P14">[[ total_balance(data) ]]</para></td>
+      </tr>  
+    </blockTable>
+     
+  
+</pto>
+</story>
+  
+</document>

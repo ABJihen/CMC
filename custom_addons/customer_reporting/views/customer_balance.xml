@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>			    
+<template id="customer_balance">
+  <t t-call="report.html_container">
+      <t t-call="customer_reporting.layout_customer_balance">
+       <div class="page">
+	 <style type="text/css">
+            <t t-call="customer_reporting.style"/>
+         </style> 
+	<br/> <br/> <br/> 
+		<table>
+	          <thead>
+                        <tr>
+                            <th width="10%">DATE</th>
+                            <th width="50%">MOUVEMENT</th>
+                            <th width="10%">STATE</th>
+                            <th width="10%">DEBIT</th>
+                            <th width="10%">CREDIT</th>
+                            <th width="10%">BALANCE</th>
+			</tr>
+		  </thead>
+		  <tbody>
+		   <span t-foreach="objects" t-as="o">
+                        <tr>
+                            <td width="10%"><span t-field="o.date"/></td>
+                            <td width="50%"><span t-field="o.mouvement"/></td>
+                            <td width="10%"><span t-field="o.state"/></td>
+                            <td width="10%"><span t-field="o.debit"/></td>
+                            <td width="10%"><span t-field="o.credit"/></td>
+                            <td width="10%"><span t-field="o.solde"/></td>
+                       </tr>
+                   </span>     
+		       <tr>
+                            <td width="10%" ><span t-esc="time.strftime('%d-%m-%Y', time.localtime())"/></td>
+                            <td width="60% ">TOTALS</td>
+                            <td></td>
+                            <td width="10%"><span t-esc="total_debit(user.id, objects)"/></td>
+                            <td width="10%"><span t-esc="total_credit(user.id, objects)"/></td>
+                            <td width="10%" ><span t-esc="total_debit(user.id, objects)-total_credit(user.id, objects)"/></td>
+
+                       </tr>
+                 </tbody>
+		</table>
+
+          <br/>
+          <div style="text-align:left;font-size:100%;">
+          Except error or omission of receipt of your payment,
+          We ask you to pay your balance detailed below as soon as possible.</div><br/><br/>
+          <div style="text-align:left;font-size:100%;">best regard</div><br/><br/>
+          <div style="text-align:right;font-size:100%;">FINANCIAL SERVICE</div>      
+      </div>
+     </t>
+  </t>
+</template>
+</data>
+</openerp> 

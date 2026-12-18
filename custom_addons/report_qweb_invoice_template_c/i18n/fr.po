@@ -1,0 +1,157 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* report_qweb_invoice_template_c
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-10-28 10:28+0000\n"
+"PO-Revision-Date: 2016-10-28 10:28+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+msgid "**************"
+msgstr "**************"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+msgid "Number Order:"
+msgstr ", BC No:"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicesdirecte
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicessimple
+msgid "BASE"
+msgstr "BASE="
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+msgid "Number BL:"
+msgstr "BL No:"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicesdirecte
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicessimple
+msgid "DINARS"
+msgstr "DINARS"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+msgid "OF:"
+msgstr "DU:"
+
+#. module: report_qweb_invoice_template_c
+#: field:report.report_qweb_invoice_template_c.report_accountinvoice,display_name:0
+#: field:report.report_qweb_invoice_template_c.report_accountinvoicesdirecte,display_name:0
+#: field:report.report_qweb_invoice_template_c.report_accountinvoicessimple,display_name:0
+msgid "Display Name"
+msgstr "Afficher Nom"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicesdirecte
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicessimple
+msgid "EUROS"
+msgstr "EUROS"
+
+#. module: report_qweb_invoice_template_c
+#: model:ir.actions.report.xml,name:report_qweb_invoice_template_c.action_report_account_invoices_directe
+msgid "INVOICE REFUND DIRECT"
+msgstr "FACT AVR DIRECTE"
+
+#. module: report_qweb_invoice_template_c
+#: model:ir.actions.report.xml,name:report_qweb_invoice_template_c.action_report_account_invoices
+msgid "INVOICE REFUND NORMAL"
+msgstr "FACT AVR NORMALE"
+
+#. module: report_qweb_invoice_template_c
+#: model:ir.actions.report.xml,name:report_qweb_invoice_template_c.action_report_account_invoices_simple
+msgid "INVOICE REFUND SIMPLE"
+msgstr "FACT AVR SIMPLE"
+
+#. module: report_qweb_invoice_template_c
+#: field:report.report_qweb_invoice_template_c.report_accountinvoice,id:0
+#: field:report.report_qweb_invoice_template_c.report_accountinvoicesdirecte,id:0
+#: field:report.report_qweb_invoice_template_c.report_accountinvoicessimple,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: report_qweb_invoice_template_c
+#: field:report.report_qweb_invoice_template_c.report_accountinvoice,__last_update:0
+#: field:report.report_qweb_invoice_template_c.report_accountinvoicesdirecte,__last_update:0
+#: field:report.report_qweb_invoice_template_c.report_accountinvoicessimple,__last_update:0
+msgid "Last Modified on"
+msgstr "Dérniére modification en"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_header_invoice
+msgid "MF"
+msgstr "M.F"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_footer_invoice
+msgid "DELIVERY METHOD:"
+msgstr "MODE DE LIVRAISON:"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_footer_invoice
+msgid "PAYMENT CHOICE:"
+msgstr "MODE DE RÈGLEMENT:"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicessimple
+msgid "Number of packages:"
+msgstr "NB.COLIS="
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_footer_invoice
+msgid "ORIGIN:"
+msgstr "ORIGINE:"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicessimple
+msgid "GROSS WEIGHT:"
+msgstr "POIDS BRUT="
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_footer_invoice
+msgid "PROVENANCE:"
+msgstr "PROVENANCE:"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_header_invoice
+msgid "Page:"
+msgstr "Page :"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.report_accountinvoice
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicesdirecte
+#: view:website:report_qweb_invoice_template_c.report_accountinvoicessimple
+msgid "DISCOUNT:"
+msgstr "REMISE="
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_footer_invoice
+msgid "TOTAL"
+msgstr "TOTAL"
+
+#. module: report_qweb_invoice_template_c
+#: view:website:report_qweb_invoice_template_c.layout_footer_invoice
+msgid "TOTAL DINARS C."
+msgstr "TOTAL DINARS C."
+
+#. module: report_qweb_invoice_template_c
+#: model:ir.ui.menu,name:report_qweb_invoice_template_c.menu_raccourci_format_report_invoice
+msgid "Paper Format"
+msgstr "Format de papier"

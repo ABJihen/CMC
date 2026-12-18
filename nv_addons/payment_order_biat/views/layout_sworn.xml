@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<!--layout HEADEAR and fOOTER-->
+<template id="swornstatment">
+<t t-name="payment_order.sworn_statement">
+  <t t-if="o and 'company_id' in o">
+    <t t-set="company" t-value="o.company_id"/>
+  </t>
+  <t t-if="not o or not 'company_id' in o">
+    <t t-set="company" t-value="res_company"/>
+  </t>
+    <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+
+    <t t-call="payment_order.layout_header_swornstatment"/>
+    <t t-raw="0"/>
+  <t t-call="payment_order.layout_footer_swornstatment"/>
+</t>
+</template>
+<!--layout HEADEAR-->
+<template id="layout_header_swornstatment">
+<t t-name="payment_order.layout_header_swornstatment">
+   <div class="header">
+       <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+       <t t-foreach="docs" t-as="o">
+        <table class="table_img">
+            <tr class="tr_img">
+                <td class="td_img">
+                    <img src="/payment_order/static/src/img/bct.png" style="max-width: 1000%;" width="500px"  align="center" />
+
+                </td>
+            </tr>
+        </table>
+           <hr style=" border: 1px solid"/>
+       </t>
+   </div>
+</t>
+</template>
+
+<!--layout FOOTER Invoice Mail-->
+<template id="layout_footer_swornstatment">
+<t t-name="payment_order.layout_footer_swornstatment">
+    <div class="footer">
+        <style type="text/css">
+             <t t-call="payment_order.style"/>
+        </style>
+        <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+   </div>
+</t>
+</template>
+
+</data>
+</openerp>

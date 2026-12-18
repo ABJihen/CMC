@@ -1,0 +1,560 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sav_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-01-03 08:22+0000\n"
+"PO-Revision-Date: 2019-01-03 08:22+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sav_cmc
+#: field:technical.intervention,name:0
+msgid "Action name"
+msgstr "Nom de l'action"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+#: view:intervention.book:sav_cmc.view_intervention_book_form
+#: selection:intervention.book,state:0
+msgid "Assigned"
+msgstr "Assignée"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+msgid "Assigned Intervention Book"
+msgstr "Assigné"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Cachet:"
+msgstr "Cachet:"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_form
+#: selection:intervention.book,state:0
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+#: selection:technical.intervention,state:0
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: sav_cmc
+#: code:addons/sav_cmc/sav_cmc.py:47
+#, python-format
+msgid "Choosing before Name of Technician"
+msgstr "Choisir le technicien"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+#: view:intervention.book:sav_cmc.view_intervention_book_form
+#: selection:intervention.book,state:0
+msgid "Cleared"
+msgstr "Appuré"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+msgid "Cleared Intervention Book"
+msgstr "Appuré"
+
+#. module: sav_cmc
+#: field:technical.intervention,exchange:0
+msgid "Composition Exchange"
+msgstr "Echange de composant"
+
+#. module: sav_cmc
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+#: selection:technical.intervention,state:0
+msgid "Confirmed"
+msgstr "Confirmé"
+
+#. module: sav_cmc
+#: field:technical.intervention,contact:0
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Contact"
+msgstr "Contact"
+
+#. module: sav_cmc
+#: field:date.details,create_uid:0
+#: field:external.machine.serial.number,create_uid:0
+#: field:intervention.book,create_uid:0
+#: field:nature.intervention,create_uid:0
+#: field:raison.intervention,create_uid:0
+#: field:technical.intervention,create_uid:0
+#: field:type.intervention,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: sav_cmc
+#: field:date.details,create_date:0
+#: field:external.machine.serial.number,create_date:0
+#: field:intervention.book,create_date:0
+#: field:nature.intervention,create_date:0
+#: field:raison.intervention,create_date:0
+#: field:technical.intervention,create_date:0
+#: field:type.intervention,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: sav_cmc
+#: field:technical.intervention,customer_observation:0
+msgid "Customer observation"
+msgstr "Observation du client"
+
+#. module: sav_cmc
+#: field:date.details,date:0
+#: field:technical.intervention,date:0
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Date"
+msgstr "Date"
+
+#. module: sav_cmc
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+msgid "Date Details"
+msgstr "Détail des dates"
+
+#. module: sav_cmc
+#: help:technical.intervention,date:0
+msgid "Date Technical Intervention."
+msgstr "Date Intervention Technique."
+
+#. module: sav_cmc
+#: field:technical.intervention,date_details_ids:0
+msgid "Date details"
+msgstr "Détail des dates"
+
+#. module: sav_cmc
+#: help:intervention.book,message_last_post:0
+#: help:technical.intervention,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: sav_cmc
+#: field:date.details,display_name:0
+#: field:external.machine.serial.number,display_name:0
+#: field:intervention.book,display_name:0
+#: field:nature.intervention,display_name:0
+#: field:raison.intervention,display_name:0
+#: field:technical.intervention,display_name:0
+#: field:type.intervention,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+#: selection:intervention.book,state:0
+#: selection:technical.intervention,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+msgid "Draft Intervention Book"
+msgstr "Carnet Intervention brouillon"
+
+#. module: sav_cmc
+#: model:ir.model,name:sav_cmc.model_intervention_book
+#: model:ir.model,name:sav_cmc.model_technical_intervention
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: sav_cmc
+#: field:intervention.book,number_end:0
+msgid "End Number"
+msgstr "N° Fin"
+
+#. module: sav_cmc
+#: field:technical.intervention,exchange_note:0
+msgid "Exchange note"
+msgstr "Ech. description"
+
+#. module: sav_cmc
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+#: field:technical.intervention,external_machine_ids:0
+msgid "External machine"
+msgstr "Autres Machines"
+
+#. module: sav_cmc
+#: field:intervention.book,message_follower_ids:0
+#: field:technical.intervention,message_follower_ids:0
+msgid "Followers"
+msgstr "Abonnées"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_form
+msgid "Forced Cleared"
+msgstr "Forcer l'appurement"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: sav_cmc
+#: help:intervention.book,message_summary:0
+#: help:technical.intervention,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: sav_cmc
+#: field:technical.intervention,hour:0
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Hour"
+msgstr "Heure prévu"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Hour finish"
+msgstr "Heure fin"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Hour start"
+msgstr "Heure début"
+
+#. module: sav_cmc
+#: field:date.details,hr_end:0
+msgid "Hr End"
+msgstr "Heure fin"
+
+#. module: sav_cmc
+#: field:date.details,hr_start:0
+msgid "Hr Start"
+msgstr "Heure début"
+
+#. module: sav_cmc
+#: field:date.details,id:0
+#: field:external.machine.serial.number,id:0
+#: field:intervention.book,id:0
+#: field:nature.intervention,id:0
+#: field:raison.intervention,id:0
+#: field:technical.intervention,id:0
+#: field:type.intervention,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: sav_cmc
+#: help:intervention.book,message_unread:0
+#: help:technical.intervention,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+#: view:intervention.book:sav_cmc.view_intervention_book_form
+#: view:intervention.book:sav_cmc.view_intervention_book_tree
+#: model:ir.ui.menu,name:sav_cmc.menu_intervention_book
+#: model:res.groups,name:sav_cmc.group_intervention_book
+#: field:technical.intervention,intervention_book:0
+msgid "Intervention Book"
+msgstr "Carnet des interventions"
+
+#. module: sav_cmc
+#: field:intervention.book,message_is_follower:0
+#: field:technical.intervention,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: sav_cmc
+#: field:intervention.book,message_last_post:0
+#: field:technical.intervention,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: sav_cmc
+#: field:date.details,__last_update:0
+#: field:external.machine.serial.number,__last_update:0
+#: field:intervention.book,__last_update:0
+#: field:nature.intervention,__last_update:0
+#: field:raison.intervention,__last_update:0
+#: field:technical.intervention,__last_update:0
+#: field:type.intervention,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: sav_cmc
+#: field:date.details,write_uid:0
+#: field:external.machine.serial.number,write_uid:0
+#: field:intervention.book,write_uid:0
+#: field:nature.intervention,write_uid:0
+#: field:raison.intervention,write_uid:0
+#: field:technical.intervention,write_uid:0
+#: field:type.intervention,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: sav_cmc
+#: field:date.details,write_date:0
+#: field:external.machine.serial.number,write_date:0
+#: field:intervention.book,write_date:0
+#: field:nature.intervention,write_date:0
+#: field:raison.intervention,write_date:0
+#: field:technical.intervention,write_date:0
+#: field:type.intervention,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: sav_cmc
+#: field:technical.intervention,localistation_nature:0
+msgid "Localisation"
+msgstr "Localisation"
+
+#. module: sav_cmc
+#: field:external.machine.serial.number,machine:0
+msgid "Machine"
+msgstr "Machine"
+
+#. module: sav_cmc
+#: view:machine.serial.number:sav_cmc.machine_serial_number_tree
+msgid "Machine serial number"
+msgstr "N° de série"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Machine type"
+msgstr "Type de machine"
+
+#. module: sav_cmc
+#: field:intervention.book,message_ids:0
+#: field:technical.intervention,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: sav_cmc
+#: help:intervention.book,message_ids:0
+#: help:technical.intervention,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: sav_cmc
+#: selection:technical.intervention,exchange:0
+msgid "NO"
+msgstr "Non"
+
+#. module: sav_cmc
+#: field:nature.intervention,name:0
+#: field:raison.intervention,name:0
+#: field:type.intervention,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: sav_cmc
+#: field:technical.intervention,nature_intervention:0
+msgid "Nature of intervention"
+msgstr "Nature de l'intervention"
+
+#. module: sav_cmc
+#: field:technical.intervention,book_number:0
+msgid "Number of Book"
+msgstr "N° de carnet"
+
+#. module: sav_cmc
+#: field:technical.intervention,observation:0
+msgid "Observation"
+msgstr "Observation"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Observation:"
+msgstr "Observation:"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_form
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: sav_cmc
+#: field:technical.intervention,other_nature:0
+msgid "Other"
+msgstr "Autre"
+
+#. module: sav_cmc
+#: field:technical.intervention,partner_id:0
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Partner"
+msgstr "Client"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Partner observation:"
+msgstr "Observation Client:"
+
+#. module: sav_cmc
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+msgid "Print"
+msgstr "Imprimer Fiche Mise en route"
+
+#. module: sav_cmc
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+#: field:technical.intervention,product_ids:0
+msgid "Product Details"
+msgstr "Type mahine"
+
+#. module: sav_cmc
+#: field:technical.intervention,raison_intervention:0
+msgid "Raison of intervention"
+msgstr "Raison de l'intervention"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+msgid "Search Intervention Book"
+msgstr "Search Intervention Book"
+
+#. module: sav_cmc
+#: field:intervention.book,sequence:0
+msgid "Sequence"
+msgstr "N° de carnet"
+
+#. module: sav_cmc
+#: field:external.machine.serial.number,serial_number:0
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Serial number"
+msgstr "N° de série"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Sign"
+msgstr "Signature"
+
+#. module: sav_cmc
+#: field:intervention.book,number_start:0
+msgid "Start Number"
+msgstr "N° Début"
+
+#. module: sav_cmc
+#: field:technical.intervention,state:0
+msgid "State"
+msgstr "Etat"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+#: field:intervention.book,state:0
+msgid "Status"
+msgstr "Etat"
+
+#. module: sav_cmc
+#: field:intervention.book,message_summary:0
+#: field:technical.intervention,message_summary:0
+msgid "Summary"
+msgstr "Conclusion"
+
+#. module: sav_cmc
+#: model:ir.actions.act_window,name:sav_cmc.technical_intervention_action
+#: model:ir.actions.report.xml,name:sav_cmc.technical_intervention
+#: model:ir.ui.menu,name:sav_cmc.menu_technical_intervention
+#: model:res.groups,name:sav_cmc.group_technical_intervention
+#: view:technical.intervention:sav_cmc.technical_intervention_calendar_view
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+#: view:technical.intervention:sav_cmc.technical_intervention_tree
+msgid "Technical Intervention"
+msgstr "Intervention Technique"
+
+#. module: sav_cmc
+#: field:date.details,technical_intervention_id:0
+#: field:external.machine.serial.number,technical_intervention_id:0
+msgid "Technical intervention"
+msgstr "Intervention Technique"
+
+#. module: sav_cmc
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Technical intervention startup"
+msgstr "Fiche de Mise en route"
+
+#. module: sav_cmc
+#: view:intervention.book:sav_cmc.view_intervention_book_filter
+#: field:intervention.book,partner_id:0
+#: field:technical.intervention,technicien:0
+msgid "Technician"
+msgstr "Technician"
+
+#. module: sav_cmc
+#: view:technical.intervention:sav_cmc.technical_intervention_form
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Technicien"
+msgstr "Technicien"
+
+#. module: sav_cmc
+#: code:addons/sav_cmc/sav_cmc.py:65
+#, python-format
+msgid "The following numbers are missing:"
+msgstr "Les numéros suivants sont manquants:"
+
+#. module: sav_cmc
+#: code:addons/sav_cmc/sav_cmc.py:49
+#, python-format
+msgid "This name of Technician already exist in book where state is assigned:"
+msgstr "Ce technicien existe dans un carnet assigné"
+
+#. module: sav_cmc
+#: code:addons/sav_cmc/sav_cmc.py:172
+#, python-format
+msgid "This number already exist in intervention book where state is cleared"
+msgstr "Ce numéro existe dans un carnet appuré"
+
+#. module: sav_cmc
+#: code:addons/sav_cmc/sav_cmc.py:174
+#, python-format
+msgid "This number already exist in other intervention"
+msgstr "Ce numéro de carnet est affecré à une autre intervention"
+
+#. module: sav_cmc
+#: code:addons/sav_cmc/sav_cmc.py:170
+#: code:addons/sav_cmc/sav_cmc.py:180
+#, python-format
+msgid "This number is not found in intervention book"
+msgstr "Ce numéro n'existe pas"
+
+#. module: sav_cmc
+#: sql_constraint:intervention.book:0
+msgid "This number_end is number already registered!"
+msgstr "Ce numéro fin est déja défini!"
+
+#. module: sav_cmc
+#: sql_constraint:intervention.book:0
+msgid "This number_start is number already registered!"
+msgstr "Ce numéro début est déja défini!"
+
+#. module: sav_cmc
+#: field:technical.intervention,time:0
+#: view:website:sav_cmc.report_technical_intervention_document
+msgid "Time"
+msgstr "Temps estimé"
+
+#. module: sav_cmc
+#: field:technical.intervention,type_intervention:0
+msgid "Type of intervention"
+msgstr "Type de l'intervention"
+
+#. module: sav_cmc
+#: field:intervention.book,message_unread:0
+#: field:technical.intervention,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: sav_cmc
+#: code:addons/sav_cmc/sav_cmc.py:47
+#, python-format
+msgid "Warning"
+msgstr "Warning"
+
+#. module: sav_cmc
+#: selection:technical.intervention,exchange:0
+msgid "YES"
+msgstr "Oui"
+
+#. module: sav_cmc
+#: model:ir.actions.act_window,name:sav_cmc.action_intervention_book
+msgid "intervention.book"
+msgstr "Carnet des interventions"
+
+#. module: sav_cmc
+#: field:technical.intervention,nbr_machine:0
+msgid "number of machine"
+msgstr "Nombre de machine"
+

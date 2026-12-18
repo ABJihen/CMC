@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+<!-- Delivery carrier Program -->
+
+
+        <record model="ir.ui.view" id="view_carrier_program_wizard_form">
+            <field name="name">carrier.program.wizard</field>
+            <field name="model">carrier.program.wizard</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	        <form string="Carrier Program">
+                
+                <sheet>
+                    
+                    <group>
+
+                       <group>
+                           <field name="date"/>
+                           <field name="partner_id" domain="[('deliveryman','=',True)]" />
+                           <field name="region"/>
+                       </group>
+                         <group>
+                            <field name="date_program" required="1"/>
+                            <field name="type_program" required="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Stock Picking">
+                            <field name="picking_ids" widget='one2many_selectable'>
+                                <tree string="Stock Picking" editable="bottom">
+                                    <field name="date_done"/>
+                                    <field name="name"/>
+                                    <field name="partner_id"/>
+                                    <field name="state_id" />
+                                    <field name="type_declaration" invisible="1"/>
+                                    <field name="state" invisible="1"/>
+                                    <field name="product_type" invisible="1"/> 
+                                    <!--field name="carrier_program_ids"/-->                                 
+                                    <field name="amount_total"/>
+                                 </tree>
+                        </field>
+                        </page>
+                        
+                    </notebook>
+                  <footer>
+                        <button name="affect_program" string="Affecter" type="object"  class="oe_highlight"  />
+                        ou
+                        <button string="Annuler" class="oe_link" special="cancel" />
+                    </footer>
+		        </sheet>
+                
+               </form>
+            </field>
+    </record>
+
+   
+
+    <act_window name="Carrier Program"
+            res_model="carrier.program.wizard"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="view_carrier_program_wizard_act_window"/>
+
+
+        <menuitem action="view_carrier_program_wizard_act_window" id="menu_view_carrier_program_wizard" name="Planifier Livraison"
+                  sequence="120" parent="stock.menu_stock_warehouse_mgmt" groups="delivery_carrier.group_carrier_program"/>
+       
+	
+
+   
+</data>
+</openerp>

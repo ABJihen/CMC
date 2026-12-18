@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <report
+            id="action_report_account_partner"
+            model="res.partner"
+            string="View account customer"
+            report_type="qweb-pdf"
+            name="partner_cmc.report_account_partner"
+            attachment_use="False"
+            file="partner_cmc.report_account_partner"
+	        menu="False"
+        />
+        <record id="paperformat_account_partner" model="report.paperformat">
+            <field name="name">View account partner</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Landscape</field>
+            <field name="margin_top">20</field>
+            <field name="margin_bottom">20</field>
+            <field name="margin_left">3</field>
+            <field name="margin_right">3</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">60</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="action_report_print_account_partner" model="ir.actions.report.xml">
+              <field name="report_type">qweb-pdf</field>
+              <field name="report_name">partner_cmc.report_account_partner</field>
+              <field name="multi" eval="1"/>
+              <field name="auto" eval="0"/>
+              <field name="header" eval="1"/>
+              <field name="model">res.partner</field>
+              <field name="type">ir.actions.report.xml</field>
+              <field name="name">"View account customer</field>
+              <field name="report_rml">partner_cmc.report_account_partner</field>
+              <field name="report_file">partner_cmc.report_account_partner</field>
+              <field name="paperformat_id" ref="paperformat_account_partner"/>
+              <field name="attachment_use" eval="0"/>
+    </record>
+
+
+  </data>
+</openerp>

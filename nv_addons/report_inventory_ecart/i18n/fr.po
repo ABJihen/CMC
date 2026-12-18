@@ -1,0 +1,212 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* report_inventory_ecart
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-02 11:52+0000\n"
+"PO-Revision-Date: 2021-10-02 11:52+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: report_inventory_ecart
+#: view:report.inventory.line.ecart.wizard:report_inventory_ecart.report_inventory_line_ecart_wizard_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: report_inventory_ecart
+#: code:addons/report_inventory_ecart/report/salesmanTurnoverXLS.py:92
+#, python-format
+msgid "Client"
+msgstr "Client"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,discrepancy_percent:0
+msgid "Discrepancy Persent"
+msgstr "Ecart %"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,discrepancy_qty:0
+msgid "Discrepancy Qty"
+msgstr "Ecart"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,display_name:0
+#: field:report.stock.inventory.line.ecart,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: report_inventory_ecart
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_tree
+msgid "Ecart"
+msgstr "Ecart"
+
+#. module: report_inventory_ecart
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_tree
+msgid "Ecart %"
+msgstr "Ecart %"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,from_date:0
+msgid "From"
+msgstr "De"
+
+#. module: report_inventory_ecart
+#: view:report.inventory.line.ecart.wizard:report_inventory_ecart.report_inventory_line_ecart_wizard_form_view
+msgid "General Information"
+msgstr "Informations Général"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,id:0
+#: field:report.stock.inventory.line.ecart,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: report_inventory_ecart
+#: model:ir.actions.act_window,name:report_inventory_ecart.action_report_stock_inventory_line_ecart
+#: model:ir.actions.act_window,name:report_inventory_ecart.report_inventory_line_ecart_act_window
+#: model:ir.ui.menu,name:report_inventory_ecart.menu_report_inventory_line_ecart
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_tree
+msgid "INVENTORY LINE ECART"
+msgstr "Ecart Inventaire"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,inventory_id:0
+msgid "Inventory"
+msgstr "Inventaire"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,__last_update:0
+#: field:report.stock.inventory.line.ecart,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: report_inventory_ecart
+#: view:report.inventory.line.ecart.wizard:report_inventory_ecart.report_inventory_line_ecart_wizard_form_view
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,positif:0
+msgid "Positif"
+msgstr "Positif"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,product_id:0
+msgid "Product"
+msgstr "Article"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,user_id:0
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_filter
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,list_price:0
+msgid "List Price"
+msgstr "Prix de liste"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,currency_list_price:0
+msgid "currency list price"
+msgstr "Prix de vente"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,last_purchase_price:0
+msgid "last purchase price"
+msgstr "Dernier Coût d'achat pondéré"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,standard_price:0
+msgid "Standard Price"
+msgstr "Prix de revient"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,loc_case:0
+msgid "Case"
+msgstr "Case"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,loc_rack:0
+msgid "Rack"
+msgstr "Rayon"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,categ_id:0
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_filter
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,classe:0
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_filter
+msgid "Classe"
+msgstr "Classe"
+
+#. module: report_inventory_ecart
+#: view:report.inventory.line.ecart.wizard:report_inventory_ecart.report_inventory_line_ecart_wizard_form_view
+msgid "Properties"
+msgstr "Propriétés"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,product_qty:0
+msgid "Qty"
+msgstr "Quantité réelle"
+
+#. module: report_inventory_ecart
+#: field:report.stock.inventory.line.ecart,theoretical_qty:0
+msgid "Theoretical Qty"
+msgstr "Quantité théorique"
+
+#. module: report_inventory_ecart
+#: field:report.inventory.line.ecart.wizard,to_date:0
+msgid "To"
+msgstr "A"
+
+#. module: report_inventory_ecart
+#: view:report.inventory.line.ecart.wizard:report_inventory_ecart.report_inventory_line_ecart_wizard_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: report_inventory_ecart
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_filter
+msgid "Extended Filters..."
+msgstr "Recherche Avancée..."
+
+#. module: report_inventory_ecart
+#: view:report.stock.inventory.line.ecart:report_inventory_ecart.view_report_stock_inventory_line_ecart_filter
+msgid "Search"
+msgstr "Recherche"
+

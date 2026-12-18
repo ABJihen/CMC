@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<openerp>
+    <data noupdate="1">
+        <record id="group_sale_form_mail" model="res.groups">
+	    	<field name="name">ENVOIE FICHE VENTE</field>
+	   		<field name="category_id" ref="base.module_category_sales_management"/>
+		</record>
+    </data>
+    <data noupdate="0">    
+        <record id="sale_form_form_view" model="ir.ui.view">
+            <field name="name">sale.form.form.view</field>
+            <field name="model">sale.order.line</field>
+            <field name="inherit_id" ref="sale_form.sale_form_form_view"/>                   
+            <field name="arch" type="xml">
+                <button name="sale_form_print" position="after" >
+ 					<button name="send_by_mail" string="Envoyer par email" attrs="{'invisible':[('mark_so_as_sent','=',True)]}" class="oe_highlight" type="object" groups="sale_form_mail.group_sale_form_mail"/>
+ 					<button name="send_by_mail" string="Envoyer par email" attrs="{'invisible':[('mark_so_as_sent','=',False)]}" type="object" groups="sale_form_mail.group_sale_form_mail"/>  
+ 				</button> 
+ 				
+ 				<!--  field name="serial_number_ids" position="replace" >
+ 					<field name="lotss" />
+ 				</field-->
+ 				<field name="serial_number_ids" position="after" >
+ 					<field name="mark_so_as_sent" invisible="1"/>
+ 				</field>
+ 				<field name="product_cost_price" position="replace" >
+ 					<field name="product_cost_price" />
+ 				</field>
+ 				<sheet string="Sale form" position="after">
+					<div class="oe_chatter">
+           				 <field name="message_ids" widget="mail_thread"/>
+        			</div>                
+    			</sheet>                            
+                
+            </field>
+        </record>
+        
+    </data>
+</openerp>

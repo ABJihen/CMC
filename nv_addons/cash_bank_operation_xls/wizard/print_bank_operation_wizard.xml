@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<openerp>
+  <data>
+
+    <record id="cash_payment_wizard_view" model="ir.ui.view">
+      <field name="name">Print Cash Payments</field>
+      <field name="model">cash.payment.wizard</field>
+      <field name="type">form</field>
+      <field name="priority">1</field>
+      <field name="arch" type="xml">
+        <form string="Print Cash Payments">
+          <group col="2" colspan="4">
+            <separator string="Print Cash Payments Selection Criteria :" colspan="4"/>
+            <field name="cash_select"/>
+          </group>
+          <footer>
+            <button name="cash_payment_print" class="oe_highlight" string="Export" type="object" context="{'xls_export':1}" colspan="2" />
+            or
+            <button string="Cancel" class="oe_link" special="cancel" />
+          </footer>
+        </form>
+      </field>
+    </record>
+
+    <record id="action_cash_payment_wizard" model="ir.actions.act_window">
+      <field name="name">Print Cash Payments</field>
+      <field name="type">ir.actions.act_window</field>
+      <field name="res_model">cash.payment.wizard</field>
+      <field name="view_type">form</field>
+      <field name="view_mode">form</field>
+      <field name="multi" eval="0"/>
+      <field name="target">new</field>
+      <field name="view_id" ref="cash_payment_wizard_view"/>
+    </record>
+
+    <record id="cash_payment_ir_value" model="ir.values">
+      <field name="key2">client_print_multi</field>
+      <field name="model">account.bank.statement</field>
+      <field name="name">Print Cash Payments</field>
+      <field eval="'ir.actions.act_window,%d'%action_cash_payment_wizard" name="value"/>
+    </record>
+
+  </data>
+</openerp>
+

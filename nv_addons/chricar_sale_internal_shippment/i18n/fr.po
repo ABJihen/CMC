@@ -1,0 +1,127 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* chricar_sale_internal_shippment
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-02-28 09:15+0000\n"
+"PO-Revision-Date: 2023-02-28 09:15+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: chricar_sale_internal_shippment
+#: view:sale.make.internal.ship.wizard:chricar_sale_internal_shippment.sale_wizard_make_internal_ship
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: chricar_sale_internal_shippment
+#: view:sale.make.internal.ship.wizard:chricar_sale_internal_shippment.sale_wizard_make_internal_ship
+msgid "Create"
+msgstr "Créer"
+
+#. module: chricar_sale_internal_shippment
+#: view:sale.make.internal.ship.wizard:chricar_sale_internal_shippment.sale_wizard_make_internal_ship
+msgid "Create internal shipment"
+msgstr "Créer transfert interne"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,location_dest_id:0
+msgid "Destination Location"
+msgstr "Emplacement de destination"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: chricar_sale_internal_shippment
+#: view:sale.make.internal.ship.wizard:chricar_sale_internal_shippment.sale_wizard_make_internal_ship
+msgid "Do you really want to create an internal shipment?"
+msgstr "Êtes-vous sûr de la création du transfert interne?"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: chricar_sale_internal_shippment
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:196
+#, python-format
+msgid "Internal Picking"
+msgstr "Transfert Interne"
+
+#. module: chricar_sale_internal_shippment
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:158
+#, python-format
+msgid "Internal shipping already created."
+msgstr "Internal shipping already created"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: chricar_sale_internal_shippment
+#: field:sale.make.internal.ship.wizard,location_id:0
+msgid "Location"
+msgstr "Emplacement source"
+
+#. module: chricar_sale_internal_shippment
+#: model:ir.actions.act_window,name:chricar_sale_internal_shippment.action_sale_make_internal_ship
+msgid "Make Internal Shippment"
+msgstr "Créer transfert interne"
+
+#. module: chricar_sale_internal_shippment
+#: model:ir.model,name:chricar_sale_internal_shippment.model_sale_order
+msgid "Sales Order"
+msgstr "Bon de commande"
+
+#. module: chricar_sale_internal_shippment
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:132
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:135
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:158
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:208
+#, python-format
+msgid "Warning !"
+msgstr "Avertissement !"
+
+#. module: chricar_sale_internal_shippment
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:132
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:135
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:158
+#: code:addons/chricar_sale_internal_shippment/wizard/make_ship_internal.py:208
+#, python-format
+msgid "Internal shipping already created."
+msgstr "Transfert interne déjà créé."
+
+#. module: chricar_sale_internal_shippment
+#: view:sale.make.internal.ship.wizard:chricar_sale_internal_shippment.sale_wizard_make_internal_ship
+msgid "or"
+msgstr "ou"
+

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_account_partner">
+    <t t-call="report.html_container">
+    <t t-call="report.internal_layout">
+        <div class="page">
+            <p class="text-right">Tunis le: <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p><br/>
+
+            <p class="text-right">Solde au: <t t-if="data['date_account']"><span t-esc="time.strftime('%d/%m/%Y',time.strptime(data['date_account'],'%Y-%m-%d'))"/>
+            </t> <t t-if="not data['date_account']"><span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/>
+            </t></p>
+            <br/>
+            <h4 class="text-center">
+                <strong >View compte customer</strong>
+            </h4>
+            <br></br>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Name of customer</th>
+                        <th>Total compte customer</th>
+                        <th>Total compte cheque</th>
+                        <th>Total compte traite</th>
+                        <th>Total compte traite escompte</th>
+                        <th>Total compte cheque impayed</th>
+                        <th>Total compte traite impayed</th>
+                        <th>Total Due</th>
+                        <th>Credit limit</th>
+                        <th>Warranty check</th>
+                        <th>Total couvert</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    <t t-foreach="docs" t-as="o">
+                        <tr>
+                            <td><span t-field="o.name"/></td>
+                            <td><span t-esc="o._get_compte_customer(data)"/></td>
+                            <td><span t-esc="o._get_compte_cheque(data)"/></td>
+                            <td><span t-esc="o._get_compte_traite(data)"/></td>
+                            <td><span t-esc="o._get_compte_traite_escompte(data)"/></td>
+                            <td><span t-esc="o._get_compte_cheque_impayed(data)"/></td>
+                            <td><span t-esc="o._get_compte_traite_impayed(data)"/></td>
+                            <td><span t-esc="o._get_total_due(data)"/></td>
+                            <td><span t-field="o.insurance_credit_limit"/></td>
+                            <td><span t-field="o.warranty_check"/></td>
+                            <td><span t-field="o.total_covert"/></td>
+
+                        </tr>
+                    </t>
+                </tbody>
+            </table>
+        </div>
+    </t>
+    </t>
+</template>
+
+
+</data>
+</openerp>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+
+<!-- Turnover By Month -->   
+
+        <record id="view_report_month_turnover_zone_tree" model="ir.ui.view">
+            <field name="name">report.month.turnover.zone.tree</field>
+            <field name="model">report.month.turnover.zone</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Turnover">
+		            <field name="date"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="state_id" string="State"/>
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="day" invisible="1"/>
+                    <field name="turnover" sum="Turnover"/>
+                    <field name="cc_turnover" sum="CC Turnover"/>
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_month_turnover_zone_filter" model="ir.ui.view">
+            <field name="name">report.month.turnover.zone.select</field>
+            <field name="model">report.month.turnover.zone</field>
+            <field name="arch" type="xml">
+                <search string="Search Turnover">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="state_id" string="State"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="state_id" string="State" icon="terp-go-month" context="{'group_by':'state_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+    
+  <menuitem action="turnover_month_zone_act_window" id="menu_action_turnover_month_zone" name="Turnover by month by zone" sequence="11" parent="account.menu_finance_reporting" groups="accounting_reporting.group_customer_turnover"/>
+
+<record id="res_partner_form" model="ir.ui.view">
+      <field name="name">res.partner.form</field>
+      <field name="model">res.partner</field>
+      <field name="inherit_id"
+				ref="partner_area.view_partner_person_form" />
+   
+      <field name="arch" type="xml">
+      	<field name="area_id" position="replace">
+                  <field name="area_id" attrs="{'invisible': ['|',('is_company','=', False),('customer', '=', False)],'required':[('customer', '=', True)]}" options="{'no_open': True,'no_create': True}"/>
+
+          </field>
+  </field>
+  </record>
+</data>
+</openerp>

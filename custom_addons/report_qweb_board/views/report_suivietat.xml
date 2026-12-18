@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report.-->
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_suivietat">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="report_qweb_board.style"/>
+        </style>
+	
+			<table  width=" 100%">
+		  <caption><b>Input Status in the software Odoo</b><br/><br/></caption>
+                        <tr>
+                            <th width="10%"></th>
+                            <th width="30%">Progress up the <span t-esc="formatLang(get_start_date(data),date=True)"/></th>
+                            <th width="30%">State Progress <span t-esc="formatLang(get_start_date(data),date=True)"/> until the <span t-esc="formatLang(get_end_date(data),date=True)"/></th>
+                            <th width="30%">Detail par utilisateur</th>
+                        </tr>
+			
+                        <tr>  
+                            <td width="10%"><b>Sale</b></td>
+                            <td width="30%"><span t-esc="formatLang(client(data), digits=0)"/> Customers<br/>
+			                    <span t-esc="formatLang(opportunite(data), digits=0)"/> Opportunities<br/>
+                                            <span t-esc="formatLang(devis(data), digits=0)"/> Quotation <br/>
+					    <span t-esc="formatLang(cmd_vente(data),digits=0)"/> Orders customer
+			                    <br/><span t-esc="formatLang(bon_livraison(data), digits=0)"/> BL transferred
+                                            <br/><span t-esc="formatLang(facture_clt(data), digits=0)"/>  Invoices customer</td>
+                            
+                            <td width="30%"><span t-esc="formatLang(clientbis(data), digits=0)"/> clients<br/>
+			                    <span t-esc="formatLang(opportunitebis(data),digits=0)"/> opprotunités<br/>
+                                            <span t-esc="formatLang(devisbis(data),digits=0)"/> Devis<br/>
+					    <span t-esc="formatLang(cmd_ventebis(data),digits=0)"/> Orders customer
+			                    <br/><span t-esc="formatLang(bon_livraisonbis(data), digits=0)"/> BL transferred
+                                            <br/><span t-esc="formatLang(facture_cltbis(data), digits=0)"/>  Invoices customer</td>
+                           <td width="30%">
+                              <span t-foreach="creation_cmd(data)" t-as="a">
+                                  <span t-esc="a[0]"/> orders: <span t-esc="a[1]"/><br/>
+			     </span>
+                           </td>
+			    
+                        </tr>
+			
+			 <tr>
+                            <td width="10%"><b>Purchase</b></td>
+                            <td width="30%">
+                              <span t-esc="formatLang(fournisseur(data), digits=0)"/> suppliers
+                              <br/><span t-esc="formatLang(cmd(data), digits=0)"/> Orders supplier
+                              <br/><span t-esc="formatLang(facture_fr(data), digits=0)"/> invoices suppliers
+                              <br/><span t-esc="formatLang(bon_reception(data), digits=0)"/> Warrants receptions transferred
+                            </td>
+                            <td width="30%">
+                              <span t-esc="formatLang(fournisseurbis(data), digits=0)"/> suppliers
+                              <br/><span t-esc="formatLang(cmdbis(data), digits=0)"/> Orders supplier
+                              <br/><span t-esc="formatLang(facture_frbis(data), digits=0)"/> invoices suppliers
+                              <br/><span t-esc="formatLang(bon_receptionbis(data), digits=0)"/> Warrants receptions transferred
+                            </td><td width="30%">
+                           
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="10%"><b>Finance</b></td>
+                            <td width="30%"><span t-esc="formatLang(regl(data),digits=0)"/> customer payments
+                               <br/><span t-esc="formatLang(sale(data), digits=0)"/> unpaid expenses
+                            </td>
+                            <td width="30%"><span t-esc="formatLang(reglbis(data), digits=0)"/> customer payments
+                               <br/><span t-esc="formatLang(salebis(data), digits=0)"/> unpaid expenses
+                            </td>    
+                            <td width="30%">
+                             <span t-foreach="creation_regl(data)" t-as="a">
+                                 <span t-esc="a[0]"/> regulations: <span t-esc="a[1]"/><br/>
+			     </span>
+                             <span t-foreach="creation_sale(data)" t-as="a">
+                                  <span t-esc="a[0]"/> received sale: <span t-esc="a[1]"/><br/>
+			     </span> 
+                            </td>    
+			</tr>
+                        <tr>
+                            <td width="10%"><b>Transit</b></td>
+                            <td width="30%"><span t-esc="formatLang(declaration(data), digits=0)"/> Declarations</td>
+                            <td width="30%"><span t-esc="formatLang(declarationbis(data), digits=0)"/> Declarations</td>  
+                            <td width="30%"></td>                           
+			</tr>
+                         
+                        <tr>    
+                            <td width="10%"><b>Parking</b></td>
+                            <td width="30%"><span t-esc="formatLang(voiture(data),digits=0)"/> Cars
+			                    <br/><span t-esc="formatLang(niveau_essence(data), digits=0)"/> Fuel level</td>
+                                             
+                            <td width="30%"><span t-esc="formatLang(voiturebis(data), digits=0)"/> Cars
+			                    <br/><span t-esc="formatLang(niveau_essencebis(data), digits=0)"/> Fuel level</td>                                          
+			    <td width="30%"></td>
+                        </tr>
+                        <tr>    
+                            <td width="10%"><b>Stock</b></td>
+                            <td width="30%"><span t-esc="formatLang(article(data),digits=0)"/> Goods</td> 
+                            <td width="30%"><span t-esc="formatLang(articlebis(data), digits=0)"/> Goods
+                              
+                            </td>    
+                            <td width="30%"><span t-foreach="creation_article(data)" t-as="a">
+                                  <span t-esc="a[0]"/> Goods: <span t-esc="a[1]"/><br/>
+			    </span></td>                        
+			</tr>           
+		</table>  
+           </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

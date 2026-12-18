@@ -1,0 +1,256 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* report_qweb_board
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-10-31 10:37+0000\n"
+"PO-Revision-Date: 2016-10-31 10:37+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Purchase"
+msgstr "Achat"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Goods"
+msgstr "Articles"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "BL transferred"
+msgstr "BL transférés"
+
+#. module: report_qweb_board
+#: view:suivi.etat:report_qweb_board.etat_avancement_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Clients"
+msgstr "Clients"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Orders"
+msgstr "Commandes"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Orders customer"
+msgstr "Commandes client"
+
+#. module: report_qweb_board
+#: view:suivi.etat:report_qweb_board.etat_avancement_view
+msgid "Dates"
+msgstr "Dates"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Declarations"
+msgstr "Déclarations"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Detail par utilisateur"
+msgstr "Detail par utilisateur"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Quotation"
+msgstr "Devis"
+
+#. module: report_qweb_board
+#: field:report.report_qweb_board.report_suivietat,display_name:0
+#: field:suivi.etat,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: report_qweb_board
+#: model:ir.actions.act_window,name:report_qweb_board.action_etat_avancement
+msgid "Etat Avancement"
+msgstr "Etat Avancement"
+
+#. module: report_qweb_board
+#: model:ir.actions.report.xml,name:report_qweb_board.action_report_suivie_etat
+#: model:ir.ui.menu,name:report_qweb_board.menu_etat_avancement
+msgid "Etat Avancement Saisie"
+msgstr "Etat Avancement Saisie"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Input Status in the software Odoo"
+msgstr "État d'avancement de saisie dans le logiciel Odoo"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "State Progress"
+msgstr "État d'avancement du"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Progress up the"
+msgstr "Etat d'avancement jusqu'à le"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Invoices customer"
+msgstr "Factures client"
+
+#. module: report_qweb_board
+#: view:suivi.etat:report_qweb_board.etat_avancement_view
+msgid "Filters"
+msgstr "Filtres"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Finance"
+msgstr "Finance"
+
+#. module: report_qweb_board
+#: field:report.report_qweb_board.report_suivietat,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: report_qweb_board
+#: field:report.report_qweb_board.report_suivietat,__last_update:0
+#: field:suivi.etat,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Fuel level"
+msgstr "Niveau essence"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Opprotunités"
+msgstr "Opprotunités"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Parking"
+msgstr "Parc automobile"
+
+#. module: report_qweb_board
+#: view:suivi.etat:report_qweb_board.etat_avancement_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: report_qweb_board
+#: view:suivi.etat:report_qweb_board.etat_avancement_view
+msgid "Report"
+msgstr "Report"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Stock"
+msgstr "Stock"
+
+#. module: report_qweb_board
+#: model:ir.model,name:report_qweb_board.model_suivi_etat
+msgid "Suivi Etat"
+msgstr "Suivi Etat"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Transit"
+msgstr "Transit"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Sale"
+msgstr "Vente"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Cars"
+msgstr "Voitures"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Goods:"
+msgstr "articles:"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Warrants receptions transferred"
+msgstr "bons de récéptions transférés"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "orders:"
+msgstr "cdes :"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "unpaid expenses"
+msgstr "charges impayée"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Customers"
+msgstr "clients"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Orders supplier"
+msgstr "commandes fournisseurs"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Quotation"
+msgstr "devis"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "invoices suppliers"
+msgstr "factures fournisseur"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "suppliers"
+msgstr "fournisseurs"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "until the"
+msgstr "jusqu'à le"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "Opportunities"
+msgstr "Opportunités"
+
+#. module: report_qweb_board
+#: view:suivi.etat:report_qweb_board.etat_avancement_view
+msgid "or"
+msgstr "or"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "received sale:"
+msgstr "reçues vente:"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "regulations:"
+msgstr "règlements:"
+
+#. module: report_qweb_board
+#: view:website:report_qweb_board.report_suivietat
+msgid "customer payments"
+msgstr "règlements clients"
+
+ 

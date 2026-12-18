@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stock_analysis,access.stock.analysis,model_stock_analysis,base.group_user,1,0,0,0
+access_move_analysis,access.move.analysis,model_move_analysis,base.group_user,1,0,0,0
+access_report_productqtybycateg,access.report.productqtybycateg,model_report_productqtybycateg,base.group_user,1,1,1,1
+access_stock_date,access.stock.date,model_stock_date,base.group_user,1,1,1,1
+

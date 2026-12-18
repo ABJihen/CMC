@@ -1,0 +1,70 @@
+# -*- coding: utf-8 -*-
+##############################################################################
+#
+#    OpenERP, Open Source Management Solution
+#    Copyright (C) 2004-2010 Tiny SPRL (<http://tiny.be>).
+#
+#    This program is free software: you can redistribute it and/or modify
+#    it under the terms of the GNU Affero General Public License as
+#    published by the Free Software Foundation, either version 3 of the
+#    License, or (at your option) any later version.
+#
+#    This program is distributed in the hope that it will be useful,
+#    but WITHOUT ANY WARRANTY; without even the implied warranty of
+#    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+#    GNU Affero General Public License for more details.
+#
+#    You should have received a copy of the GNU Affero General Public License
+#    along with this program.  If not, see <http://www.gnu.org/licenses/>.
+#
+##############################################################################
+
+import time
+from openerp.osv import osv
+from openerp.report import report_sxw
+from openerp.tools import amount_to_text
+from openerp.tools.amount_to_text import amount_to_text_fr
+
+class account_mail_refund(report_sxw.rml_parse):
+    def __init__(self, cr, uid, name, context):
+        super(account_mail_refund, self).__init__(cr, uid, name, context=context)
+        self.localcontext.update({
+            'time': time,
+            'remise':self._remise,
+            'amount_to_text_fr':amount_to_text_fr,       
+            'decimal':self._decimal,
+            'sub_amount_currency':self._sub_amount_currency,
+        })
+    
+    def _remise(self,invoice_id):
+        self.cr.execute('select discount, sum(price_unit * quantity) from account_invoice_line where discount>0.0 and account_invoice_line.invoice_id = %s group by discount',(invoice_id,)
+        ),      
+        
+        return self.cr.fetchall() 
+   
+  
+    def _decimal(self, field):
+        res=field
+        if ',' in str(field):
+            number = str(field).replace(',','.')
+            list = number.split('.')
+            start_word = int(list[0])
+            end_word = int(list[1])
+            if end_word == 0:
+                res = start_word
+            else :
+                res = field
+        return res
+    
+    def _sub_amount_currency(self,price_unit, product_qty,sale_rate): 
+        amount= price_unit * product_qty*sale_rate
+        
+        return amount
+
+class report_account_mail_refund(osv.AbstractModel):
+    _name = 'report.report_qweb_invoice_template_b.report_accountmailrefund'
+    _inherit = 'report.abstract_report'
+    _template = 'report_qweb_invoice_template_b.report_accountmailrefund'
+    _wrapped_report_class = account_mail_refund
+ 
+ 

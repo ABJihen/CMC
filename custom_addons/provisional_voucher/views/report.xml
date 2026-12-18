@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="0">
+
+
+    <report
+                    id="provisional_voucher"
+                    model="provisional.voucher"
+                    string="Provisional Voucher"
+                    report_type="qweb-pdf"
+                    name="provisional_voucher.report_provisional_voucher"
+                    file="provisional_voucher"
+
+                />
+
+        <record id="paperformat_provisional_voucher" model="report.paperformat">
+            <field name="name">Provisional Voucher</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">65</field>
+            <field name="margin_bottom">20</field>
+            <field name="margin_left">3</field>
+            <field name="margin_right">3</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">60</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="provisional_voucher" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="provisional_voucher.paperformat_provisional_voucher"/>
+        </record>
+  </data>
+</openerp>

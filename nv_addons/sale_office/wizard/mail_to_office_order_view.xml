@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	
+         <record id="mail_office_order_wizard_form_view" model="ir.ui.view">
+            <field name="name">mail.to.office.order.wizard.form</field>
+            <field name="model">mail.to.office.order.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Choose New Location">
+                <p class="oe_gray">
+                        
+                </p>
+                <group>
+                        <group>
+                        		<field name="message_id" invisible="1"/>
+                                <field name="order_date" required="1"/>
+                                <field name="partner_id" required="1"/>
+                                <field name="product_number" required="1"/>
+                                <field name="attachment_ids" >
+                                	<tree editable="top">
+                                    	<field name="name" invisible="1"/>
+										<field name="datas" filename="name"/>                          	
+                                	</tree>
+                                </field>
+                        </group>
+                </group>
+                <footer>
+                        <button name="create_CMD" 
+                                string="Apply" 
+                                type="object" 
+                                class="btn-primary oe_highlight"/>
+                        <button string="Cancel" class="btn-default" special="cancel" />
+                </footer>
+        </form>
+            </field>
+        </record>
+
+        <record id="action_mail_office_order_wizard" model="ir.actions.act_window">
+	        <field name="name">Create Saisie CMD</field>
+	        <field name="res_model">mail.to.office.order.wizard</field>
+	        <field name="view_type">form</field>
+	        <field name="view_mode">form</field>
+	        <field name="view_id" ref="mail_office_order_wizard_form_view"/>
+	        <field name="target">new</field>
+        </record>
+        
+        
+        <record forcecreate="True" id="ir_cron_mail_office_order_wizard" model="ir.cron">
+            <field name="name">DELETE WIZARD ATTACHMENTS</field>
+            <field name="active" eval="True"/>
+            <field name="user_id" ref="base.user_root"/>
+            <field name="interval_number">1</field>
+            <field name="interval_type">days</field>
+            <field name="numbercall">-1</field>
+            <field name="doall" eval="False"/>
+            <field name="model" eval="'mail.to.office.order.wizard'"/>
+            <field name="function" eval="'vacuum_attachments'"/>
+            <field name="args" eval=""/>
+        </record>
+               
+    </data>
+    
+    
+    
+</openerp>

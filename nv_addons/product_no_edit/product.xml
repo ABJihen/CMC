@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+	<data noupdate="1">
+        <record id="product_no_edit" model="res.groups">
+	    	<field name="name">PRODUCT NO EDIT</field>
+	   		<field name="category_id" ref="base.module_category_sales_management"/>
+		</record>
+	</data>
+    <data>
+	    <record model="ir.ui.view" id="product_template_form_view">
+	         <field name="name">product.template.form</field>       
+	         <field name="model">product.template</field>       
+	         <field name="inherit_id" ref="product.product_template_form_view" />       
+	         <field name="groups_id" eval="[(6,0, [ref('product_no_edit.product_no_edit')])]" />       
+	         <field name="arch" type="xml">          
+	            <xpath expr="//form[@string='Product']" position="attributes">
+	                <attribute name="edit">false</attribute>
+                  <attribute name="create">false</attribute>
+	            </xpath>       
+	         </field>   
+	    </record>
+      <record model="ir.ui.view" id="product_template_tree_view">
+	         <field name="name">product.template.tree</field>       
+	         <field name="model">product.template</field>       
+	         <field name="inherit_id" ref="product.product_template_tree_view" />       
+	         <field name="groups_id" eval="[(6,0, [ref('product_no_edit.product_no_edit')])]" />       
+	         <field name="arch" type="xml">          
+	            <tree position="attributes">
+	                <attribute name="create">false</attribute>       
+	            </tree>       
+	         </field>   
+	    </record>
+      <record model="ir.ui.view" id="product_template_tree_view">
+	         <field name="name">product.template.tree</field>       
+	         <field name="model">product.template</field>       
+	         <field name="inherit_id" ref="product_cmc_search.product_template_barcode_tree" />       
+	         <field name="groups_id" eval="[(6,0, [ref('product_no_edit.product_no_edit')])]" />       
+	         <field name="arch" type="xml">          
+	            <tree position="attributes">
+	                <attribute name="create">false</attribute>       
+	            </tree>       
+	         </field>   
+	    </record>
+      <record model="ir.ui.view" id="product_template_kanban_view">
+	         <field name="name">product.template.kanban</field>       
+	         <field name="model">product.template</field>       
+	         <field name="inherit_id" ref="product.product_template_kanban_view" />       
+	         <field name="groups_id" eval="[(6,0, [ref('product_no_edit.product_no_edit')])]" />       
+	         <field name="arch" type="xml">          
+	            <kanban position="attributes">
+                    <attribute name="create">false</attribute>
+                </kanban>       
+	         </field>   
+	    </record>
+        
+
+    </data>
+</openerp>

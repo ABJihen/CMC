@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+	  <record model="ir.ui.view" id="invoice_tree">
+        <field name="name">invoice.tree</field>
+        <field name="model">account.invoice</field>
+        <field name="type">tree</field>
+        <field name="inherit_id" ref="account.invoice_tree" />
+        <field name="arch" type="xml">
+            <field name="company_id" position="after">
+            	<field name="salesman_affect" />
+            </field>
+                       
+        </field>
+    </record>
+      
+      
+     
+       
+       
+        
+    </data>
+</openerp>

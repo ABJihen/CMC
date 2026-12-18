@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+<data>
+    
+    <record model="ir.ui.view" id="view_product_category_form">
+        <field name="name">product.category.inherit1</field>
+        <field name="model">product.category</field>       
+        <field name="inherit_id" ref="product.product_category_form_view"/>
+        <field name="arch" type="xml">
+            <field name="name" position="replace">
+            	 <field name="id" invisible="1" />
+            	 <field name="name" attrs="{'readonly': [('id', '!=', False)]}"/>
+            </field>
+              <xpath expr="/form/*" position="before">
+                    <header>
+                        <button string="Syncroniser" name="category_synchronize" type="object" class="oe_highlight"/>
+                    </header>
+                </xpath>
+
+
+        </field>
+    </record>
+   
+</data>
+</openerp>
+
+

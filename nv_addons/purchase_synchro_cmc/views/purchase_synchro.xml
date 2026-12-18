@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<openerp>
+  
+  
+  	<data noupdate="1">
+        <record id="group_purchase_syn" model="res.groups">
+	    	<field name="name">PURCHASE SYN</field>
+	   		<field name="category_id" ref="base.module_category_purchase_management"/>
+		</record>
+    </data>
+    <data>
+    <!-- Add synchronize button to existing view -->
+    <record id="purchase_order_form" model="ir.ui.view">
+        <field name="name">purchase.order.form</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="/form/header//button[@name='print_quotation']" position="after">
+                <button name="%(action_purchase_synchro)d" string="Synchronize Purchase" type="action" class="oe_highlight" groups="purchase_synchro_cmc.group_purchase_syn" attrs="{'invisible': [('state', 'in', ['approved','except_picking','except_invoice', 'done', 'cancel'])]}"/>
+            </xpath>
+        </field>
+    </record>
+
+  </data>
+</openerp>
+<!--  ('draft','sent','bid', 'confirmed')-->
+       
+        

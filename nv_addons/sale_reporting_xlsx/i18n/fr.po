@@ -1,0 +1,154 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_reporting_xlsx
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-05-23 16:10+0000\n"
+"PO-Revision-Date: 2024-05-23 16:10+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/print_instances_xlsx.py:78
+#: code:addons/sale_reporting_xlsx/wizard/instances_xlsx_wizard.py:73
+#, python-format
+msgid "Brouillon"
+msgstr "Brouillon"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:73
+#, python-format
+msgid "Categorie"
+msgstr "Catégorie"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:72
+#, python-format
+msgid "Classe"
+msgstr "Classe"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:70
+#, python-format
+msgid "Commercial"
+msgstr "Commercial"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:75
+#, python-format
+msgid "Contact"
+msgstr "Contact"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:67
+#, python-format
+msgid "Date"
+msgstr "Date"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/print_instances_xlsx.py:76
+#: code:addons/sale_reporting_xlsx/wizard/instances_xlsx_wizard.py:71
+#, python-format
+msgid "En attente de disponibilite"
+msgstr "En attente de disponibilite"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:83
+#, python-format
+msgid "Etat"
+msgstr "État"
+
+#. module: sale_reporting_xlsx
+#: view:order.customer.analysis:sale_reporting_xlsx.instances_xlsx_wizard_form
+msgid "Export XLSX"
+msgstr "Export XLSX"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:74
+#, python-format
+msgid "Fournisseur"
+msgstr "Fournisseur"
+
+#. module: sale_reporting_xlsx
+#: model:ir.actions.report.xml,name:sale_reporting_xlsx.instances_xlsx
+msgid "Instances"
+msgstr "Instances"
+
+#. module: sale_reporting_xlsx
+#: model:ir.model,name:sale_reporting_xlsx.model_order_customer_analysis
+msgid "Order Customer Analysis"
+msgstr "Suivi des instances"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:68
+#, python-format
+msgid "Partnaire"
+msgstr "Partnaire"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:82
+#, python-format
+msgid "Prix de Revient"
+msgstr "Prix de Revient"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:81
+#, python-format
+msgid "Prix de Vente"
+msgstr "Prix de Vente"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:71
+#, python-format
+msgid "Produit"
+msgstr "Produit"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:80
+#, python-format
+msgid "Quantite Commande Confirmee"
+msgstr "Quantité Commande Confirmée"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:76
+#, python-format
+msgid "Quantite Commandee"
+msgstr "Quantité Commandée"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:77
+#, python-format
+msgid "Quantite Livree"
+msgstr "Quantité Livrée"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:79
+#, python-format
+msgid "Quantite en Stock"
+msgstr "Quantité en Stock"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:69
+#, python-format
+msgid "Ref Partnaire"
+msgstr "Ref Partnaire"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:66
+#, python-format
+msgid "Reference"
+msgstr "Référence"
+
+#. module: sale_reporting_xlsx
+#: code:addons/sale_reporting_xlsx/report/instances_xlsx.py:78
+#, python-format
+msgid "Reste"
+msgstr "Reste"
+

@@ -1,0 +1,274 @@
+<?xml version="1.0"?>
+<document filename="Liste bls.pdf">
+  <template title="Liste bls" author="OpenERP S.A. (sales@openerp.com)" allowSplitting="20">
+    <pageTemplate id="first">
+      <frame id="first" x1="28.0" y1="28.0" width="539" height="786"/>
+    </pageTemplate>
+  </template>
+  <stylesheet>
+    <blockTableStyle id="Standard_Outline">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table1">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBEFORE" colorName="#e6e6e6" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#e6e6e6" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="0,-1" stop="0,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#e6e6e6" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#e6e6e6" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="1,-1" stop="1,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#e6e6e6" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#e6e6e6" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#e6e6e6" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="2,-1" stop="2,-1"/>
+    </blockTableStyle>
+    
+    <blockTableStyle id="Table8">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="3,0" stop="3,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="4,0" stop="4,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="5,0" stop="5,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="6,0" stop="6,0"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table7">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBELOW" colorName="#7F7F7F" start="0,-1" stop="0,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#7F7F7F" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#7F7F7F" start="1,-1" stop="1,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#7F7F7F" start="2,-1" stop="2,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#7F7F7F" start="3,-1" stop="3,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="3,0" stop="3,0"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#7F7F7F" start="4,-1" stop="4,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="4,0" stop="4,0"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="4,0" stop="4,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#7F7F7F" start="5,-1" stop="5,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="5,0" stop="5,0"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="5,0" stop="5,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#7F7F7F" start="6,-1" stop="6,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#7F7F7F" start="6,0" stop="6,0"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="6,0" stop="6,-1"/>
+      
+    </blockTableStyle>
+    <blockTableStyle id="Table_category">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBELOW" colorName="#000000"  start="0,-1" stop="0,-1"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table3">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      
+      <lineStyle kind="LINEBEFORE" colorName="#7F7F7F" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="4,0" stop="4,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="5,0" stop="5,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#7F7F7F" start="6,0" stop="6,-1"/>
+
+    </blockTableStyle>
+    <initialize>
+      <paraStyle name="all" alignment="justify"/>
+    </initialize>
+    <paraStyle name="Standard" fontName="DejaVuSans"/>
+    <paraStyle name="Text body" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="List" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Table Contents" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Table Heading" fontName="DejaVuSans" alignment="CENTER" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Caption" fontName="DejaVuSans" fontSize="10.0" leading="13" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="Index" fontName="DejaVuSans"/>
+    <paraStyle name="Heading" fontName="DejaVuSans" fontSize="12.0" leading="15" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_header" fontName="DejaVuSans-Bold" fontSize="15.0" leading="19" alignment="LEFT" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_8" fontName="DejaVuSans" fontSize="6.0" leading="7" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Bold_8" fontName="DejaVuSans-Bold" fontSize="8.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Bold_9" fontName="DejaVuSans-Bold" fontSize="9.0" leading="11" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_9" fontName="DejaVuSans" fontSize="9.0" leading="11" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_tblheader_General" fontName="DejaVuSans-Bold" fontSize="8.0" leading="10" alignment="LEFT" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_General_Centre" fontName="DejaVuSans-Bold" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_Centre_8" fontName="DejaVuSans" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_tblheader_Details" fontName="DejaVuSans-Bold" fontSize="7.0" leading="9" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="Footer" fontName="DejaVuSans"/>
+    <paraStyle name="Horizontal Line" fontName="DejaVuSans" fontSize="6.0" leading="8" spaceBefore="0.0" spaceAfter="14.0"/>
+    <paraStyle name="Heading 9" fontName="DejaVuSans-Bold" fontSize="75%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_General_Right" fontName="DejaVuSans-Bold" fontSize="8.0" leading="10" alignment="RIGHT" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_Details_Centre" fontName="DejaVuSans-Bold" fontSize="9.0" leading="11" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_tblheader_Details_Right" fontName="DejaVuSans-Bold" fontSize="9.0" leading="11" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Right_8" fontName="DejaVuSans" fontSize="8.0" leading="10" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_header_Right" fontName="DejaVuSans-Bold" fontSize="15.0" leading="19" alignment="LEFT" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_header_Centre" fontName="DejaVuSans-Bold" fontSize="12.0" leading="19" alignment="CENTER" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_address" fontName="DejaVuSans" fontSize="10.0" leading="13" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Centre_9" fontName="DejaVuSans" fontSize="7.0" leading="10" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Right_9" fontName="DejaVuSans" fontSize="9.0" leading="11" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_1" fontName="DejaVuSans" fontSize="2.0" leading="3" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Right_9_Bold" fontName="DejaVuSans-Bold" fontSize="9.0" leading="11" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_8_Italic" fontName="DejaVuSans-Oblique" fontSize="8.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="Drawing" fontName="DejaVuSans" fontSize="10.0" leading="13" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="Header" fontName="DejaVuSans"/>
+    <paraStyle name="Endnote" rightIndent="0.0" leftIndent="14.0" fontName="DejaVuSans" fontSize="10.0" leading="13"/>
+    <paraStyle name="Addressee" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="3.0"/>
+    <paraStyle name="Signature" fontName="DejaVuSans"/>
+    <paraStyle name="Heading 8" fontName="DejaVuSans-Bold" fontSize="75%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 7" fontName="DejaVuSans-Bold" fontSize="75%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 6" fontName="DejaVuSans-Bold" fontSize="75%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 5" fontName="DejaVuSans-Bold" fontSize="85%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 4" fontName="DejaVuSans-BoldOblique" fontSize="85%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 1" fontName="DejaVuSans-Bold" fontSize="115%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 10" fontName="DejaVuSans-Bold" fontSize="75%" leading="NaN" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 2" fontName="DejaVuSans-BoldOblique" fontSize="14.0" leading="17" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="First line indent" rightIndent="0.0" leftIndent="0.0" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Hanging indent" rightIndent="0.0" leftIndent="28.0" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Salutation" fontName="DejaVuSans"/>
+    <paraStyle name="Text body indent" rightIndent="0.0" leftIndent="0.0" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Heading 3" fontName="DejaVuSans-Bold" fontSize="14.0" leading="17" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="List Indent" rightIndent="0.0" leftIndent="142.0" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Marginalia" rightIndent="0.0" leftIndent="113.0" fontName="DejaVuSans" spaceBefore="0.0" spaceAfter="6.0"/>
+    <images/>
+  </stylesheet>
+  <story>
+  <pto>
+  <pto_header>
+     <para style="terp_default_8">
+        <font color="white"> </font>
+    </para>
+    <para style="terp_default_8">
+        <font color="white"> </font>
+    </para> 
+    <blockTable  style="Table7">
+      <tr>
+        <td>
+          <para style="terp_tblheader_Details">NUMBER</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">DATE DELIVERY</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">Customer</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">CUSTOMS</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">Amount</para>
+        </td>
+       
+         <td>
+            <para style="terp_tblheader_Details">[[ (get_param()==False and removeParentNode('td'))]]NAT CUSTOMER</para>
+         </td>
+            
+         <td>
+            <para style="terp_tblheader_Details">[[ (get_param()==False and removeParentNode('td'))]]REGION</para>
+         </td>
+        
+      </tr>
+    </blockTable>
+  </pto_header>
+   
+    <para style="terp_default_Right_8">Tunis [[ formatLang(time.strftime('%Y-%m-%d'), date=True) ]]</para>
+    <para style="terp_default_Centre_9"><b>List of delivery notes - Month: [[ formatLang(objects[0].date, date_time=True)[3:10] ]]</b></para> 
+    <para style="terp_default_Centre_9">[[ (objects[0].partner_id.resident=='N' or removeParentNode('para')) and '' ]]<b>Total in euro:  [[ formatLang(totalbl( objects), digits=2) ]] [[objects[0].currency_id.name]]</b></para>
+    <para style="terp_default_Centre_9">[[ (objects[0].partner_id.resident=='R' or removeParentNode('para')) and '' ]]<b>Total in dinar: [[ formatLang(totalbl( objects), digits=3) ]] Dinars</b></para>
+     
+    <para style="terp_default_8">
+      <font color="white"> </font>
+    </para>
+    <para style="terp_default_8">
+        <font color="white"> </font>
+    </para>
+    
+    <para style="terp_default_8">
+        <b>Votre contact :</b></para> 
+    <para style="terp_default_8">
+      <font color="white"> </font>
+    </para>
+    <blockTable  style="Table7">
+      <tr>
+        <td>
+          <para style="terp_tblheader_Details">NUMBER</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">DATE DELIVERY</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">Customer</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">CUSTOMS</para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details">Amount</para>
+        </td>
+       
+             <td>
+              <para style="terp_tblheader_Details">[[ (get_param()==False and removeParentNode('td'))]]NAT CUSTOMER</para>
+            </td>
+            
+            <td>
+               <para style="terp_tblheader_Details">[[ (get_param()==False and removeParentNode('td'))]]REGION</para>
+            </td>
+        
+      </tr>
+    </blockTable>
+      <section>
+        <para style="terp_default_8"></para>
+        <para style="terp_default_8">[[repeatIn(objects,'o')]]</para>
+        <blockTable  style="Table3">
+          <tr>
+            <td>
+              <para style="terp_default_8">[[o.name]]</para>
+            </td>
+            <td>
+              <para style="terp_default_8">[[ formatLang(o.date_done, date_time=True)[:10] ]]</para>
+            </td>
+            <td>
+              <para style="terp_default_8">[[o.partner_id.name]]</para>
+            </td>
+            <td>
+              <para style="terp_default_8">[[o.partner_id.customs_code]]</para>
+            </td>
+            <td>
+              <para style="terp_default_8">[[ (o.partner_id.resident=='R' or removeParentNode('para')) and '' ]][[  formatLang(o.invoice_id.sale_rate*o.amount_total,digits=3) ]]</para>
+              <para style="terp_default_8">[[ (o.partner_id.resident=='N' or removeParentNode('para')) and '' ]][[ formatLang(o.amount_total, digits=2) ]]</para>
+            </td>
+            <td>
+               <para style="terp_default_8">[[(get_param()==False and removeParentNode('td'))]][[o.partner_id.resident ]]</para>
+            </td> 
+            
+            <td>
+               <para style="terp_default_8">[[ (get_param()==False and removeParentNode('td'))]][[o.partner_id.state_id.name ]]</para>
+            </td>
+            
+          
+          </tr>
+        </blockTable>
+       
+       
+      </section>
+      <blockTable colWidths="520.0" style="Table8">
+          <tr>
+            <td>
+              <para style="terp_default_8"></para>
+            </td>
+          </tr>
+      </blockTable>
+      
+     
+      
+  </pto>
+  </story>
+</document>

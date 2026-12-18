@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+
+<!--layout HEADEAR and fOOTER for Slip -->
+<template id="layout_slip">
+<t t-name="accounting_third.slipsent">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="accounting_third.layout_header_slip"/> 
+    <t t-raw="0"/> 
+    <t t-call="accounting_third.layout_footer_slip"/> 
+</t>
+</template>
+
+<template id="layout_header_slip">
+<t t-name="accounting_third.layout_header_slip">
+   <div class="header"> 
+             
+               <table width="100%">
+			        <tr>
+                                    <td width="35%"></td>
+                                    
+                                    <td style="text-align:center;vertical-align:bottom;width=30%;font-size:120%;"><b>Slip Sent <br/><br/>
+					NO Slip: </b>
+				    <span t-field="o.slip_invoice_num"/><br/><br/>    
+                                    </td>
+				    <td width="35%"></td>
+                                </tr>
+				<tr>
+                                    <td style="text-align:left;vertical-align:bottom;width=30%;font-size:120%"> </td>
+                                    <td ></td>
+				    <td width="35%"></td>
+                                </tr>
+                </table>
+                            
+   </div>
+</t>
+</template>
+
+<template id="layout_footer_slip">
+<t t-name="accounting_third.layout_footer_slip">
+   <div class="footer"> 
+             
+               <table width="100%">
+			        <tr>
+                                   
+                                    
+                                    <td style="text-align:left;vertical-align:bottom;width=30%;font-size:120%"><b>Expeditor <br/><br/>
+					<span t-field="o.user_id.name"/> </b>     
+                                    </td>
+				    <td style="text-align:left;vertical-align:bottom;font-size:120%"><b>Receipie  <br/><br/>
+					<span t-field="o.recepie_id.name"/> </b>     
+                                    </td>
+                                </tr>
+				
+                </table>
+                            
+   </div>
+</t>
+</template>
+
+
+</data>
+</openerp>
+
+ 
+ 

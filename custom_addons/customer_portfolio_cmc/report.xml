@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_paymentslip"
+            model="payment.slip"
+            string="Bordereau"
+            report_type="qweb-pdf"
+            name="customer_portfolio_cmc.report_paymentslip"
+            attachment_use="False"
+            file="customer_portfolio_cmc.report_paymentslip"
+        /> 
+        <report
+            id="action_report_accountvoucher"
+            model="account.voucher"
+            string="Bordereau"
+            report_type="qweb-pdf"
+            name="customer_portfolio_cmc.report_accountvoucher"
+            attachment_use="False"
+            file="customer_portfolio_cmc.report_accountvoucher"
+        />
+
+        <report
+            id="action_report_customerpaymentallocations"
+            model="account.voucher"
+            string="Customer payments allocations"
+            report_type="qweb-pdf"
+            name="customer_portfolio_cmc.report_customerpaymentallocations"
+            attachment_use="False"
+            file="customer_portfolio_cmc.report_customerpaymentallocations"
+        />
+
+        <record id="paperformat_customer_payment_allocations" model="report.paperformat">
+            <field name="name">Customer payments allocations</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Landscape</field>
+            <field name="margin_top">35</field>
+            <field name="margin_bottom">10</field>
+            <field name="margin_left">3</field>
+            <field name="margin_right">3</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">25</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="action_report_customerpaymentallocations" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="customer_portfolio_cmc.paperformat_customer_payment_allocations"/>
+        </record>
+
+        <report
+            id="receipt_book"
+            model="receipt.book"
+            string="Receipt Book"
+            report_type="qweb-pdf"
+            name="customer_portfolio_cmc.report_receipt"
+            file="customer_portfolio_cmc.report_receipt"
+            attachment_use="True"
+            attachment="(object.state in ('assigned','cleared')) and ('REC'+(object.seq_number or '').replace('/','')+('_')+(object.last_date or '')+'.pdf')"
+
+        />
+
+        <record id="paperformat_receipt_book" model="report.paperformat">
+            <field name="name">Receipt Book</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">65</field>
+            <field name="margin_bottom">20</field>
+            <field name="margin_left">3</field>
+            <field name="margin_right">3</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">60</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="receipt_book" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="customer_portfolio_cmc.paperformat_receipt_book"/>
+        </record>
+
+
+
+        <record id="action_report_customer_payment_allocations_xls" model="ir.actions.report.xml">
+          <field name="name">Export customer payments allocations</field>
+          <field name="model">account.voucher</field>
+          <field name="type">ir.actions.report.xml</field>
+          <field name="report_name">customer.payment.allocations.xls</field>
+          <field name="report_type">xls</field>
+          <field name="auto" eval="False"/>
+        </record>
+
+        <record model="ir.values" id="action_report_customer_payment_allocations_xls_values">
+          <field name="name">Export customer payments allocations</field>
+          <field name="key2">client_action_multi</field>
+          <field name="value" eval="'ir.actions.report.xml,' +str(ref('action_report_customer_payment_allocations_xls'))" />
+          <field name="model">account.voucher</field>
+        </record>
+
+  </data>
+</openerp> 

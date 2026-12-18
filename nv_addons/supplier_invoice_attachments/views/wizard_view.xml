@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<openerp>
+	<data>
+
+		<record id="view_supplier_invoice_attachment_wizard" model="ir.ui.view">
+			<field name="name">supplier.invoice.attachment.wizard.form</field>
+			<field name="model">supplier.invoice.attachment.wizard</field>
+			<field name="arch" type="xml">
+				<form string="Download attachments">
+					<group string="Period">
+						<field name="date_from"/>
+						<field name="date_to"/>
+					</group>
+					<separator string="Supplier Invoices" />
+					<label string="All supplier invoice attachments falling between the two dates will be grouped into a ZIP file."/>
+					<footer>
+						<button name="action_download" string="download ZIP" type="object" class="oe_highlight"/>
+						<button string="Cancel" class="oe_link" special="cancel"/>
+					</footer>
+				</form>
+			</field>
+		</record>
+
+
+		<record id="action_supplier_invoice_attachment_wizard" model="ir.actions.act_window">
+			<field name="name">Download attachments</field>
+			<field name="res_model">supplier.invoice.attachment.wizard</field>
+			<field name="view_type">form</field>
+			<field name="view_mode">form</field>
+			<field name="view_id" ref="view_supplier_invoice_attachment_wizard"/>
+			<field name="target">new</field>
+		</record>
+
+
+		<menuitem id="menu_supplier_invoice_attachment" name="Export supplier invoices" parent="account.menu_finance_reporting"
+			action="action_supplier_invoice_attachment_wizard" sequence="100"/>
+			
+		
+		<record id="view_declaration_attachment_wizard" model="ir.ui.view">
+			<field name="name">declaration.attachment.wizard.form</field>
+			<field name="model">declaration.attachment.wizard</field>
+			<field name="arch" type="xml">
+				<form string="Download attachments">
+					<group string="Period">
+						<field name="date_from"/>
+						<field name="date_to"/>
+					</group>
+					<separator string="Declarations" />
+					<label string="All declarations attachments falling between the two dates will be grouped into a ZIP file."/>
+					<footer>
+						<button name="action_download" string="download ZIP" type="object" class="oe_highlight"/>
+						<button string="Cancel" class="oe_link" special="cancel"/>
+					</footer>
+				</form>
+			</field>
+		</record>
+
+
+		<record id="action_declaration_attachment_wizard" model="ir.actions.act_window">
+			<field name="name">Download attachments</field>
+			<field name="res_model">declaration.attachment.wizard</field>
+			<field name="view_type">form</field>
+			<field name="view_mode">form</field>
+			<field name="view_id" ref="view_declaration_attachment_wizard"/>
+			<field name="target">new</field>
+		</record>
+
+
+		<menuitem id="menu_declaration_attachment" name="Export declarations" parent="account.menu_finance_reporting"
+			action="action_declaration_attachment_wizard" sequence="100"/>
+
+	</data>
+</openerp>

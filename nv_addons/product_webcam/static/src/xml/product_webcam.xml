@@ -1,0 +1,14 @@
+<templates>
+    <div t-name="photo.action" class="oe_hr_webcam oe_hr_webcam_stopped" role="dialog" tabindex="-1">
+        <div id="container">
+            <h4 class="oe_hr_webcam_heading"></h4>
+            <div id="webcam">
+                <span>Webcam</span>
+            </div>
+            <canvas id="canvas" width="320" height="240"></canvas>
+            <ul id="cams"></ul>
+			<br/>
+            <div id="text"><a href="javascript:webcam.capture();void(0);">Prendre Photo</a> | <span class="oe_hr_webcam_close"><a href="#">Fermer</a></span></div>
+        </div>
+    </div>
+</templates>

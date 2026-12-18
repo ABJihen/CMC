@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>	
+        <report 
+            id="action_report_bl_b"
+            model="stock.picking"
+            string="BON DE LIVRAISON"
+            report_type="qweb-pdf"
+            name="report_qweb_bl_template_b.report_blb"
+            attachment_use="False"
+            file="report_qweb_bl_template_b.report_blb"
+        />
+
+	<report 
+            id="action_report_blmail"
+            model="stock.picking"
+            string="Bl MAIL"
+            report_type="qweb-pdf"
+            name="report_qweb_bl_template_b.report_blmail"
+            attachment_use="False"
+            file="report_qweb_bl_template_b.report_blmail"
+        />
+	
+      <record id="paperformat_bl_b" model="report.paperformat">
+	  <field name="name">BL Template B</field>
+	  <field name="default" eval="True"/>
+	  <field name="format">custom</field>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+
+       <record id="paperformat_bl_mail" model="report.paperformat">
+	  <field name="name"> BL mail Template B</field>
+	  <field name="default" eval="True"/>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+      
+      <record id="report_qweb_bl_template_b.action_report_bl_b" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_bl_template_b.paperformat_bl_b" />
+     </record>
+     
+      <record id="report_qweb_bl_template_b.action_report_blmail" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_bl_template_b.paperformat_bl_mail" />
+     </record>
+     
+    </data>
+</openerp>

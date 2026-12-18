@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+        <!-- purchase_value -->
+
+        <record id="view_purchase_value_graph" model="ir.ui.view">
+            <field name="name">purchase.value.graph</field>
+            <field name="model">purchase.value</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Purchase Value" type="pivot" stacked="False">
+                        <field name="date" interval="year" type="row"/>
+			            <field name='classe_id' type="col"/>
+                        <field name="eur_purchase_value" type="measure"/>
+                        <field name="cc_purchase_value" type="measure"/>
+                        <field name="purchase_quantity" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+        <record id="purchase_value_filter" model="ir.ui.view">
+                <field name="name">purchase.value.select</field>
+                <field name="model">purchase.value</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('date','&lt;=', time.strftime('%%Y-12-31')),('date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+                    </search>
+                </field>
+        </record>
+        <record id="purchase_value_action" model="ir.actions.act_window">
+                <field name="name">Purchase Value</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">purchase.value</field>
+                <field name="context">{'search_default_current_year': 1, 'measures': ['cc_purchase_value']}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_purchase_value_graph"/>
+                <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="purchase_value_action" id="menu_purchase_value" parent="menu_indicators_purchase" sequence="1" groups="group_indicators_purchase_user_cmc"/>
+
+  <!-- purchase_value_refund -->
+
+        <record id="view_purchase_value_refund_graph" model="ir.ui.view">
+            <field name="name">purchase.value.refund.graph</field>
+            <field name="model">purchase.value.refund</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Purchase Value Refund" type="pivot" stacked="False">
+                        <field name="date" interval="year" type="row"/>
+			            <field name='classe_id' type="col"/>
+                        <field name="eur_purchase_value" type="measure"/>
+                        <field name="cc_purchase_value" type="measure"/>
+                        <field name="purchase_quantity" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+        <record id="purchase_value_refund_filter" model="ir.ui.view">
+                <field name="name">purchase.value.refund.select</field>
+                <field name="model">purchase.value.refund</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('date','&lt;=', time.strftime('%%Y-12-31')),('date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+                    </search>
+                </field>
+        </record>
+        <record id="purchase_value_refund_action" model="ir.actions.act_window">
+                <field name="name">Purchase Value Refund</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">purchase.value.refund</field>
+                <field name="context">{'search_default_current_year': 1, 'measures': ['cc_purchase_value']}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_purchase_value_refund_graph"/>
+                <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="purchase_value_refund_action" id="menu_purchase_value_refund" parent="menu_indicators_purchase" sequence="2" groups="group_indicators_purchase_user_cmc"/>
+
+  <!-- follow_purchase-->
+
+       <record id="view_follow_purchase_tree" model="ir.ui.view">
+            <field name="name">follow.purchase.tree</field>
+            <field name="model">follow.purchase</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Follow Purchase">
+                     <field name="date_order"/>
+                     <field name="name"/>
+                     <field name="supplier_invoice_number"/>
+                     <field name="purchase_type"/>
+                     <field name="object"/>
+                     <field name="partner_id"/>
+                     <field name="contact_id"/>
+                     <field name="currency_value"/>
+                     <field name="currency_id"/>
+                     <field name="date_due"/>
+                     <field name="payment_term"/>
+                     <field name="minimum_planned_date"/>
+                     <field name="date_notice_reception"/>
+                     <field name="date_transfer_file_transit_service"/>
+                     <field name="date_notice_clearance"/>
+                     <!--<field name="value_insurance"/>-->
+                     <!--<field name="value_transport"/>-->
+                     <field name="procurement_charges"/>
+                     <field name="transit_charges_previsionnel"/>
+                     <field name="financial_charges"/>
+                     <field name="date_payment"/>
+                     <field name="date_picking"/>
+                     <field name="global_value"/>
+                 </tree>
+            </field>
+        </record>
+       <record id="follow_purchase_filter" model="ir.ui.view">
+                <field name="name">follow.purchase.select</field>
+                <field name="model">follow.purchase</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <field name="supplier_invoice_number" filter_domain="['|','|', ('supplier_invoice_number', 'ilike', self), ('partner_id', 'child_of', self), ('payment_term','ilike',self)]"/>
+                        <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('date_order','&lt;=', time.strftime('%%Y-12-31')),('date_order','&gt;=',time.strftime('%%Y-01-01'))]"/>
+                    <group expand="0" string="Group By">
+                    	<filter name="group_by_partner_id" string="Supplier" context="{'group_by':'partner_id'}"/>
+                        <filter string="Payment Term" context="{'group_by':'payment_term'}"/>
+                    </group>
+                    </search>
+                </field>
+        </record>
+
+
+        <record id="follow_purchase_action" model="ir.actions.act_window">
+                <field name="name">Follow Purchase</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">follow.purchase</field>
+                <field name="context">{'search_default_current_year': 1}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_follow_purchase_tree"/>
+                <field name="view_mode">tree</field>
+        </record>
+
+        <menuitem action="follow_purchase_action" id="menu_follow_purchase" parent="menu_indicators_purchase" sequence="3" groups="group_indicators_purchase_user_cmc"/>
+
+
+         <!-- report_purchase_tracking-->
+
+       <record id="view_report_purchase_tracking_tree" model="ir.ui.view">
+            <field name="name">report.purchase.tracking.tree</field>
+            <field name="model">report.purchase.tracking</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Purchase Tracking">
+                     <field name="invoice_id"/>
+                     <field name="date_invoice"/>
+                     <field name="partner_id"/>
+                     <field name="product_id"/>
+                     <field name="classe_id"/>
+                     <field name="categ_id"/>
+                     <field name="purchase_quantity"/>
+                     <field name="supplier_contact"/>
+                     <field name="purchase_type"/>
+                     <field name="price_unit"/>
+                     <field name="currency_id"/>
+                     <field name="cc_price_unit"/>
+                     <field name="invoice_cost_price"/>
+                     <field name="sale_price"/>
+                     <field name="purchase_value"/>
+                     <field name="cc_purchase_value"/>
+                 </tree>
+            </field>
+        </record>
+       <record id="report_purchase_tracking_filter" model="ir.ui.view">
+                <field name="name">report.purchase.tracking.select</field>
+                <field name="model">report.purchase.tracking</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('date_invoice','&lt;=', time.strftime('%%Y-12-31')),('date_invoice','&gt;=',time.strftime('%%Y-01-01'))]"/>
+                    <group expand="0" string="Group By">
+                    	<filter name="group_by_partner_id" string="Supplier" context="{'group_by':'partner_id'}"/>
+                        <filter string="Classe" context="{'group_by':'classe_id'}"/>
+                    </group>
+                    </search>
+                </field>
+        </record>
+
+
+        <record id="report_purchase_tracking_action" model="ir.actions.act_window">
+                <field name="name">Purchase tracking</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">report.purchase.tracking</field>
+                <field name="context">{'search_default_current_year': 1}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_report_purchase_tracking_tree"/>
+                <field name="view_mode">tree</field>
+        </record>
+
+        <menuitem action="report_purchase_tracking_action" id="menu_report_purchase_tracking" parent="menu_indicators_purchase" sequence="4"  groups="group_indicators_purchase_user_cmc"/>
+
+
+
+    </data>
+</openerp>

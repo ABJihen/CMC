@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_fiche_technique"
+            model="product.template"
+            string="Fiche Technique"
+            report_type="qweb-pdf"
+            name="fiche_technique.report_fichetechnique"
+            attachment_use="False"
+            file="fiche_technique.report_fichetechnique"
+        />
+   
+      <record id="paperformat_fiche_technique" model="report.paperformat">
+	  <field name="name">Fiche Technique</field>
+	  <field name="default" eval="True"/>
+	  <field name="format">A4</field>
+	  <field name="page_height">0</field>
+	  <field name="page_width">0</field>
+	  <field name="orientation">Portrait</field>
+	  <field name="margin_top">40</field>
+	  <field name="margin_bottom">0</field>
+	  <field name="margin_left">5</field>
+	  <field name="margin_right">5</field>
+	  <field name="header_line" eval="False"/>
+	  <field name="header_spacing">30</field>
+	  <field name="dpi">90</field>
+      </record>
+
+      <record id="fiche_technique.action_report_fiche_technique" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="fiche_technique.paperformat_fiche_technique" />
+     </record>
+     
+    </data>
+</openerp>

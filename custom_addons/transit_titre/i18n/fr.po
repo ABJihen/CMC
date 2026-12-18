@@ -1,0 +1,284 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* transit_titre
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-01-29 08:15+0000\n"
+"PO-Revision-Date: 2019-01-29 08:15+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_form
+#: field:transit.titre,amount:0
+msgid "Amount"
+msgstr "Montant"
+
+#. module: transit_titre
+#: field:transit.titre,amount_rest:0
+msgid "Amount rest"
+msgstr "Montant restant"
+
+#. module: transit_titre
+#: field:transit.titre,amount_used:0
+msgid "Amount used"
+msgstr "Montant utilisé"
+
+#. module: transit_titre
+#: field:transit.titre,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: transit_titre
+#: field:transit.titre,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: transit_titre
+#: field:transit.titre,currency_id:0
+msgid "Currency"
+msgstr "Devise"
+
+#. module: transit_titre
+#: help:transit.titre,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: transit_titre
+#: selection:transit.titre,type_declaration:0
+msgid "Directe"
+msgstr "Directe"
+
+#. module: transit_titre
+#: field:transit.titre,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: transit_titre
+#: field:transit.titre,domicilation_date:0
+msgid "Domiciliation date"
+msgstr "Date Domiciliation"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+#: selection:transit.titre,state:0
+msgid "Draft"
+msgstr "Broullion"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+msgid "Draft Transit titre"
+msgstr "Titre Brouillon"
+
+#. module: transit_titre
+#: selection:transit.titre,type_declaration:0
+msgid "Fin du mois"
+msgstr "Fin du mois"
+
+#. module: transit_titre
+#: field:transit.titre,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+msgid "Group By..."
+msgstr "Grouper Par..."
+
+#. module: transit_titre
+#: help:transit.titre,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: transit_titre
+#: field:transit.titre,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: transit_titre
+#: help:transit.titre,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: transit_titre
+#: model:ir.model,name:transit_titre.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: transit_titre
+#: field:transit.titre,date_invoice_from:0
+msgid "Invoice Date From"
+msgstr "Date Facture Du"
+
+#. module: transit_titre
+#: field:transit.titre,date_invoice_to:0
+msgid "Invoice Date To"
+msgstr "Date Facture Au"
+
+#. module: transit_titre
+#: field:transit.titre,invoice_without_BL:0
+msgid "Invoice without BL"
+msgstr "Facture sans BL"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_form
+#: field:transit.titre,invoices_ids:0
+msgid "Invoices"
+msgstr "Factures"
+
+#. module: transit_titre
+#: field:transit.titre,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: transit_titre
+#: field:transit.titre,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: transit_titre
+#: field:transit.titre,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: transit_titre
+#: field:transit.titre,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: transit_titre
+#: field:transit.titre,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: transit_titre
+#: field:transit.titre,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: transit_titre
+#: help:transit.titre,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+msgid "Month Invoice"
+msgstr "Mois facture"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+msgid "Month Titre"
+msgstr "Mois titre"
+
+#. module: transit_titre
+#: selection:transit.titre,resident:0
+msgid "Non Resident"
+msgstr "Non Resident"
+
+#. module: transit_titre
+#: field:transit.titre,resident:0
+#: selection:transit.titre,resident:0
+msgid "Resident"
+msgstr "Resident"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+msgid "Search Transit titre"
+msgstr "Chercher"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_form
+msgid "Select Invoice"
+msgstr "Selectionnez les factures"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+#: field:transit.titre,state_id:0
+msgid "State"
+msgstr "Région"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+#: field:transit.titre,state:0
+msgid "Status"
+msgstr "Statut"
+
+#. module: transit_titre
+#: field:transit.titre,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: transit_titre
+#: field:transit.titre,name:0
+msgid "Titre number"
+msgstr "Titre N°"
+
+#. module: transit_titre
+#: field:account.invoice,transit_titre_id:0
+#: field:account.voucher.line,transit_titre_id:0
+#: model:ir.actions.act_window,name:transit_titre.action_transit_titre
+#: model:ir.model,name:transit_titre.model_transit_titre
+#: model:ir.ui.menu,name:transit_titre.menu_transit_titre
+#: model:res.groups,name:transit_titre.group_transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+#: view:transit.titre:transit_titre.view_transit_titre_form
+#: view:transit.titre:transit_titre.view_transit_titre_tree
+msgid "Transit titre"
+msgstr "Titre Transit"
+
+#. module: transit_titre
+#: field:transit.titre,type_declaration:0
+msgid "Type de declaration"
+msgstr "Type de declaration"
+
+#. module: transit_titre
+#: field:transit.titre,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: transit_titre
+#: code:addons/transit_titre/models/transit_titre.py:144
+#, python-format
+msgid "User Error!"
+msgstr "Erreur Utilisation!"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_form
+msgid "Validate"
+msgstr "Valider"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+#: selection:transit.titre,state:0
+msgid "Validated"
+msgstr "Validé"
+
+#. module: transit_titre
+#: view:transit.titre:transit_titre.view_transit_titre_filter
+msgid "Validated Transit titre"
+msgstr "Titre Validé"
+
+#. module: transit_titre
+#: field:transit.titre,validity_date:0
+msgid "Validity date"
+msgstr "Date Validité"
+
+#. module: transit_titre
+#: model:ir.model,name:transit_titre.model_account_voucher_line
+msgid "Voucher Lines"
+msgstr "Lignes de justificatif"
+
+#. module: transit_titre
+#: code:addons/transit_titre/models/transit_titre.py:145
+#, python-format
+msgid "You cannot cancel an invoice on validated titre."
+msgstr "Vous ne pouvez pas éliminer une facture dans un titre validé."
+

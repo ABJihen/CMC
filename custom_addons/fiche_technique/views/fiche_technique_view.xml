@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+<data>
+    <record model="ir.ui.view" id="view_product_template_form1">
+      <field name="name">product.template.form.inherit1</field>
+      <field name="model">product.template</field>
+      <field name="inherit_id" ref="product.product_template_only_form_view"/>
+      <field name="arch" type="xml">    
+        <xpath expr="//page[@string='Information']" position="after">
+           <page name="Specifications techniques" string="Specifications techniques">
+	    <group name="fiche technique">
+		  <group string="Composition">
+		    <field name="composition"/>
+		  </group>
+		<group string="Semi Finished">
+		    <field name="semi_finished" attrs="{'required': [('sale_ok', '=', True),('purchase_ok', '=', False)]}"/>
+		  </group>	
+		  <group string="Color">	  
+		      <field name="transparent" attrs="{'required': [('color', '=', False), ('sale_ok', '=', True),('purchase_ok', '=', False)]}"/>   
+		      <field name="color" attrs="{'required': [('transparent', '=', False), ('sale_ok', '=', True),('purchase_ok', '=', False)]}"/>
+		  </group>	
+		  <group string="Printing Processing">
+		      <field name="printing_processing" attrs="{'required': [('sale_ok', '=', True),('purchase_ok', '=', False)]}"/> 
+		  </group>
+		  <group string="Type de fermeture">
+		    <group>
+			<field name="adhesif" />
+			<field name="width"/>
+			<field name="zip"/>			
+			<field name="bouton"/>
+		    </group>
+		  </group>
+		  <group string="Micronas">
+		      <field name="micronas" attrs="{'required': [('sale_ok', '=', True),('purchase_ok', '=', False)]}"/>   
+		</group>
+		<group string="Dimension">  
+		      <field name="dimension" attrs="{'required': [('sale_ok', '=', True),('purchase_ok', '=', False)]}"/>   
+		</group>
+		<group string="Theoretical Weight">  
+		      <field name="theoretical_weight" attrs="{'required': [('sale_ok', '=', True),('purchase_ok', '=', False)]}"/>   
+		  </group>
+		  <group string="Perforation">
+		      <field name="shape"/>   
+		      <field name="diameter" />
+		      <field name="number"/>
+		  </group>
+		  <group string="Packing">
+		    <field name="packing" attrs="{'required': [('sale_ok', '=', True),('purchase_ok', '=', False)]}"/>
+		  </group>
+		  <group string="Printing">
+		      <field name="printing" attrs="{'required': [('sale_ok', '=', True),('purchase_ok', '=', False)]}"/> 
+		  </group>
+		 </group> 
+		 <field name="cliche_ids" nolabel="1">
+		        <tree string="Cliche" editable="bottom">		     
+			    <field name="code_cliche" />
+			    <field name="color_cliche"/>
+		       </tree>
+		    </field>		
+		  <group string="Operating range">
+		    <field name="operating_range_ids" nolabel="1">
+		        <tree string="Operating range" editable="bottom">		     
+			   <field name="operation_id"/>
+			   <field name="machine_id"/>
+			   <field name="temps"/>
+			   <field name="weight"/>
+		       </tree>
+		    </field>
+		  </group>		  		  	        
+          </page>             
+        </xpath>     
+      </field>
+    </record>
+
+</data>
+</openerp>
+
+

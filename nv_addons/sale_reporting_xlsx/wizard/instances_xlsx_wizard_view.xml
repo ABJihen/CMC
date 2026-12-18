@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<openerp>
+  <data>
+
+    <record id="instances_xlsx_wizard_form" model="ir.ui.view">
+            <field name="name">instances.xlsx.wizard.form</field>
+            <field name="model">order.customer.analysis</field>
+            <field name="inherit_id" ref="sale_reporting.order_customer_analysis_form_view"/>
+            <field name="arch" type="xml">
+                    <button name="action_open_window" position="after">
+            				<button name="instances_print" class="oe_highlight" string="Export XLSX" type="object" context="{'xlsx_export':1}" colspan="2" groups="__export__.res_groups_365"/>
+                    </button>
+            </field>
+       </record>
+   		
+   		<report
+	       id="instances_xlsx"
+	       model="order.customer.analysis"
+	       string="Instances"
+	       report_type="xlsx"
+	       name="sale_reporting_xlsx.instances_xlsx"
+	       file="Instances"
+	       attachment_use="False"/>
+
+  </data>
+</openerp>
+

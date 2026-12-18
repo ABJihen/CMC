@@ -1,0 +1,263 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* purchase_cmc_update
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-29 15:39+0000\n"
+"PO-Revision-Date: 2024-10-29 15:39+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: purchase_cmc_update
+#: model:email.template,body_html:purchase_cmc_update.purchase_request_mail_template
+msgid "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Ci_joint la Demande d'achat: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>Request n°</strong>: ${ctx['purchase_name']}</li>\n"
+"						  			<li><strong>Demanded By</strong>: ${ctx['user']}</li>\n"
+"						  			<li><strong>Supplier</strong>: ${ctx['supplier']}</li>\n"
+"						  			<li><strong>Amount</strong>: ${ctx['amount']} ${ctx['currency']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</table>\n"
+"									\n"
+"					<br/><br/>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+msgstr "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Ci_joint la Demande d'achat: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>Demande d'achat n°</strong>: ${ctx['purchase_name']}</li>\n"
+"						  			<li><strong>Demandeur</strong>: ${ctx['user']}</li>\n"
+"						  			<li><strong>Fournisseur</strong>: ${ctx['supplier']}</li>\n"
+"						  			<li><strong>Montant</strong>: ${ctx['amount']} ${ctx['currency']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</table>\n"
+"									\n"
+"					<br/><br/>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+
+#. module: purchase_cmc_update
+#: model:ir.actions.act_window,help:purchase_cmc_update.purchase_rfq1
+msgid "<p class=\"oe_view_nocontent_create\">\n"
+"                Click to create a request for quotation.\n"
+"              </p><p>\n"
+"                The quotation contains the history of the discussion/negotiation\n"
+"                you had with your supplier. Once confirmed, a request for\n"
+"                quotation is converted into a purchase order.\n"
+"              </p><p>\n"
+"                Most propositions of purchase orders are created automatically\n"
+"                by Odoo based on inventory needs.\n"
+"              </p>\n"
+"            "
+msgstr "<p class=\"oe_view_nocontent_create\">\n"
+"                Cliquez pour créer une demande de prix.\n"
+"              </p><p>\n"
+"                Le devis contient l'historique de la discussion/négociation \n"
+"                que vous avez eu avec votre fournisseur. Une fois confirmé,\n"
+"                un devis est converti en bon de commande.\n"
+"              </p><p>\n"
+"                Plusieurs propositions de bons de commande sont créées\n"
+"                automatiquement par Odoo basé sur les besoins.\n"
+"              </p>\n"
+"            "
+
+#. module: purchase_cmc_update
+#: model:res.groups,name:purchase_cmc_update.group_purchase_appro
+msgid "APPRO CONFIRM PURCHASE"
+msgstr "CONFIRMER ACHAT APPRO"
+
+#. module: purchase_cmc_update
+#: view:purchase.order:purchase_cmc_update.purchase_order_form_view
+msgid "Approve Order"
+msgstr "Approuver la commande"
+
+#. module: purchase_cmc_update
+#: model:res.groups,name:purchase_cmc_update.group_purchase
+msgid "CONFIRM PURCHASE"
+msgstr "CONFIRMER ACHAT"
+
+#. module: purchase_cmc_update
+#: view:purchase.order:purchase_cmc_update.purchase_order_form_view
+msgid "Confirm Order"
+msgstr "Confirmer la commande"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Confirmed Purchase Request N°"
+msgstr "Demande d'achat N°"
+
+#. module: purchase_cmc_update
+#: model:ir.actions.act_window,name:purchase_cmc_update.purchase_rfq1
+#: model:ir.ui.menu,name:purchase_cmc_update.menu_purchase_rfq
+msgid "Confirmed Requests for Quotation"
+msgstr "Demande d'achat  confirmé"
+
+#. module: purchase_cmc_update
+#: code:addons/purchase_cmc_update/model/purchase_order.py:124
+#, python-format
+msgid "Demande Achat envoye par mail a: %s"
+msgstr "Demande Achat envoye par mail à: %s"
+
+#. module: purchase_cmc_update
+#: model:email.template,report_name:purchase_cmc_update.purchase_request_mail_template
+msgid "Demande_Achat_${ctx['purchase_name']}"
+msgstr "Demande_Achat_${ctx['purchase_name']}"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Demanded By"
+msgstr "Demandeur"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Description"
+msgstr "Description"
+
+#. module: purchase_cmc_update
+#: model:res.groups,name:purchase_cmc_update.group_purchase_product
+msgid "EDIT PRODUCT PURCHASE"
+msgstr "EDIT PRODUCT PURCHASE"
+
+#. module: purchase_cmc_update
+#: code:addons/purchase_cmc_update/model/purchase_order.py:52
+#: code:addons/purchase_cmc_update/model/purchase_order.py:62
+#: code:addons/purchase_cmc_update/model/purchase_order.py:84
+#: code:addons/purchase_cmc_update/model/purchase_order.py:89
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Expected Date"
+msgstr "Date prévue"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Net Price"
+msgstr "Prix net"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Order Date"
+msgstr "Date commande"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Payment Term"
+msgstr "Nature de réglement"
+
+#. module: purchase_cmc_update
+#: model:ir.model,name:purchase_cmc_update.model_purchase_order
+msgid "Purchase Order"
+msgstr "Bon de commande"
+
+#. module: purchase_cmc_update
+#: model:ir.actions.report.xml,name:purchase_cmc_update.purchase_request
+msgid "Purchase Request"
+msgstr "Demande d'achat"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Purchase Request N°"
+msgstr "Demande d'achat N°"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Qty"
+msgstr "Qté"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Signature"
+msgstr "Signature"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Total"
+msgstr "Total"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Unit Price"
+msgstr "Prix unitaire"
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "VAT:"
+msgstr "TVA :"
+
+#. module: purchase_cmc_update
+#: code:addons/purchase_cmc_update/model/purchase_order.py:84
+#: code:addons/purchase_cmc_update/model/purchase_order.py:89
+#, python-format
+msgid "You cannot approve a purchase order."
+msgstr "You cannot approve a purchase order."
+
+#. module: purchase_cmc_update
+#: code:addons/purchase_cmc_update/model/purchase_order.py:52
+#: code:addons/purchase_cmc_update/model/purchase_order.py:62
+#, python-format
+msgid "You cannot confirm a purchase order."
+msgstr "You cannot confirm a purchase order."
+
+#. module: purchase_cmc_update
+#: view:website:purchase_cmc_update.report_purchaseorder
+msgid "Your Order Reference"
+msgstr "Votre Référence Commande"
+
+#. module: purchase_cmc_update
+#: model:email.template,subject:purchase_cmc_update.purchase_request_mail_template
+msgid "[Odoo ${ctx['company_name']}] Demande Achat ${ctx['purchase_name']}"
+msgstr "[Odoo ${ctx['company_name']}] Demande Achat ${ctx['purchase_name']}"
+

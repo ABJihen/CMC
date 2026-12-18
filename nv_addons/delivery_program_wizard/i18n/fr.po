@@ -1,0 +1,142 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* delivery_program_wizard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-11-15 09:02+0000\n"
+"PO-Revision-Date: 2021-11-15 09:02+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: delivery_program_wizard
+#: view:carrier.program.wizard:delivery_program_wizard.view_carrier_program_wizard_form
+msgid "Affecter"
+msgstr "Affecter"
+
+#. module: delivery_program_wizard
+#: view:carrier.program.wizard:delivery_program_wizard.view_carrier_program_wizard_form
+msgid "Annuler"
+msgstr "Annuler"
+
+#. module: delivery_program_wizard
+#: code:addons/delivery_program_wizard/wizard/delivery_program_wizard.py:88
+#: view:carrier.program.wizard:delivery_program_wizard.view_carrier_program_wizard_form
+#: model:ir.actions.act_window,name:delivery_program_wizard.view_carrier_program_wizard_act_window
+#: model:ir.model,name:delivery_program_wizard.model_carrier_program_wizard
+#: model:ir.ui.menu,name:delivery_program_wizard.menu_view_carrier_program_wizard
+#, python-format
+msgid "Carrier Program"
+msgstr "Programme de livraison"
+
+#. module: delivery_program_wizard
+#: selection:carrier.program.wizard,type_program:0
+msgid "Counter"
+msgstr "Comptoir"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,date_program:0
+msgid "Date Program"
+msgstr "Date de programme"
+
+#. module: delivery_program_wizard
+#: selection:carrier.program.wizard,type_program:0
+msgid "Delivery"
+msgstr "Livreur"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,date:0
+msgid "Delivery Date"
+msgstr "Date de Livraison"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: delivery_program_wizard
+#: field:res.partner,deliveryman:0
+msgid "Livreur"
+msgstr "Livreur"
+
+#. module: delivery_program_wizard
+#: selection:carrier.program.wizard,type_program:0
+msgid "Louage"
+msgstr "Louage"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,partner_id:0
+msgid "Name of deliverer"
+msgstr "Nom du livreur"
+
+#. module: delivery_program_wizard
+#: model:ir.model,name:delivery_program_wizard.model_res_partner
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: delivery_program_wizard
+#: model:ir.model,name:delivery_program_wizard.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,picking_ids:0
+msgid "Picking ids"
+msgstr "Bons de Livraison"
+
+#. module: delivery_program_wizard
+#: field:stock.picking,program_id:0
+msgid "Program id"
+msgstr "Program id"
+
+#. module: delivery_program_wizard
+#: field:stock.picking,programed:0
+msgid "Programed"
+msgstr "Programé"
+
+#. module: delivery_program_wizard
+#: selection:carrier.program.wizard,type_program:0
+msgid "Quick post"
+msgstr "Rapide poste"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,region:0
+msgid "Region"
+msgstr "Région"
+
+#. module: delivery_program_wizard
+#: view:carrier.program.wizard:delivery_program_wizard.view_carrier_program_wizard_form
+msgid "Stock Picking"
+msgstr "Bons de livraison"
+
+#. module: delivery_program_wizard
+#: field:carrier.program.wizard,type_program:0
+msgid "Type program"
+msgstr "Type de programme"
+

@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+<!-- Turnover By Category -->   
+
+        <record id="view_report_category_turnover_tree" model="ir.ui.view">
+            <field name="name">report.category.turnover.tree</field>
+            <field name="model">report.category.turnover</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Turnover">
+		            <field name="date" />
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="day" invisible="1"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="state_id"/>
+                    <field name="product_classe_id"/>
+		            <field name="categ_id"/>
+		            <field name="product_id"/>
+                    <field name="turnover" sum="Turnover"/>
+                    <field name="cc_turnover" sum="CC Turnover"/>
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_category_turnover_filter" model="ir.ui.view">
+            <field name="name">report.category.turnover.select</field>
+            <field name="model">report.category.turnover</field>
+            <field name="arch" type="xml">
+                <search string="Search Turnover">
+                    <group expand="0" string="Extended Filters...">
+                    <field name="categ_id" />
+                    <field name="product_id"/>
+                    <field name="partner_id"/>
+                   </group> 
+	           <group expand="0" string="Group By..."> 
+                    <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                    <filter name="group_product" string="Product" icon="terp-accessories-archiver" context="{'group_by':'product_id'}"/>
+                    <filter name="group_category" string="Category" icon="terp-accessories-archiver" context="{'group_by':'categ_id'}"/>                    
+                    <filter name="group_product_classe_id" string="Product Classe" icon="terp-accessories-archiver" context="{'group_by':'product_classe_id'}"/>		      
+                   </group>
+	        </search>
+            </field>
+        </record>  
+
+    <record id="view_report_category_turnover_graph" model="ir.ui.view">
+         <field name="name">report.category.turnover.graph</field>
+         <field name="model">report.category.turnover</field>
+         <field name="arch" type="xml">
+             <graph string="Turnover Analysis" type="bar">
+                 <field name="categ_id"/>
+                 <field name="turnover" operator="+"/>
+             </graph>
+         </field>
+    </record>                 
+    
+  <menuitem action="turnover_turnover_act_window" id="menu_action_turnover_turnover" name="Turnover by category" sequence="10" parent="account.menu_finance_reporting" groups="group_customer_turnover"/>
+
+<!-- Turnover By Month -->   
+
+        <record id="view_report_month_turnover_tree" model="ir.ui.view">
+            <field name="name">report.month.turnover.tree</field>
+            <field name="model">report.month.turnover</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Turnover">
+		            <field name="date"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="state_id" string="State"/>
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="day" invisible="1"/>
+                    <field name="turnover" sum="Turnover"/>
+                    <field name="cc_turnover" sum="CC Turnover"/>
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_month_turnover_filter" model="ir.ui.view">
+            <field name="name">report.month.turnover.select</field>
+            <field name="model">report.month.turnover</field>
+            <field name="arch" type="xml">
+                <search string="Search Turnover">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="state_id" string="State"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="state_id" string="State" icon="terp-go-month" context="{'group_by':'state_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+    
+  <menuitem action="turnover_month_act_window" id="menu_action_turnover_month" name="Turnover by month" sequence="11" parent="account.menu_finance_reporting" groups="group_customer_turnover"/>
+
+<!-- Turnover By Salesman -->   
+
+        <record id="view_report_salesman_turnover_tree" model="ir.ui.view">
+            <field name="name">report.salesman.turnover.tree</field>
+            <field name="model">report.salesman.categ.turnover.null</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Turnover Salesman">
+                    <field name="date"/>
+                    <field name="partner_id" string="Partner"/>
+		    <field name="categ_id"/>
+<field name="product_classe_id"/>
+		    <field name="salesman_id" string="Salesman"/>		            
+		    <field name="product_id"/>
+                    <field name="turnover" sum="Turnover"/>
+		    <field name="cc_turnover" sum="CC Turnover"/>
+                </tree>
+            </field>
+        </record>
+
+     
+    
+     <record id="view_report_salesman_turnover_filter" model="ir.ui.view">
+            <field name="name">report.salesman.turnover.select</field>
+            <field name="model">report.salesman.categ.turnover.null</field>
+            <field name="arch" type="xml">
+                <search string="Search Salesman Turnover">
+	           <group expand="0" string="Group By..."> 
+		    <filter name="group_salesman" string="Salesman" icon="terp-accessories-archiver" context="{'group_by':'salesman_id'}"/> 
+		    <filter name="group_partner" string="Partner" icon="terp-accessories-archiver" context="{'group_by':'partner_id'}"/> 
+		    <filter name="group_category" string="Category" icon="terp-accessories-archiver" context="{'group_by':'categ_id'}"/> 
+		    <filter name="group_product" string="Product" icon="terp-accessories-archiver" context="{'group_by':'product_id'}"/>
+		    <filter name="group_classe" string="Classe" icon="terp-accessories-archiver" context="{'group_by':'product_classe_id'}"/>
+                   </group>
+	        </search>
+            </field>
+        </record>  
+		
+  <menuitem action="turnover_salesman_act_window" id="menu_action_turnover_salesman" name="Turnover By Salesman" sequence="13" parent="account.menu_finance_reporting" groups="group_salesman_turnover"/>
+  
+  
+  
+  <!-- Turnover By Salesman By user-->   
+
+        <record id="view_report_salesman_user_turnover_tree" model="ir.ui.view">
+            <field name="name">report.salesman.user.turnover.tree</field>
+            <field name="model">report.salesman.user.categ.turnover.null</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Turnover Salesman User">
+                    <field name="partner_id" string="Partner"/>
+		    <field name="categ_id"/>
+		    <field name="salesman_id" string="Salesman"/>		            
+		    <field name="product_id"/>
+                    <field name="turnover" sum="Turnover"/>
+		    <field name="cc_turnover" sum="CC Turnover"/>
+                </tree>
+            </field>
+        </record>
+
+     
+    
+     <record id="view_report_salesman_user_turnover_filter" model="ir.ui.view">
+            <field name="name">report.salesman.user.turnover.select</field>
+            <field name="model">report.salesman.user.categ.turnover.null</field>
+            <field name="arch" type="xml">
+                <search string="Search Salesman User Turnover">
+	           <group expand="0" string="Group By..."> 
+		    <filter name="group_salesman" string="Salesman" icon="terp-accessories-archiver" context="{'group_by':'salesman_id'}"/> 
+		    <filter name="group_partner" string="Partner" icon="terp-accessories-archiver" context="{'group_by':'partner_id'}"/> 
+		    <filter name="group_category" string="Category" icon="terp-accessories-archiver" context="{'group_by':'categ_id'}"/> 
+		    <filter name="group_product" string="Product" icon="terp-accessories-archiver" context="{'group_by':'product_id'}"/>
+		    <filter name="group_classe" string="Classe" icon="terp-accessories-archiver" context="{'group_by':'product_classe_id'}"/>
+                   </group>
+	        </search>
+            </field>
+        </record>  
+		
+  <menuitem action="turnover_salesman_user_act_window" id="menu_action_turnover_salesman_user" name="TURNOVER BY SALESMAN " sequence="14" parent="account.menu_finance_reporting" groups="group_salesman_turnover_user"/>
+
+    <!-- Turnover null customer analysis --> 
+    
+    <record id="view_turnover_customer_analysis_tree" model="ir.ui.view">
+        <field name="name">turnover.customer.analysis.tree</field>
+        <field name="model">res.partner</field>
+        <field name="priority" eval="50"/>	
+        <field name="arch" type="xml">
+            <tree string="Turnover Customer Analysis" create="false" delete="false">
+                <field name="name"/>
+           </tree>
+        </field>
+    </record>
+
+    <record id="view_turnover_customer_analysis_form_inherit" model="ir.ui.view">
+        <field name="name">turnover.customer.analysis.form.inherit</field>
+        <field name="model">res.partner</field>
+        <field name="priority">50</field>	
+        <field name="arch" type="xml">
+            <form string="Turnover Customer Analysis" version="7.0" create="false" delete="false">
+                    <group>
+			  <field name="name" readonly="1"/>
+                    </group>
+           </form>
+        </field>
+    </record>
+    
+    <record id="view_turnover_customer_analysis_search" model="ir.ui.view">
+        <field name="name">turnover.customer.analysis.search</field>
+        <field name="model">res.partner</field>
+        <field name="priority" eval="50"/>	
+        <field name="arch" type="xml">
+            <search string="Follow Customer Turnover">
+                <field name="name" default_focus="1"/>          
+                <group expand="0" string="Extended Filters...">               
+                    <field name="name"/>                  
+                </group>
+                <group expand="1" string="Group By...">       
+
+                </group>
+            </search>
+        </field>
+    </record> 
+  
+  <menuitem action="turnover_customer_analysis_act_window" id="menu_action_turnover_customer_analysis" name="Follow Null Turnover" sequence="14" parent="account.menu_finance_reporting" groups="group_null_turnover"/> 
+  
+  
+  
+  
+  
+    
+<!-- Sale margin -->   
+
+        <record id="view_line_invoice_margin_tree" model="ir.ui.view">
+            <field name="name">line.invoice.margin.tree</field>
+            <field name="model">line.invoice.margin</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Tree Sale Margin">
+		            <field name="date"/>
+		            <field name="invoice_number"/>
+                    <field name="partner_id" string="Partner"/>
+                  	<field name="categ_id" string="Categorie"/>
+                    <field name="product_classe_id" string="Classe"/>
+                    <field name="product_id" string="Product"/>
+                    <field name="sale_price" string="Sale Price"/>
+                    <field name="list_price"/>
+                    <field name="standard_price"/>
+                    <field name="cost_price" string="Cost Price"/>
+                    <field name="sale_quantity" string="Sale Quantity"/>
+                    <field name="sale_total" string="Sale Total" sum="sale_total"/>
+                    <field name="cost_total" string="Cost Total" sum="cost_total"/>
+                    <field name="last_price_purchase" string="Last price purchase" sum="last_price_purchase"/>
+                    <field name="cost_price_purchase" string="Cost price purchase" sum="cost_price_purchase"/>
+                    <field name="salesman_id"/>
+                    <field name="supplier" string="Supplier"/>
+                    <field name="margin" string="Margin" />
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_line_invoice_margin_filter" model="ir.ui.view">
+            <field name="name">line.invoice.margin.search</field>
+            <field name="model">line.invoice.margin</field>
+            <field name="arch" type="xml">
+                <search string="Search Sale Margin">
+                    <group expand="0" string="Extended Filters...">                      
+                        <field name="product_id"/>
+                        <field name="partner_id"/>
+                        <field name="margin"/>
+                    </group> 
+                    <group expand="0" string="Group By..."> 
+                        <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>	     
+                        <filter name="group_product" string="Product" icon="terp-accessories-archiver" context="{'group_by':'product_id'}"/>
+                        <filter name="group_classe" string="Classe" icon="terp-accessories-archiver" context="{'group_by':'product_classe_id'}"/>
+                                      
+                    </group>
+	        </search>
+            </field>
+        </record>  
+
+        <record id="line_invoice_margin_graph" model="ir.ui.view">
+            <field name="name">line.invoice.margin.gaph</field>
+            <field name="model">line.invoice.margin</field>
+            <field name="arch" type="xml">
+                <graph string="Graph Sale Margin" type="bar">
+                    <field name="partner_id"/>
+                    <field name="margin" operator="+"/>
+                </graph>
+            </field>
+        </record>                 
+    
+        <menuitem action="line_invoice_margin_act_window" id="menu_action_line_invoice_margin" name="Sale Margin" sequence="10" parent="account.menu_finance_reporting" groups="group_sale_margin"/>
+        
+        
+        
+        <!-- product variation -->   
+
+        <record id="view_sale_product_variation_tree" model="ir.ui.view">
+            <field name="name">sale.product.variation.tree</field>
+            <field name="model">product.variation.price</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Tree Sale Variation">
+		    <field name="year" string="year" />
+		    <field name="month" string="month" />
+                    <field name="partner_id" string="Partner"/>
+                    <field name="product_id" string="Product"/>
+                    <field name="sale_price_max" string="Sale Price Max"/>
+                    <field name="sale_price_min" string="Sale Price Min"/>
+                    <field name="variation" string="variation"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_sale_product_variation_filter" model="ir.ui.view">
+            <field name="name">sale.product.variation.search</field>
+            <field name="model">product.variation.price</field>
+            <field name="arch" type="xml">
+                <search string="Search Sale Margin">
+                    <group expand="0" string="Extended Filters...">                      
+                        <field name="product_id"/>
+                        <field name="partner_id"/>
+                        <field name="variation"/>
+                        <field name="month"/>
+                    </group> 
+                    <group expand="0" string="Group By..."> 
+                        <filter name="group_year" string="Year" icon="terp-go-year" context="{'group_by':'year'}"/>
+		        <filter name="group_month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>    
+                        <filter name="group_client" string="Partner" icon="terp-go-partner_id" context="{'group_by':'partner_id'}"/>	     
+                        <filter name="group_product" string="Product" icon="terp-product_id" context="{'group_by':'product_id'}"/>
+                           
+                    </group>
+	        </search>
+            </field>
+        </record>  
+
+        <record id="sale_product_variation_graph" model="ir.ui.view">
+            <field name="name">sale.product.variation.gaph</field>
+            <field name="model">product.variation.price</field>
+            <field name="arch" type="xml">
+                <graph string="Graph Sale Variation" type="bar">
+                    <field name="partner_id"/>
+                    <field name="variation" operator="+"/>
+                </graph>
+            </field>
+        </record>                 
+    
+        <menuitem action="sale_product_variation_act_window" id="menu_action_sale_product_variation" name="SALE VARIATION" sequence="15" parent="account.menu_finance_reporting" groups="group_product_variation_price"/>
+
+</data>
+</openerp>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+	<record id="group_indicators_transit_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators Transit</field>
+            <field name="category_id" ref="indicators.module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+        
+		<record id="group_titre_reporting" model="res.groups">
+                <field name="name">Titre Reporting</field>
+                <field name="users" eval="[(4, ref('base.user_root'))]"/>
+            </record>
+  
+		<record id="report_titre_attach_wizard_form_view" model="ir.ui.view">
+            <field name="name">report.titre.attach.wizard.form</field>
+            <field name="model">report.titre.attach.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties Account" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" required='1'/>
+                        <field name="to_date" required='1' />
+                    </group>
+                    <group>
+                        <field name="resident" widget="radio"/>
+                        <field name="attachments" widget="radio"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Report" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Report Titre Attach"
+            res_model="report.titre.attach.wizard"
+            src_model="report.titre.attach"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_titre_attach_act_window"/>
+
+
+
+<!-- Turnover By Month -->   
+
+        <record id="view_report_titre_attach_tree" model="ir.ui.view">
+            <field name="name">report.titre.attach.tree</field>
+            <field name="model">report.titre.attach</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Report">
+		            <field name="date"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="titre_id" string="Titre"/>
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="day" invisible="1"/>
+                    <field name="resident" />
+                    <field name="cx5_file" />
+                    <field name="vert_file" />
+                    <field name="titre_file" />
+                    <field name="declaration_file" />
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_titre_attach_filter" model="ir.ui.view">
+            <field name="name">report.titre.attach.select</field>
+            <field name="model">report.titre.attach</field>
+            <field name="arch" type="xml">
+                <search string="Search Report">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="titre_id" string="Titre"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="resident" string="Resident" icon="terp-go-month" context="{'group_by':'resident'}"/>
+	        </search>
+            </field>
+        </record>  
+
+     <menuitem id="menu_indicators_transit" name="Transit" parent="indicators.menu_indicators" sequence="7" groups="group_indicators_transit_user_cmc"/>
+    
+  	<menuitem action="report_titre_attach_act_window" id="menu_action_report_titre_attach" name="Titre Attachments" sequence="11" parent="menu_indicators_transit" groups="group_titre_reporting"/>
+
+
+	
+</data>
+</openerp>

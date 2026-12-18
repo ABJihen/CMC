@@ -1,0 +1,94 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_marge_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-07 15:38+0000\n"
+"PO-Revision-Date: 2023-11-07 15:38+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:181
+#, python-format
+msgid " the purhase_cost_price is 0: "
+msgstr "Le prix de revient d'achat est 0: "
+
+#. module: sale_marge_cmc
+#: view:sale.order:sale_marge_cmc.cmc_view_order_form
+msgid "Allow Sale1"
+msgstr "Autoriser"
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:171
+#, python-format
+msgid "Erreur Instance"
+msgstr "Erreur Instance"
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:109
+#, python-format
+msgid "Office order number is required."
+msgstr "Le N° bureau d'ordre est obligatoire."
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:165
+#, python-format
+msgid "Product: "
+msgstr "Produit: "
+
+#. module: sale_marge_cmc
+#: model:ir.model,name:sale_marge_cmc.model_sale_order
+msgid "Sales Order"
+msgstr "Bon de commande"
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:30
+#: code:addons/sale_marge_cmc/sale_cmc.py:88
+#: code:addons/sale_marge_cmc/sale_cmc.py:112
+#: code:addons/sale_marge_cmc/sale_cmc.py:175
+#, python-format
+msgid "This partner is not a customer"
+msgstr "Ce partenaire n'est pas un client"
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:30
+#: code:addons/sale_marge_cmc/sale_cmc.py:88
+#: code:addons/sale_marge_cmc/sale_cmc.py:109
+#: code:addons/sale_marge_cmc/sale_cmc.py:112
+#: code:addons/sale_marge_cmc/sale_cmc.py:118
+#: code:addons/sale_marge_cmc/sale_cmc.py:175
+#, python-format
+msgid "Warning!"
+msgstr "Alerte!"
+
+#. module: sale_marge_cmc
+#: field:sale.order,min_autoriser:0
+msgid "allow min margin"
+msgstr "autoriser marge minimale"
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:165
+#, python-format
+msgid "exist in Instance N: "
+msgstr "existe dans Instance N: "
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:83
+#, python-format
+msgid "the marge of the product is inferior to minimal margin (<%): "
+msgstr "la marge de ce(s) produit(s) est inférieure à la marge minimale (<%): "
+
+#. module: sale_marge_cmc
+#: code:addons/sale_marge_cmc/sale_cmc.py:184
+#, python-format
+msgid "the marge of the product is negative (<=%): "
+msgstr "La marge de ce(s) produit(s) est négative (<=%): "
+

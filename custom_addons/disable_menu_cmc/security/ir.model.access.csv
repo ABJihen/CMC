@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_disable_menu_cmc_disable_menu_cmc,disable_menu_cmc.disable_menu_cmc,model_disable_menu_cmc_disable_menu_cmc,,1,0,0,0
+access_res_company,res.company,model_res_company,group_menu_companies,1,1,0,0

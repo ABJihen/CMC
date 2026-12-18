@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_receipt_document">
+    <t t-call="report.external_layout">
+        <div class="page">
+            <p class="text-right">On:<span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p>
+            <h4 class="text-center">
+                <strong >Receipt Book</strong>:
+                <span t-field="o.seq_number"/>
+            </h4>
+                    <strong>Name of deliverer: </strong>
+                    <span t-field="o.partner_id"/><br></br>
+                    <strong>Start Number:</strong>
+                    <span t-field="o.number_start"/><br></br>
+                    <strong>End Number: </strong>
+                    <span t-field="o.number_end"/>
+            <br></br>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Receipt Number</th>
+                        <th>Partner</th>
+                        <th>Object</th>
+                        <th>Paiement Mode</th>
+                        <th class="text-right">Amount</th>
+                        <th>Observation</th>
+                    </tr>
+                </thead>
+                <tbody class="receipt_tbody">
+                    <tr t-foreach="o.receipt_book_line_ids" t-as="l">
+                        <p t-if="l.date==o.last_date">
+                            <td><span t-field="l.date"/></td>
+                            <td><span t-field="l.receipt_book_number"/></td>
+                            <td><span t-field="l.partner_id"/></td>
+                            <td><span t-field="l.object"/></td>
+                            <td><span t-field="l.paiement_mode"/></td>
+                            <td class="text-right"><span t-field="l.amount"/></td>
+                            <td><span t-field="l.observ"/></td>
+                        </p>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <p t-if="o.comment">
+                <strong>Comment:</strong>
+                <span t-field="o.comment"/>
+            </p>
+
+        </div>
+    </t>
+</template>
+
+<template id="report_receipt">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'partner_id.lang', 'customer_portfolio_cmc.report_receipt_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

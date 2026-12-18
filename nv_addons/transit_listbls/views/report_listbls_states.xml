@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report. -->
+<openerp>
+	<data>
+		<template id="style">
+			body, table, td, span, div {
+			font-family: Dejavu Sans;
+			font-size:14px;
+			}
+
+			table {
+			border-collapse:collapse;
+			width:100%;
+			}
+
+			th {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			td {
+			border:0px;
+			border-right:1px solid black;
+			padding: 4px;
+			}
+
+			hr {
+			border:1px solid black;
+			width:50%;
+			margin-left:0;
+			text-align:left;
+			}
+
+			td {
+			word-wrap: break-word;
+			/* All browsers since IE 5.5+ */
+			overflow-wrap: break-word; /* Renamed
+			property in CSS3 draft spec */
+			vertical-align:top;
+
+			}
+		</template>
+		<template id="report_listbls_states">
+			<t t-call="report.html_container">
+				<t t-call="report.external_layout">
+					<div class="page">
+						<style type="text/css">
+							<t t-call="transit_listbls.style"/>
+						</style>
+						<br/>
+						<span t-foreach="states(data)" t-as="p">
+							<p><br/><br/>
+							<span style="float:right;">
+								Tunis le,
+								<span t-esc="formatLang(time.strftime('%Y-%m-%d'), date=True)"/>
+							</span>
+							<br/>
+							<br/>
+							<div style="text-align:center;">
+								<span style="text-align:center;">
+									<b>
+										List of delivery notes
+										<span t-esc="p[1]"/> :
+										
+										<span t-esc="formatLang(get_start_date(data),date=True)"/>
+										-
+										<span t-esc="formatLang(get_end_date(data),date=True)"/>
+										<br/>
+										
+											DINARS Total:
+											<span t-esc="formatLang(get_total_bls(data, p[0])[0], digits=3)"/>
+											DINARS
+										
+									</b>
+	
+								</span>
+							</div>
+							<br/>
+							<br/>
+							
+							
+							<table class="table table-condensed" style="border: 1px solid black; margin:auto; width:90%;">
+								<thead style="display: table-header-group;">
+									<tr>
+										<th width="15%" style="text-align:center;">Number</th>
+										<th width="15%" style="text-align:center;">Delivery Date</th>
+										<th width="40%" style="text-align:center;">Customer</th>
+										<th width="15%" style="text-align:center;">Customs Code</th>
+										<th width="15%" style="text-align:center;">Amount</th>
+									</tr>
+								</thead>
+								<tbody>
+									<span t-foreach="get_lines_bls(data,p[0])" t-as="l">
+										<t t-if="l[4] &gt; 0">
+											<tr>
+												<td>
+													<span t-esc="l[0]"/>
+												</td>
+												<td>
+													<span t-esc="datetime.datetime.strptime(l[1], '%m/%d/%Y').strftime('%d-%m-%Y')"/>
+												</td>
+												<td>
+													<span t-esc="l[2]"/>
+												</td>
+												<td>
+													<span t-esc="l[3]"/>
+												</td>
+												<td style="text-align:right;">
+													<span t-esc="formatLang(l[4], digits=3)"/>												
+												</td>
+											</tr>
+										</t>
+									</span>
+	
+								</tbody>
+							</table>
+						</p>
+						<p style="page-break-after:always;"/>
+						</span>
+					</div>
+				</t>
+			</t>
+		</template>
+	</data>
+</openerp>
+ 
+ 

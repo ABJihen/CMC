@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>	
+        <report 
+            id="action_report_bl_d"
+            model="stock.picking"
+            string="BON DE LIVRAISON"
+            report_type="qweb-pdf"
+            name="report_qweb_bl_template_d.report_bld"
+            attachment_use="False"
+            file="report_qweb_bl_template_d.report_bld"
+        />
+	
+      <record id="paperformat_bl_d" model="report.paperformat">
+	  <field name="name">BL Template D</field>
+	  <field name="default" eval="True"/>
+	  <field name="format">custom</field>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+
+      <record id="report_qweb_bl_template_d.action_report_bl_d" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_bl_template_d.paperformat_bl_d" />
+     </record>
+     
+    </data>
+</openerp>

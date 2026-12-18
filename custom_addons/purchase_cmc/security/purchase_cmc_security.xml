@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data noupdate="1">
+<record id="group_closed_partial" model="res.groups">
+        <field name="name">closed partial</field>
+        <field name="category_id" ref="base.module_category_purchase_management"/>
+    </record>
+    <record id="group_force_confirm_purchase" model="res.groups">
+        <field name="name">Force confirm purchase</field>
+        <field name="category_id" ref="base.module_category_purchase_management"/>
+    </record>
+</data>
+</openerp>

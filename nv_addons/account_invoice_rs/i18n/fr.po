@@ -1,0 +1,39 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* account_invoice_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-09-05 07:47+0000\n"
+"PO-Revision-Date: 2019-09-05 07:47+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_invoice_rs
+#: model:ir.actions.report.xml,name:account_invoice_rs.action_account_invoice_rs_list_xls
+msgid "Export Selected Invoices"
+msgstr "Exporter les factures sélectionnées"
+
+#. module: account_invoice_rs
+#: code:addons/account_invoicers/account_invoice_rs.py:47
+#, python-format
+msgid "open_customer_invoices_alert_rs_"
+msgstr "alerte_factures_clients_ouvertes_sans_rs_"
+
+#. module: account_invoice_rs
+#: code:addons/account_invoice_rs/account_invoice_rs.py:51
+#, python-format
+msgid "[Odoo %s] Alert for open invoices withount rs"
+msgstr "[Odoo %s] Alerte factures ouvertes sans RS"
+
+#. module: account_invoice_rs
+#: code:addons/account_invoice_rs/account_invoice_rs.py:54
+#, python-format
+msgid "You will find attached the statement that contains the list of open invoices without enregistred rs."
+msgstr "Vous trouverez ci-joint l'état qui contient la liste des factures ouvertes sans RS enregistrés."

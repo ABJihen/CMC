@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="0">
+
+        <!-- Workflow definition -->
+
+        <record id="wkf_loans" model="workflow">
+            <field name="name">hr.wkf.loans</field>
+            <field name="osv">hr.loan</field>
+            <field name="on_create">True</field>
+        </record>
+
+        <record id="act_draft" model="workflow.activity">
+            <field name="wkf_id" ref="wkf_loans"/>
+            <field name="name">draft</field>
+            <field name="flow_start">True</field>
+        </record>
+
+        <record id="act_confirm" model="workflow.activity">
+            <field name="wkf_id" ref="wkf_loans"/>
+            <field name="name">confirm</field>
+            <field name="kind">function</field>
+            <field name="action">loan_confirm()</field>
+        </record>
+
+       <record id="act_accepted" model="workflow.activity">
+            <field name="wkf_id" ref="wkf_loans"/>
+            <field name="name">accepted</field>
+            <field name="kind">function</field>
+            <field name="action">loan_validate()</field>
+        </record>
+
+
+        <record id="act_waiting" model="workflow.activity">
+            <field name="wkf_id" ref="wkf_loans"/>
+            <field name="name">waiting</field>
+            <field name="kind">function</field>
+            <field name="action">loan_give()</field>
+        </record>
+
+         <record id="act_paid" model="workflow.activity">
+            <field name="wkf_id" ref="wkf_loans" />
+            <field name="name">paid</field>
+            <field name="kind">function</field>
+            <field name="action">loan_paid()</field>
+        </record>
+
+        <record id="act_cancel" model="workflow.activity">
+            <field name="wkf_id" ref="wkf_loans"/>
+            <field name="name">refused</field>
+            <field name="kind">function</field>
+            <field name="action">loan_cancel()</field>
+            <field name="flow_stop">True</field>
+        </record>
+
+        <!-- Transitions -->
+        <record id="t1" model="workflow.transition">
+            <field name="act_from" ref="act_draft"/>
+            <field name="act_to" ref="act_confirm"/>
+            <field name="signal">confirm</field>
+        </record>
+
+        <record id="t2" model="workflow.transition">
+            <field name="act_from" ref="act_confirm"/>
+            <field name="act_to" ref="act_accepted"/>
+            <field name="signal">validate</field>
+        </record>
+
+        <record id="t3" model="workflow.transition">
+            <field name="act_from" ref="act_accepted"/>
+            <field name="act_to" ref="act_waiting"/>
+            <field name="signal">waiting</field>
+        </record>
+
+        <record id="t4" model="workflow.transition">
+            <field name="act_from" ref="act_confirm"/>
+            <field name="act_to" ref="act_cancel"/>
+            <field name="signal">cancel</field>
+        </record>
+
+        <record id="t5" model="workflow.transition">
+            <field name="act_from" ref="act_accepted"/>
+            <field name="act_to" ref="act_cancel"/>
+            <field name="signal">cancel</field>
+        </record>
+        
+        <record id="t6" model="workflow.transition">
+            <field name="act_from" ref="act_waiting"/>
+            <field name="act_to" ref="act_cancel"/>
+            <field name="signal">cancel</field>
+        </record>
+
+        <record id="t7" model="workflow.transition">
+            <field name="act_from" ref="act_waiting" />
+            <field name="act_to" ref="act_paid" />
+            <field name="trigger_model">hr.loan.payment</field>
+            <field name="trigger_expr_id">_get_loan_payments()</field>
+            <field name="condition">condition_paid()</field>
+        </record>
+
+        <record id="t8" model="workflow.transition">
+            <field name="act_from" ref="act_paid"/>
+            <field name="act_to" ref="act_cancel"/>
+            <field name="signal">cancel</field>
+        </record>
+
+    </data>
+</openerp>

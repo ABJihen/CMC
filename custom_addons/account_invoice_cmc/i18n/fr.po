@@ -1,0 +1,440 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* account_invoice_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-29 08:56+0000\n"
+"PO-Revision-Date: 2019-11-29 08:56+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_invoice_cmc
+#: field:account.invoice,attachment_ids:0
+msgid "Attachments"
+msgstr "Pièce(s) jointe(s)"
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_account_bank_statement_line
+msgid "Bank Statement Line"
+msgstr "Ligne de Relevé Bancaire"
+
+#. module: account_invoice_cmc
+#: view:account.voucher.cancel:account_invoice_cmc.account_voucher_cancel_view
+#: view:payment.term.wizard:account_invoice_cmc.wizard_form_view
+#: view:res.partner.correct.account:account_invoice_cmc.res_partner_correct_account_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: account_invoice_cmc
+#: view:account.invoice:account_invoice_cmc.invoice_cmc_form_cancel_inherit
+msgid "Cancel Invoice"
+msgstr "Annuler la facture"
+
+#. module: account_invoice_cmc
+#: view:account.voucher.cancel:account_invoice_cmc.account_voucher_cancel_view
+msgid "Cancel Selected Voucher"
+msgstr "Cancel Selected Voucher"
+
+#. module: account_invoice_cmc
+#: view:account.voucher.cancel:account_invoice_cmc.account_voucher_cancel_view
+#: model:ir.actions.act_window,name:account_invoice_cmc.action_account_voucher_cancel
+msgid "Cancel Voucher"
+msgstr "Cancel Bon"
+
+#. module: account_invoice_cmc
+#: model:res.groups,name:account_invoice_cmc.group_cancel_invoice
+msgid "Cancel invoice"
+msgstr "Annuler Facture"
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_account_voucher_cancel
+msgid "Cancel the Selected Vouchers"
+msgstr "Cancel les bons selectionnés"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:150
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:171
+#, python-format
+msgid "Cannot find a chart of accounts for this company, You should configure it. \n"
+"Please go to Account Configuration."
+msgstr "Il n'exite aucun chart de compte  pour votre sociéte, Vous devez le configurer. \n"
+"SVP aller au menu Configuration du compte."
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:198
+#, python-format
+msgid "Cannot find any account journal of type \"%s\" for this company, You should create one.\n"
+" Please go to Journal Configuration"
+msgstr "Il n'exite aucun compte journal de type \"%s\" pour votre sociéte, Vous devez céer une.\n"
+" SVP aller au menu Configuration du Journal"
+
+#. module: account_invoice_cmc
+#: view:account.invoice:account_invoice_cmc.invoice_cmc_form_cancel_inherit
+#: model:ir.actions.act_window,name:account_invoice_cmc.action_payment_terms
+#: model:ir.model,name:account_invoice_cmc.model_payment_term_wizard
+#: view:payment.term.wizard:account_invoice_cmc.wizard_form_view
+msgid "Change payment term"
+msgstr "Modifier condition de réglement"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:181
+#, python-format
+msgid "Configuration Error!"
+msgstr "Erreur de Configuration!"
+
+#. module: account_invoice_cmc
+#: view:payment.term.wizard:account_invoice_cmc.wizard_form_view
+msgid "Confirm"
+msgstr "Confirm"
+
+#. module: account_invoice_cmc
+#: model:ir.actions.act_window,name:account_invoice_cmc.action_res_partner_correct_account
+#: model:res.groups,name:account_invoice_cmc.group_correct_account
+#: view:res.partner.correct.account:account_invoice_cmc.res_partner_correct_account_view
+msgid "Correct account"
+msgstr "Corriger les comptes comptables"
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_res_partner_correct_account
+msgid "Correct account the Selected partners"
+msgstr "Corriger les comptes comptables des clients sélectionnés"
+
+#. module: account_invoice_cmc
+#: field:account.voucher.cancel,create_uid:0
+#: field:payment.term.wizard,create_uid:0
+#: field:res.partner.correct.account,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: account_invoice_cmc
+#: field:account.voucher.cancel,create_date:0
+#: field:payment.term.wizard,create_date:0
+#: field:res.partner.correct.account,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: account_invoice_cmc
+#: field:stock.picking,date_invoice:0
+msgid "Date Invoice"
+msgstr "Date Facture"
+
+#. module: account_invoice_cmc
+#: field:account.voucher.cancel,display_name:0
+#: field:payment.term.wizard,display_name:0
+#: field:res.partner.correct.account,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: account_invoice_cmc
+#: view:account.invoice:account_invoice_cmc.view_account_invoice_inherit_filter
+msgid "Due Month"
+msgstr "Mois d'échéance"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:228
+#, python-format
+msgid "Each customer invoice must be created from one or more delivery orders."
+msgstr "Chaque facture client doit être créée à partir d'un ou plusieurs bons de livraison."
+
+#. module: account_invoice_cmc
+#: model:ir.actions.report.xml,name:account_invoice_cmc.action_account_invoice_list_xls
+msgid "Export Selected Invoices"
+msgstr "Exporter les factures sélectionnées"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/report/account_invoice_list_xls.py:60
+#, python-format
+msgid "Factures"
+msgstr "Factures"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:152
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:173
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:200
+#, python-format
+msgid "Go to the configuration panel"
+msgstr "Allez à la configuration"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:276
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:300
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:339
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:358
+#, python-format
+msgid "Hello,"
+msgstr "Bonjour,"
+
+#. module: account_invoice_cmc
+#: field:account.voucher.cancel,id:0
+#: field:payment.term.wizard,id:0
+#: field:res.partner.correct.account,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/wizard/wizard.py:49
+#, python-format
+msgid "Insufficient Data!"
+msgstr "Insufficient Data!"
+
+#. module: account_invoice_cmc
+#: field:ir.attachment,invoice_id:0
+#: model:ir.model,name:account_invoice_cmc.model_account_invoice
+#: field:stock.picking,invoice_id:0
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:228
+#, python-format
+msgid "Invoice creation error!"
+msgstr "Erreur création facture!"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:182
+#, python-format
+msgid "Invoice line account's company and invoice's company does not match."
+msgstr "Invoice line account's company and invoice's company does not match."
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_account_invoice_report
+msgid "Invoices Statistics"
+msgstr "Statistiques de facturation"
+
+#. module: account_invoice_cmc
+#: help:stock.picking,date_invoice:0
+msgid "Keep empty to use the current date"
+msgstr "Keep empty to use the current date"
+
+#. module: account_invoice_cmc
+#: field:account.voucher.cancel,__last_update:0
+#: field:payment.term.wizard,__last_update:0
+#: field:res.partner.correct.account,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: account_invoice_cmc
+#: field:account.voucher.cancel,write_uid:0
+#: field:payment.term.wizard,write_uid:0
+#: field:res.partner.correct.account,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: account_invoice_cmc
+#: field:account.voucher.cancel,write_date:0
+#: field:payment.term.wizard,write_date:0
+#: field:res.partner.correct.account,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:509
+#, python-format
+msgid "None of these picking lists require invoicing."
+msgstr "None of these picking lists require invoicing."
+
+#. module: account_invoice_cmc
+#: view:account.invoice:account_invoice_cmc.invoice_form
+#: view:account.invoice:account_invoice_cmc.invoice_supplier_picking_form
+msgid "Other Info"
+msgstr "Autres informations"
+
+#. module: account_invoice_cmc
+#: field:account.invoice,nb_colis:0
+msgid "Parcel number"
+msgstr "Numbre de Colis"
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_res_partner
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: account_invoice_cmc
+#: view:account.invoice:account_invoice_cmc.view_account_invoice_inherit_filter
+#: field:payment.term.wizard,payment_term:0
+msgid "Payment Terms"
+msgstr "Conditions de règlement"
+
+#. module: account_invoice_cmc
+#: field:account.invoice,payment_term_transit:0
+msgid "Payment Terms Transit"
+msgstr "Conditions de règlement transit"
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: account_invoice_cmc
+#: view:account.invoice:account_invoice_cmc.invoice_form
+#: view:account.invoice:account_invoice_cmc.invoice_supplier_picking_form
+#: field:account.invoice,picking_ids:0
+msgid "Pickings"
+msgstr "Les Bons"
+
+#. module: account_invoice_cmc
+#: field:account.invoice,received:0
+msgid "Received"
+msgstr "Réçu"
+
+#. module: account_invoice_cmc
+#: field:stock.move,salesman_id:0
+msgid "Salesman"
+msgstr "Commercial"
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_stock_invoice_onshipping
+msgid "Stock Invoice Onshipping"
+msgstr "Facturation du stock au moment de l'expédition"
+
+#. module: account_invoice_cmc
+#: model:ir.model,name:account_invoice_cmc.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:210
+#, python-format
+msgid "The invoice number must be unique by supplier!"
+msgstr "Le numéro de la facture doit être unique par fournisseur!"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:112
+#, python-format
+msgid "The num_archive must be unique !"
+msgstr "Ce num d'archive existe!"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/wizard/wizard.py:50
+#, python-format
+msgid "The payment term of supplier does not have a payment term line."
+msgstr "La condition de paiement du fournisseurs n'a aucune ligne paramétrée."
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:511
+#, python-format
+msgid "These picking lists contains a partner who is not a customer.!"
+msgstr "vous ne pouvez pas facturer à un partenaire qui n'est pas un client.!"
+
+#. module: account_invoice_cmc
+#: view:account.invoice:account_invoice_cmc.invoice_form
+msgid "Transit"
+msgstr "Transit"
+
+#. module: account_invoice_cmc
+#: field:account.invoice,type_declaration:0
+msgid "Type de declaration"
+msgstr "Type de declaration"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:509
+#, python-format
+msgid "Warning!"
+msgstr "Warning!"
+
+#. module: account_invoice_cmc
+#: field:account.invoice,poids_brut:0
+msgid "Wight brut"
+msgstr "Poid brut"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:378
+#, python-format
+msgid "You cannot delete an invoice after it has been validated (and received a number).  You can set it back to \"Draft\" state and modify its content, then re-confirm it."
+msgstr "You cannot delete an invoice after it has been validated (and received a number).  You can set it back to \"Draft\" state and modify its content, then re-confirm it."
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:376
+#, python-format
+msgid "You cannot delete an invoice which is not draft or cancelled. You should refund it instead."
+msgstr "You cannot delete an invoice which is not draft or cancelled. You should refund it instead."
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:302
+#, python-format
+msgid "You will find attached the statement that contains the list of open foreign supplier invoices whose due date is less than d-%s."
+msgstr "Vous trouverez ci-joint l'état qui contient la liste des factures fournisseurs étrangers ouvertes dont la date d'échéance est inférieure à j-%s."
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:341
+#, python-format
+msgid "You will find attached the statement that contains the list of open invoices aged %s months and over (since the invoice date) for insured clients."
+msgstr "Vous trouverez ci-joint l'état qui contient la liste des factures ouvertes agées de %s mois et plus (depuis la date facture) pour des clients assurés."
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:278
+#, python-format
+msgid "You will find attached the statement that contains the list of open local supplier invoices whose due date is less than d-%s."
+msgstr "Vous trouverez ci-joint l'état qui contient la liste des factures fournisseurs locaux ouvertes dont la date d'échéance est inférieure à j-%s."
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:357
+#, python-format
+msgid "[Odoo %s] Alert for list of BL with invoice customer cancel"
+msgstr "[Odoo %s] Alert for list of BL with invoice customer cancel"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:338
+#, python-format
+msgid "[Odoo %s] Alert for open invoices aged %s months and over for insured clients"
+msgstr "[Odoo %s] Alerte factures ouvertes agées de %s mois et plus pour des clients assurés"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:299
+#, python-format
+msgid "[Odoo %s] Deadline alert for open foreign supplier invoices"
+msgstr "[Odoo %s] Alerte d'échéances pour les factures fournisseur étrangers ouvertes"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:275
+#, python-format
+msgid "[Odoo %s] Deadline alert for open local supplier invoices"
+msgstr "[Odoo %s] Alerte d'échéances pour les factures fournisseur locaux ouvertes"
+
+#. module: account_invoice_cmc
+#: model:res.groups,name:account_invoice_cmc.group_change_payment_term
+msgid "change payment terms"
+msgstr "Modifier conditions de réglement"
+
+#. module: account_invoice_cmc
+#: model:res.groups,name:account_invoice_cmc.group_internal_number
+msgid "internal number"
+msgstr "Numéro de facture"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:335
+#, python-format
+msgid "open_customer_invoices_alert_"
+msgstr "alerte_factures_clients_ouvertes_"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:296
+#, python-format
+msgid "open_foreign_supplier_invoices_alert_"
+msgstr "alerte_factures_fournisseur_etrangers_ouvertes_"
+
+#. module: account_invoice_cmc
+#: code:addons/account_invoice_cmc/account_invoice_cmc.py:272
+#, python-format
+msgid "open_local_supplier_invoices_alert_"
+msgstr "alerte_factures_fournisseur_locaux_ouvertes_"
+
+#. module: account_invoice_cmc
+#: view:account.voucher.cancel:account_invoice_cmc.account_voucher_cancel_view
+#: view:payment.term.wizard:account_invoice_cmc.wizard_form_view
+#: view:res.partner.correct.account:account_invoice_cmc.res_partner_correct_account_view
+msgid "or"
+msgstr "ou"
+
+#. module: account_invoice_cmc
+#: field:account.invoice,picking_ok:0
+msgid "picking_ok"
+msgstr "picking_ok"
+

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+     
+
+        <template id="report_turnover_insurance">
+            <t t-call="report.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <t t-call="report.external_layout">
+                        <div class="page">
+                         <p class="text-right">Tunis le: <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p><br/>
+                         <span style="font-size:20px;"><b>Customer: <span t-field="o.name"/></b></span>
+							<br/><br/><br/>
+                            <table style="width:60%;margin:auto; border-collapse:collapse; font-size:12px; margin-bottom:20px;">
+                                <thead>
+                                    <tr style="background-color:#f0f0f0; text-align:center;">
+                                       
+                                        <th style="border:1px solid black; padding:5px;text-align:center;">CA N</th>
+                                        <th style="border:1px solid black; padding:5px;text-align:center;">CA N-1</th>
+                                        <th style="border:1px solid black; padding:5px;text-align:center;">CA N-2</th>
+                                        <th style="border:1px solid black; padding:5px;text-align:center;">Solde</th>
+										<th style="border:1px solid black; padding:5px;text-align:center;">Solde 31/12/N-1</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        
+                                        <td style="border:1px solid black; padding:5px; text-align:right;">
+                                            <span t-field="o.turnover"/>
+                                        </td>
+                                        <td style="border:1px solid black; padding:5px; text-align:right;">
+                                            <span t-field="o.turnover_1"/>
+                                        </td>
+                                        <td style="border:1px solid black; padding:5px; text-align:right;">
+                                            <span t-field="o.turnover_2"/>
+                                        </td>
+                                        <td style="border:1px solid black; padding:5px; text-align:right;">
+                                            <span t-field="o.solde"/>
+                                        </td>
+										<td style="border:1px solid black; padding:5px; text-align:right;">
+                                            <span t-field="o.solde_1"/>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+							<br/>
+                           
+                            <table style="width:90%;margin:auto; border-collapse:collapse; font-size:12px;">
+                                <thead>
+                                    <tr style="background-color:#f0f0f0; text-align:center;">
+                                        
+                                        <th style="border:1px solid black;padding:5px;  text-align:center;">Code assurance</th>
+                                        <th style="border:1px solid black;padding:5px;  text-align:center;">Limite Crédit assurance</th>
+                                        <th style="border:1px solid black;padding:5px;  text-align:center;">Limite Crédit société</th>
+                                        <th style="border:1px solid black;padding:5px;  text-align:center;">Mode de paiement</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        
+                                        <td style="border:1px solid black; padding:5px; ">
+                                            <span t-field="o.risk_insurance_code"/>
+                                        </td>
+                                        <td style="border:1px solid black; padding:5px; text-align:right;">
+                                            <span t-field="o.insurance_credit_limit"/>
+                                        </td>
+                                        <td style="border:1px solid black; padding:5px; text-align:right;">
+                                            <span t-field="o.company_credit_limit"/>
+                                        </td>
+                                        <td style="border:1px solid black; padding:5px; ">
+                                            <span t-field="o.property_payment_term"/>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+							<p style="page-break-after:always;"/>
+                        </div>
+                    </t>
+                </t>
+            </t>
+        </template>
+
+    </data>
+</openerp>
+
+
+

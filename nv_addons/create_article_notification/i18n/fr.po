@@ -1,0 +1,76 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* create_article_notification
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-04-14 09:51+0000\n"
+"PO-Revision-Date: 2023-04-14 09:51+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:30
+#, python-format
+msgid "        Categorie: %s"
+msgstr "        Catégorie: %s"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:32
+#, python-format
+msgid "        Classe: %s"
+msgstr "        Classe: %s"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:34
+#, python-format
+msgid "        Marque: %s"
+msgstr "        Marque: %s"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:28
+#, python-format
+msgid "        Nom: %s"
+msgstr "        Nom: %s"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:36
+#, python-format
+msgid "        Prix de vente: %s"
+msgstr "        Prix de vente: %s"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:26
+#, python-format
+msgid "        Reference interne: %s"
+msgstr "        Référence interne: %s"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:22
+#, python-format
+msgid "Hello,"
+msgstr "Bonjour,"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:24
+#, python-format
+msgid "L'article suivant est cree le %s par %s:"
+msgstr "L'article suivant est créé le %s par %s:"
+
+#. module: create_article_notification
+#: model:ir.model,name:create_article_notification.model_product_template
+msgid "Product Template"
+msgstr "Modèle d'article"
+
+#. module: create_article_notification
+#: code:addons/create_article_notification/create_article.py:21
+#, python-format
+msgid "[Odoo %s] Notification de creation d'un article"
+msgstr "[Odoo %s] Notification de création d'un article"
+

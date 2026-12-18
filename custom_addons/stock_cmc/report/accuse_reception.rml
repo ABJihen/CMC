@@ -1,0 +1,287 @@
+<?xml version="1.0"?>
+<document filename="BL.pdf">
+  <template title="BL"  allowSplitting="20">
+    <pageTemplate id="first">
+      <frame id="first" x1="34.0" y1="28.0" width="530" height="786"/>
+    </pageTemplate>
+  </template>
+
+  <stylesheet>
+    <blockTableStyle id="Standard_Outline">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table_Partner_Address">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table_Invoice_General_Header">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table_Invoice_Pied">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table_General_Detail_Content">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table7">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table8">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table10">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table9">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table2">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+    <blockTableStyle id="Table1">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+
+    </blockTableStyle>
+<blockTableStyle id="Table4">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBEFORE" colorName="#000000" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#000000" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#000000" start="0,-1" stop="0,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#000000" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#000000" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#000000" start="1,-1" stop="1,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#000000" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#000000" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#000000" start="2,-1" stop="2,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#000000" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#000000" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#000000" start="3,0" stop="3,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#000000" start="3,-1" stop="3,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#000000" start="4,0" stop="4,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#000000" start="4,0" stop="4,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#000000" start="4,0" stop="4,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#000000" start="4,-1" stop="4,-1"/>
+    </blockTableStyle>
+    
+    <initialize>
+      <paraStyle name="all" alignment="justify"/>
+    </initialize>
+
+    <paraStyle name="Standard"/>
+    <paraStyle name="Text body" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="List" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Table Contents" spaceBefore="0.0" spaceAfter="6.0"/>
+    <paraStyle name="Caption" fontSize="10.0" leading="13" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="Index"/>
+
+    <paraStyle name="terp_header" fontSize="12.0" leading="15" alignment="LEFT" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_8"  fontSize="10.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="Footer"/>
+    <paraStyle name="Horizontal Line" fontSize="6.0" leading="8" spaceBefore="0.0" spaceAfter="14.0"/>
+
+    <paraStyle name="terp_tblheader_General" fontSize="8.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_tblheader_Details" fontSize="9.0" leading="11" alignment="LEFT" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_General_Centre" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_General_Right" fontSize="8.0" leading="10" alignment="RIGHT" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_Details_Centre" fontSize="14.0" leading="11" alignment="CENTER" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_Details_Right" fontSize="9.0" leading="11" alignment="RIGHT" spaceBefore="6.0" spaceAfter="6.0"/>
+
+    <paraStyle name="terp_default_Right_8" fontSize="8.0" leading="15" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Centre_8" rightIndent="0.0" leftIndent="0.0" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_address" rightIndent="0.0" leftIndent="0.0" fontSize="10.0" leading="13" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_9" fontSize="9.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Bold_9" rightIndent="0.0" leftIndent="-3.0" fontSize="9.0" leading="11" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Centre_9" fontSize="9.0" leading="11" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Right_9" fontSize="9.0" leading="11" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Bold_Right_9" rightIndent="0.0" leftIndent="-3.0" fontSize="9.0" leading="11" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_2" rightIndent="0.0" leftIndent="0.0" fontSize="2.0" leading="3" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_White_2" rightIndent="0.0" leftIndent="0.0"  fontSize="2.0" leading="3" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0" textColor="#ffffff"/>
+
+    <paraStyle name="Table" fontSize="10.0" leading="13" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="User Index 10" rightIndent="0.0" leftIndent="127.0"/>
+    <paraStyle name="Preformatted Text" fontSize="10.0" leading="13" spaceBefore="0.0" spaceAfter="0.0"/>
+    <images/>
+  </stylesheet>
+
+
+  <story>
+  <pto>
+    <para style="terp_default_8">[[ repeatIn(objects,'o') ]]</para>
+    <para style="terp_default_8">[[ setLang(o.partner_id.lang) ]]</para>
+
+  <pto_trailer>
+  </pto_trailer>
+
+  <pto_header>
+  </pto_header>
+  <spacer length="20"/>
+  <para style="terp_default_8"><font color="white"> </font></para>
+  <para style="terp_default_8"><font color="white"> </font></para>
+  <para style="terp_tblheader_Details_Centre"><b>ACCUSED OF RECEIVING ORDER</b></para> 
+  <para style="terp_default_8"><font color="white"> </font></para>  
+  <para style="terp_tblheader_General_Right">Tunis: [[ time.strftime("%d-%m-%Y", time.localtime()) ]]</para>
+ 
+  <blockTable colWidths="290.0,240.0" style="Table_Partner_Address">
+      <tr>
+        <td>
+          <para style="terp_default_8"><font color="white"> </font></para>
+          <para style="terp_default_8"><font color="white"> </font></para>
+          <para style="terp_default_8"><font color="white"> </font></para>
+          <para style="terp_default_8"><font color="white"> </font></para>
+        </td>
+        <td>
+          <para style="terp_default_8"><font color="white"> </font></para>
+          <para style="terp_default_8"><font color="white"> </font></para>
+          <para style="terp_default_9">[[ (o.partner_id and o.partner_id.name) or removeParentNode('para') ]]</para>
+          <para style="terp_default_9">[[ display_address(o.partner_id) or removeParentNode('para')]]</para>
+          <para style="terp_default_9">Phone:[[ (o.partner_id.phone) or removeParentNode('para')]]</para>
+          <para style="terp_default_9">Fax:[[ (o.partner_id.fax) or removeParentNode('para')]]</para>
+          <para style="terp_default_9">[[ (o.partner_id.customs_code) or removeParentNode('para') ]]</para>
+          <para style="terp_default_9">MF [[ (o.partner_id.tax_number) or removeParentNode('para') ]]</para>
+        </td>
+      </tr>
+    </blockTable> 
+  <spacer length="20"/>
+  <para style="terp_default_8"> <font color="white"> </font></para>
+  <para style="terp_default_9"><b>To the attention of: [[ (o.partner_id.name) or removeParentNode('para')]]</b> </para>
+  <para style="terp_default_8"> <font color="white"> </font></para>
+  <para style="terp_default_8">We have the honor to acknowledge receipt of your order for which we thank you.</para>
+  <para style="terp_default_8">this command reference: [[ o.name ]]   du  : [[ o.date ]]</para>
+  <para style="terp_default_8">Will be delivered on: [[ o.sending_date ]] par nos soins. </para>
+  <para style="terp_default_8">Please find below the items you requested as well as their availability. For items that are not currently available, an offer sent to you in the shortest possible time.</para>
+    
+
+  <para style="terp_default_8"><font color="white"> </font></para>
+              
+    <spacer length="20"/>
+    <blockTable colWidths="120.0,170.0,80.0,80.0,80.0" repeatRows="1" style="Table4">
+          <tr>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>REFERENCE</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>DESIGNATION</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>Q.Cmdee</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>Q.Cnfrm</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>To delivery</b></para>
+            </td>
+          </tr>
+     </blockTable>
+    
+    <section>
+      <para style="terp_default_2">[[ repeatIn([line for line in o.move_lines if ((line.state == 'confirmed' or line.state=='done' or line.state=='assigned') and not line.scrapped)],'move_lines') ]]</para>
+      
+      <blockTable colWidths="120.0,170.0,80.0,80.0,80.0" style="Table4">
+        <tr>
+          <td>
+            <para style="terp_default_9">[[ move_lines.product_id.default_code ]]</para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ move_lines.product_id.name ]] </para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ formatLang(move_lines.product_qty) ]]</para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ formatLang(move_lines.product_confirmed_qty)]]</para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ formatLang(move_lines.product_confirmed_qty)]]</para>
+          </td>
+        </tr>
+      </blockTable>
+    </section>
+   <spacer length="10"/>
+    <para style="terp_default_9">
+        <b>Article not available</b></para>
+    <spacer length="10"/>
+        <blockTable colWidths="120.0,170.0,80.0,80.0,80.0" repeatRows="1" style="Table4">
+          <tr>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>REFERENCE</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>DESIGNATION</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>Q.Cmdee</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>Q.not available</b></para>
+            </td>
+            <td>
+              <para style="terp_tblheader_General_Centre"><b>To delivery</b></para>
+            </td>
+          </tr>
+     </blockTable>
+    <section>
+      <para style="terp_default_2">[[ repeatIn([pick for pick in o.sale_id.picking_ids],'picking_ids') ]]</para>
+          
+       <section>
+           <para style="terp_default_2">[[ repeatIn([line for line in picking_ids.move_lines if (line.state != 'done' and not line.scrapped)],'move_lines') ]]</para>
+          
+      <blockTable colWidths="120.0,170.0,80.0,80.0,80.0" style="Table4">
+        <tr>
+          <td>
+            <para style="terp_default_9">[[ move_lines.product_id.default_code ]]</para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ move_lines.product_id.name ]] </para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ formatLang(move_lines.sale_line_id.product_uom_qty) or removeParentNode('para') ]]</para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ formatLang(move_lines.product_qty)]]</para>
+          </td>
+          <td>
+            <para style="terp_default_9">[[ formatLang(move_lines.product_confirmed_qty)]]</para>
+          </td>
+        </tr>
+       
+      </blockTable>
+    </section>
+ </section>
+  <spacer length="20"/>
+<para style="terp_default_8"><font color="white"> </font></para>
+<para style="terp_default_8"><font color="white"> </font></para>
+<para style="terp_default_8">In thank you for your loyalty and remain at your disposal for further complementary information, Please accept our best regards</para>
+<para style="terp_default_8"><font color="white"> </font></para>
+<para style="terp_default_Bold_Right_9">COMMERCIAL SERVICE</para>
+ <spacer length="40"/> 
+ <para style="terp_default_8"><font color="white"> </font></para>
+ <para style="terp_default_8"><font color="white"> </font></para>
+ <para style="terp_default_8">N.B .: You still have among you [[ countbl(user.id,o.partner_id.id)]] B. L. vises par votre douanier qui ne nous ont pas ete transmis. Nous vous remercions de nous les faire parvenir le plus tot.</para>
+     
+         
+ 
+  </pto>
+  </story>
+</document>
+

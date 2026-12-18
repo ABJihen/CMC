@@ -1,0 +1,50 @@
+<?xml version="1.0" ?>
+<openerp>
+  <data>
+
+    <record id="partner_turnover_xlsx_wizard_form" model="ir.ui.view">
+            <field name="name">partner.turnover.xlsx.wizard.form</field>
+            <field name="model">partner.turnover.xlsx.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties Account" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                    </group>
+                    <footer>
+                        <button name="turnover_print" class="oe_highlight" string="Export XLSX" type="object" context="{'xlsx_export':1}" colspan="2" />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+            
+       </record>
+       
+   		 
+   		 <record id="report_partner_turnover_wizard_act_window" model="ir.actions.act_window">
+            <field name="name">Partner Monthly Turnover</field>
+            <field name="res_model">partner.turnover.xlsx.wizard</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="partner_turnover_xlsx_wizard_form"/>
+            <field name="context">{}</field>
+            <field name="target">new</field>
+       </record>
+       
+       <menuitem action="report_partner_turnover_wizard_act_window" id="menu_action_partner_turnover" name="CA PAR CLIENT" sequence="17" parent="account.menu_finance_reporting" groups="accounting_reporting.group_customer_turnover"/>
+       
+   		
+   		<report
+	       id="partner_turnover_xlsx"
+	       model="partner.turnover.xlsx.wizard"
+	       string="CA Client"
+	       report_type="xlsx"
+	       name="partner_turnover_xlsx.partner_turnover_xlsx"
+	       file="CA Client"
+	       attachment_use="False"/>
+
+  </data>
+</openerp>
+

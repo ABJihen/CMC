@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<openerp>
+	<data>
+		<!-- Transit titre -->
+
+		<record model="ir.ui.view" id="view_transit_titre_form">
+			<field name="name">Transit titre</field>
+			<field name="model">transit.titre</field>
+			<field name="inherit_id" ref="transit_titre.view_transit_titre_form" />
+			<field name="arch" type="xml">
+				<xpath expr="//form[@string='Transit titre']" position="attributes">
+					<attribute name="delete">false</attribute>
+				</xpath>
+				<button name="action_validate" position="after">
+					<button name="cancel_titre" string="Cancel" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'cancelled')]}" />
+				</button>
+				<field name="invoice_without_BL" position="after">
+					<field name="is_region" />
+				</field>
+				<page string="Invoices" position="after">
+					<page string="Old Allocations" attrs="{'invisible':[('state','!=', 'cancelled')]}"><!-- -->
+						<group>
+							<field name="reason" readonly="1" />
+							<field name="origin" readonly="1" />
+						</group>
+					</page>
+				</page>
+			</field>
+		</record>
+
+		<record model="ir.ui.view" id="view_transit_titre_form2">
+			<field name="name">Transit titre</field>
+			<field name="model">transit.titre</field>
+			<field name="inherit_id" ref="titre_domiciliation.transit_titre_form" />
+			<field name="arch" type="xml">
+				<field name="bank_domicilation_id" position="replace">
+					<field name="bank_domicilation_id" attrs="{'required':[('resident', '=', 'N'),('is_region', '=', False)]}" readonly="1" />
+				</field>
+			</field>
+		</record>
+
+		<record model="ir.ui.view" id="view_transit_titre_tree">
+			<field name="name">Transit titre</field>
+			<field name="model">transit.titre</field>
+			<field name="inherit_id" ref="transit_titre_update.view_transit_titre_tree" />
+			<field name="arch" type="xml">
+
+				<field name="partner_id" position="after">
+					<field name="resident" />
+					<field name="bank_domicilation_id" />
+				</field>
+			</field>
+		</record>
+
+		<record id="transit_titre_tree_view" model="ir.ui.view">
+			<field name="name">Transit titre</field>
+			<field name="model">transit.titre</field>
+			<field name="inherit_id" ref="transit_titre.view_transit_titre_tree" />
+			<field name="arch" type="xml">
+				<xpath expr="//tree[@string='Transit titre']" position="attributes">
+					<attribute name="delete">false</attribute>
+					<attribute name="colors" translation="off">blue:state in
+						('draft');black:state not in ('draft', 'cancelled');grey:state in
+						('cancelled')</attribute>
+				</xpath>
+			</field>
+		</record>
+
+
+		<record id="view_transit_titre_filter" model="ir.ui.view">
+			<field name="name">Transit titre</field>
+			<field name="model">transit.titre</field>
+			<field name="inherit_id" ref="transit_titre.view_transit_titre_filter" />
+			<field name="arch" type="xml">
+				<filter name="validated" position="after">
+					<filter name="Cancelled" string="Cancelled" domain="[('state','=','cancelled')]" icon="terp-camera_test" help="Cancelled Transit titre" />
+				</filter>
+			</field>
+		</record>
+
+
+
+		<!-- Transit cancel -->
+		<record id="view_titre_cancel_reason" model="ir.ui.view">
+			<field name="name">view_titre_cancel_reason</field>
+			<field name="model">transit.titre.cancel.reason</field>
+			<field name="arch" type="xml">
+				<form string="Cancel Titre">
+					<group>
+						<group>
+							<field name="titre_id" invisible="1" readonly="1" />
+							<field name="reason" required="1" />
+						</group>
+					</group>
+					<footer>
+						<button name="cancel_titre" string="Apply" type="object" class="btn-primary" />
+					</footer>
+				</form>
+			</field>
+		</record>
+
+		<record id="action_titre_cancel_reason" model="ir.actions.act_window">
+			<field name="name">Save File</field>
+			<field name="res_model">transit.titre.cancel.reason</field>
+			<field name="view_type">form</field>
+			<field name="view_mode">form</field>
+			<field name="view_id" ref="view_titre_cancel_reason" />
+			<field name="target">new</field>
+		</record>
+
+	</data>
+</openerp>

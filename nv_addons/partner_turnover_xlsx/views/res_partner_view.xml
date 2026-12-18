@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+    
+        
+        <record id="res_partner_form" model="ir.ui.view">
+            <field name="name">res.partner.form</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="titre_domiciliation.res_partner_form"/>
+            <field name="arch" type="xml">
+                    <field name="bank_domicilation_id" position="after">
+                        <field name="resident_bank_id" attrs="{'invisible': ['|',('customer', '=', False),('resident', '=', 'N')]}"/>
+                        <field name="resident_payment_term" attrs="{'invisible': ['|',('customer', '=', False),('resident', '=', 'N')]}"/>
+                    </field>
+            </field>
+       </record>
+   
+        
+
+      
+
+        
+
+
+  
+        </data>
+    </openerp>

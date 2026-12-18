@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <template id="report_saleform" inherit_id="sale_form.report_sale_form_document">
+            <xpath expr="//span[@t-foreach='line.serial_number_ids']" position="replace">
+	       		<span t-field="line.lotss"/>			
+            </xpath>						
+        </template>
+    </data>
+</openerp>

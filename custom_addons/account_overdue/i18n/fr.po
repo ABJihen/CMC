@@ -1,0 +1,380 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* account_overdue
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170225\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-05-10 13:16+0000\n"
+"PO-Revision-Date: 2017-05-10 13:16+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_layout_footer
+msgid "&bull;"
+msgstr "&bull;"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+#: view:website:account_overdue.report_overdue_layout_footer
+#: view:website:account_overdue.report_partnerledger
+msgid "&nbsp;"
+msgstr "&nbsp;"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "(Global amount ="
+msgstr "(Montant global ="
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid ":&nbsp;"
+msgstr ":&nbsp;"
+
+#. module: account_overdue
+#: model:ir.model,name:account_overdue.model_account_partner_ledger
+#: model:ir.model,name:account_overdue.model_account_partner_ledger_inherit
+msgid "Account Partner Ledger"
+msgstr "Livre des tiers"
+
+#. module: account_overdue
+#: selection:overdue.payment.wizard,partner_select:0
+msgid "All Customers"
+msgstr "Tous les clients"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Amount"
+msgstr "Montant"
+
+#. module: account_overdue
+#: code:addons/account_overdue/report/print_overdue_payment.py:105
+#, python-format
+msgid "Attn."
+msgstr "Attn."
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Balance"
+msgstr "Balance"
+
+#. module: account_overdue
+#: view:overdue.payment.wizard:account_overdue.overdue_payment_wizard_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,company_id:0
+msgid "Company"
+msgstr "Société"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Credit"
+msgstr "Crédit"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,currency_select:0
+#: view:website:account_overdue.report_partnerledger
+msgid "Currency"
+msgstr "Devise"
+
+#. module: account_overdue
+#: view:res.partner:account_overdue.view_res_partner_filter
+msgid "Customers with overdue payments"
+msgstr "Customers with overdue payments"
+
+#. module: account_overdue
+#: selection:overdue.payment.wizard,currency_select:0
+msgid "DINARS"
+msgstr "DINARS"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+#: view:website:account_overdue.report_partnerledger
+msgid "Date"
+msgstr "Date"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Date from :"
+msgstr "A partir de :"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Date to :"
+msgstr "Jusqu'à :"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Days"
+msgstr "Jours"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Debit"
+msgstr "Débit"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,display_name:0
+#: field:report.account_overdue.report_overdue,display_name:0
+#: field:report.account_overdue.report_partnerledger,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: account_overdue
+#: selection:overdue.payment.wizard,currency_select:0
+msgid "EURO"
+msgstr "EURO"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_layout_footer
+msgid "Email:"
+msgstr "Courriel :"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "End Period:"
+msgstr "Fin de période:"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Entry Label"
+msgstr "Libellé de la pièce comptable"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_layout_footer
+msgid "Fax:"
+msgstr "Fax :"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Filter By:"
+msgstr "Filtré par :"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Filtered by date"
+msgstr "Filtré par date"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Filtered by period"
+msgstr "Filtré par période"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,id:0
+#: field:report.account_overdue.report_overdue,id:0
+#: field:report.account_overdue.report_partnerledger,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Initial Balance"
+msgstr "Solde initial"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Inv. no"
+msgstr "Fact. no"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "JRNL"
+msgstr "JRNL"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,__last_update:0
+#: field:report.account_overdue.report_overdue,__last_update:0
+#: field:report.account_overdue.report_partnerledger,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Mat. Date"
+msgstr "Echéance"
+
+#. module: account_overdue
+#: code:addons/account_overdue/wizard/print_overdue_wizard.py:97
+#, python-format
+msgid "No Data Available"
+msgstr "Pas de date"
+
+#. module: account_overdue
+#: code:addons/account_overdue/wizard/print_overdue_wizard.py:98
+#, python-format
+msgid "No records found for your selection!"
+msgstr "No records found for your selection!"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Not filtered"
+msgstr "Non filtré"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Open"
+msgstr "Ouvert"
+
+#. module: account_overdue
+#: view:res.partner:account_overdue.view_res_partner_filter
+msgid "Overdue"
+msgstr "Échu"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Paid"
+msgstr "Payé"
+
+#. module: account_overdue
+#: model:ir.model,name:account_overdue.model_res_partner
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Partner Ledger"
+msgstr "Livre des tiers"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Partner's"
+msgstr "Du partenaire"
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,partner_select:0
+msgid "Partners"
+msgstr "Partenaire"
+
+#. module: account_overdue
+#: code:addons/account_overdue/report/print_partner_ledger.py:282
+#, python-format
+msgid "Payable Accounts"
+msgstr "Compte à payer"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+#: view:website:account_overdue.report_partnerledger
+msgid "Payment Term"
+msgstr "Conditions de règlement"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_layout_footer
+msgid "Phone:"
+msgstr "Téléphone :"
+
+#. module: account_overdue
+#: view:overdue.payment.wizard:account_overdue.overdue_payment_wizard_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: account_overdue
+#: model:ir.actions.act_window,name:account_overdue.action_overdue_payment_wizard
+#: model:ir.model,name:account_overdue.model_overdue_payment_wizard
+#: view:overdue.payment.wizard:account_overdue.overdue_payment_wizard_view
+msgid "Print Overdue Payments"
+msgstr "Factures non réglées"
+
+#. module: account_overdue
+#: view:overdue.payment.wizard:account_overdue.overdue_payment_wizard_view
+msgid "Print Overdue Payments Selection Criteria :"
+msgstr "Factures non réglées,  critères de recherche : "
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "REFUND:"
+msgstr "AVOIR :"
+
+#. module: account_overdue
+#: code:addons/account_overdue/report/print_partner_ledger.py:280
+#: selection:overdue.payment.wizard,account_select:0
+#, python-format
+msgid "Receivable Accounts"
+msgstr "Comptes à recevoir"
+
+#. module: account_overdue
+#: code:addons/account_overdue/report/print_partner_ledger.py:284
+#: selection:overdue.payment.wizard,account_select:0
+#, python-format
+msgid "Receivable and Payable Accounts"
+msgstr "Comptes à recevoir et à payer"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Ref"
+msgstr "Réf."
+
+#. module: account_overdue
+#: field:overdue.payment.wizard,account_select:0
+msgid "Selected Accounts"
+msgstr "Comptes sélectionnés"
+
+#. module: account_overdue
+#: selection:overdue.payment.wizard,partner_select:0
+msgid "Selected Customers"
+msgstr "Clients sélectionnés"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Start Period:"
+msgstr "Période de départ :"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_partnerledger
+msgid "Target Moves:"
+msgstr "Statut Ecritures"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Total"
+msgstr "Total"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_document
+msgid "Total amount overdue"
+msgstr "Montant total échu"
+
+#. module: account_overdue
+#: code:addons/account_overdue/report/print_partner_ledger.py:59
+#, python-format
+msgid "Unreconciled Entries"
+msgstr "Écritures non lettrées"
+
+#. module: account_overdue
+#: view:website:account_overdue.report_overdue_layout_footer
+msgid "Web:"
+msgstr "Web:"
+
+#. module: account_overdue
+#: view:overdue.payment.wizard:account_overdue.overdue_payment_wizard_view
+msgid "or"
+msgstr "Ou"
+

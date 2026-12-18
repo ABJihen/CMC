@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+        <record forcecreate="0" id="seq_type_slip" model="ir.sequence.type">
+            <field name="name">Payment Slip Sequence</field>
+            <field name="code">payment.slip.seq</field>
+        </record>
+        
+        <record forcecreate="0" id="seq_slip" model="ir.sequence">
+            <field name="name">Payment Slip Sequence</field>
+            <field name="code">payment.slip.seq</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sN</field>
+        </record>
+        
+	<record forcecreate="0" id="seq_type_reg" model="ir.sequence.type"> 
+	  <field name="name">Reg Type</field> 
+	  <field name="code">seq.number.book</field> 
+	</record> 
+	<record id="seq_reg" model="ir.sequence"> 
+	    <field name="name">Reg Seq</field> 
+	    <field name="code">seq.number.book</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sR</field>
+	</record>
+
+    </data>
+</openerp>

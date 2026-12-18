@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	
+
+
+<!-- Turnover BY Month -->
+         <record id="report_inventory_line_ecart_wizard_form_view" model="ir.ui.view">
+            <field name="name">report.inventory.line.ecart.wizard.form</field>
+            <field name="model">report.inventory.line.ecart.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                        <field name="positif" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+         <act_window name="INVENTORY LINE ECART"
+            res_model="report.inventory.line.ecart.wizard"
+            src_model="report.stock.inventory.line.ecart"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_inventory_line_ecart_act_window"/>
+            
+  		<menuitem action="report_inventory_line_ecart_act_window" id="menu_report_inventory_line_ecart" name="INVENTORY LINE ECART" sequence="51" parent="stock.menu_stock_inventory_control" />
+        
+
+
+    </data>
+</openerp>

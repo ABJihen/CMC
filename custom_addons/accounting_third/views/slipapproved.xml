@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_slipapproved">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="accounting_third.style"/>
+        </style>
+              <br/>
+              <h2><center> Report Slip Approving for Supplier Invoice</center></h2> <br/> <br/>     
+		
+		
+		<left> Approving:<span t-esc="(get_approving(data))"/></left> <br/> <br/><br/> 
+		<table>
+	          <thead>
+                    <tr>
+                        <th width="10%">NUM SLIP</th>
+			<th width="10%">Code SUPPLIER</th>
+                        <th width="10%">RS SUPPLIER</th>
+			<th width="10%">Date Invoice</th>
+			<th width="10%">Date approved</th>
+			<th width="10%">Imput Analytic</th>
+			<th width="10%">Amount untaxed</th>
+                        <th width="10%">Amount tax</th>
+			<th width="10%">Amount total</th>
+			<th width="10%">Obs</th>
+		 </tr>
+              </thead>
+              <tbody>
+	        <t t-set="i" t-value="1"/>
+		<span t-foreach="get_invoice(data).iteritems()" t-as="item">
+                    <tr>
+		      <span t-foreach="item[1]" t-as="a">
+			<td>
+			    <t t-if="(i%2 != 0)"><span t-esc="a"/></t>
+			    <t t-if="(i%2 == 0)"><span t-esc="a"/></t>
+			</td>
+			<t t-set="i" t-value="i+1"/>
+		      </span>  
+                    </tr>
+		</span>
+            </tbody>
+          </table>
+        </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 

@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<openerp>
+	<data noupdate="0">
+        <record  forcecreate="False" id="537" model="product.category">
+       		  <field name="id">537</field>	
+              <field name="name">Laminettes</field>				
+			  <field name="subclasse">True</field>
+            </record>
+    </data>
+</openerp>

@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+         <!-- report recap facture  Pour assurance -->
+
+        <record id="account_assurance_view" model="ir.ui.view">
+            <field name="name">Recap facture</field>
+            <field name="model">account.assurance</field>
+            <field name="arch" type="xml">
+                <form string="Report" version='7.0'>
+                 <notebook colspan="2">
+                    <page string="Filters" name="filters">
+                        <group string="Dates">
+                            <field name="date_from" required = 'True' />
+                            <field name="date_to" required = 'True' />
+                        </group>
+                        <group string="Resident" >
+                            <field name="resident"/>
+                        </group>
+                    </page>
+                </notebook>
+                <footer>
+                    <button name="check_report" string="Print" type="object" default_focus="1" class="oe_highlight"/>
+                    <button icon="gtk-execute" name="xls_export" string="Export" type="object" context="{'xls_export':1}" colspan="2"/>
+                    or
+                    <button string="Cancel" class="oe_link" special="cancel" />
+                </footer>
+            </form>
+            </field>
+        </record>
+
+       <record id="action_assurance" model="ir.actions.act_window">
+             <field name="name">Recap facture</field>
+             <field name="res_model">account.assurance</field>
+             <field name="type">ir.actions.act_window</field>
+             <field name="view_type">form</field>
+             <field name="view_mode">form</field>
+             <field name="view_id" ref="account_assurance_view"/>
+             <field name="context">{}</field>
+             <field name="target">new</field>
+       </record>
+
+
+    <menuitem id="menu_finance_assurance" name="Assurance" parent="account.menu_finance_reports" sequence="17" groups="group_insurance_user_cmc"/>
+
+    <menuitem id="menu_recap_facture" name="Recapitulatif des factures" parent="menu_finance_assurance" action="action_assurance" sequence="17" groups="group_insurance_user_cmc"/>
+    <report auto="False" id="recap_facture" menu="False"  model="account.invoice" name="recap.facture" rml="insurance_cmc/report/recap_facture.rml" string="Recap Facture"/>
+
+    
+       <!-- tree and search view for invoice insurance" --> 
+         
+         <record id="view_invoice_insurance_tree" model="ir.ui.view">
+        <field name="name">invoice.insurance.tree</field>
+        <field name="model">commercial.balance</field>
+        <field name="arch" type="xml">
+            <tree string="Invoice" create="false" delete="false"> 
+                    <field name="risk_insurance_code" string="Code Inusrance"/>        
+                    <field name="partner_id" domain="[('customer', '=', True)]"/>
+                    <field name="date"/>
+                    <field name="number" string="Number Invoice" />
+                    <field name="amount_total"  sum="Total"/>
+                    <field name="commercial_residual"  string="Residual" sum="Total"/>
+                    <field name="insured"/>
+                    <field name="resident"/>
+            </tree>
+        </field>
+    </record>
+   
+    
+    <record id="view_invoice_insurance_search" model="ir.ui.view">
+        <field name="name">view_invoice_insurance.search</field>
+        <field name="model">commercial.balance</field>
+        <field name="arch" type="xml">
+            <search string="Invocie">
+                <field name="date" default_focus="1"/>            
+                <group expand="0" string="Extended Filters...">               
+                    <field name="partner_id" domain="[('customer', '=', True)]"/>                  
+                </group>
+                <group expand="1" string="Group By...">       
+                    <filter name="group_partner" string="Partner" icon="terp-stock_symbol-selection" context="{'group_by':'partner_id'}"/>
+                    <filter name="group_risk_insurance_code" string="CODE" icon="terp-stock_symbol-selection" context="{'group_by':'risk_insurance_code'}"/> 
+                </group>
+            </search>
+        </field>
+    </record>
+    
+</data>
+</openerp>

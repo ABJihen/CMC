@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+
+<!--layout HEADEAR and fOOTER for Invoice Mail -->
+<template id="layout_invoice_mail">
+<t t-name="report_qweb_invoice_template_e.invoice_mail">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="report_qweb_invoice_template_e.layout_header_invoice_mail"/> 
+    <t t-raw="0"/> 
+  <t t-call="report_qweb_invoice_template_e.layout_footer_invoice_mail"/> 
+</t>
+</template>
+
+
+
+<!--layout HEADEAR Invoice Mail-->
+<template id="style">
+  <script>       
+    body, table, td, span, div {
+			                font-family: Helvetica;
+                            font-size:90%;
+                           border-width:1px; 
+                           border-style:solid; 
+                           border-color:black;
+                            
+                            }
+    hr {
+	border: 1;
+	height: 3px;
+	color: #08298A;
+       }
+       
+    
+ </script>
+</template>			    
+<template id="layout_header_invoice_mail">
+<t t-name="report_qweb_invoice_template_e.layout_header_invoice_mail">
+   <div class="header">
+       <style>
+           fieldset {
+           border-radius:12px;
+           border-color:#08298A;
+           border-width:1px;
+           border-style:solid;
+           text-align:right;
+           font-size:75%;
+           }
+       </style>
+        <table width= "100%" style="border:0;">
+            <tr>
+                <td width="35%" style="text-align:center;font-size:100%;border:0px;">
+                    <img t-if="company.logo" t-att-src="'data:image/png;base64,%s' % company.logo" style="max-height:100px;"/><br/>
+                </td>
+													
+                <td  width="45%" style="border:0px;"> </td>
+                <td style="text-align:left;vertical-align:bottom;border:0px; width=20%">
+                    <font color= "#08298A">Tunis, le </font><span t-esc="formatLang(o.date_invoice,date=True)"/>
+                </td>
+            </tr>
+        </table>	
+	<br/>
+        <table width="100%" style="border:0;">			          
+           <tr>
+
+               <td width="40%" style="border:0px;font-size:120%;vertical-align:top;padding-left:10mm;">
+                     <span t-if="o.type =='out_invoice'">
+                     <b> Facture No:</b>   
+		     </span>
+		     <span t-if="o.type =='out_refund'">
+                     <b> Avoir No:</b>   
+		     </span>
+		     <span t-field="o.number"/>  <br/><br/>
+                     <b>  Tèl.:  <span t-field="company.phone"/></b>  <br/>
+                     <b> E-mail:   <span t-field="company.email"/></b><br/><br/>
+
+                    <table width="100%" style="border:0;">
+                     <tr>
+
+                        <td style="text-align:center;border:0px;font-size=65%;width=10%" >
+                           <span t-if="o.partner_id.customs_code">
+                                  <span t-field="o.partner_id.customs_code"/>
+                           </span>
+                       </td>
+                       <td style="text-align:rigth;border:0px;font-size=14px;">
+                           Page: <span class="page"></span> / <span class="topage"></span>
+                       </td>
+                       <td style="text-align:center;border:0px;">   </td>
+                    </tr>
+                    </table>
+
+                </td>
+               <td width="20%" ></td>
+
+            <td width="40%" style="border:0px;">
+                <fieldset >
+                    
+                    <legend style="color:#08298A;text-align:center;border:none;font:none;width:50%;" >
+		       <span t-if="o.type =='out_invoice'"> FACTURE </span>
+		       <span t-if="o.type =='out_refund'">AVOIR  </span>
+		    </legend>
+		   
+                    <span t-if="o.partner_id.resident == 'R'" > R</span> <span t-if="o.partner_id.resident == 'N'"> N</span><br />
+                    <p style="text-align:center;"><span t-field="o.partner_id.name"/><br />
+                    <span t-field="o.partner_id.street"/> <span t-field="o.partner_id.city"/><br />
+                    <span t-field="o.partner_id.state_id.code"/> <span t-field="o.partner_id.state_id.name"/> <span t-field="o.partner_id.zip"/><br/>
+                    <span t-if="o.partner_id.tax_number">M.F<span t-field="o.partner_id.tax_number"/>
+                    </span>
+                    <span t-if="not (o.partner_id.tax_number)"><br /></span></p>
+                </fieldset>
+            </td>
+           </tr>
+        </table>
+       <br/>
+
+   </div>
+</t>
+</template>
+
+
+<!--layout FOOTER Invoice Mail-->
+<template id="layout_footer_invoice_mail">
+<t t-name="report_qweb_invoice_template_e.layout_footer_invoice_mail">
+    <div class="footer">
+        <style>
+             body, table, td, span, div {
+			                font-family: Helvetica;
+                            border-radius: 14px;
+                            }
+            td{
+                border:1px solid #08298A;
+                border-radius: 14px;
+            }
+
+        </style>
+
+
+  	    <script>
+				  window.onload = function() {
+				      var vars = {};
+				      var x = document.location.search.substring(1).split('&amp;');
+				      for (var i in x) {
+				          var z = x[i].split('=', 2);
+				          vars[z[0]] = unescape(z[1]);
+				      }
+				      //if current page number == last page number
+				      if (vars['page'] != vars['topage']) {
+					document.getElementById('body').innerHTML = "<div><br /><br /><br /><br /><br /><br /><br /></div>";
+				      }
+				  };
+             </script>			
+	     <div id="body">
+             <br /> <br />
+		    <table width="100%" style="border:0px;"> 
+                                <tr>
+                                    <td width="55%" style="font-size:90%;border:0px;padding:5px">
+				      <div style="border-radius:12px; border:1px solid #08298A;padding:5px">                                       
+				        <font color="#08298A"><b>ARRETEE LA PRESENTE FACTURE A LA SOMME DE :</b></font><br />
+					<br />
+					<center><span t-esc="amount_to_text_fr((o.amount_total),(o.currency_id.name))"/>
+					</center><br />
+					<br />					
+					
+                                         
+				     </div>
+				    </td>
+
+                                    <td width="10%" style="border:0px; text-align:center;"></td>
+				    
+                                    <td width="35%" style="padding-left:5px;border:0px;font-size:90%;padding:5px">
+				     <div style="border-radius:12px; border:1px solid #08298A; padding-left:5px">
+				      <br /><br />
+                                      TOTAL <span t-field="o.currency_id.name"/>: <span t-if="(o.type=='out_invoice')"> <span t-esc="formatLang(o.amount_total, digits=2)"/> </span>
+				                                                  <span t-if="(o.type=='out_refund')"> <span t-esc="formatLang(-1 * o.amount_total, digits=2)"/></span>
+                                     
+				      	<br /> <br /><br /><br />	                                     
+				        
+				    </div>
+				   </td>                                 
+                                </tr>
+				<tr>
+				 <td width="55%" style="text-align:left;font-size:90%;border:0px;padding:5px">
+				 	
+				 </td>
+				  
+				</tr>
+	          </table> 
+                
+         </div>
+        <br /><br /><br />
+                
+                
+         <div style="text-align:center;font-size:73%; border-radius: 0px;background-color:#2E64FE;">
+	  <br />
+		 <div style="border-width: 1px; border-style: dashed; border-color: #FFFFFF; border-right: 0px; border-left: 0px;">
+		   <br />
+		   <b><font color= "#FFFFFF"><span t-field="company.street"/> - <span t-field="company.street2"/> - <span t-field="company.city"/> - <span t-field="company.country_id"/> - TEL : 12 lignes groupées <span t-field="company.phone"/> - Fax : <span t-field="company.fax"/> <br />
+		    CD: <span t-field="company.sale_note"/> - CCB: <span t-foreach="company.bank_ids" t-as="bank">
+                    <span t-if="bank.footer==True" >
+                        <span t-field="bank.acc_number"/> - <span t-field="bank.bank_name"/> <span t-field="bank.bank.street"/> <span t-field="bank.bank.country"/>
+                    </span>
+                </span>
+		- MF : <span t-field="company.vat"/></font></b>
+		<br /><br />
+	        </div>
+	  <br />
+         </div>
+		
+	      
+                
+   </div>      
+</t>
+</template>
+
+
+</data>
+</openerp> 
+ 

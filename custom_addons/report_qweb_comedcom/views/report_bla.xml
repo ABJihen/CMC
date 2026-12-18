@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style_bl_comed">  
+			table.mystyle{
+                                border-radius:14px;   
+                                border:0px; 
+                                font-size:90%;
+				font-family: Dejavu Sans;
+                                }
+                        td{
+                                border-collapse:collapse;  
+                                border-right:1px solid #000000;
+				padding:5px;
+				font-family: Dejavu Sans;
+                                }
+                        th{
+                                border-collapse:collapse;                               
+                                border-right:1px solid #000000;                          
+                                border-bottom:1px solid #000000;
+				padding:5px;
+				font-family: Dejavu Sans;
+				style=text-align:center;
+                                } 
+</template>
+<template id="report_bla">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report_qweb_comedcom.layout_bl_a">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="report_qweb_comedcom.style_bl_comed"/>
+        </style>
+	
+	<t t-set="i" t-value="0"/>
+	   <div style="border-radius:12px; border:1px solid #000000; padding-left:5px">
+	       <table width="100%" heigth="100%" class="mystyle">
+                        <thead>
+                            <tr >
+                                <th width="20%" style="text-align:center;"><font color="#000000"><b>Reference</b></font></th>
+                                <th width="60%" style="text-align:center;"><font color="#000000"><b>Designation</b></font></th>
+                                <th width="20%" style="text-align:center;"><font color="#000000"><b>Quantite</b></font></th>
+                                <!--<th width="10%" style="text-align:center;"><font color="#000000"><b>P.U.EUR </b></font></th>-->
+                                <!--<th style="text-align:center;border-right:0px"><font color="#000000"><b>Valeur EUR</b></font></th>-->
+                            </tr>
+                        </thead>
+                      <tbody>
+			<span t-foreach="o.move_lines" t-as="move_lines">
+                            <tr>
+                                
+                                <td><div style="text-align:left;padding:5px;font-size:12px;"><span t-field="move_lines.product_id.default_code"/></div></td>
+                                <td><div style="text-align:left;padding:5px;font-size:12px;"><span t-field="move_lines.product_id.name"/></div></td>
+                                <td><div style="text-align:center;padding:5px;"><span t-esc="decimal(move_lines.product_qty)"/></div></td>
+                                <!--<td width="10%"><div style="text-align:left;padding:5px;"><span t-esc="formatLang(((move_lines.procurement_id.sale_line_id.price_unit * (100 - move_lines.invoice_line_id.discount))/100 ),digits=3)"/></div></td>-->
+                                <!--<td><div style="text-align:center;padding:5px;padding-left:3px"><span t-esc="formatLang(((move_lines.procurement_id.sale_line_id.price_unit * move_lines.product_qty * (100 - move_lines.invoice_line_id.discount))/100),digits=3)"/></div></td>-->
+                             <t t-set="i" t-value="i+1"/>
+                            </tr>
+                         </span>
+	                 <span t-foreach="xrange(10 - i)" t-as="j">
+                          <tr>
+                            <td><br/></td>
+                            <td></td>
+                            <td style="border-right:0px"></td>
+                        </tr> 
+                      </span>
+	               
+	           </tbody> 
+	    </table>
+	</div>
+        
+       </div>
+     </t>
+   </t>
+  </t>
+</template>
+</data>
+</openerp>
+
+ 
+ 

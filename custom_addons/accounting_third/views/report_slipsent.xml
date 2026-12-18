@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+  <template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_slipsent">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="accounting_third.layout_slip">
+       <div class="page">
+	 <style type="text/css">
+            <t t-call="accounting_third.style"/>
+        </style>
+             <table width="100%">
+	               <thead>
+                        <tr style="background-color:midnightblue; color:white;">
+                            <th width="20%" style="text-align:center;"> <font color="#FFFFFF">Num Ident Invoice</font></th>
+                            <th width="20%" style="text-align:center;">Num Invoice</th>
+			    <th width="15%" style="text-align:center;">Supplier</th>
+			    <th width="15%" style="text-align:center;">Imput Analytic</th>
+			    <th width="10%" style="text-align:center;">Date sent</th>
+			    <th width="20%" style="text-align:center;">Comment</th>
+			  </tr>
+			</thead> 
+                    <span t-foreach="o.invoice_ids" t-as="invoice">                                         
+                        <tr>                             
+                            <td width="20%" style="text-align:left;"><span t-field="invoice.number"/></td>
+                            <td width="20%" style="text-align:left;"><span t-field="invoice.supplier_invoice_number"/></td>
+			    <td width="15%" style="text-align:left;"><span t-field="invoice.partner_id.name"/></td>
+			    <td width="15%" style="text-align:left;"><span t-field="invoice.analytic_account"/></td>
+			    <td width="10%" style="text-align:left;"><span t-field="invoice.date_sent"/></td>
+			    <td width="20%" style="text-align:left;"><span t-field="invoice.comment"/></td>
+			</tr>
+			
+		   </span>
+                <br />
+             </table>  
+              
+       </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 
+ 

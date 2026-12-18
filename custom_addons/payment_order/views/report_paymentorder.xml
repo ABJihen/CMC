@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style">  
+			table.mystyle{  
+                                border:0px; 
+                                font-size:90%;
+                                }
+                        td{
+                                border-collapse:collapse;  
+                                border-right:1px solid #000000;
+				border-left:1px solid #000000;  
+				border-bottom:1px solid #000000;
+				padding:5px;
+                                }
+                        th{
+                                border-collapse:collapse;
+				border-top:1px solid #000000;
+                                border-right:1px solid #000000;
+				border-left:1px solid #000000;
+                                border-bottom:1px solid #000000;
+				padding:5px;
+				text-align:center;
+                                } 
+</template>
+<template id="report_payment_order_document">
+      <t t-call="payment_order.layout">
+        <div class="page">
+	  <style type="text/css">
+             <t t-call="payment_order.style"/>
+	   </style>
+          <t t-set="i" t-value="0"/>
+	  <t t-set="total" t-value="0"/>	  
+	  <p><b>ORDER OF TRANSFER</b></p><br/>
+	    <table width="100%" heigth="100%" class="mystyle">
+               <tr>
+		<th width="15%" style="border: 0px;">NAME OR RS</th>
+		<th width="5%" style="border: 0px;"></th>
+		<th width="50%"><span t-field="o.mode.bank_id.partner_id.name"/><br/></th>
+		<th width="30%" style="border: 0px;"></th>
+	      </tr>
+            </table>
+	    <br/>
+	    <p><b>Veuillez virer par le debit de notre compte</b></p>
+	    <br/>
+	    <table width="100%" heigth="100%" class="mystyle">
+                <tr>
+		  <th width="15%" style="border: 0px;"></th>
+		  <th width="55%"><span t-field="o.mode.bank_id.acc_number"/><br/></th>
+		  <th width="30%" style="border: 0px;"></th>
+	       </tr>
+            </table>
+	    <br/>
+	    <p><b>Benefiting:</b></p>
+	    <br/>
+            <table width="100%" heigth="100%" class="mystyle">
+	      <tr>
+                <th width="15%">Beneficiary</th>
+		<th width="55%">RIB</th>
+		<th width="15%">REASON FOR TRANSFER</th>
+		<th width="15%">AMOUNT</th>
+	      </tr>
+	      <span t-foreach="o.line_ids" t-as="l">
+	      <tr>
+		<td><span t-field="l.partner_id.name"/></td>
+		<td><span t-field="l.bank_id.acc_number"/></td>
+		<td>reg <span t-field="l.ml_inv_ref"/></td>
+		<td><span t-field="l.amount_currency"/></td>
+	      </tr>
+	      <t t-set="i" t-value="i+1"/>
+	      <t t-set="total" t-value="total+l.amount_currency"/>
+	     </span>
+	      <span t-foreach="xrange(15 - i)" t-as="j">
+                     <tr>
+                            <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td><br/><br/></td>
+                    </tr> 
+              </span>
+	      <tr>
+                 <td><t t-esc="i"/></td>
+		 <td colspan="2" style="text-align:center;">
+		        <t t-set="valeur" t-value="True"/>			
+		         <span t-foreach="o.line_ids" t-as="l">
+			    <span t-if="valeur==True">
+			      <b><span t-esc="o.amount_to_text"/></b>
+		              <t t-set="valeur" t-value="False"/>				
+		           </span>
+	                </span>
+		</td>
+                <td><t t-esc="total"/></td>
+              </tr> 
+	      
+            </table>
+        </div>
+     </t>
+</template>
+
+<template id="report_payment_order">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'user_id.partner_id.lang', 'payment_order.report_payment_order_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

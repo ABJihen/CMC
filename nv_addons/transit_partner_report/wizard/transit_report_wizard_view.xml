@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+<!-- Turnover BY Month -->
+         <record id="transit_report_wizard_form_view" model="ir.ui.view">
+            <field name="name">transit.report.wizard.form</field>
+            <field name="model">transit.report.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties Turnover" version="7.0">
+                    <group col="4" string="General Information">
+                        <!--  field name="partner_id" /-->
+                        <field name="resident" />
+                        <field name="all" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+        
+        
+        <record id="transit_report_wizard_act_window" model="ir.actions.act_window">
+            <field name="name">Report</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">transit.report.wizard</field>
+            <field name="view_mode">form</field>
+            <field name="view_type">form</field>
+            <field name="view_id" ref="transit_report_wizard_form_view"/>
+            <field name="context">{}</field>
+            <field name="target">new</field>
+        </record>
+
+    
+  <menuitem action="transit_report_wizard_act_window" id="menu_action_transit_report_wizard" name="Report2" sequence="11" parent="transit_cmc.menu_finance_transit" groups="transit_cmc.group_transit_user_cmc"/>
+
+        
+
+        <!-- act_window name="Turnover By Month By Zone"
+            res_model="transit.report.wizard"
+            src_model="report.month.turnover.zone"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="transit_report_wizard_act_window"/-->
+	
+       
+    </data>
+</openerp>

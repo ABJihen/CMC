@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<openerp>
+
+	<data noupdate="0">
+		<record id="purchase_request_mail_template" model="email.template">
+			<field name="name">Demande Achat - Envoie par email</field>
+			<field name="model_id" ref="purchase_cmc_update.model_purchase_order" />
+			<field name="email_from">noreply@cmctunisia.com</field>
+			<field name="email_to">${ctx['email_to']}</field>
+			<field name="email_cc">${ctx['email_cc']}</field>
+			<field name="auto_delete" eval="True" />
+			<field name="add_followers" eval="False" />
+			<field name="subject">[Odoo ${ctx['company_name']}] Demande Achat ${ctx['purchase_name']}</field>			
+            <field name="report_template" ref="purchase_cmc_update.purchase_request"/>
+            <field name="report_name">Demande_Achat_${ctx['purchase_name']}</field>
+            <field name="lang">fr_FR</field>
+			<field name="body_html">
+        <![CDATA[
+ 			
+			<div>
+				<div>
+
+				    <p>Bonjour,</p>
+				    
+				    <p>Ci_joint la Demande d'achat: </p>
+				
+				    <table style="width:80% !important; margin:auto !important;">
+					    <tr>
+					        <td width="50%">
+						        <ul style="list-style-type:square;">
+						  			<li><strong>Request n°</strong>: ${ctx['purchase_name']}</li>
+						  			<li><strong>Demanded By</strong>: ${ctx['user']}</li>
+						  			<li><strong>Supplier</strong>: ${ctx['supplier']}</li>
+						  			<li><strong>Amount</strong>: ${ctx['amount']} ${ctx['currency']}</li>
+								</ul>
+							</td>				      
+					    </tr>				    				    					    
+					</table>
+									
+					<br/><br/>
+					
+				  </div>
+			</div>
+			<br><br><br><br>
+			--
+			<p style="color:red;"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>
+			Cordialement
+			
+			 ]]>
+			</field>
+		</record>
+	</data>
+</openerp>

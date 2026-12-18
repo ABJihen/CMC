@@ -1,0 +1,192 @@
+<openerp>
+  <data noupdate="0">
+
+    <record id="view_hr_loan_tree" model="ir.ui.view">
+      <field name="name">hr.loan.tree</field>
+      <field name="model">hr.loan</field>
+      <field name="arch" type="xml">
+        <tree string="Employee Loans" colors="gray:state=='cancelled';green:state=='accepted';blue:state=='confirm';red:state=='suspended'">
+          <field name="employee_id"/>
+          <field name="date"/>
+          <field name="amount" />
+          <field name="balance" />
+          <field name="state"/>
+        </tree>
+      </field>
+    </record>
+
+    <record id="view_hr_loan_form" model="ir.ui.view">
+      <field name="name">hr.loan.form</field>
+      <field name="model">hr.loan</field>
+      <field name="arch" type="xml">
+        <form string="Employee Loans" version="7.0">
+          <header>
+            <button name="loan_draft" states="confirm,cancelled" string="Set to Draft" type="object" />
+            <button name="confirm" states="draft" string="Submit to Manager" class="oe_highlight"/>
+            <button name="validate" states="confirm" string="Approve" groups="base.group_hr_manager" class="oe_highlight"/>
+            <button name="loan_suspend" states="waiting" string="Suspend" type="object" groups="base.group_hr_manager" class="oe_highlight"/>
+            <button name="loan_resume" states="suspended" string="Resume" type="object" groups="base.group_hr_manager" class="oe_highlight"/>
+            <button name="cancel" states="confirm,accepted" string="Refuse" groups="base.group_hr_manager" />
+            <button name="cancel" states="waiting,suspended,paid" string="Cancel" groups="base.group_hr_manager" />
+            <button name="loan_give" type="object" states="accepted" string="Give out Loan" groups="base.group_hr_manager" class="oe_highlight"/>
+            <button name="loan_spontaneous" states="waiting" string="Spontaneous Payment" type="object" groups="base.group_hr_manager" class="oe_highlight"/>
+            <button name="print_slip" states="waiting,suspended,accepted" icon="gtk-print" string="Print Slip" type="object"/>
+            <field name="state" widget="statusbar" statusbar_visible="draft,confirm,accepted,waiting,paid" statusbar_colors='{"cancelled":"red"}'/>
+          </header>
+          <sheet>
+            <h1> <label string="Loan"/> <field name="name" class="oe_inline" readonly="1"/> </h1>
+            <group>
+              <group>
+                <field name="employee_id" on_change="onchange_employee_id(employee_id)"/>
+                <field name="date"/>
+                <field name="date_confirm"/>
+                <field name="date_valid"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="user_valid" attrs="{'invisible': [('state','=','draft')]}" readonly="1"/>
+              </group>
+              <group>
+                <field name="is_advance" on_change="onchange_advance(is_advance)"/>
+                <field name="amount" on_change="onchange_amount(amount, nb_payments)" />
+                <field name="nb_payments" on_change="onchange_nb_payments(amount, nb_payments)" />
+                <field name="installment"/>
+              </group>
+            </group>
+            <group>
+                <field name="balance" readonly="1"/>
+            </group>
+            <notebook>
+                <page string="Description">
+                  <field name="notes" />
+                </page>
+                <page string="Accounting" attrs="{'invisible': [('state','=','draft'),('state','=','confirm')]}">
+                  <group>
+                    <group>
+                      <field name="account_debit" domain="[('type','not in',['consolidation','view'])]"/>
+                      <field name="account_credit" domain="[('type','in',['other','payable'])]"/>
+                      <field name="journal_id" />
+                    </group>
+                    <group>
+                      <field name="move_id" />
+                      <field name="voucher_id" />
+                    </group>
+                  </group>
+                </page>
+                <page string="Payslip Payments">
+                  <field name="payment_ids">
+                    <tree string="Payslip Payments">
+                      <field name="loan_id" invisible="1"/>
+                      <field name="slip_id" />
+                      <field name="amount" sum="Paid yet"/>
+                    </tree>
+                  </field>
+                </page>
+                <page string="Spontaneous Payments">
+                  <field name="voucher_ids"/>
+                </page>
+
+            </notebook>
+
+          </sheet>
+          <div class="oe_chatter">
+            <field name="message_follower_ids" widget="mail_followers"/>
+            <field name="message_ids" widget="mail_thread" placeholder="Share a message..."/>
+          </div>
+        </form>
+      </field>
+    </record>
+
+    <record id="view_hr_loan_filter" model="ir.ui.view">
+      <field name="name">hr.loan.filter</field>
+      <field name="model">hr.loan</field>
+      <field name="arch" type="xml">
+        <search string="Search Loans">
+          <field name="name"/>
+          <field name="employee_id"/>
+          <filter icon="terp-check" name="not_paid" string="Pending" domain="[('state','!=','paid')]"/>
+          <filter icon="terp-check" name="is_paid" string="Paid" domain="[('state','=','paid')]"/>
+          <separator/>
+          <group expand="0" string="Group By..." >
+            <filter string="Status" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'state'}"/>
+            <filter string="Employee" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'employee_id'}"/>
+          </group>
+        </search>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_hr_loan_graph">
+      <field name="name">hr.loan.graph</field>
+      <field name="model">hr.loan</field>
+      <field name="arch" type="xml">
+        <graph string="Loan" type="bar">
+          <field name="employee_id"/>
+          <field name="amount" operator="+"/>
+        </graph>
+      </field>
+    </record>
+
+    <record id="action_hr_loan_form" model="ir.actions.act_window">
+      <field name="name">Employees Loans</field>
+      <field name="type">ir.actions.act_window</field>
+      <field name="res_model">hr.loan</field>
+      <field name="view_type">form</field>
+      <field name="view_mode">tree,form,graph</field>
+      <field name="search_view_id" ref="view_hr_loan_filter"/>
+      <field name="context">{"search_default_not_paid":1}</field>
+      <field name="help" type="html">
+        <p class="oe_view_nocontent_create">
+          Click to create a new loan.
+        </p><p>
+          The loan creation form allows you to register employee loans.<br/>
+          OpenERP will enforce and track the process, from request to
+          full reimbursment.
+        </p>
+      </field>
+    </record>
+
+    <menuitem action="action_hr_loan_form" id="hr_menu_hr_loan" parent="hr.menu_hr_main" sequence="90" />
+
+
+
+
+    <record id="hr_loan_give_out_view" model="ir.ui.view">
+        <field name="name">hr.loan.giveout.form</field>
+        <field name="model">hr.loan.giveout</field>
+        <field name="arch" type="xml">
+            <form string="Give out Loan" version="7.0">
+                <p>Give out the loan using the following details</p>
+                <group>
+                  <field name="paymethod_id" domain="[('type', 'in', ['cash','bank'])]"/>
+                  <field name="reference" />
+                </group>
+                <footer>
+                    <button string="Pay" name="give_out" type="object" default_focus="1" class="oe_highlight"/>
+                    or
+                    <button string="Cancel" class="oe_link" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="hr_loan_spontaneous_view" model="ir.ui.view">
+        <field name="name">hr.loan.spontaneous.form</field>
+        <field name="model">hr.loan.spontaneous</field>
+        <field name="arch" type="xml">
+            <form string="Give out Loan" version="7.0">
+                <p>spontaneous Loan Repayment</p>
+                <group>
+                  <field name="date" />
+                  <field name="paymethod_id" domain="[('type', 'in', ['cash','bank'])]"/>
+                  <field name="amount" />
+                  <field name="reference" />
+                </group>
+                <footer>
+                    <button string="Pay" name="receive" type="object" default_focus="1" class="oe_highlight"/>
+                    or
+                    <button string="Cancel" class="oe_link" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+  </data>
+</openerp>

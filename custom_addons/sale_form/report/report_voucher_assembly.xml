@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_voucher_assembly_document">
+    <t t-call="report.external_layout">
+        <div class="page">
+
+            <h4 class="text-center">
+                <strong >Voucher Assembly</strong>:
+                <span t-field="o.name"/><br/>
+
+
+            </h4>
+            <br></br><br></br>
+            <table width="100%">
+                <tr>
+                    <td width="50%" > <strong>Partner</strong>:  <span t-field="o.partner_id"/></td>
+                    <td width="50%" class="text-right"><strong>Date</strong>:  <span t-field="o.date"/></td>
+                </tr>
+            </table>
+
+            <br/>
+
+
+            <table class="table table-bordered">
+                <tr>
+                    <th class="text-center" width="30%">Product</th>
+                    <th class="text-center" width="15%">Number</th>
+                    <th class="text-center" width="25%">Serial number</th>
+                    <th class="text-center" width="15%">Technician</th>
+                    <th class="text-center" width="15%">Date</th>
+                </tr>
+                <span t-foreach="o.product_ids" t-as="line">
+                    <tr>
+                        <td><span t-field="line.product_id"/></td>
+                        <td><span t-field="line.number"/></td>
+                        <td><span t-field="line.serial_number"/></td>
+                        <td><span t-field="line.technician"/></td>
+                        <td><span t-field="line.date"/></td>
+                    </tr>
+                </span>
+            </table>
+            <table class="table table-bordered">
+                <tr>
+                    <td width="100%"><b>Description: </b><span t-field="o.note"/><br/><br/><br/><br/></td>
+                </tr>
+            </table>
+
+
+        </div>
+    </t>
+</template>
+
+<template id="report_voucher_assembly">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'create_uid.lang', 'sale_form.report_voucher_assembly_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

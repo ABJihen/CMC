@@ -1,0 +1,388 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* account_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-02 10:06+0000\n"
+"PO-Revision-Date: 2023-11-02 10:06+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_report
+#: model:ir.ui.menu,name:account_report.menu_action_account_month
+msgid "Account by month"
+msgstr "ÉTAT COMPTABLE MENSUEL"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "August"
+msgstr "AoÃ»t"
+
+#. module: account_report
+#: view:report.account.wizard:account_report.report_account_wizard_form_view
+#: view:report.rs.account.wizard:account_report.report_rs_wizard_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: account_report
+#: selection:report.rs.account.wizard,type:0
+msgid "Client"
+msgstr "Client"
+
+#. module: account_report
+#: field:report.month.account,cc_amount_timbre:0
+msgid "Company Currency TIMBRE"
+msgstr "Montant Timbre"
+
+#. module: account_report
+#: field:report.month.account,cc_amount_taxed:0
+msgid "Company Currency TTC"
+msgstr "Montant TTC"
+
+#. module: account_report
+#: field:report.month.account,cc_amount_tva:0
+msgid "Company Currency TVA"
+msgstr "Montant TVA"
+
+#. module: account_report
+#: field:report.account.wizard,create_uid:0
+#: field:report.rs.account.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: account_report
+#: field:report.account.wizard,create_date:0
+#: field:report.rs.account.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: account_report
+#: field:report.month.account,date:0
+#: field:report.rs.account,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: account_report
+#: field:report.month.account,day:0
+#: field:report.rs.account,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: account_report
+#: field:report.account.wizard,display_name:0
+#: field:report.month.account,display_name:0
+#: field:report.rs.account,display_name:0
+#: field:report.rs.account.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_filter
+#: view:report.rs.account:account_report.view_report_rs_account_filter
+msgid "Extended Filters..."
+msgstr "Recherche Avancée..."
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: account_report
+#: field:report.account.wizard,from_date:0
+#: field:report.rs.account.wizard,from_date:0
+msgid "From"
+msgstr "De"
+
+#. module: account_report
+#: view:report.account.wizard:account_report.report_account_wizard_form_view
+#: view:report.rs.account.wizard:account_report.report_rs_wizard_form_view
+msgid "General Information"
+msgstr "Information Général"
+
+#. module: account_report
+#: field:report.account.wizard,id:0
+#: field:report.month.account,id:0
+#: field:report.rs.account,id:0
+#: field:report.rs.account.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_filter
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: account_report
+#: field:report.month.account,cc_amount_untaxed:0
+msgid "Invoice Currency HT"
+msgstr "Montant HT"
+
+#. module: account_report
+#: field:report.month.account,invoice_id:0
+msgid "Invoice id"
+msgstr "Facture"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: account_report
+#: view:report.rs.account:account_report.view_report_rs_account_filter
+msgid "Journal"
+msgstr "Journal"
+
+#. module: account_report
+#: field:report.rs.account,journal_id:0
+msgid "Journal id"
+msgstr "Journal"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: account_report
+#: field:report.account.wizard,__last_update:0
+#: field:report.month.account,__last_update:0
+#: field:report.rs.account,__last_update:0
+#: field:report.rs.account.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: account_report
+#: field:report.account.wizard,write_uid:0
+#: field:report.rs.account.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: account_report
+#: field:report.account.wizard,write_date:0
+#: field:report.rs.account.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_filter
+#: field:report.month.account,month:0
+#: view:report.rs.account:account_report.view_report_rs_account_filter
+#: field:report.rs.account,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: account_report
+#: view:report.account.wizard:account_report.report_account_wizard_form_view
+#: view:report.rs.account.wizard:account_report.report_rs_wizard_form_view
+msgid "Open Report"
+msgstr "Ouvrir"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_filter
+#: view:report.month.account:account_report.view_report_month_account_tree
+#: view:report.rs.account:account_report.view_report_rs_account_filter
+#: view:report.rs.account:account_report.view_report_rs_account_tree
+msgid "Partner"
+msgstr "Client"
+
+#. module: account_report
+#: field:report.month.account,partner_id:0
+#: field:report.rs.account,partner_id:0
+msgid "Partner id"
+msgstr "Client"
+
+#. module: account_report
+#: view:report.account.wizard:account_report.report_account_wizard_form_view
+#: view:report.rs.account.wizard:account_report.report_rs_wizard_form_view
+msgid "Properties Account"
+msgstr "Properties Account"
+
+#. module: account_report
+#: model:ir.ui.menu,name:account_report.menu_action_account_rs
+msgid "RS Report"
+msgstr "RAPPORT RS"
+
+#. module: account_report
+#: field:report.rs.account,amount:0
+msgid "RS amount"
+msgstr "Montant RS"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_tree
+#: view:report.rs.account:account_report.view_report_rs_account_tree
+msgid "Report"
+msgstr "Rapport"
+
+#. module: account_report
+#: code:addons/account_report/wizard/accounting_reporting.py:46
+#: model:ir.actions.act_window,name:account_report.report_account_wizard_act_window
+#, python-format
+msgid "Report Account"
+msgstr "Rapport"
+
+#. module: account_report
+#: model:ir.model,name:account_report.model_report_account_wizard
+msgid "Report Account Wizard"
+msgstr "Rapport"
+
+#. module: account_report
+#: model:ir.model,name:account_report.model_report_month_account
+msgid "Report Month Account"
+msgstr "Rapport ©tat compable"
+
+#. module: account_report
+#: code:addons/account_report/wizard/accounting_reporting.py:81
+#, python-format
+msgid "Report RS"
+msgstr "Rapport RS"
+
+#. module: account_report
+#: model:ir.actions.act_window,name:account_report.report_rs_account_wizard_act_window
+#: model:ir.model,name:account_report.model_report_rs_account
+msgid "Report RS Account"
+msgstr "Rapport RS"
+
+#. module: account_report
+#: model:ir.model,name:account_report.model_report_rs_account_wizard
+msgid "Report RS Account Wizard"
+msgstr "Rapport RS"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_filter
+#: view:report.rs.account:account_report.view_report_rs_account_filter
+msgid "Search Report"
+msgstr "Recherche"
+
+#. module: account_report
+#: selection:report.month.account,month:0
+#: selection:report.rs.account,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: account_report
+#: selection:report.rs.account.wizard,type:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: account_report
+#: view:report.rs.account:account_report.view_report_rs_account_tree
+#: field:report.rs.account,tax_number:0
+msgid "Tax Number"
+msgstr "Matricule Fiscale"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_tree
+msgid "Timbre"
+msgstr "Timbre"
+
+#. module: account_report
+#: field:report.account.wizard,to_date:0
+#: field:report.rs.account.wizard,to_date:0
+msgid "To"
+msgstr "jusqu'à"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_tree
+msgid "Total HT"
+msgstr "Montant HT"
+
+#. module: account_report
+#: view:report.rs.account:account_report.view_report_rs_account_tree
+msgid "Total RS"
+msgstr "Total RS"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_tree
+msgid "Total TTC"
+msgstr "Montant TTC"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_tree
+msgid "Tva"
+msgstr "Montant Tva"
+
+#. module: account_report
+#: field:report.rs.account,type:0
+#: field:report.rs.account.wizard,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: account_report
+#: view:report.rs.account:account_report.view_report_rs_account_tree
+msgid "Voucher"
+msgstr "Paiement"
+
+#. module: account_report
+#: field:report.rs.account,voucher_id:0
+msgid "Voucher id"
+msgstr "Paiement"
+
+#. module: account_report
+#: field:report.month.account,year:0
+#: field:report.rs.account,year:0
+msgid "Year"
+msgstr "Ann©e"
+
+#. module: account_report
+#: view:report.month.account:account_report.view_report_month_account_tree
+msgid "invoice"
+msgstr "Facture"
+
+#. module: account_report
+#: view:report.account.wizard:account_report.report_account_wizard_form_view
+#: view:report.rs.account.wizard:account_report.report_rs_wizard_form_view
+msgid "or"
+msgstr "ou"
+

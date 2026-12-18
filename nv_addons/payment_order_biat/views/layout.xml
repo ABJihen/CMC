@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<!--layout HEADEAR and fOOTER-->
+<template id="layout">
+<t t-name="payment_order.payment_order">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="payment_order.layout_header"/> 
+    <t t-raw="0"/> 
+  <t t-call="payment_order.layout_footer"/> 
+</t>
+</template>
+
+<!--layout HEADEAR-->			    
+<template id="layout_header">
+<t t-name="payment_order.layout_header">
+   <div class="header">
+        <style type="text/css">
+             <t t-call="payment_order.style"/>
+        </style>
+        <table width="100%" heigth="100%" class="mystyle">
+	       <tr>
+		 <th width="35%">
+		     <span t-field="o.mode.bank_id.bank_name"/><br/>
+		     <span t-field="o.mode.bank_id.bank.street"/><br/></th>
+		 <th style="border: 0px;"></th>
+	     </tr>
+            </table>
+	<br/>                                	     
+   </div>
+</t>
+</template>
+
+<!--layout FOOTER Invoice Mail-->
+<template id="layout_footer">
+<t t-name="payment_order.layout_footer">
+    <div class="footer">
+        <style type="text/css">
+             <t t-call="payment_order.style"/>
+        </style>
+	<script>
+				  window.onload = function() {
+				      var vars = {};
+				      var x = document.location.search.substring(1).split('&amp;');
+				      for (var i in x) {
+				          var z = x[i].split('=', 2);
+				          vars[z[0]] = unescape(z[1]);
+				      }
+				      //if current page number == last page number
+				      if (vars['page'] != vars['topage']) {
+					document.getElementById('body').innerHTML = "<div><br /><br /><br /><br /><br /><br /><br /></div>";
+				      }
+				  };
+         </script>
+	 <div id="body">
+         <table width="100%" heigth="100%" class="mystyle">
+	     <tr>
+		<th width="40%">Stamp and visa agency</th>
+		<th width="20%">DATE</th>
+		<th width="40%">SIGNATURE</th>
+	      </tr>
+	      <tr>
+		<td><br/><br/><br/></td>
+		<td><span t-field="o.date_scheduled"/></td>
+		<td><br/><br/><br/></td>
+	      </tr>
+	 </table>
+	 </div>
+   </div>      
+</t>
+</template>
+
+</data>
+</openerp> 

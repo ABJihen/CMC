@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <record id="machinemodel_view_tree" model="ir.ui.view">
+            <field name="name">machinemodel.tree.view</field>
+            <field name="model">machine.model</field>
+            <field name="arch" type="xml">
+                <tree string="tree_string" editable="bottom">
+                    <field name="name" />
+                    <field name="model_type" />
+                </tree>
+            </field>
+        </record>
+
+        <record id="machinemodel_action" model="ir.actions.act_window">
+            <field name="name">Machine Model</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">machine.model</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree</field>
+            <field name="view_id" ref="machinemodel_view_tree" />
+        </record>
+
+        <menuitem id="machinemodel_menu" name="Machine Model"
+            parent="menu_machinery_config" action="machinemodel_action"/>
+
+        <record id="mrp_production_form_inherit" model="ir.ui.view">
+            <field name="name">mrp.production.form.inherit</field>
+            <field name="model">mrp.production</field>
+            <field name="inherit_id" ref="mrp.mrp_production_form_view"/>
+            <field name="arch" type="xml">
+                <field name="origin" position="after">
+                    <field name="machinery_id"/>
+                </field>
+                <field name="date_planned" position="after">
+                    <field name="weight"/>
+                </field>
+            </field>
+        </record>
+
+        <record id="mrp_production_tree_view_inherit" model="ir.ui.view">
+            <field name="name">mrp.production.tree.inherit</field>
+            <field name="model">mrp.production</field>
+            <field name="type">tree</field>
+            <field name="inherit_id" ref="mrp.mrp_production_tree_view"/>
+            <field name="arch" type="xml">
+                <field name="state" position="before">
+                    <field name="model_type"/>
+                    <field name="machinery_id"/>
+                    <field name="weight"/>
+                </field>
+            </field>
+        </record>
+
+        <record id="mrp_production_select_view_inherit" model="ir.ui.view">
+            <field name="name">mrp.production.select.inherit</field>
+            <field name="model">mrp.production</field>
+            <field name="inherit_id" ref="mrp.view_mrp_production_filter"/>
+            <field name="arch" type="xml">
+                <filter string="Product" position="before">
+                     <filter string="Section" icon="terp-accessories-archiver" domain="[]" context="{'group_by':'model_type'}"/>
+                     <filter string="Machine" icon="terp-accessories-archiver" domain="[]" context="{'group_by':'machinery_id'}"/>
+                </filter>
+            </field>
+        </record>
+    </data>
+</openerp>

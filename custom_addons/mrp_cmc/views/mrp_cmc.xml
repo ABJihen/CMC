@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+
+        <!--
+          Add field purchase_cost_price in view (form) Bill of Materia and composants 
+        -->  
+	
+         <record id="mrp_bom_form_inherit" model="ir.ui.view">
+            <field name="name">mrp.bom.form.inherit</field>
+            <field name="model">mrp.bom</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="mrp.mrp_bom_form_view"/>
+            <field name="arch" type="xml">                                          		
+	        <xpath expr="///page/field/tree/field[@name='product_uom']" position="after">  
+                   <field name="purchase_cost_price" sum="Total" />
+                </xpath>		
+            </field>
+        </record>	
+ 
+        <!--
+          Add field name partner in view (form) Manufacturing Orders 
+        -->        
+        <record id="mrp_production_form" model="ir.ui.view">
+            <field name="name">mrp.production.form</field>
+            <field name="model">mrp.production</field>
+            <field name="inherit_id" ref="mrp.mrp_production_form_view"/>
+            <field name="arch" type="xml">                           
+                <field name="origin" position="before">     
+                    <field name="partner_id" string="Partner"/>
+                </field>                
+            </field>
+        </record>
+        
+        
+        <!--
+          Add field name partner in view (tree) Manufacturing Orders 
+        -->             
+        <record id="mrp_production_tree_view1" model="ir.ui.view">
+            <field name="name">mrp.production.tree</field>
+            <field name="model">mrp.production</field>
+            <field name="type">tree</field>
+            <field name="inherit_id" ref="mrp.mrp_production_tree_view"/>
+            <field name="arch" type="xml">
+                <field name="origin" position="replace">
+                    <field name="partner_id" string="Partner"/>
+                </field>
+            </field>
+        </record>
+
+</data>
+</openerp>
+

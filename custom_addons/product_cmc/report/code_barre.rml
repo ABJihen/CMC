@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<document filename="code_barre.pdf">
+<template pageSize="(160,120)" title="Code Barcode" author="OpenERP S.A. (sales@openerp.com)" allowSplitting="20">
+<pageTemplate id="first">
+  <frame id="first" x1="0.0cm" y1="0.9cm"   width="145" height="110"/>
+</pageTemplate>
+</template>
+<stylesheet>
+<initialize>
+  <paraStyle name="all" alignment="justify"/>
+</initialize>
+        <blockTableStyle id="Tableau1">
+          <blockValign value="TOP"/>
+        </blockTableStyle>
+        <paraStyle name="P1"  fontSize="10.0" leading="5" fontName="Helvetica-Bold" alignment="CENTER" spaceBefore="0.0" spaceAfter="3.0"/>
+        <paraStyle name="P2"  fontSize="8.0" leading="7" alignment="LEFT" spaceBefore="0.0" spaceAfter="3.0"/>
+        <paraStyle name="P3"  fontSize="8.0" leading="7" fontName="Helvetica" alignment="LEFT" spaceBefore="0.0" spaceAfter="3.0"/>
+
+
+
+</stylesheet>
+<story>
+        [[ repeatIn(objects,'o') ]]
+        <blockTable colWidths="140" style="Tableau1">
+          <tr>
+                <td>
+		  <para style="P1"> <font color="white"></font></para>
+                     <!--para style="P1"><b> [[ o.company_id.name ]] </b></para-->
+                     <para style="P2"><b>[[ o.default_code ]] </b></para>
+                    <barCode code="code128" x="0.0cm" y="0.0cm" quiet="5"  barWidth="1" barHeight="45" >[[o.baracode_cmc]]</barCode>
+                    <para style="P3">
+                        <b>[[ o.name ]] </b>
+                    </para>
+                </td>
+          </tr>
+        </blockTable>
+</story>
+</document>

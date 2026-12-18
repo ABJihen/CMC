@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+
+		<!-- Order Customer analysis -->
+		<record id="order_customer_analysis_form_view" model="ir.ui.view">
+			<field name="name">order.customer.analysis.form</field>
+			<field name="model">order.customer.analysis</field>
+			<field name="inherit_id" ref="sale_reporting.order_customer_analysis_form_view"/>
+			<field name="arch" type="xml">			
+					<field name="bl_global" position="after">
+						<field name="appro" />
+					</field>				
+			</field>
+		</record>
+
+
+
+
+	</data>
+</openerp>

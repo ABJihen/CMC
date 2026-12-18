@@ -1,0 +1,188 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* salesman_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20161118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-02-08 11:51+0000\n"
+"PO-Revision-Date: 2017-02-08 11:51+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: salesman_cmc
+#: field:res.partner,categ_part_rel_ids:0
+msgid "Categ part rel ids"
+msgstr "Categ part rel ids"
+
+#. module: salesman_cmc
+#: help:res.partner,salesman:0
+msgid "Check this box if this contact is a salesman."
+msgstr "Cocher si le contact est un commercial."
+
+#. module: salesman_cmc
+#: view:res.partner:salesman_cmc.view_partner_form1
+msgid "Commercial"
+msgstr "Commercial"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: salesman_cmc
+#: view:partner.categ.rel:salesman_cmc.view_salesman_category_filter
+msgid "Group By..."
+msgstr "Grouper par..."
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: salesman_cmc
+#: view:res.partner:salesman_cmc.view_partner_form1
+msgid "Internal Notes"
+msgstr "Notes internes"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: salesman_cmc
+#: view:res.partner:salesman_cmc.view_partner_form1
+msgid "List Partner"
+msgstr "Liste Client"
+
+#. module: salesman_cmc
+#: view:res.partner:salesman_cmc.view_partner_form1
+msgid "List Salesman"
+msgstr "Liste des Commerciaux"
+
+#. module: salesman_cmc
+#: view:product.category:salesman_cmc.inherit_product_category_form
+msgid "List Salesman by Partner"
+msgstr "List Salesman by Partner"
+
+#. module: salesman_cmc
+#: view:res.partner:salesman_cmc.view_res_partner_filter_inherit1
+msgid "List salesman not defined"
+msgstr "Liste commerciale n'est pas définit"
+
+#. module: salesman_cmc
+#: model:ir.model,name:salesman_cmc.model_res_partner
+#: view:partner.categ.rel:salesman_cmc.view_salesman_category_filter
+#: field:partner.categ.rel,partner_id:0
+#: view:res.partner:salesman_cmc.view_partner_form1
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: salesman_cmc
+#: field:product.category,partner_rel_ids:0
+msgid "Partner rel ids"
+msgstr "Partner rel ids"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,partner_potentiel:0
+msgid "Partner Potentiel"
+msgstr "Potentiel du client"
+
+#. module: salesman_cmc
+#: field:partner.categ.rel,salesman_goal_n:0
+msgid "Salesman Goal N"
+msgstr "Objectif année N"
+
+#. module: salesman_cmc
+#: model:ir.model,name:salesman_cmc.model_product_category
+#: view:partner.categ.rel:salesman_cmc.view_salesman_category_filter
+#: field:partner.categ.rel,categ_id:0
+msgid "Product Category"
+msgstr "Catégorie d'articles"
+
+#. module: salesman_cmc
+#: view:partner.categ.rel:salesman_cmc.view_salesman_category_filter
+#: field:partner.categ.rel,state_id:0
+msgid "Region"
+msgstr "Region"
+
+#. module: salesman_cmc
+#: model:ir.model,name:salesman_cmc.model_partner_categ_rel
+msgid "Relation Partner and Product Category"
+msgstr "Relation Partner and Product Category"
+
+#. module: salesman_cmc
+#: model:ir.model,name:salesman_cmc.model_salesman_partner
+msgid "Relation Salesman and Partner"
+msgstr "Relation entre Commercial et Client"
+
+#. module: salesman_cmc
+#: model:ir.model,name:salesman_cmc.model_salesman_product_categ
+msgid "Relation Salesman and Product Category"
+msgstr "Relation entre Commercial et Catégorie d'articles"
+
+#. module: salesman_cmc
+#: model:ir.ui.menu,name:salesman_cmc.salesman
+#: view:partner.categ.rel:salesman_cmc.view_salesman_category_filter
+#: field:partner.categ.rel,salesman_id:0
+#: view:res.partner:salesman_cmc.view_partner_form1
+#: field:res.partner,salesman:0
+msgid "Salesman"
+msgstr "Commercial"
+
+#. module: salesman_cmc
+#: view:partner.categ.rel:salesman_cmc.view_salesman_category_tree
+msgid "Salesman By Product Category"
+msgstr "Salesman By Product Category"
+
+#. module: salesman_cmc
+#: view:product.category:salesman_cmc.inherit_product_category_form
+#: view:res.partner:salesman_cmc.view_partner_form1
+msgid "Salesmans"
+msgstr "Commercial"
+
+#. module: salesman_cmc
+#: model:ir.actions.act_window,name:salesman_cmc.salesman_product_category_action
+#: model:ir.ui.menu,name:salesman_cmc.menu_salesman_products_category
+msgid "Salsmen By category"
+msgstr "Commercial par Catégorie d'articles"
+
+#. module: salesman_cmc
+#: view:partner.categ.rel:salesman_cmc.view_salesman_category_filter
+msgid "Search Salesman By Product Category"
+msgstr "Search Salesman By Product Category"
+
+#. module: salesman_cmc
+#: sql_constraint:partner.categ.rel:0
+msgid "This relation already exist!!"
+msgstr "This relation already exist!!"
+
+#. module: salesman_cmc
+#: field:res.partner,categ_rel_ids:0
+msgid "sales mans"
+msgstr "liste commercial"

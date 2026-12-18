@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<openerp>
+	<data noupdate="1">
+        <record  id="parameter1" model="ir.config_parameter">
+               <field name="key">id.etiquette.client</field>
+               <field name="value">Etiquette Client</field>
+            </record>
+    </data>
+</openerp>

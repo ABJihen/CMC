@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+      <!--stock picking form  -->
+      <record id="view_cmc_picking_out_form" model="ir.ui.view">
+            <field name="name">stock.picking.form</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/header//button[@name='action_confirm']" position="before">
+                     <button name="action_import" string="Import Quantity" attrs="{'invisible':['|','|',('picking_type_code','=','incoming'),('picking_type_code','=','internal'),('state','not in', ('draft','confirmed'))]}"  type="object" class="oe_highlight"/>
+                     <button name="action_confirm_qty"  string="Enter Quantity" attrs="{'invisible':['|','|',('picking_type_code','=','incoming'),('picking_type_code','=','internal'),('state','not in', ('draft','confirmed'))]}" type="object" class="oe_highlight"/>
+                </xpath>
+		<xpath expr="/form/header//button[@name='action_confirm']" position="replace">
+                      <button name="action_confirm" string="Mark as Todo" type="object" class="oe_highlight" groups="base.group_user" attrs="{'invisible':['|',('picking_type_code','=','outgoing'),('state','not', 'draft')]}"/>
+                </xpath>
+            </field>
+       </record>
+ </data>
+</openerp>

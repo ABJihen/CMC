@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	
+<!-- Turnover BY Category -->  
+         <record id="turnover_turnover_form_view" model="ir.ui.view">
+            <field name="name">turnover.turnover.form</field>
+            <field name="model">turnover.turnover</field>
+            <field name="arch" type="xml">
+                <form string="Properties Turnover" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+			
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Turnover By category" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        <button name="check_report" string="Print Turnover" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Turnover by category"
+            res_model="turnover.turnover"
+            src_model="report.category.turnover"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="turnover_turnover_act_window"/>
+
+<!-- Turnover BY Month -->
+         <record id="turnover_month_form_view" model="ir.ui.view">
+            <field name="name">turnover.month.form</field>
+            <field name="model">turnover.month</field>
+            <field name="arch" type="xml">
+                <form string="Properties Turnover" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Turnover By Month" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Turnover By Month"
+            res_model="turnover.month"
+            src_model="report.month.turnover"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="turnover_month_act_window"/>
+
+<!-- Turnover BY Salesman -->
+
+         <record id="turnover_salesman_form_view" model="ir.ui.view">
+            <field name="name">turnover.salesman.form</field>
+            <field name="model">turnover.salesman</field>
+            <field name="arch" type="xml">
+                <form string="Properties Salesman Turnover" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                        <field name="salesman"  />
+                        <field name="ca_currency"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Turnover By Salesman" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        <button icon="gtk-execute" name="xls_export" string="Export Excel" type="object" context="{'xls_export':1}" colspan="2"/>
+                          or  <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+
+
+        <act_window name="Turnover By Salesman"
+            res_model="turnover.salesman"
+            src_model="report.salesman.categ.turnover.null"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="turnover_salesman_act_window"/>
+
+
+<!-- Turnover BY Salesman By user -->
+
+         <record id="turnover_salesman_user_form_view" model="ir.ui.view">
+            <field name="name">turnover.salesman.user.form</field>
+            <field name="model">turnover.salesman.user</field>
+            <field name="arch" type="xml">
+                <form string="Properties Salesman Turnover" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                        <field name="ca_currency"/>
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Turnover By Salesman By User" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        <button icon="gtk-execute" name="xls_export" string="Export Excel CA per Customer" type="object" context="{'xls_export':2}" colspan="2"/>
+                        <button icon="gtk-execute" name="xls_export" string="Export Excel CA per Classe" type="object" context="{'xls_export':1}" colspan="2"/>
+                        <button icon="gtk-execute" name="xls_export" string="Export Excel Instances" type="object" context="{'xls_export':3}" colspan="2"/>
+
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Turnover By Salesman By User"
+            res_model="turnover.salesman.user"
+            src_model="report.salesman.user.categ.turnover.null"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="turnover_salesman_user_act_window"/>
+
+<!-- Turnover null Customer analysis -->
+         <record id="turnover_customer_analysis_form_view" model="ir.ui.view">
+            <field name="name">turnover.customer.analysis.form</field>
+	    <field name="model">turnover.customer.analysis</field>
+            <field name="arch" type="xml">
+                <form string="Properties categories" version="7.0" >
+		  <group col="4" string="General Information">
+		      <group>
+                        <field name="from_date" />
+                        <field name="categ_id" />
+		      </group>
+		      <group>
+                        <field name="to_date" />
+                        <field name="category_id" widget="many2many_tags" placeholder="Tags..."/>
+                        <field name="actif_customer" />
+		      </group>
+		   </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object"  class="oe_highlight" context="{'partner_show_name_only': True}" />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+         </record>
+        <act_window name="Follow Turnover"
+            res_model="turnover.customer.analysis"
+            src_model="res.partner"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="turnover_customer_analysis_act_window"/>
+        	    	    	    
+         
+        	    
+        <!-- Sale Margin --> 
+         <record id="line_invoice_margin_wizard_form_view" model="ir.ui.view">
+            <field name="name">line.invoice.margin.wizard.form</field>
+            <field name="model">line.invoice.margin.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Sale Margin" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                        <field name="partner_id" />
+                        <field name="categ_id" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Sale Margin" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Sale Margin"
+            res_model="line.invoice.margin.wizard"
+            src_model="line.invoice.margin"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="line_invoice_margin_act_window"/>  
+	
+	
+	 <!-- Sale Variation --> 
+         <record id="product_variation_wizard_form_view" model="ir.ui.view">
+            <field name="name">product.variation.wizard.form</field>
+            <field name="model">product.variation.wizard</field>
+            <field name="arch" type="xml">
+                <form string="SALE VARIATION" version="7.0">
+                    <group col="4" string="General Information">
+                        
+                        
+                        <field name="partner_id" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Sale Variation" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="SALE VARIATION"
+            res_model="product.variation.wizard"
+            src_model="product.variation.price"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="sale_product_variation_act_window"/>   
+    </data>
+</openerp>

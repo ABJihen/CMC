@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <menuitem id="menu_raccourci_format_report_invoice" name="Paper Format"
+        parent="account.menu_finance_receivables"
+        action="report.paper_format_action" sequence="5" groups="group_format_report_invoice"/>
+
+     </data>
+</openerp>

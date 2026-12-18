@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+  <data>
+<template id="report_sworn_statement_document" inherit_id="payment_order.report_sworn_statement_document">
+            <xpath expr="//div[@class='page']" position="replace">
+                 <div class="page">
+        <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <p class="p_annexe">ANNEXE1</p>
+        <br/><br/>
+        <h3 class="h3_s">DECLARATION SUR L'HONNEUR </h3>
+        <br/><br/>
+        <p class="p_style" style="text-align:justify;">Je soussigné Mr <span t-field="o.gerant_id.name"/>
+        titulaire de la carte d'identité nationale N° <span t-field="o.gerant_id.cin_id"/> du <span t-field="o.gerant_id.issue_date"/>
+        agissant en qualité de <span t-field="o.gerant_id.parent_id"/>
+        de la société <span t-field="o.company_id"/>
+        matricule fiscale N° <span t-field="o.company_id.vat"/>
+        déclare par la présente que la société ne dispose pas de disponibilité dans ses
+        comptes professionnels en devises ouverts sur les livres des Intermédiaires
+        Agréés permettant l'exécution de la présente opération.
+        </p>
+        <br/>
+        <p class="p_style">Fournisseur: <span t-field="o.partner_id"/></p>
+        <p class="p_style">Montant:  <span t-field="o.total_amount"/> <span t-field="o.symbol"/></p>
+        <br/><br/><br/>
+        <p class="p2">Date, cachet et signature</p>
+        <p class="p2"> Tunis le <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p>
+        <br/><br/><br/><br/><br/>
+        <p class="p3">Date, cachet et signature</p>
+        <p class="p3">de l'Intermédiaire Agréé</p>
+
+    </div>
+            </xpath>
+  </template>
+
+</data>
+</openerp>

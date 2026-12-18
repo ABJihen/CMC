@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <!-- Asset states in Finance -->
+        <record id="type_intervention_1" model="type.intervention">
+            <field name="name">Installation</field>
+        </record>
+        <record id="type_intervention_2" model="type.intervention">
+            <field name="name">Maintenance</field>
+        </record>
+        <record id="type_intervention_3" model="type.intervention">
+            <field name="name">Réparation</field>
+        </record>
+        <record id="type_intervention_4" model="type.intervention">
+            <field name="name">Formation</field>
+        </record>
+        <record id="type_intervention_5" model="type.intervention">
+            <field name="name">Support commercial</field>
+        </record>
+        <record id="type_intervention_6" model="type.intervention">
+            <field name="name">Mise en route</field>
+        </record>
+        <record id="type_intervention_7" model="type.intervention">
+            <field name="name">Constatation / diagnostique</field>
+        </record>
+
+        <record id="nature_intervention_1" model="nature.intervention">
+            <field name="name">Mécanique</field>
+        </record>
+        <record id="nature_intervention_2" model="nature.intervention">
+            <field name="name">Pneumatique</field>
+        </record>
+        <record id="nature_intervention_3" model="nature.intervention">
+            <field name="name">Electrique</field>
+        </record>
+        <record id="nature_intervention_4" model="nature.intervention">
+            <field name="name">Config logiciel</field>
+        </record>
+        <record id="nature_intervention_5" model="nature.intervention">
+            <field name="name">Lubrication</field>
+        </record>
+
+        <record id="raison_intervention_1" model="raison.intervention">
+            <field name="name">Usure normale</field>
+        </record>
+        <record id="raison_intervention_2" model="raison.intervention">
+            <field name="name">Défaut de fabrication</field>
+        </record>
+        <record id="raison_intervention_3" model="raison.intervention">
+            <field name="name">Erreur de manoeuvre</field>
+        </record>
+        <record id="raison_intervention_4" model="raison.intervention">
+            <field name="name">Défaut de maintenance</field>
+        </record>
+    </data>
+</openerp>

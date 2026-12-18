@@ -1,0 +1,854 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* openerp_hr_loan-master
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-09-01 14:40+0000\n"
+"PO-Revision-Date: 2016-09-01 14:40+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: openerp_hr_loan-master
+#: model:ir.actions.act_window,help:openerp_hr_loan-master.action_hr_loan_form
+msgid "<p class=\"oe_view_nocontent_create\">\n"
+"          Click to create a new loan.\n"
+"        </p><p>\n"
+"          The loan creation form allows you to register employee loans.<br/>\n"
+"          OpenERP will enforce and track the process, from request to\n"
+"          full reimbursment.\n"
+"        </p>\n"
+"      "
+msgstr "<p class=\"oe_view_nocontent_create\">\n"
+"          Click to create a new loan.\n"
+"        </p><p>\n"
+"          The loan creation form allows you to register employee loans.<br/>\n"
+"          OpenERP will enforce and track the process, from request to\n"
+"          full reimbursment.\n"
+"        </p>\n"
+"      "
+
+#. module: openerp_hr_loan-master
+#: selection:hr.loan,state:0
+msgid "Accepted"
+msgstr "Accepté"
+
+#. module: openerp_hr_loan-master
+#: model:ir.model,name:openerp_hr_loan-master.model_account_move
+msgid "Account Entry"
+msgstr "Pièce comptable"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Accounting"
+msgstr "Comptabilité"
+
+#. module: openerp_hr_loan-master
+#: model:ir.model,name:openerp_hr_loan-master.model_account_voucher
+msgid "Accounting Voucher"
+msgstr "Justificatif comptable"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,is_advance:0
+msgid "Advance"
+msgstr "Avance"
+
+#. module: openerp_hr_loan-master
+#: field:hr.config.settings,default_advance_account_id:0
+msgid "Advances Account"
+msgstr "Compte des avances"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,amount:0
+#: field:hr.loan.payment,amount:0
+#: field:hr.loan.spontaneous,amount:0
+msgid "Amount"
+msgstr "Montant"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:675
+#, python-format
+msgid "Amount error"
+msgstr "Montant erroné"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:348
+#, python-format
+msgid "Amount must be greater than zero."
+msgstr "Le montant doit être supérieur à zéro."
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Approve"
+msgstr "Approuver"
+
+#. module: openerp_hr_loan-master
+#: selection:hr.loan,state:0
+msgid "Awaiting Approval"
+msgstr "Attente d'approbation"
+
+#. module: openerp_hr_loan-master
+#: selection:hr.loan,state:0
+msgid "Awaiting Payment"
+msgstr "Attente de paiement"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,balance:0
+msgid "Balance"
+msgstr "Reste"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+#: view:hr.loan.giveout:openerp_hr_loan-master.hr_loan_give_out_view
+#: view:hr.loan.spontaneous:openerp_hr_loan-master.hr_loan_spontaneous_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:434
+#: code:addons/openerp_hr_loan-master/hr_loan.py:438
+#, python-format
+msgid "Cancel Error"
+msgstr "Annuler erreur"
+
+#. module: openerp_hr_loan-master
+#: selection:hr.loan,state:0
+msgid "Cancelled"
+msgstr "Annulée"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan.giveout,reference:0
+#: help:hr.loan.spontaneous,reference:0
+msgid "Check number, or short memo"
+msgstr "Vérifier le numéro"
+
+#. module: openerp_hr_loan-master
+#: model:ir.model,name:openerp_hr_loan-master.model_res_company
+msgid "Companies"
+msgstr "Sociétés"
+
+#. module: openerp_hr_loan-master
+#: field:hr.config.settings,company_id:0
+#: field:hr.loan,company_id:0
+msgid "Company"
+msgstr "Société"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:711
+#, python-format
+msgid "Concurrency Error"
+msgstr "Erreur devise"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:343
+#: code:addons/openerp_hr_loan-master/hr_loan.py:347
+#: code:addons/openerp_hr_loan-master/hr_loan.py:351
+#, python-format
+msgid "Could not confirm Loan !"
+msgstr "Vous ne pouvez pas confirmer le prêt !"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:305
+#, python-format
+msgid "Could not create Loan !"
+msgstr "Vous ne pouvez pas créer le prêt !"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,create_uid:0
+#: field:hr.loan.giveout,create_uid:0
+#: field:hr.loan.payment,create_uid:0
+#: field:hr.loan.spontaneous,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,create_date:0
+#: field:hr.loan.giveout,create_date:0
+#: field:hr.loan.payment,create_date:0
+#: field:hr.loan.spontaneous,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,currency_id:0
+msgid "Currency"
+msgstr "Monnaie"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,date_confirm:0
+msgid "Date of loan submission."
+msgstr "Date de soumission de prêt."
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,date_valid:0
+msgid "Date of loan validation by management"
+msgstr "Date de validation"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date dernier message."
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,account_debit:0
+msgid "Debit Account"
+msgstr "Compte Débit"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Description"
+msgstr "Description"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,display_name:0
+#: field:hr.loan.giveout,display_name:0
+#: field:hr.loan.payment,display_name:0
+#: field:hr.loan.spontaneous,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,installment:0
+msgid "Due amount per payment"
+msgstr "Montant dû par paiement"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_filter
+#: field:hr.loan,employee_id:0
+#: model:ir.model,name:openerp_hr_loan-master.model_hr_employee
+msgid "Employee"
+msgstr "Employé"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:306
+#, python-format
+msgid "Employee '%s' has no associated partner."
+msgstr "Employé'%s' n'a aucun client associé."
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_tree
+msgid "Employee Loans"
+msgstr "Prêts et avances"
+
+#. module: openerp_hr_loan-master
+#: model:ir.actions.act_window,name:openerp_hr_loan-master.action_hr_loan_form
+#: model:ir.ui.menu,name:openerp_hr_loan-master.hr_menu_hr_loan
+msgid "Employees Loans"
+msgstr "Prêts et avances"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,message_follower_ids:0
+msgid "Followers"
+msgstr "Suiveurs"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:734
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+#: view:hr.loan.giveout:openerp_hr_loan-master.hr_loan_give_out_view
+#: view:hr.loan.spontaneous:openerp_hr_loan-master.hr_loan_spontaneous_view
+#, python-format
+msgid "Give out Loan"
+msgstr "Distribuer le prêt"
+
+#. module: openerp_hr_loan-master
+#: model:ir.model,name:openerp_hr_loan-master.model_hr_loan_giveout
+msgid "Give out the Loan"
+msgstr "Distribuer le prêt"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan.giveout:openerp_hr_loan-master.hr_loan_give_out_view
+msgid "Give out the loan using the following details"
+msgstr "Distribuer le prêt avec les détailts suivants"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,voucher_id:0
+msgid "Give-out Voucher"
+msgstr "Distribuer le paiement"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_filter
+msgid "Group By..."
+msgstr "Grouper Par..."
+
+#. module: openerp_hr_loan-master
+#: model:res.request.link,name:openerp_hr_loan-master.req_link_hr_loan
+msgid "HR Loan"
+msgstr "HR Prêt"
+
+#. module: openerp_hr_loan-master
+#: model:ir.model,name:openerp_hr_loan-master.model_hr_loan
+msgid "HR Loan Management"
+msgstr "HR gestion des prêts"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,id:0
+#: field:hr.loan.giveout,id:0
+#: field:hr.loan.payment,id:0
+#: field:hr.loan.spontaneous,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "Si coché, de nouveaux messages requièrent votre attention."
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,is_advance:0
+msgid "If its checked, indicates that loan is actually an advance."
+msgstr "Si coché, indique que c'est une avance."
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,message_is_follower:0
+msgid "Is a Follower"
+msgstr "est un Suiveur"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,journal_id:0
+msgid "Journal"
+msgstr "Journale"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,move_id:0
+msgid "Journal Entry"
+msgstr "Etrée journale"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,notes:0
+msgid "Justification"
+msgstr "Justification"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:654
+#: code:addons/openerp_hr_loan-master/hr_loan.py:682
+#: code:addons/openerp_hr_loan-master/hr_loan.py:697
+#, python-format
+msgid "LOAN %s"
+msgstr "Prêt %s"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,__last_update:0
+#: field:hr.loan.giveout,__last_update:0
+#: field:hr.loan.payment,__last_update:0
+#: field:hr.loan.spontaneous,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,write_uid:0
+#: field:hr.loan.giveout,write_uid:0
+#: field:hr.loan.payment,write_uid:0
+#: field:hr.loan.spontaneous,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,write_date:0
+#: field:hr.loan.giveout,write_date:0
+#: field:hr.loan.payment,write_date:0
+#: field:hr.loan.spontaneous,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:718
+#, python-format
+msgid "Linked Partner Missing!"
+msgstr "Client associé oublié!"
+
+#. module: openerp_hr_loan-master
+#: field:account.move,loan_id:0
+#: field:account.voucher,loan_id:0
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_graph
+#: field:hr.loan.payment,loan_id:0
+msgid "Loan"
+msgstr "Prêt"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:641
+#, python-format
+msgid "Loan %s to %s"
+msgstr "Prêt %s à %s"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,name:openerp_hr_loan-master.mt_loan_accepted
+msgid "Loan Accepted"
+msgstr "Prêt accepté"
+
+#. module: openerp_hr_loan-master
+#: field:hr.employee,loan_count:0
+msgid "Loan Count"
+msgstr "Nombre de prêt"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,name:openerp_hr_loan-master.mt_loan_draft
+msgid "Loan Draft"
+msgstr "Nouveau"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,description:openerp_hr_loan-master.mt_loan_draft
+msgid "Loan Draft created"
+msgstr "Nouveau prêt crée"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,payment_ids:0
+msgid "Loan Payslip Payments"
+msgstr "Prêt Fiche de paie payé"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,name:openerp_hr_loan-master.mt_loan_refused
+msgid "Loan Refused"
+msgstr "Prêt refusé"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,name:openerp_hr_loan-master.mt_loan_confirmed
+msgid "Loan Request"
+msgstr "Demande de prêt"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,description:openerp_hr_loan-master.mt_loan_accepted
+msgid "Loan Request accepted"
+msgstr "Demande de prêt accepté"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,description:openerp_hr_loan-master.mt_loan_confirmed
+msgid "Loan Request created"
+msgstr "Demande de prêt crée"
+
+#. module: openerp_hr_loan-master
+#: model:mail.message.subtype,description:openerp_hr_loan-master.mt_loan_refused
+msgid "Loan Request refused"
+msgstr "Demande de prêt refusé"
+
+#. module: openerp_hr_loan-master
+#: model:ir.actions.report.xml,name:openerp_hr_loan-master.hr_loan_report
+msgid "Loan Slip"
+msgstr "Paiement prêt"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,voucher_ids:0
+msgid "Loan Spontaneous Payments"
+msgstr "Les paiements spontanés du prêt"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,move_ids:0
+msgid "Loan Spontaneous Payments moves"
+msgstr "Les mouvements des paiements spontanés du prêt"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:719
+#, python-format
+msgid "Loan accounting requires '%s' to have a valid Home Adress!"
+msgstr "La comptabilité des prêts exige que '%s' aie une Adresse de domicile valide !"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:435
+#, python-format
+msgid "Loan has some payslip payments.\n"
+"Please cancel the payslips before proceeding."
+msgstr "le prêt à des paiements.\n"
+"supprimer les avant de continuer."
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:439
+#, python-format
+msgid "Loan has some spontaneous payments.\n"
+"Please cancel/delete them before proceeding."
+msgstr "le prêt à des paiements.\n"
+"supprimer les avant de continuer."
+
+#. module: openerp_hr_loan-master
+#: view:hr.config.settings:openerp_hr_loan-master.view_hr_config_loan
+#: view:hr.employee:openerp_hr_loan-master.payroll_hr_employee_view_form
+#: field:hr.employee,loan_ids:0
+#: model:ir.actions.act_window,name:openerp_hr_loan-master.act_hr_employee_loan_list
+msgid "Loans"
+msgstr "Prêts"
+
+#. module: openerp_hr_loan-master
+#: field:hr.config.settings,default_loan_account_id:0
+msgid "Loans Account"
+msgstr "Compte des prêt"
+
+#. module: openerp_hr_loan-master
+#: field:hr.config.settings,default_loan_journal_id:0
+msgid "Loans/Advances Journal"
+msgstr "Journal des prêts/avances"
+
+#. module: openerp_hr_loan-master
+#: field:hr.config.settings,default_loan_transfer_account_id:0
+msgid "Loans/Advances Transfer Account"
+msgstr "Compte du transfert des prêts/avances"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages et historique de communication"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: openerp_hr_loan-master
+#: selection:hr.loan,state:0
+msgid "New"
+msgstr "Nouveau"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:722
+#, python-format
+msgid "No Debit Account!"
+msgstr "Compte de débit non existant!"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:730
+#, python-format
+msgid "No Journal!"
+msgstr "Journal non existant!"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:726
+#, python-format
+msgid "No Transit Account!"
+msgstr "Compte de transit non existant!"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:344
+#, python-format
+msgid "Not more than one installment for an advance."
+msgstr "Pas plus d'un versement d'une avance."
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,nb_payments:0
+msgid "Number of payments"
+msgstr "Nombre de remboursements"
+
+#. module: openerp_hr_loan-master
+#: model:ir.actions.client,name:openerp_hr_loan-master.action_hr_loan_menu
+msgid "Open HR Loan menu"
+msgstr "Ouvrir le menu des prêts"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_filter
+#: selection:hr.loan,state:0
+msgid "Paid"
+msgstr "Payé"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Paid yet"
+msgstr "Encore payé"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan.giveout:openerp_hr_loan-master.hr_loan_give_out_view
+#: view:hr.loan.spontaneous:openerp_hr_loan-master.hr_loan_spontaneous_view
+msgid "Pay"
+msgstr "Payer"
+
+#. module: openerp_hr_loan-master
+#: model:ir.model,name:openerp_hr_loan-master.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Feuille de paie"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan.spontaneous,date:0
+msgid "Payment Date"
+msgstr "date du paiement"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan.giveout,paymethod_id:0
+#: field:hr.loan.spontaneous,paymethod_id:0
+msgid "Payment method"
+msgstr "Méthode du paiement"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:669
+#, python-format
+msgid "Payment on Loan %s from %s"
+msgstr "Paiement du prêt %s du %s"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan.giveout,reference:0
+#: field:hr.loan.spontaneous,reference:0
+msgid "Payment reference"
+msgstr "Référence du paiement"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan.payment,slip_id:0
+msgid "Payslip"
+msgstr "Fiche de Paie"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Payslip Payments"
+msgstr "Les paiements dans les fiches de paie"
+
+#. module: openerp_hr_loan-master
+#: sql_constraint:hr.loan.payment:0
+msgid "Payslips must be unique per Loan !"
+msgstr "Fiche de Paie doit être unique par Prêt !"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_filter
+msgid "Pending"
+msgstr "En attente"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Print Slip"
+msgstr "Imprimer Reçu"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Refuse"
+msgstr "Refuser"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,date_confirm:0
+msgid "Request Date"
+msgstr "Date de Demande"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Resume"
+msgstr "Reprendre"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_filter
+msgid "Search Loans"
+msgstr "Rechercher dans Prêts"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Set to Draft"
+msgstr "Mettre en Brouillon"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Share a message..."
+msgstr "Partager un message"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Spontaneous Payment"
+msgstr "Paiement spontané"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Spontaneous Payments"
+msgstr "Les paiements spontanés"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:676
+#, python-format
+msgid "Spontaneous payment cannot exceed Loan balance"
+msgstr "les paiements ne peuvent pas dépasser le reste du prêt"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_filter
+#: field:hr.loan,state:0
+msgid "Status"
+msgstr "Statut"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Submit to Manager"
+msgstr "Soumettre au Manager"
+
+#. module: openerp_hr_loan-master
+#: help:hr.employee,total_loan:0
+msgid "Sum of all loans of employee."
+msgstr "Somme de tous les prêts de l'employé."
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,message_summary:0
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan:openerp_hr_loan-master.view_hr_loan_form
+msgid "Suspend"
+msgstr "Suspendre"
+
+#. module: openerp_hr_loan-master
+#: selection:hr.loan,state:0
+msgid "Suspended"
+msgstr "Suspendu"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,account_credit:0
+msgid "The account from which the loan will be paid to the employee"
+msgstr "Le compte dans lequel le prêt sera payé à l'employé"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,account_debit:0
+msgid "The account in which the loan will be recorded"
+msgstr "Le compte dans lequel le prêt sera enregistré"
+
+#. module: openerp_hr_loan-master
+#: field:res.company,default_advance_account_id:0
+msgid "The advance account to use by default"
+msgstr "Le compte des avances par défault"
+
+#. module: openerp_hr_loan-master
+#: field:res.company,default_loan_journal_id:0
+msgid "The journal to use by default"
+msgstr "TLe journal des prêts par défault"
+
+#. module: openerp_hr_loan-master
+#: help:hr.loan,journal_id:0
+msgid "The journal used to record loans."
+msgstr "Le journal utilisé pour enregistrer les prêts."
+
+#. module: openerp_hr_loan-master
+#: field:res.company,default_loan_account_id:0
+msgid "The loan account to use by default"
+msgstr "Le compte des prêts par défault"
+
+#. module: openerp_hr_loan-master
+#: field:res.company,default_loan_transfer_account_id:0
+msgid "The transfer account when creating loans"
+msgstr "Le compte de transfert"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:712
+#, python-format
+msgid "This tool can only be run for one Loan at a time!"
+msgstr "This tool can only be run for one Loan at a time!"
+
+#. module: openerp_hr_loan-master
+#: field:hr.employee,total_loan:0
+msgid "Total Pending Loans"
+msgstr "Montant Total de Prêts en Instance"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,account_credit:0
+msgid "Transit Account"
+msgstr "Compte de transit"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,message_unread:0
+msgid "Unread Messages"
+msgstr "Messages Non-lus"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,user_id:0
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,user_valid:0
+msgid "Validated By"
+msgstr "Validé par"
+
+#. module: openerp_hr_loan-master
+#: field:hr.loan,date_valid:0
+msgid "Validation Date"
+msgstr "Date de Validation"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:326
+#: code:addons/openerp_hr_loan-master/hr_loan.py:401
+#, python-format
+msgid "Warning!"
+msgstr "Warning!"
+
+#. module: openerp_hr_loan-master
+#: field:account.voucher,website_message_ids:0
+#: field:hr.loan,website_message_ids:0
+msgid "Website Messages"
+msgstr "Messages du site web"
+
+#. module: openerp_hr_loan-master
+#: help:account.voucher,website_message_ids:0
+#: help:hr.loan,website_message_ids:0
+msgid "Website communication history"
+msgstr "Historique de communication du site web"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:327
+#, python-format
+msgid "You must cancel the Loan before you can delete it."
+msgstr " devez annuler le Prêt avant de pouvoir le supprimer."
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:402
+#, python-format
+msgid "You must cancel the Payslip to delete this payment."
+msgstr "Vous devez annuler la fiche de paie avant de pouvoir la supprimer."
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:731
+#, python-format
+msgid "You must select a journal to record this loan in"
+msgstr "Vous devez choisir un journal pour ce prêt"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:723
+#, python-format
+msgid "You must select an account to debit for this loan"
+msgstr "Vous devez choisir un compte à débiter pour ce prêt"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:727
+#, python-format
+msgid "You must select an account to transit this loan by"
+msgstr "vous devez choisir un compte de transfert pour ce prêt"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:352
+#, python-format
+msgid "You must set a Number of Payments"
+msgstr "vous devez saisir un nombre de paiement"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan.giveout:openerp_hr_loan-master.hr_loan_give_out_view
+#: view:hr.loan.spontaneous:openerp_hr_loan-master.hr_loan_spontaneous_view
+msgid "or"
+msgstr "ou"
+
+#. module: openerp_hr_loan-master
+#: model:ir.model,name:openerp_hr_loan-master.model_hr_loan_spontaneous
+msgid "spontaneous Loan Payment"
+msgstr "Paiement spontané"
+
+#. module: openerp_hr_loan-master
+#: view:hr.loan.spontaneous:openerp_hr_loan-master.hr_loan_spontaneous_view
+msgid "spontaneous Loan Repayment"
+msgstr "Repaiement spontané"
+
+#. module: openerp_hr_loan-master
+#: code:addons/openerp_hr_loan-master/hr_loan.py:750
+#, python-format
+msgid "spontaneous Payment"
+msgstr "Paiement spontané"
+

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bank_engagment,access.bank.engagment,model_bank_engagment,bank_engagment.group_bank_engagment,1,1,1,1
+access_bank_engagment_installment,access.bank.engagment.installment,model_bank_engagment_installment,bank_engagment.group_bank_engagment,1,1,1,1

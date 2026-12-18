@@ -1,0 +1,162 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+
+
+
+        <record model="ir.ui.view" id="view_account_bank_statement_form">
+           <field name="name">account.bank.statement</field>
+           <field name="model">account.bank.statement</field>
+           <field name="inherit_id" ref="account.view_bank_statement_form"/>
+           <field name="arch" type="xml">
+
+               <xpath expr="//field[@name='line_ids']/tree/field[@name='date']" position="after">
+                      <field name="val_date"/>
+               </xpath>
+
+           </field>
+         </record>
+
+         <record id="invoice_form" model="ir.ui.view">
+            <field name="name">account.invoice.form</field>
+            <field name="model">account.invoice</field>
+            <field name="inherit_id" ref="account.invoice_form"/>
+            <field name="arch" type="xml">
+                <field name="payment_term" position="replace">
+                      <field name="payment_term" required="True" class="oe_inline" on_change="onchange_payment_term_date_invoice(payment_term, date_invoice)"/>
+                     <field name="payment_term_transit"/>
+                </field>
+				<xpath expr="//field[@name='date_invoice']" position="replace">
+                      <field name="date_invoice" on_change="onchange_payment_term_date_invoice(payment_term, date_invoice)" readonly="1"/>
+                </xpath>
+                <xpath expr="//field[@name='date_due']" position="after">
+                      <field name="num_archive"/>
+                </xpath>
+		        <xpath expr="//field[@name='move_id']" position="replace">
+                       <field name="move_id"/>                 
+                 </xpath>
+                <page string="Other Info"  position = "after">
+                      <page string="Transit">
+                        <group col="4">
+                               <group>
+                                   <field name="nb_colis"/>
+                                   <field name="nb_colis_calculated"/>
+                                   <field name="poids_brut"/>
+                                   <field name="poids_net"/>
+                                   <field name="poids_brut_calculated"/>
+                               </group>
+                               <group>
+                                   <field name="date_ee"/>
+                                   <field name="date_ss"/>
+                                   <field name="num_ve_ee"/>
+                                   <field name="num_ss_cf"/>
+                               </group>
+			       <group>
+                                   <field name="received"/>
+                               </group>
+                        </group>
+                      </page>
+                      <page string="Pickings">
+                            <field name="picking_ids" colspan="4" nolabel="1"/>
+                      </page>
+
+               </page>
+            </field>
+        </record>
+
+        <record id="invoice_supplier_picking_form" model="ir.ui.view">
+            <field name="name">account.invoice.supplier.picking.form</field>
+            <field name="model">account.invoice</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="account.invoice_supplier_form"/>
+            <field name="arch" type="xml">
+                <field name="internal_number" position="replace">
+                    <field name="internal_number" attrs="{'readonly':[('state','!=','cancel')],'invisible': [('state', '!=', 'cancel')]}" groups="account_invoice_cmc.group_internal_number"/>
+                </field>
+                <xpath expr="//field[@name='user_id']" position="after">
+                     <field name="num_archive"/>
+                </xpath>
+                <page string="Other Info" position="after">
+                    <page string="Pickings">
+                        <field name="picking_ids" colspan="4" nolabel="1"/>
+                    </page>
+                </page>
+
+            </field>
+        </record>
+        <record id="cmc_invoice_tree" model="ir.ui.view">
+            <field name="name">account.invoice.tree</field>
+            <field name="model">account.invoice</field>
+            <field name="inherit_id" ref="account.invoice_tree"/>
+            <field name="arch" type="xml">
+                    <field name="number" position= 'after'>
+                        <field name='supplier_invoice_number'/>
+                    </field>
+                    <field name="amount_total" position= 'after'>
+		        <field name='cc_amount_total'/>
+                        <field name='num_archive'/>
+                        <field name='type_declaration'/>
+                    </field>
+            </field>
+       </record>
+      <record id="view_cmc_picking_out_inv_form" model="ir.ui.view">
+            <field name="name">stock.picking.form</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_form"/>
+            <field name="arch" type="xml">
+                    <field name="origin" position="after">
+                         <field name="invoice_id" groups="purchase.group_purchase_user"/>
+                    </field>
+            </field>
+      </record>
+
+         <record id="invoice_cmc_form_cancel_inherit" model="ir.ui.view">
+            <field name="name">invoice.cmc.form.cancel.inherit</field>
+            <field name="model">account.invoice</field>
+            <field name="inherit_id" ref="account_cancel.invoice_form_cancel_inherit"/>
+            <field name="arch" type="xml">
+                <xpath expr="//button[@name='invoice_cancel']" position="replace">
+                    <button name="invoice_cancel" states="draft,proforma2,sale,open" string="Cancel Invoice" groups="account_invoice_cmc.group_cancel_invoice"/>
+                    <button name="%(action_payment_terms)d"  string="Change payment term" type='action' groups="account_invoice_cmc.group_change_payment_term"/>
+                </xpath>
+            </field>
+        </record>
+
+
+       <!-- Cancel invoice en masse -->
+
+        <act_window id="account.action_account_invoice_cancel"
+                multi="True"
+                key2="client_action_multi" name="Cancel Invoices"
+                res_model="account.invoice.cancel" src_model="account.invoice"
+                view_mode="form" target="new" view_type="form"
+                />
+
+        <!-- inherit menu to remove groups " -->
+        <menuitem id="base.menu_action_currency_form" name="Currencies" parent="account.menu_configuration_misc" sequence="20" />
+
+        <!-- vue onshipping " -->
+         <record id="view_stock_invoice_onshipping_inherit" model="ir.ui.view">
+            <field name="name">Stock Invoice Onshipping Inherit</field>
+            <field name="model">stock.invoice.onshipping</field>
+            <field name="inherit_id" ref="stock_account.view_stock_invoice_onshipping"/>
+            <field name="arch" type="xml">
+                    <field name="invoice_date" position="replace">
+                         <field name="invoice_date" invisible="True"/>
+                    </field>
+            </field>
+        </record>
+
+
+        <record id="view_account_invoice_inherit_filter" model="ir.ui.view">
+            <field name="name">account.invoice.select</field>
+            <field name="model">account.invoice</field>
+            <field name="inherit_id" ref="account.view_account_invoice_filter"/>
+            <field name="arch" type="xml">
+               <filter string="Due Month" position="after">
+                    <filter string="Payment Terms" context="{'group_by':'payment_term'}"/>
+               </filter>
+            </field>
+        </record>
+        </data>
+    </openerp>

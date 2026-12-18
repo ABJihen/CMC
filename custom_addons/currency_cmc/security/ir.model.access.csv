@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_currency_cmc_currency_cmc,currency_cmc.currency_cmc,model_res_currency,,1,0,0,0
+"access_res_sale_currency_rate","res.sale.currency.rate","model_res_sale_currency_rate","currency_cmc.group_purchase_finance_devise",1,0,0,0
+"access_res_currency_rate","res.currency.rate","model_res_currency_rate","currency_cmc.group_purchase_finance_devise",1,1,1,1
+"access_res_sale_currency_rate","res.sale.currency.rate","model_res_sale_currency_rate","currency_cmc.group_sale_devise",1,1,1,1
+"access_res_currency_rate","res.currency.rate","model_res_currency_rate","currency_cmc.group_sale_devise",1,0,0,0

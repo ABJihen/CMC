@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<openerp>
+  <data noupdate="1">
+    <!-- Merge translated product names and descriptions into product model -->
+    <function model="product.template" name="_remove_translations"/>
+  </data>
+</openerp>

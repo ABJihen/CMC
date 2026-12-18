@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <!-- change type declaration-->
+
+        <record id="wizard_form_view" model="ir.ui.view">
+            <field name="name">Change type declaration</field>
+            <field name="model">type.declaration.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Change type declaration">
+                    <group>
+                        <field name="type_declaration" />
+                    </group>
+
+                    <footer>
+                        <button name="change_type_declaration" string="Confirm" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <!--<act_window name="Change type declaration"-->
+            <!--res_model="type.declaration.wizard"-->
+            <!--src_model="stock.picking"-->
+            <!--view_mode="form"-->
+            <!--target="new"-->
+            <!--key2="client_action_multi"-->
+            <!--id="action_view_type_declaration"-->
+            <!--/>-->
+
+
+        <record id="action_type_declaration" model="ir.actions.act_window">
+            <field name="name">Change type declaration</field>
+            <field name="res_model">type.declaration.wizard</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+           <field name="view_id" ref="wizard_form_view"/>
+           <field name="target">new</field>
+        </record>
+
+
+    </data>
+</openerp>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+<!-- Turnover By Month -->   
+
+        <record id="view_not_declared_invoices_tree" model="ir.ui.view">
+            <field name="name">report.not.declared.invoices.tree</field>
+            <field name="model">not.declared.invoices</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Not Declared Invoices" colors="red:state == 'open'">
+		            <field name="date"/>
+		            <field name="invoice_id" string="Invoice"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="resident" string="Resident"/>
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>                  
+                    <field name="amount_total" sum="total"/>
+                    <field name="cc_amount_total" sum="cctotal"/>
+                    <field name="type_declaration"/>
+                    <field name="state" />
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_not_declared_invoices_filter" model="ir.ui.view">
+            <field name="name">report.not.declared.invoices.select</field>
+            <field name="model">not.declared.invoices</field>
+            <field name="arch" type="xml">
+                <search string="Search">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="resident" string="Resident"/>
+                        <field name="state" string="Status"/>
+                   </group> 
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <!--filter name="state_id" string="State" icon="terp-go-month" context="{'group_by':'state_id'}"/-->
+                      <filter name="state" string="Status" icon="terp-go-month" context="{'group_by':'state'}"/>
+	        </search>
+            </field>
+        </record>  
+
+    
+
+
+</data>
+</openerp>

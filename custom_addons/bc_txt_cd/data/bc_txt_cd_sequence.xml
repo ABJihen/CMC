@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+
+        <record id="seq_type_voucher_txt" model="ir.sequence.type">
+            <field name="name">Bc Voucher Type</field>
+            <field name="code">bc.voucher</field>
+        </record>
+        <record id="seq_voucher_txt" model="ir.sequence">
+            <field name="name">Bc Voucher Seq</field>
+            <field name="code">bc.voucher</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sCR</field>
+        </record>
+
+        <record  id="seq_type_bcd_txt" model="ir.sequence.type">
+            <field name="name">TXT BCD Type</field>
+            <field name="code">bc.txt</field>
+        </record>
+        <record id="seq_bcd_txt" model="ir.sequence">
+            <field name="name">TXT BCD Seq</field>
+            <field name="code">bc.txt</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sBC</field>
+        </record>
+
+        <record  id="seq_type_quarter_txt" model="ir.sequence.type">
+            <field name="name">Quarter Type</field>
+            <field name="code">quarter.txt</field>
+        </record>
+        <record id="seq_quarter_txt" model="ir.sequence">
+            <field name="name">Quarter Seq</field>
+            <field name="code">quarter.txt</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sT</field>
+        </record>
+
+    </data>
+</openerp>

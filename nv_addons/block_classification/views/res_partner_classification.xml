@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+		  <record model="ir.ui.view" id="res_partner_classification_form">
+	        <field name="name">res.partner.form</field>
+	        <field name="model">res.partner</field>
+	        <field name="type">form</field>
+	        <field name="inherit_id" ref="partner_cmc.view_partner_form1" />
+	        <field name="arch" type="xml">
+	            <field name="classification" position="replace">
+	            	<field name="classification" readonly='1'/>
+	            </field>                   
+	        </field>
+	    </record>
+	      
+	   	<record model="ir.ui.view" id="res_partner_classification_c5_form">
+	        <field name="name">res.partner.form</field>
+	        <field name="model">res.partner</field>
+	        <field name="type">form</field>
+	        <field name="inherit_id" ref="res_partner_classification_form" />       
+			<field name="groups_id" eval="[(6, 0, [ref('block_classification.group_modifier_classification') ])]" />
+			<field name="arch" type="xml">
+	            <field name="classification" position="replace">
+	            	<field name="classification" readonly='0' />
+	            </field>                     
+	        </field>
+	    </record>       
+        
+    </data>
+</openerp>

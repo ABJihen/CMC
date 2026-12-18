@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+        <!-- Sequences for book intervention-->
+        <record id="seq_type_voucher_assembly" model="ir.sequence.type">
+            <field name="name">Voucher Assembly</field>
+            <field name="code">voucher.assembly</field>
+        </record>
+
+        <record id="seq_voucher_assembly" model="ir.sequence">
+            <field name="name">Voucher Assembly</field>
+            <field name="code">voucher.assembly</field>
+            <field name="prefix">BM_</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+    </data>
+</openerp>

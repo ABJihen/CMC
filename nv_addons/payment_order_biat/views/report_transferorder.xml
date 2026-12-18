@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <template id="report_transfer_order_document_custom" inherit_id="payment_order.report_transfer_order_document">
+            <xpath expr="//ol" position="inside">
+               <li class="li">Titre Import N° :</li>
+            </xpath>
+        </template>
+    </data>
+</openerp>

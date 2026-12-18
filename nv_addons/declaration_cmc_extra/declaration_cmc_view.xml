@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+
+		<record id="view_declaration" model="ir.ui.view">
+			<field name="name">declaration.form</field>
+			<field name="model">declaration</field>
+			<field name="inherit_id"
+				ref="declaration_cmc.view_declaration_form" />
+			<field name="arch" type="xml">
+				<field name="valeur_facture" position="after">
+					<field name="num_titre" />
+				</field>
+				<field name="transit_charges_previsionnel" position="after">
+					<field name="domiciliation" />
+				</field>
+			</field>
+		</record>
+		
+		<record id="view_account_invoice" model="ir.ui.view">
+			<field name="name">account.invoice.tree</field>
+			<field name="model">account.invoice</field>
+			<field name="inherit_id"
+				ref="account.invoice_tree" />
+			<field name="arch" type="xml">
+				<field name="state" position="before">
+					<field name="declaration_id" invisible="context.get('type', False) in ['out_invoice','out_refund']"/>
+					<field name="num_titre" invisible="context.get('type', False) in ['out_invoice','out_refund']"/>
+					<field name="domiciliation" invisible="context.get('type', False) in ['out_invoice','out_refund']"/>
+                    <field name="num_archive" invisible="context.get('type', False) in ['out_invoice','out_refund']"/>
+				</field>
+				
+			</field>
+		</record>
+      
+      <record id="view_account_invoice_tree" model="ir.ui.view">
+			<field name="name">account.invoice.tree</field>
+			<field name="model">account.invoice</field>
+			<field name="inherit_id"
+				ref="account_invoice_cmc.cmc_invoice_tree" />
+			<field name="arch" type="xml">
+				<field name="num_archive" position="replace">
+                    <field name="num_archive" invisible="context.get('type', False) in ['out_invoice','out_refund']"/>
+				</field>
+              <field name="type_declaration" position="replace">
+                    <field name="type_declaration" invisible="context.get('type', False) in ['in_invoice','in_refund']"/>
+				</field>
+				
+			</field>
+		</record>
+		
+		<record id="account_invoice_transit_tree" model="ir.ui.view">
+			<field name="name">account.invoice.tree</field>
+			<field name="model">account.invoice</field>
+			<field name="inherit_id"
+				ref="transit_titre.invoice_tree_inherit_titre" />
+			<field name="arch" type="xml">
+				<field name="transit_titre_id" position="replace">
+					<field name="transit_titre_id" invisible="context.get('type', False) in ['in_invoice','in_refund']"/>
+					
+				</field>
+				
+			</field>
+		</record>
+		
+		<record id="account_invoice_declaration_tree" model="ir.ui.view">
+			<field name="name">account.invoice.tree</field>
+			<field name="model">account.invoice</field>
+			<field name="inherit_id"
+				ref="sale_declaration.view_invoice_tree_inherit" />
+			<field name="arch" type="xml">
+				<field name="sale_declaration_id" position="replace">
+					<field name="sale_declaration_id" invisible="context.get('type', False) in ['in_invoice','in_refund']"/>
+					
+				</field>
+				
+			</field>
+		</record>
+
+
+
+	</data>
+</openerp>

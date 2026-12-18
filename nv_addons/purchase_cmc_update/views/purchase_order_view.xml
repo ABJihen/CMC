@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+    	<!-- record id="purchase.act_confirmed" model="workflow.activity">
+            <field name="wkf_id" ref="purchase.purchase_order"/>
+            <field name="name">confirmed</field>
+            <field name="split_mode">OR</field>
+            <field name="kind">function</field>
+            <field name="action">wkf_before_confirm_order2()</field>
+        </record-->
+    
+    	<record id="purchase.purchase_rfq" model="ir.actions.act_window">
+            <field name="name">Requests for Quotation</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">purchase.order</field>
+            <field name="context">{}</field>
+            <field name="domain">[('state','in',('draft','sent','bid'))]</field>
+            <field name="view_mode">tree,form,graph,calendar</field>
+            <field name="search_view_id" ref="purchase.view_purchase_order_filter"/>
+            <field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to create a request for quotation.
+              </p><p>
+                The quotation contains the history of the discussion/negotiation
+                you had with your supplier. Once confirmed, a request for
+                quotation is converted into a purchase order.
+              </p><p>
+                Most propositions of purchase orders are created automatically
+                by Odoo based on inventory needs.
+              </p>
+            </field>
+        </record>
+        
+        <record id="purchase_rfq1" model="ir.actions.act_window">
+            <field name="name">Confirmed Requests for Quotation</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">purchase.order</field>
+            <field name="context">{}</field>
+            <field name="domain">[('state','=','confirmed')]</field>
+            <field name="view_mode">tree,form,graph,calendar</field>
+            <field name="search_view_id" ref="purchase.view_purchase_order_filter"/>
+            <field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to create a request for quotation.
+              </p><p>
+                The quotation contains the history of the discussion/negotiation
+                you had with your supplier. Once confirmed, a request for
+                quotation is converted into a purchase order.
+              </p><p>
+                Most propositions of purchase orders are created automatically
+                by Odoo based on inventory needs.
+              </p>
+            </field>
+        </record>
+        <menuitem action="purchase_rfq1" id="menu_purchase_rfq"
+            parent="purchase.menu_procurement_management"
+            sequence="1"/>
+        
+        <record id="purchase_order_tree_view" model="ir.ui.view">
+            <field name="name">purchase.order.tree.view</field>
+            <field name="model">purchase.order</field>
+            <field name="inherit_id" ref="purchase.purchase_order_tree"/>
+            <field name="arch" type="xml">
+                <field name="minimum_planned_date" position="after">
+                      <field name="payment_term_id"/>                                
+                </field>
+                
+        	</field>
+        </record>
+        
+        <record id="purchase_order_form_view" model="ir.ui.view">
+            <field name="name">purchase.order.form.view</field>
+            <field name="model">purchase.order</field>
+            <field name="inherit_id" ref="purchase.purchase_order_form"/>
+            <field name="arch" type="xml">
+                <field name="product_id" position="replace">
+                      <field name="product_id" groups="purchase_cmc_update.group_purchase_product" on_change="onchange_product_id(parent.pricelist_id,product_id,0,False,parent.partner_id, parent.date_order,parent.fiscal_position,date_planned,False,False,parent.state,context)"/>                             
+                </field>
+                
+                <button name="purchase_approve" position="replace">
+                	<button name="purchase_approve" states="confirmed" string="Approve Order" class="oe_highlight" groups="purchase.group_purchase_manager" invisible="1"/>
+                	<button name="purchase_before_approve" type="object" states="confirmed" string="Approve Order" class="oe_highlight" groups="purchase_cmc_update.group_purchase,purchase_cmc_update.group_purchase_appro"/>
+                </button>
+                
+                <button id="bid_confirm"  position="replace">
+                	<button name="purchase_confirm" states="bid" string="Confirm Order" class="oe_highlight" id="bid_confirm" invisible="1"/>
+                	<button name="purchase_before_confirm" type="object" states="bid" string="Confirm Order" class="oe_highlight"  groups="purchase_cmc_update.group_purchase,purchase_cmc_update.group_purchase_appro"/>
+                </button>
+                
+                <button  id="draft_confirm" position="replace">
+                	<button name="purchase_confirm" states="draft" string="Confirm Order" id="draft_confirm" invisible="1"/>
+                	<button name="purchase_before_confirm" type="object" states="draft" string="Confirm Order"  groups="purchase_cmc_update.group_purchase,purchase_cmc_update.group_purchase_appro"/>
+                </button>
+        	</field>
+        </record>
+        
+         <report
+                id="purchase_request"
+                model="purchase.order"
+                string="Purchase Request"
+                report_type="qweb-pdf"
+                name="purchase_cmc_update.report_purchaseorder"
+                file="purchase_cmc_update.report_purchaseorder"
+        />
+        
+    </data>
+</openerp>
+
+

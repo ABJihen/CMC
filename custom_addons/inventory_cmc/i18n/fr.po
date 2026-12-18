@@ -1,0 +1,253 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* inventory_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-08-27 09:40+0000\n"
+"PO-Revision-Date: 2019-08-27 09:40+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: inventory_cmc
+#: report:stock.inventory:0
+msgid "Article"
+msgstr "Article"
+
+#. module: inventory_cmc
+#: report:stock.inventory:0
+msgid "Barcode cmc"
+msgstr "Code à barre"
+
+#. module: inventory_cmc
+#: view:import.inventory:inventory_cmc.view_import_inventory
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: inventory_cmc
+#: field:stock.inventory,loc_case:0
+#: field:stock.inventory.line,loc_case:0
+msgid "Case"
+msgstr "Case"
+
+#. module: inventory_cmc
+#: field:stock.inventory.line,categ_id:0
+msgid "Category"
+msgstr "Category"
+
+#. module: inventory_cmc
+#: field:import.inventory,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: inventory_cmc
+#: field:import.inventory,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: inventory_cmc
+#: report:stock.inventory:0
+msgid "Date"
+msgstr "Date"
+
+#. module: inventory_cmc
+#: help:stock.inventory,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: inventory_cmc
+#: field:import.inventory,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: inventory_cmc
+#: code:addons/inventory_cmc/inventory_cmc.py:156
+#, python-format
+msgid "Error"
+msgstr "Erreur"
+
+#. module: inventory_cmc
+#: field:import.inventory,data:0
+msgid "File"
+msgstr "File"
+
+#. module: inventory_cmc
+#: field:stock.inventory,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: inventory_cmc
+#: help:stock.inventory,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: inventory_cmc
+#: field:import.inventory,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: inventory_cmc
+#: help:stock.inventory,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: inventory_cmc
+#: view:import.inventory:inventory_cmc.view_import_inventory
+msgid "Import"
+msgstr "Import"
+
+#. module: inventory_cmc
+#: view:import.inventory:inventory_cmc.view_import_inventory
+#: model:ir.model,name:inventory_cmc.model_stock_fill_inventory
+msgid "Import Inventory"
+msgstr "Importer un inventaire"
+
+#. module: inventory_cmc
+#: model:ir.actions.act_window,name:inventory_cmc.action_import_inventory
+msgid "Import Inventory Order"
+msgstr "Import Inventory Order"
+
+#. module: inventory_cmc
+#: view:stock.inventory:inventory_cmc.view_cmc_inventory_form
+msgid "Import Quantity"
+msgstr "Importer Quantité"
+
+#. module: inventory_cmc
+#: model:ir.model,name:inventory_cmc.model_stock_inventory
+#: report:stock.inventory:0
+msgid "Inventory"
+msgstr "Inventaire"
+
+#. module: inventory_cmc
+#: model:ir.model,name:inventory_cmc.model_stock_inventory_line
+msgid "Inventory Line"
+msgstr "Ligne d'inventaire"
+
+#. module: inventory_cmc
+#: code:addons/inventory_cmc/inventory_cmc.py:156
+#, python-format
+msgid "Inventory in Done State."
+msgstr "Inventory in Done State."
+
+#. module: inventory_cmc
+#: field:stock.inventory,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: inventory_cmc
+#: field:stock.inventory,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: inventory_cmc
+#: field:import.inventory,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: inventory_cmc
+#: field:import.inventory,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: inventory_cmc
+#: field:import.inventory,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: inventory_cmc
+#: field:stock.inventory,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: inventory_cmc
+#: help:stock.inventory,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: inventory_cmc
+#: field:stock.inventory,categ_id:0
+msgid "Product Category"
+msgstr "Product Category"
+
+#. module: inventory_cmc
+#: field:stock.inventory,loc_rack:0
+#: field:stock.inventory.line,loc_rack:0
+msgid "Rack"
+msgstr "Rayon"
+
+#. module: inventory_cmc
+#: report:stock.inventory:0
+msgid "Ray"
+msgstr "Rayon"
+
+#. module: inventory_cmc
+#: report:stock.inventory:0
+msgid "Real Quantity"
+msgstr "Quantité Réelle"
+
+#. module: inventory_cmc
+#: field:stock.inventory,loc_row:0
+#: field:stock.inventory.line,loc_row:0
+msgid "Row"
+msgstr "Rangée"
+
+#. module: inventory_cmc
+#: help:stock.inventory.line,categ_id:0
+msgid "Select category for the current product"
+msgstr "Select category for the current product"
+
+#. module: inventory_cmc
+#: model:ir.actions.report.xml,name:inventory_cmc.report_stock_inventory
+#: report:stock.inventory:0
+msgid "Stock Inventory"
+msgstr "Inventaire du stock"
+
+#. module: inventory_cmc
+#: model:ir.model,name:inventory_cmc.model_report_stock_inventory
+msgid "Stock Statistics"
+msgstr "Statistiques de stock"
+
+#. module: inventory_cmc
+#: field:stock.inventory,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: inventory_cmc
+#: report:stock.inventory:0
+msgid "Theorique Quantity"
+msgstr "Quantité Théorique"
+
+#. module: inventory_cmc
+#: field:stock.inventory,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: inventory_cmc
+#: field:stock.inventory,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: inventory_cmc
+#: help:stock.inventory,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+
+#. module: inventory_cmc
+#: code:addons/inventory_cmc/inventory_cmc.py:196
+#, python-format
+msgid "barcode not exist in rack %s \n"
+""
+msgstr "code a barre non existe dans le rayon: %s \n"
+""
+
+#. module: inventory_cmc
+#: view:import.inventory:inventory_cmc.view_import_inventory
+msgid "or"
+msgstr "or"
+

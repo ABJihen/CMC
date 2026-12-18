@@ -1,0 +1,90 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* account_move_line_report_xls
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-03-08 11:15+0000\n"
+"PO-Revision-Date: 2019-03-08 11:15+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_move_line_report_xls
+#: code:addons/account_move_line_report_xls/account_move_line.py:81
+#, python-format
+msgid "Alert Odoo:  "
+msgstr "Alerte dépassement date d'échéance Traite/Chèque dans Odoo:  "
+
+#. module: account_move_line_report_xls
+#: field:account.move.line,res_partner_bank_id:0
+msgid "Bank"
+msgstr "Banque"
+
+#. module: account_move_line_report_xls
+#: code:addons/account_move_line_report_xls/report/move_line_list_xls.py:294
+#, python-format
+msgid "Customisation Error!"
+msgstr "Erreur!"
+
+#. module: account_move_line_report_xls
+#: field:account.move.line,date_slip:0
+msgid "Date"
+msgstr "Date Bordereau"
+
+#. module: account_move_line_report_xls
+#: model:ir.actions.report.xml,name:account_move_line_report_xls.action_move_line_list_xls
+msgid "Export Selected Lines"
+msgstr "Exporter en EXCEL"
+
+#. module: account_move_line_report_xls
+#: code:addons/account_move_line_report_xls/report/move_line_list_xls.py:299
+#: model:ir.model,name:account_move_line_report_xls.model_account_move_line
+#, python-format
+msgid "Journal Items"
+msgstr "Écritures comptables"
+
+#. module: account_move_line_report_xls
+#: code:addons/account_move_line_report_xls/report/move_line_list_xls.py:277
+#, python-format
+msgid "Lit."
+msgstr "Lit."
+
+#. module: account_move_line_report_xls
+#: field:account.move.line,payment_slip:0
+msgid "Paiement slip"
+msgstr "N° Bordereau"
+
+#. module: account_move_line_report_xls
+#: code:addons/account_move_line_report_xls/report/move_line_list_xls.py:295
+#, python-format
+msgid "The 'Balance' field is a calculated XLS field requiring                 the presence of the 'Debit' and 'Credit' fields !"
+msgstr "The 'Balance' field is a calculated XLS field requiring                 the presence of the 'Debit' and 'Credit' fields !"
+
+#. module: account_move_line_report_xls
+#: code:addons/account_move_line_report_xls/account_move_line.py:82
+#, python-format
+msgid "These move has a date due"
+msgstr "Bonjour, Vous trouvez ci joint l'état qui contient la liste  des chèques et des traites en coffre dont les échéances sont arrivés à échéances."
+
+#. module: account_move_line_report_xls
+#: field:account.move.line,total:0
+msgid "Total"
+msgstr "Total Bordereau"
+
+#. module: account_move_line_report_xls
+#: field:account.move.line,type_payment_slip:0
+msgid "Type"
+msgstr "Type Bordereau"
+
+#. module: account_move_line_report_xls
+#: code:addons/account_move_line_report_xls/account_move_line.py:78
+#, python-format
+msgid "alert_du_.xls"
+msgstr "alert_du_.xls"
+

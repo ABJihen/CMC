@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <record id="create_invoice_out" model="res.groups">
+	    	<field name="name">create customer invoice</field>
+	   		<field name="category_id" ref="base.module_category_accounting_and_finance"/>
+		</record>
+		
+		<record id="create_invoice_in" model="res.groups">
+	    	<field name="name">create supplier invoice</field>
+	   		<field name="category_id" ref="base.module_category_accounting_and_finance"/>
+		</record>
+        
+    </data>
+</openerp>

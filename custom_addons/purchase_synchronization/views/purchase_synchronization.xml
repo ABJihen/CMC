@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<openerp>
+  <data>
+
+    <record model="ir.ui.view" id="purchase_synchronization_target_server_form">
+        <field name="name">purchase.synchronization.target.server.form</field>
+        <field name="model">purchase.synchronization.target.server</field>
+        <field name="type">form</field>
+        <field name="arch" type="xml">
+          <form string="Target server configuration form">
+            <group col="4" colspan="4">
+                <separator col="2" string="Target server configuration form"/>
+            </group>            
+            <group>
+                <field name='name'/>
+                <field name='partner_id'/>
+                <field name='host'/>
+                <field name='port'/>
+                <field name='db_name'/>
+                <field name='user'/>
+                <field name='password' password='True'/>
+            </group>
+          </form>
+        </field>
+    </record>
+
+    <record model="ir.ui.view" id="purchase_synchronization_target_server_tree">
+        <field name="name">purchase.synchronization.target.server.tree</field>
+        <field name="model">purchase.synchronization.target.server</field>
+        <field name="type">tree</field>
+        <field name="arch" type="xml">
+          <tree string="Target servers">
+            <field name='name'/>
+            <field name='partner_id'/>
+            <field name='host'/>
+            <field name='port'/>
+            <field name='db_name'/>
+            <field name='user'/>
+            <field name='password' password='True'/>
+          </tree>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="action_purchase_synchronization_target_server">
+        <field name="name">Target servers for purchase synchronization</field>
+        <field name="res_model">purchase.synchronization.target.server</field>
+        <field name="view_type">form</field>
+        <field name='view_mode'>tree,form</field>
+        <field name='view_id' ref='purchase_synchronization_target_server_tree'/>
+    </record>
+
+    <menuitem parent="base.menu_config" action="action_purchase_synchronization_target_server" id="menu_purchase_synchronization_target_server"/>
+
+    <!-- Add synchronize button to existing view -->
+    <record id="invoice_synchronize_form" model="ir.ui.view">
+        <field name="name">purchase.synchronization.form</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="/form/header//button[@name='action_confirm']" position="after">
+                <button name="%(action_purchase_synchronize)d" type="action" string="Synchronize Purchase" states="done"/>
+            </xpath>
+        </field>
+    </record>
+
+  </data>
+</openerp>

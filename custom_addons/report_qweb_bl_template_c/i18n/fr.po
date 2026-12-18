@@ -1,0 +1,81 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* report_qweb_bl_template_c
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-10-28 10:50+0000\n"
+"PO-Revision-Date: 2016-10-28 10:50+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_footer_bl_a
+msgid "*** PEICES AND TOTAL ARE IN EUROS ***"
+msgstr "*** LES PRIX ET LE TOTAL SONT EN EUROS ***"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_header_bl_a
+msgid "Number Order:"
+msgstr "BC No:"
+
+#. module: report_qweb_bl_template_c
+#: model:ir.actions.report.xml,name:report_qweb_bl_template_c.action_report_bl_a
+msgid "DELIVERY FORM"
+msgstr "BON DE LIVRAISON"
+
+#. module: report_qweb_bl_template_c
+#: field:report.report_qweb_bl_template_c.report_bla,display_name:0
+msgid "Display Name"
+msgstr "Afficher Nom"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_footer_bl_a
+msgid "EUROS"
+msgstr "EUROS"
+
+#. module: report_qweb_bl_template_c
+#: field:report.report_qweb_bl_template_c.report_bla,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_footer_bl_a
+msgid "BOOK MEETS UNLEADED"
+msgstr "LIVRE CONFORME SANS PLOMB"
+
+#. module: report_qweb_bl_template_c
+#: field:report.report_qweb_bl_template_c.report_bla,__last_update:0
+msgid "Last Modified on"
+msgstr "Derniére modification en"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_header_bl_a
+msgid "MF"
+msgstr "M.F"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_footer_bl_a
+msgid "PAYMENT CHOICE:"
+msgstr "MODE DE RÈGLEMENT:"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_header_bl_a
+msgid "Page:"
+msgstr "Page :"
+
+#. module: report_qweb_bl_template_c
+#: view:website:report_qweb_bl_template_c.layout_header_bl_a
+msgid "the:"
+msgstr "le:"
+
+#. module: report_qweb_bl_template_c
+#: model:ir.ui.menu,name:report_qweb_bl_template_c.menu_raccourci_format_report_picking
+msgid "Paper Format"
+msgstr "Format de papier"

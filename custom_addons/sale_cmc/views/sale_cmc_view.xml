@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <record id="cmc_view_order_tree" model="ir.ui.view">
+            <field name="name">sale.order.tree</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale.view_order_tree"/>
+            <field name="arch" type="xml">
+                <field  name="partner_id" position="before">
+                    <field name="order_number"/>
+                    <field name="office_order_number"/>
+                </field>
+
+                <field  name="user_id" position="before">
+                    <field name="salesman_id"/>
+                </field>
+            </field>
+        </record>
+
+        <record id="cmc_view_order_form" model="ir.ui.view">
+            <field name="name">sale.order.form</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale.view_order_form"/>
+            <field name="arch" type="xml">  	
+                <field  name="payment_term" position="replace"/>      
+                <field  name="partner_id" position="replace">
+                    <field name="partner_id" on_change="onchange_partner_id(partner_id, context)" domain="['|',('customer','=',True),('supplier','=',False)]" context="{'search_default_customer':1, 'show_address': 1}" options='{"always_reload": True}'/>
+                    <field name="payment_term" widget="selection"/>
+                </field>
+                <xpath expr="////page/field/tree/field[@name='price_unit']" position="replace">                                       
+                    <field name="price_unit" groups="base.group_prix_unit_visible" on_change="onchange_price_unit(price_unit,context)"/>
+                    <field name="price_unit_copy" groups="base.group_prix_unit_invisible"/>
+                    <field name="currency_list_price" groups="product_cmc.group_standard_price"/>
+                    <field name="last_purchase_price" groups="product_cmc.group_standard_price"/>
+                </xpath>                                              
+                 <xpath expr="////page/field/tree/field[@name='discount']" position="replace">                                      
+                    <field name="discount" groups="base.group_prix_unit_visible" on_change="onchange_discount(discount,context)"/>
+                    <field name="discount_copy" groups="base.group_prix_unit_invisible"/>
+                </xpath> 
+                <xpath expr="////page/field/tree/field[@name='product_uom_qty']" position="after">  
+                    <field name="qty_available" string="Qty stock" />
+                    <field name="disponible" string="Available" />
+                </xpath>   
+                                                      
+                <field name="client_order_ref" position="replace">        
+                    <field name="client_order_ref"  attrs="{'required':[('state','=','progress')]}"/>
+                    <field name="office_order_number"  attrs="{'required':[('state','=','progress')]}" domain="[('partner_id','=',partner_id)]"/>
+                </field>
+                <xpath expr="/form/header//button[@name='print_quotation']" position="replace">
+                    <button name="print_quotation" string="Print" type="object" states="draft" />
+                </xpath> 
+                <field name="pricelist_id"  position="replace">               
+                    <field name="pricelist_id"  on_change="onchange_pricelist_id(pricelist_id,order_line)" invisible="1"/>
+                    <field name="pricelist_id_copy" groups="product.group_sale_pricelist"/>
+                </field>
+		        <field name="user_id"  position="before">
+                    <field name="contact" domain="['|',('is_company','=',False),('parent_id','!=', False)]" context="{'default_is_company': False, 'default_supplier': False, 'default_customer': False}" required="0"/>			
+                    <field name="salesman_id"/>
+                </field> 
+                <xpath expr="/form/header//button[@name='action_button_confirm']" position="replace">
+                </xpath>
+                <xpath expr="/form/header//button[@name='action_button_confirm']" position="replace">
+                    <button name="action_button_validate" states="draft,sent" class="oe_highlight" string="Confirm quote" type="object" groups="base.group_sale_salesman_cmc"/>
+                    <button name="action_button_confirm" states="draft,sent" string="Confirm Sale" class="oe_highlight" type="object" groups="base.group_sale_comptoir_cmc"/>
+                    <button name="action_button_autoriser" states="draft,sent" string="Allow Sale" class="oe_highlight" type="object" groups="base.group_marge_negative"/>
+                </xpath>    
+           </field>
+        </record> 
+
+        <record id="cmc_view_quotation_tree" model="ir.ui.view">
+            <field name="name">sale.order.tree</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale.view_quotation_tree"/>
+            <field name="arch" type="xml">
+                <field  name="user_id" position="before">
+                    <field name="salesman_id"/>
+                </field>
+            </field>
+        </record>
+
+       <!-- lignes de ventes -->
+     
+        <record id="cmc_view_sale_order_tree_inherit" model="ir.ui.view">
+            <field name="name">sale.order.line.tree.inherit</field>
+            <field name="model">sale.order.line</field>
+            <field name="inherit_id" ref="sale.view_order_line_tree"/>
+            <field name="arch" type="xml">  
+                <field  name="product_id" position="replace">
+                    <field name="date_order"/>
+                </field>   		
+                <field  name="name" position="replace">
+                    <field name="product_id"/>
+                </field>
+           </field>
+        </record>
+	
+      
+        <record id="sale.action_orders" model="ir.actions.act_window">
+            <field name="name">Sales Orders</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">sale.order</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form,calendar,graph</field>
+            <field name="search_view_id" ref="sale.view_sales_order_filter"/>
+            <field name="context">{}</field>
+            <field name="priority">17</field>
+            <field name="domain">[('state','not in',('draft','confirmed','sent','cancel',))]</field>
+            <field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to create a quotation that can be converted into a sales
+                order.
+              </p><p>
+                OpenERP will help you efficiently handle the complete sales flow:
+                quotation, sales order, delivery, invoicing and payment.
+              </p>
+            </field>
+        </record>
+
+        <record id="sale.action_quotations" model="ir.actions.act_window">
+            <field name="name">Quotations</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">sale.order</field>
+            <field name="view_type">form</field>
+            <field name="view_id" ref="sale.view_quotation_tree"/>
+            <field name="view_mode">tree,form,calendar,graph</field>
+            <field name="context">{}</field>
+            <field name="domain">[('state','in',('draft','sent','cancel','confirmed',))]</field>
+            <field name="search_view_id" ref="sale.view_sales_order_filter"/>
+            <field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to create a quotation, the first step of a new sale.
+              </p><p>
+                OpenERP will help you handle efficiently the complete sale flow:
+                from the quotation to the sales order, the
+                delivery, the invoicing and the payment collection.
+              </p><p>
+                The social feature helps you organize discussions on each sales
+                order, and allow your customers to keep track of the evolution
+                of the sales order.
+              </p>
+            </field>
+        </record>
+
+
+         <record model="ir.ui.view" id="product_form_view_sale_order_button_inherit">
+            <field name="name">product.product.sale.order</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="sale.product_form_view_sale_order_button"/>
+            <field name="arch" type="xml">
+                <button class="oe_inline oe_stat_button" name="action_view_sales" position="attributes">
+                    <attribute name="string">Les Ventes</attribute>
+                </button>
+                <field name="sales_count" position="replace"/>
+
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="product_template_form_view_sale_order_button_inherit">
+            <field name="name">product.template.sale.order.button</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="sale.product_template_form_view_sale_order_button"/>
+            <field name="arch" type="xml">
+                <button class="oe_inline oe_stat_button" name="action_view_sales" position="attributes">
+                    <attribute name="string">Les Ventes</attribute>
+                </button>
+                <field name="sales_count" position="replace"/>
+
+            </field>
+        </record>
+
+
+    <report header='False' auto="False" id="report_sale_order_new" model="sale.order" name="sale.order.new" rml="sale_cmc/report/sale_order_new.rml" string="Quotation"/>  
+    <report auto="True" id="report_devis_cmc" model="sale.order" name="sale.devis" rml="sale_cmc/report/devis.rml" string="Sale Order"/>      
+
+        <record id="sale_office_order_form_view" model="ir.ui.view">
+            <field name="name">sale.office.order.form.view</field>
+            <field name="model">sale.office.order</field>
+            <field name="arch" type="xml">
+                <form string="Sale Office Order form">
+                    <sheet string="Sale Office form">
+                         <h1>
+                            <field name="order_number" class="oe_inline" readonly="1"/>
+                        </h1>
+                        <group>
+                            <field name="order_date"/>
+                            <field name="partner_id" domain="[('customer','=',True)]"/>
+                            <field name="product_number"/>
+                        </group>
+                    </sheet>
+                    <div class="oe_chatter">
+                        <field name="message_follower_ids" widget="mail_followers"/>
+                        <field name="message_ids" widget="mail_thread"/>
+                    </div>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="sale_office_order_tree_view" model="ir.ui.view">
+            <field name="name">sale.office.order.tree.view</field>
+            <field name="model">sale.office.order</field>
+            <field name="arch" type="xml">
+                <tree string="Sale Office Order"  editable="bottom">
+                    <field name="order_number" readonly="1"/>
+                    <field name="order_date"/>
+                    <field name="partner_id"/>
+                    <field name="product_number"/>
+                    <field name="assigned_to_sale_order"/>
+                </tree>
+            </field>
+        </record>
+
+
+        <record id="sale_office_order_action" model="ir.actions.act_window">
+            <field name="name">Sale Office Order add</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">sale.office.order</field>
+            <field name="view_type">form</field>
+            <field name="view_id" ref="sale_office_order_tree_view"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem id="menu_office_order" name="Sale Office Order" sequence="2" parent="base.menu_base_partner" />
+        <menuitem  action="sale_office_order_action" id="menu_sale_office_order"  parent="sale_cmc.menu_office_order" sequence="2" groups="sale_cmc.group_sale_office_order"/>
+
+
+
+        <record id="sale_new_product_tree_view" model="ir.ui.view">
+            <field name="name">sale.new.tree.view</field>
+            <field name="model">sale.order.line</field>
+            <field name="arch" type="xml">
+                <tree string="Sale new product">
+                    <field name="order_date"/>
+                    <field name="order_partner_id"/>
+                    <field name="order_id"/>
+                    <field name="product_id"/>
+                    <field name="name"/>
+                    <field name="product_uom_qty"/>
+                    <field name="product_uom"/>
+                    <field name="price_unit"/>
+                    <field name="state"/>
+                </tree>
+            </field>
+        </record>
+        <record id="sale_new_product_form_view" model="ir.ui.view">
+            <field name="name">sale.new.form.view</field>
+            <field name="model">sale.order.line</field>
+            <field name="arch" type="xml">
+                <form string="Sale new product">
+                    <header>
+                        <button name="action_button_affect_product" attrs="{'invisible':[('product_id','=',False)]}" class="oe_highlight" string="Affect product" type="object" />
+                        <button name="action_button_cancel" attrs="{'invisible':[('state','=','cancel')]}" class="oe_highlight" string="Cancel" type="object" />
+
+                    </header>
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="order_date" readonly="True"/>
+                                <field name="order_partner_id" readonly="True"/>
+                                <field name="order_id" readonly="True"/>
+                                <field name="product_id"/>
+                            </group>
+                            <group>
+                                 <field name="name" readonly="True"/>
+                                <field name="product_uom_qty" readonly="True"/>
+                                <field name="product_uom" readonly="True"/>
+                                <field name="price_unit" />
+                                <field name="state" invisible="1"/>
+                            </group>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="sale_new_product_action" model="ir.actions.act_window">
+            <field name="name">Sale new product list</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">sale.order.line</field>
+            <field name="view_type">form</field>
+            <field name="domain">['|',('price_unit','=', 0),('product_id','=',False),('state','!=','cancel'),('order_id.state','not in',('draft','cancel','confirmed','sent')),]</field>
+             <field name="view_ids" eval="[(5, 0, 0),
+                                            (0, 0, {'view_mode': 'tree', 'view_id': ref('sale_new_product_tree_view')}),
+                                            (0, 0, {'view_mode': 'form', 'view_id': ref('sale_new_product_form_view')})
+                                   ]"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <menuitem  action="sale_new_product_action" id="menu_sale_new_product"  parent="base.menu_sales" sequence="7"/>
+
+       </data>
+</openerp>
+ 

@@ -1,0 +1,604 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* purchase_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-07 10:20+0000\n"
+"PO-Revision-Date: 2019-11-07 10:20+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: purchase_cmc
+#: help:account.invoice.line,state:0
+msgid " * The 'Draft' status is used when a user is encoding a new and unconfirmed Invoice.\n"
+" * The 'Pro-forma' when invoice is in Pro-forma status,invoice does not have an invoice number.\n"
+" * The 'Open' status is used when user create invoice,a invoice number is generated.Its in open status till user does not pay invoice.\n"
+" * The 'Paid' status is set automatically when the invoice is paid. Its related journal entries may or may not be reconciled.\n"
+" * The 'Cancelled' status is used when user cancel invoice."
+msgstr " * The 'Draft' status is used when a user is encoding a new and unconfirmed Invoice.\n"
+" * The 'Pro-forma' when invoice is in Pro-forma status,invoice does not have an invoice number.\n"
+" * The 'Open' status is used when user create invoice,a invoice number is generated.Its in open status till user does not pay invoice.\n"
+" * The 'Paid' status is set automatically when the invoice is paid. Its related journal entries may or may not be reconciled.\n"
+" * The 'Cancelled' status is used when user cancel invoice."
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/purchase_cmc.py:87
+#, python-format
+msgid "Alerte \n"
+""
+msgstr "Alerte \n"
+""
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_order_purchase
+msgid "Are you sure you want to closed partial this purchase order ?"
+msgstr "Êtes-vous sûr de vouloir cloturer partielle ce BC ?"
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_order_purchase
+msgid "Are you sure you want to force confirm this purchase order ?"
+msgstr "Êtes-vous sûr de vouloir cloturer partielle ce BC ?"
+
+#. module: purchase_cmc
+#: model:purchase.order.line,sale_uom:0
+msgid "Bobine"
+msgstr "Bobine"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+#: report:purchase.quotation:0
+msgid "CONDITION OF REGULATION:"
+msgstr "CONDITION DE RÈGLEMENT:"
+
+#. module: purchase_cmc
+#: model:purchase.order.line,sale_uom:0
+msgid "Centaine"
+msgstr "Centaine"
+
+#. module: purchase_cmc
+#: field:account.invoice,charges:0
+msgid "Charges"
+msgstr "Charges"
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_order_purchase
+#: field:purchase.order,closed_partial:0
+msgid "Closed partial"
+msgstr "Cloture partielle"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,code_ngp:0
+msgid "Code NGP"
+msgstr "Code NGP"
+
+#. module: purchase_cmc
+#: field:purchase.order.line,product_currency_id:0
+msgid "Company Currency"
+msgstr "Devise société"
+
+#. module: purchase_cmc
+#: field:purchase.object,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: purchase_cmc
+#: field:purchase.object,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: purchase_cmc
+#: help:purchase.order.line,sale_currency_symbol:0
+msgid "Currency sign, to be used when printing amounts."
+msgstr "Signe de la devise "
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "DATE SCHEDULED BILLING:"
+msgstr "DATE FACTURE PREVUE:"
+
+#. module: purchase_cmc
+#: field:stock.picking,date_invoice:0
+msgid "Date Invoice"
+msgstr "Date Facture"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Date Req."
+msgstr "Date prévue"
+
+#. module: purchase_cmc
+#: field:purchase.order,date_notice_reception:0
+msgid "Date notice reception"
+msgstr "Date avis réception"
+
+#. module: purchase_cmc
+#: field:purchase.order,date_transfer_file_transit_service:0
+msgid "Date transfer of the file to the transit service"
+msgstr "Date de transfert du fichier au service de transit"
+
+#. module: purchase_cmc
+#: help:purchase.order.line,product_sale_uom:0
+msgid "Default Unit of Measure used for all stock operation."
+msgstr "Unité de mesure par défaut utilisée pour toutes les opérations du stock."
+
+#. module: purchase_cmc
+#: report:purchase.quotation:0
+msgid "Delivery time"
+msgstr "Date de livraison"
+
+#. module: purchase_cmc
+#: model:ir.actions.report.xml,name:purchase_cmc.report_request_quotation
+msgid "Demande de devis"
+msgstr "Demande de devis"
+
+#. module: purchase_cmc
+#: field:purchase.object,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/account_cmc.py:62
+#, python-format
+msgid "Error \n"
+"you must fill in the following fields: \n"
+"Date of arrival, date of transfer of the file to the transit service, date of clearance \n"
+"in the order form "
+msgstr "Erreur ,"
+"vous devez remplir les champs suivantes: \n "
+"Date d'avis d'arrivée, Date du transfert du dossier au service transit, Date de dédouanement \n"
+"dans la bon de commande "
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/account_cmc.py:76
+#: code:addons/purchase_cmc/purchase_cmc.py:45
+#: code:addons/purchase_cmc/purchase_cmc.py:51
+#: code:addons/purchase_cmc/purchase_cmc.py:155
+#: code:addons/purchase_cmc/purchase_cmc.py:161
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: purchase_cmc
+#: report:purchase.quotation:0
+msgid "Fax:"
+msgstr "Fax :"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Fax :"
+msgstr "Fax :"
+
+#. module: purchase_cmc
+#: field:account.invoice,financial_charges:0
+msgid "Financial charges"
+msgstr "Charges financières"
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_order_purchase
+msgid "Force confirm"
+msgstr "Forcer confirmer"
+
+#. module: purchase_cmc
+#: model:res.groups,name:purchase_cmc.group_force_confirm_purchase
+msgid "Force confirm purchase"
+msgstr "Forcer confirmer"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+msgid "Generate picking"
+msgstr "Générer le bon de livraison"
+
+#. module: purchase_cmc
+#: field:purchase.object,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: purchase_cmc
+#: model:ir.model,name:purchase_cmc.model_stock_picking_in
+msgid "Incoming Shipments"
+msgstr "Bons de réception"
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/account_cmc.py:88
+#, python-format
+msgid "Invalid action !"
+msgstr "Action invalide !"
+
+#. module: purchase_cmc
+#: model:ir.model,name:purchase_cmc.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: purchase_cmc
+#: model:ir.model,name:purchase_cmc.model_account_invoice_line
+msgid "Invoice Line"
+msgstr "Lignes de facture"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,number_invoice:0
+msgid "Invoice Number"
+msgstr "Numéro Facture"
+
+#. module: purchase_cmc
+#: help:stock.picking,date_invoice:0
+msgid "Keep empty to use the current date"
+msgstr "Garder vide pour utiliser le date actuele"
+
+#. module: purchase_cmc
+#: field:purchase.object,__last_update:0
+msgid "Last Modified on"
+msgstr "Dernière modification le"
+
+#. module: purchase_cmc
+#: field:purchase.object,write_uid:0
+msgid "Last Updated by"
+msgstr "Dernière modification par"
+
+#. module: purchase_cmc
+#: field:purchase.object,write_date:0
+msgid "Last Updated on"
+msgstr "Dernière modification le"
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_order_purchase
+#: field:purchase.order.line,currency_list_price:0
+msgid "List price"
+msgstr "Prix de liste"
+
+#. module: purchase_cmc
+#: model:purchase.order.line,sale_uom:0
+msgid "Liter(s)"
+msgstr "Littre(s)"
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/account_cmc.py:76
+#, python-format
+msgid "Make sure you have at least an incoming picking type defined"
+msgstr "Assurez-vous d'avoir au moins un type de réception défini"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,marge:0
+msgid "Marge"
+msgstr "Marge"
+
+#. module: purchase_cmc
+#: model:purchase.order.line,sale_uom:0
+msgid "Millier"
+msgstr "Millier"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Net Price"
+msgstr "Prix net"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Net Total :"
+msgstr "Total Net :"
+
+#. module: purchase_cmc
+#: field:purchase.order.line,note:0
+msgid "Note"
+msgstr "Note"
+
+#. module: purchase_cmc
+#: field:purchase.order,date_notice_clearance:0
+msgid "Note notice clearance"
+msgstr "Date de dédouanement"
+
+#. module: purchase_cmc
+#: field:purchase.object,name:0
+#: field:purchase.order,object_ids:0
+msgid "Object"
+msgstr "Object"
+
+#. module: purchase_cmc
+#: field:account.invoice,order_ids:0
+msgid "Order"
+msgstr "Bon de commande"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Order Date"
+msgstr "Date de commande"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+msgid "Orders"
+msgstr "Bon de commande"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Our Order Reference"
+msgstr "Notre Référence de Commande"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+msgid "PU REV (DT)"
+msgstr "PU REV (DT)"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,prix_revient_unitaire:0
+msgid "PU revient DT"
+msgstr "PU revient DT"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,list_price:0
+msgid "PV"
+msgstr "PV"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+msgid "PV (EUR)"
+msgstr "PV (EUR)"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+msgid "Payments"
+msgstr "Règlements"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,stock_move_ids:0
+msgid "Picking Line List"
+msgstr "Mouvements"
+
+#. module: purchase_cmc
+#: model:ir.model,name:purchase_cmc.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: purchase_cmc
+#: field:account.invoice,picking_ids:0
+msgid "Pickings"
+msgstr "Les Bons"
+
+#. module: purchase_cmc
+#: help:account.invoice.line,list_price:0
+#: help:purchase.order.line,currency_list_price:0
+msgid "Precio de venta expresado en la moneda seleccionada."
+msgstr "Prix ​​de vente exprimé dans la devise sélectionnée."
+
+#. module: purchase_cmc
+#: field:account.invoice,procurement_charges:0
+msgid "Procurement charges"
+msgstr "Charges Appro"
+
+#. module: purchase_cmc
+#: model:ir.model,name:purchase_cmc.model_purchase_order
+msgid "Purchase Order"
+msgstr "Bon de commande"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Purchase Order Confirmation Num"
+msgstr "Numéro de confirmation du bon de commande"
+
+#. module: purchase_cmc
+#: model:ir.model,name:purchase_cmc.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "Ligne de commande d'achat"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+msgid "Qte"
+msgstr "Qté"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+#: report:purchase.quotation:0
+msgid "Qty"
+msgstr "Qté"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,quantity_rest_appured:0
+msgid "Quantity rest appured"
+msgstr "Quantité reste à appurée"
+
+#. module: purchase_cmc
+#: field:account.invoice,received:0
+msgid "Received"
+msgstr "Réçu"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+#: report:purchase.quotation:0
+msgid "Reference Supplier"
+msgstr "Réference Fournisseur"
+
+#. module: purchase_cmc
+#: report:purchase.quotation:0
+msgid "Regards,"
+msgstr "Bien à vous,"
+
+#. module: purchase_cmc
+#: report:purchase.quotation:0
+msgid "Request for Quotation :"
+msgstr "Demande de prix :"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Request for Quotation Num"
+msgstr "Demande de prix Num"
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_order_purchase
+#: field:purchase.order.line,sale_currency_symbol:0
+msgid "Sale Currency"
+msgstr "Devise de vente"
+
+#. module: purchase_cmc
+#: field:purchase.order.line,sale_uom:0
+msgid "Sale Unit of Measure"
+msgstr "Unité de vente"
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_order_purchase
+msgid "Sale Unit of Mesure"
+msgstr "Unité de vente"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,state:0
+msgid "Status"
+msgstr "Status"
+
+#. module: purchase_cmc
+#: model:ir.model,name:purchase_cmc.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "TIN :"
+msgstr "M.F :"
+
+#. module: purchase_cmc
+#: report:purchase.quotation:0
+msgid "TVA:"
+msgstr "TVA :"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Taxes :"
+msgstr "Taxes :"
+
+#. module: purchase_cmc
+#: report:purchase.quotation:0
+msgid "Tel.:"
+msgstr "Tél. :"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Tel :"
+msgstr "Tél :"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Total :"
+msgstr "Total :"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+#: view:purchase.order:purchase_cmc.view_order_purchase
+msgid "Unit"
+msgstr "Unité"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Unit Price"
+msgstr "Prix unitaire"
+
+#. module: purchase_cmc
+#: field:purchase.order.line,product_sale_uom:0
+msgid "Unit of Measure"
+msgstr "Unité"
+
+#. module: purchase_cmc
+#: model:purchase.order.line,sale_uom:0
+msgid "Unité(s)"
+msgstr "Unité(s)"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+msgid "Validate"
+msgstr "Valider"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Validated By"
+msgstr "Validée par"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,value_rest_appured:0
+msgid "Value rest appured"
+msgstr "Valeur reste à appurée"
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/purchase_cmc.py:52
+#: code:addons/purchase_cmc/purchase_cmc.py:162
+#, python-format
+msgid "You cannot confirm a purchase order with Invoice Control Method 'Based on incoming shipments' that doesn't contain any stockable item."
+msgstr "Vous ne pouvez pas confirmer une commande d'achat avec la méthode de contrôle de facturation 'En fonction des expéditions entrantes' qui ne contient aucun article en stock.."
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/purchase_cmc.py:46
+#: code:addons/purchase_cmc/purchase_cmc.py:156
+#, python-format
+msgid "You cannot confirm a purchase order without any purchase order line."
+msgstr "Vous ne pouvez pas confirmer une commande d'achat sans une ligne de commande d'achat."
+
+#. module: purchase_cmc
+#: code:addons/purchase_cmc/account_cmc.py:88
+#, python-format
+msgid "You cannot create picking because you not have a warehouse!"
+msgstr "Vous ne pouvez pas créer un bon de réception car vous n'avez pas d'entrepôt!"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+msgid "Your Order Reference"
+msgstr "Votre Référence Commande"
+
+#. module: purchase_cmc
+#: report:purchase.order:0
+#: report:purchase.quotation:0
+msgid "[Reference] Article"
+msgstr "[Référence] Article"
+
+#. module: purchase_cmc
+#: model:res.groups,name:purchase_cmc.group_closed_partial
+msgid "closed partial"
+msgstr "Cloture partielle"
+
+#. module: purchase_cmc
+#: model:ir.actions.report.xml,name:purchase_cmc.report_order_cmc
+msgid "commande (2)"
+msgstr "commande (2)"
+
+#. module: purchase_cmc
+#: field:account.invoice,company_currency_id:0
+msgid "company currency"
+msgstr "Devise société"
+
+#. module: purchase_cmc
+#: model:purchase.order.line,sale_uom:0
+msgid "kg"
+msgstr "kg"
+
+#. module: purchase_cmc
+#: field:purchase.order,exit_picking_done:0
+msgid "partiel"
+msgstr "partielle"
+
+#. module: purchase_cmc
+#: field:account.invoice.line,product_tmpl_id:0
+#: field:purchase.order.line,product_tmpl_id:0
+msgid "product template id"
+msgstr "Article"
+
+#. module: purchase_cmc
+#: view:account.invoice:purchase_cmc.view_account_form1
+#: field:account.invoice,rate:0
+msgid "rate"
+msgstr "Taux"
+
+#. module: purchase_cmc
+#: view:purchase.order:purchase_cmc.view_purchase_order_inherit_filter
+msgid "received partial"
+msgstr "Reçu partiel"
+
+#. module: purchase_cmc
+#: field:account.invoice,transit_charges:0
+msgid "transit charge previsionnel"
+msgstr "Charge de transit"
+

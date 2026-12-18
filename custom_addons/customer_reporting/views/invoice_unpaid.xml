@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>			    
+<template id="invoice_unpaid">
+  <t t-call="report.html_container">
+      <t t-call="customer_reporting.layout_invoice_unpaid">
+       <div class="page">
+	 <style type="text/css">
+            <t t-call="customer_reporting.style"/>
+         </style> 
+	 <br/> <br/> <br/> 
+		<table>
+	          <thead>
+                        <tr>
+                            <th width="10%">DATE</th>
+                            <th width="60%">MOUVEMENT</th>
+                            <th width="10%">DEBIT</th>
+                            <th width="10%">CREDIT</th>
+                            <th width="10%">BALANCE</th>
+			</tr>
+		  </thead>
+		  <tbody>
+              <t t-set="total" t-value="0"/>
+		   <span t-foreach="objects" t-as="o">
+                   <t t-set="total" t-value="total+o.solde_calc"/>
+                        <tr>
+                            <td width="10%"><span t-field="o.date"/></td>
+                            <td width="60%"><span t-field="o.mouvement"/></td>
+                            <td width="10%"><span t-field="o.debit_calc"/></td>
+                            <td width="10%"><span t-field="o.credit"/></td>
+                            <td width="10%"><span t-esc="total"/></td>
+                       </tr>
+                   </span>     
+		       <tr>
+                            <td colspan="2">TOTALS</td>
+                            <td width="10%"><span t-esc="total_debit(user.id, objects)"/></td>
+                            <td width="10%"><span t-esc="total_credit(user.id, objects)"/></td>
+                            <td width="10%" ><span t-esc="total_debit(user.id, objects)-total_credit(user.id, objects)"/></td>
+
+                       </tr>
+                 </tbody>
+		</table>
+
+          <br/>
+          <div style="text-align:left;font-size:100%;">
+          Except error or omission of receipt of your payment,
+          We ask you to pay your balance detailed below as soon as possible.</div><br/><br/>
+          <div style="text-align:left;font-size:100%;">best regard</div><br/><br/>
+          <div style="text-align:right;font-size:100%;">FINANCIAL SERVICE</div>      
+      </div>
+     </t>
+  </t>
+</template>
+</data>
+</openerp>

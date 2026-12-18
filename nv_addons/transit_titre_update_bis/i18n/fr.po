@@ -1,0 +1,300 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* transit_titre_update_bis
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-08 13:10+0000\n"
+"PO-Revision-Date: 2025-07-08 13:10+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: transit_titre_update_bis
+#: model:email.template,body_html:transit_titre_update_bis.titre_mail_template
+msgid "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Please note the cancellation of the following title: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>Number n°</strong>: ${ctx['titre']}</li>\n"
+"						  			<li><strong>Company</strong>: ${ctx['company_name']}</li>\n"
+"						  			<li><strong>Bank</strong>: ${ctx['bank']}</li>\n"
+"						  			<li><strong>Date</strong>: ${ctx['date']}</li>\n"
+"						  			<li><strong>Customer</strong>: ${ctx['partner']}</li>\n"
+"						  			<li><strong>Amount</strong>: ${ctx['amount']} ${ctx['currency']}</li>\n"
+"						  			<li><strong>Reason</strong>: ${ctx['reason']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</table>\n"
+"									\n"
+"					<br/><br/>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+msgstr "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Veuillez noter l'annulation du titre suivant: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tbody><tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>N°</strong>: ${ctx['titre']}</li>\n"
+"						  			<li><strong>Société</strong>: ${ctx['company_name']}</li>\n"
+"						  			<li><strong>Date</strong>: ${ctx['date']}</li>\n"
+"						  			<li><strong>Client</strong>: ${ctx['partner']}</li>\n"
+"						  			<li><strong>Banque</strong>: ${ctx['bank']}</li>\n"
+"						  			<li><strong>Montant</strong>: ${ctx['amount']} ${ctx['currency']}</li>\n"
+"						  			<li><strong>Raison</strong>: ${ctx['reason']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</tbody></table>\n"
+"									\n"
+"					<br><br>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+
+#. module: transit_titre_update_bis
+#: model:email.template,body_html:transit_titre_update_bis.cr_titre_mail_template
+msgid "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Please note the creation of the following title: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>Number n°</strong>: ${ctx['titre']}</li>\n"
+"						  			<li><strong>Company</strong>: ${ctx['company_name']}</li>\n"
+"						  			<li><strong>Bank</strong>: ${ctx['bank']}</li>\n"
+"						  			<li><strong>Date</strong>: ${ctx['date']}</li>\n"
+"						  			<li><strong>Customer</strong>: ${ctx['partner']}</li>\n"
+"						  			<li><strong>Amount</strong>: ${ctx['amount']} ${ctx['currency']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</table>\n"
+"									\n"
+"					<br/><br/>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+msgstr "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Veuillez noter la création du titre suivant: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>N°</strong>: ${ctx['titre']}</li>\n"
+"						  			<li><strong>Société</strong>: ${ctx['company_name']}</li>\n"
+"						  			<li><strong>Date</strong>: ${ctx['date']}</li>\n"
+"						  			<li><strong>Client</strong>: ${ctx['partner']}</li>\n"
+"						  			<li><strong>Banque</strong>: ${ctx['bank']}</li>\n"
+"						  			<li><strong>Montant</strong>: ${ctx['amount']} ${ctx['currency']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</table>\n"
+"									\n"
+"					<br/><br/>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+
+#. module: transit_titre_update_bis
+#: view:transit.titre.cancel.reason:transit_titre_update_bis.view_titre_cancel_reason
+msgid "Apply"
+msgstr "Appliquer"
+
+#. module: transit_titre_update_bis
+#: view:transit.titre:transit_titre_update_bis.view_transit_titre_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: transit_titre_update_bis
+#: code:addons/transit_titre_update_bis/models/transit_titre.py:42
+#: view:transit.titre.cancel.reason:transit_titre_update_bis.view_titre_cancel_reason
+#, python-format
+msgid "Cancel Titre"
+msgstr "Annuler Titre"
+
+#. module: transit_titre_update_bis
+#: code:addons/transit_titre_update_bis/models/transit_titre.py:60
+#, python-format
+msgid "Cancellation Title sent by email to: %s"
+msgstr "Notification d'annulation de titre envoyé par email à: %s"
+
+#. module: transit_titre_update_bis
+#: view:transit.titre:transit_titre_update_bis.view_transit_titre_filter
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: transit_titre_update_bis
+#: view:transit.titre:transit_titre_update_bis.view_transit_titre_filter
+msgid "Cancelled Transit titre"
+msgstr "Titre Annulé"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: transit_titre_update_bis
+#: view:transit.titre:transit_titre_update_bis.view_transit_titre_form
+msgid "Invoices"
+msgstr "Factures"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: transit_titre_update_bis
+#: view:transit.titre:transit_titre_update_bis.view_transit_titre_form
+msgid "Old Allocations"
+msgstr "Anciennes affectations"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre,origin:0
+msgid "Origins"
+msgstr "Origines"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre,reason:0
+#: field:transit.titre.cancel.reason,reason:0
+msgid "Reason"
+msgstr "Raison"
+
+#. module: transit_titre_update_bis
+#: model:ir.actions.act_window,name:transit_titre_update_bis.action_titre_cancel_reason
+msgid "Save File"
+msgstr "Enregistrer Fichier"
+
+#. module: transit_titre_update_bis
+#: code:addons/transit_titre_update_bis/models/transit_titre.py:82
+#, python-format
+msgid "Title Creation sent by email to: %s"
+msgstr "Notification de création de titre envoyé par email à: %s"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre.cancel.reason,titre_id:0
+msgid "Titre"
+msgstr "Titre"
+
+#. module: transit_titre_update_bis
+#: model:ir.model,name:transit_titre_update_bis.model_transit_titre
+msgid "Transit titre"
+msgstr "Titre Transit"
+
+#. module: transit_titre_update_bis
+#: field:transit.titre,is_region:0
+msgid "With State"
+msgstr "Par Région"
+
+#. module: transit_titre_update_bis
+#: model:email.template,subject:transit_titre_update_bis.titre_mail_template
+msgid "[Odoo ${ctx['company_name']}] Annulation Titre ${ctx['titre']}"
+msgstr "[Odoo ${ctx['company_name']}] Annulation Titre ${ctx['titre']}"
+
+#. module: transit_titre_update_bis
+#: model:email.template,subject:transit_titre_update_bis.cr_titre_mail_template
+msgid "[Odoo ${ctx['company_name']}] Creation Titre ${ctx['titre']}"
+msgstr "[Odoo ${ctx['company_name']}] Création Titre ${ctx['titre']}"
+
+#. module: transit_titre_update_bis
+#: view:transit.titre:transit_titre_update_bis.transit_titre_tree_view
+#: view:transit.titre:transit_titre_update_bis.view_transit_titre_form
+msgid "false"
+msgstr "false"
+

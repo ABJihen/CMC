@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+    
+    	<record id="transform_image" model="res.groups">
+	    	<field name="name">TRANSFORMER ARTICLES PHOTOS</field>
+	   		<field name="category_id" ref="base.module_category_administration"/>
+		</record>
+
+      <!-- product sale lower wizard  -->
+         <record id="image_transform_wizard_view" model="ir.ui.view">
+            <field name="name">image.transform.wizard.view</field>
+	        <field name="model">image.transform.wizard</field>
+            <field name="arch" type="xml">
+                <form>
+                    <group>
+                        <group>
+                        	<field name="class_id" domain="[('classe', '=', True)]"/>
+                        	<field name="categ_id" domain="[('classe', '=', False)]"/>
+                        </group>
+                        
+                    </group>
+                    <footer>
+                        <button name="transform" confirm="Are you sure you want to synchronize this Product ?" string="Transform" type="object"  class="oe_highlight" />
+                        ou
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+         </record>
+        <act_window name="Articles"
+            res_model="image.transform.wizard"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="image_transform_wizard_act_window"/>
+
+
+        <menuitem action="image_transform_wizard_act_window" id="menu_action_image_transform_wizard" name="Transformer Articles Photos"
+                  sequence="1" parent="base.menu_config" groups="product_image_to_filestore.transform_image"/>
+       
+    </data>
+</openerp>

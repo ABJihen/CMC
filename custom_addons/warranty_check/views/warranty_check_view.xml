@@ -1,0 +1,100 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+<!-- Warranty Check -->
+        <record model="ir.ui.view" id="view_warranty_check_form">
+            <field name="name">Warranty Check</field>
+            <field name="model">warranty.check</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	        <form string="Warranty Check" version="8.0">
+                <header>
+                    <button name="action_validate" string="Validate" type="object" class="oe_highlight" attrs="{'invisible':[('state', '!=', 'draft')]}"/>
+                    <button name="action_return" string="Return" type="object" class="oe_highlight" attrs="{'invisible':[('state', '!=', 'validated')]}"/>
+                    <button name="action_transfers" string="Transfer" type="object" class="oe_highlight" attrs="{'invisible':[('state', 'in', ('draft','transfers'))]}"/>
+
+                    <field name="state" widget="statusbar" clickabe="True" statusbar_visible="draft,validated,returned,transfers"/>
+                </header>
+                <sheet>
+                    <group>
+
+                       <group>
+                           <field name="partner_id"/>
+                           <field name="name_of_guarantor"/>
+                           <field name="check_number"/>
+                           <field name="bank_id"/>
+                       </group>
+                        <group>
+                            <field name="check_amount"/>
+                            <field name="currency_id"/>
+                            <field name="cc_check_amount"/>
+                            <field name="date_due"/>
+                        </group>
+                    </group>
+
+                        <group>
+                            <field name="observation"/>
+                        </group>
+		        </sheet>
+                <div class="oe_chatter">
+                      <field name="message_follower_ids" widget="mail_followers"/>
+                      <field name="message_ids" widget="mail_thread"/>
+                </div>
+               </form>
+            </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_warranty_check_tree">
+            <field name="name">Warranty Check</field>
+            <field name="model">warranty.check</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="Warranty Check">
+                   <field name="partner_id"/>
+                    <field name="name_of_guarantor"/>
+                    <field name="check_number"/>
+                    <field name="bank_id"/>
+                    <field name="check_amount"/>
+                    <field name="currency_id"/>
+                    <field name="cc_check_amount" sum="Total"/>
+                    <field name="date_due"/>
+                    <field name="observation"/>
+                    <field name="state"/>
+                </tree>
+            </field>
+    </record>
+
+    <record id="action_warranty_check" model="ir.actions.act_window">
+        <field name="name">Warranty Check</field>
+        <field name="res_model">warranty.check</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree,form</field>
+
+    </record>
+
+	<record id="view_warranty_check_filter" model="ir.ui.view">
+	<field name="name">warranty.check.filter</field>
+	<field name="model">warranty.check</field>
+	<field name="arch" type="xml">
+	<search string="Search Warranty Check">
+	        <field name="check_number" filter_domain="['|', ('check_number','ilike',self), ('partner_id','ilike',self)]" string="Warranty Check"/>
+	        <separator/>
+            <filter name="draft" string="Draft" domain="[('state','=','draft')]" icon="terp-document-new" help="Draft Warranty Check"/>
+            <filter name="validated" string="Validated" domain="[('state','=','validated')]" icon="terp-camera_test" help="Validated Warranty Check"/>
+            <filter name="transfers" string="Transfers" domain="[('state','=','transfers')]" icon="terp-camera_test" help="transfers Warranty Check"/>
+
+        <group expand="0" string="Group By...">
+                   <filter string="Status" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'state'}"/>
+                   <filter string="Partner" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'partner_id'}"/>
+            </group>
+	</search>
+	</field>
+	</record>
+
+    <menuitem id="menu_warranty_check" name="Warranty Check"
+        parent="account.menu_finance_bank_and_cash" groups="group_warranty_check"
+        action="action_warranty_check" sequence="9"/>
+
+
+</data>
+</openerp>

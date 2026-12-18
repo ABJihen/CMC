@@ -1,0 +1,457 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* credit_letter
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-08-09 08:41+0000\n"
+"PO-Revision-Date: 2016-08-09 08:41+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: credit_letter
+#: code:addons/credit_letter/credit_letter.py:159
+#, python-format
+msgid " ERROR The amount ENDO is ZERO!"
+msgstr "Le Montant ENDO est égale à zéro!"
+
+#. module: credit_letter
+#: field:credit.letter,journal_id:0
+msgid "Account Journal"
+msgstr "Account Journal"
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,invoice_id:0
+msgid "Account invoice"
+msgstr "Account invoice"
+
+#. module: credit_letter
+#: field:credit.letter,amount_currency:0
+msgid "Amount Currency"
+msgstr "Mt avis bancaire"
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,amount_allocated:0
+msgid "Amount allocated"
+msgstr "Montant alloué"
+
+#. module: credit_letter
+#: field:credit.letter,partner_bank_name:0
+msgid "Bank Num"
+msgstr "Bank Num"
+
+#. module: credit_letter
+#: field:credit.letter,beneficiary_bank:0
+msgid "Beneficery bank"
+msgstr "Banque Bénéficiare"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+#: selection:credit.letter,state:0
+msgid "Cancel"
+msgstr "annuler"
+
+#. module: credit_letter
+#: field:credit.letter,company_id:0
+msgid "Company"
+msgstr "Company"
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,cc_amount_total:0
+msgid "Company Cur. Total"
+msgstr "Company Cur. Total"
+
+#. module: credit_letter
+#: field:credit.letter,create_uid:0
+#: field:invoice.credit.letter.rel,create_uid:0
+msgid "Created by"
+msgstr "Creér par"
+
+#. module: credit_letter
+#: field:credit.letter,create_date:0
+#: field:invoice.credit.letter.rel,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.repot_credit_letter_tree_view
+#: view:credit.letter:credit_letter.view_credit_letter_form
+#: model:ir.actions.act_window,name:credit_letter.action_report_credit_letter
+#: model:ir.ui.menu,name:credit_letter.menu_report_credit_letter_supplier
+#: model:res.groups,name:credit_letter.group_credit_letter_cmc
+msgid "Credit Letter"
+msgstr "Lettre de crédit"
+
+#. module: credit_letter
+#: field:credit.letter,reference:0
+msgid "Credit Letter Number"
+msgstr "Numéro Lettre Credit"
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,credit_letter_id:0
+#: model:ir.ui.menu,name:credit_letter.menu_report_credit_letter
+msgid "Credit letter"
+msgstr "Lettre de crédit"
+
+#. module: credit_letter
+#: field:account.invoice,credit_rel_ids:0
+msgid "Credit rel ids"
+msgstr "Credit rel ids"
+
+#. module: credit_letter
+#: field:credit.letter,currency_id:0
+#: field:invoice.credit.letter.rel,currency_id:0
+msgid "Currency"
+msgstr "Devise"
+
+#. module: credit_letter
+#: field:credit.letter,endo_date:0
+msgid "Date ENDO"
+msgstr "Date ENDO"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.credit_letter_filter
+msgid "Date Emission"
+msgstr "Emission"
+
+#. module: credit_letter
+#: field:credit.letter,date_return_approved:0
+msgid "Date Return Appoved"
+msgstr "Date Retour Appobation"
+
+#. module: credit_letter
+#: field:credit.letter,date_return_approved_endo:0
+msgid "Date Return Approved ENDO"
+msgstr "Date Retour Appobation"
+
+#. module: credit_letter
+#: field:credit.letter,date_sent_approved:0
+msgid "Date Sent Appoved"
+msgstr "Date Envoie Approbation"
+
+#. module: credit_letter
+#: field:credit.letter,date_sent_approved_endo:0
+msgid "Date Sent Appoved ENDO"
+msgstr "Date Envoie Approbation"
+
+#. module: credit_letter
+#: field:credit.letter,emission_date:0
+msgid "Date emission"
+msgstr "Emission"
+
+#. module: credit_letter
+#: field:credit.letter,date_limit_expedition:0
+msgid "Date limit expedition"
+msgstr "Date Limite Expédition"
+
+#. module: credit_letter
+#: help:credit.letter,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: credit_letter
+#: field:credit.letter,date_reserve:0
+msgid "Date reseve"
+msgstr "Date levée de réserve"
+
+#. module: credit_letter
+#: field:credit.letter,display_name:0
+#: field:invoice.credit.letter.rel,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: credit_letter
+#: selection:credit.letter,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+msgid "ENDO"
+msgstr "ENDO"
+
+#. module: credit_letter
+#: model:ir.model,name:credit_letter.model_credit_letter
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.credit_letter_filter
+msgid "Extended Filters..."
+msgstr "Extended Filters..."
+
+#. module: credit_letter
+#: field:credit.letter,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.credit_letter_filter
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: credit_letter
+#: help:credit.letter,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: credit_letter
+#: field:credit.letter,id:0
+#: field:invoice.credit.letter.rel,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: credit_letter
+#: help:credit.letter,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: credit_letter
+#: field:credit.letter,intermediate_bank:0
+msgid "Intermediate bank"
+msgstr "Banque Intermediare"
+
+#. module: credit_letter
+#: model:ir.model,name:credit_letter.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: credit_letter
+#: help:invoice.credit.letter.rel,cc_amount_total:0
+msgid "Invoice total amount in the company currency (useful when invoice currency is different from company currency)."
+msgstr "Invoice total amount in the company currency (useful when invoice currency is different from company currency)."
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+msgid "Invoices Supplier"
+msgstr "Facture Frns"
+
+#. module: credit_letter
+#: field:credit.letter,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: credit_letter
+#: field:credit.letter,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: credit_letter
+#: field:credit.letter,__last_update:0
+#: field:invoice.credit.letter.rel,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: credit_letter
+#: field:credit.letter,write_uid:0
+#: field:invoice.credit.letter.rel,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: credit_letter
+#: field:credit.letter,write_date:0
+#: field:invoice.credit.letter.rel,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: credit_letter
+#: field:credit.letter,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: credit_letter
+#: help:credit.letter,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+#: field:credit.letter,object_lc:0
+msgid "Object"
+msgstr "Objet de la lettre de crédit"
+
+#. module: credit_letter
+#: field:credit.letter,object_editable:0
+msgid "Object Editable"
+msgstr "Object Modification"
+
+#. module: credit_letter
+#: field:credit.letter,partner_bank_id:0
+msgid "Partner bank id"
+msgstr "Banque"
+
+#. module: credit_letter
+#: field:credit.letter,port_destination:0
+msgid "Port Destination"
+msgstr "Port Déstination"
+
+#. module: credit_letter
+#: field:credit.letter,port_export:0
+msgid "Port Export"
+msgstr "Port Expédition"
+
+#. module: credit_letter
+#: field:credit.letter,receipt_bank_date:0
+msgid "Receipt bank Date"
+msgstr "Date Swift"
+
+#. module: credit_letter
+#: field:credit.letter,ref_lc_bank:0
+msgid "Ref Lc Bank"
+msgstr "Ref.Lc Bank"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+#: field:credit.letter,reserve:0
+msgid "Reserve"
+msgstr "Levée de reserve"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.credit_letter_filter
+msgid "Search credit letter"
+msgstr "Search credit letter"
+
+#. module: credit_letter
+#: field:credit.letter,state:0
+msgid "Status"
+msgstr "État"
+
+#. module: credit_letter
+#: field:credit.letter,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,partner_id:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,supplier_invoice_number:0
+msgid "Supplier Invoice Number"
+msgstr "N° Facture FRS"
+
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,cc_amount_total:0
+msgid "Compagny currency amount"
+msgstr "Total en devise société"
+
+#. module: credit_letter
+#: field:credit.letter,swift_num:0
+msgid "Swift Num"
+msgstr "Numéro Swift"
+
+#. module: credit_letter
+#: help:credit.letter,currency_id:0
+msgid "The currency used to enter statement"
+msgstr "Devise"
+
+#. module: credit_letter
+#: help:invoice.credit.letter.rel,supplier_invoice_number:0
+msgid "The reference of this invoice as provided by the supplier."
+msgstr "N° Facture chez le FRS"
+
+#. module: credit_letter
+#: help:credit.letter,journal_id:0
+msgid "This journal will be created automatically for this bank account when you save the record"
+msgstr "This journal will be created automatically for this bank account when you save the record"
+
+#. module: credit_letter
+#: field:invoice.credit.letter.rel,amount_total:0
+msgid "Total"
+msgstr "Total"
+
+#. module: credit_letter
+#: field:credit.letter,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: credit_letter
+#: field:credit.letter,user_id:0
+msgid "User id"
+msgstr "User id"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+#: selection:credit.letter,state:0
+msgid "Validate"
+msgstr "réaliser"
+
+#. module: credit_letter
+#: field:credit.letter,validate_date:0
+msgid "Validate Date"
+msgstr "Validité"
+
+#. module: credit_letter
+#: code:addons/credit_letter/credit_letter.py:159
+#, python-format
+msgid "Warning !"
+msgstr "Warning !"
+
+#. module: credit_letter
+#: field:credit.letter,amount_open:0
+msgid "amount"
+msgstr "Montant"
+
+#. module: credit_letter
+#: field:credit.letter,affectation:0
+msgid "amount affectation"
+msgstr "Affectation"
+
+#. module: credit_letter
+#: field:credit.letter,amount_open_currency:0
+msgid "amount currency"
+msgstr "Montant d'ouverture en devise"
+
+#. module: credit_letter
+#: field:credit.letter,amount_reserve:0
+msgid "amount reserve"
+msgstr "Montant de réserve"
+
+#. module: credit_letter
+#: field:credit.letter,amount_endo:0
+msgid "amount_endo"
+msgstr "Montant ENDO"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+msgid "amount_open"
+msgstr "Montant d'ouverture en dinars"
+
+#. module: credit_letter
+#: field:credit.letter,company_currency_id:0
+msgid "company currency"
+msgstr "Devise société"
+
+#. module: credit_letter
+#: field:credit.letter,editable:0
+msgid "editable"
+msgstr "Modifiée"
+
+#. module: credit_letter
+#: view:credit.letter:credit_letter.view_credit_letter_form
+msgid "ident invoice"
+msgstr "N° Facture"
+
+#. module: credit_letter
+#: field:credit.letter,purchase_order:0
+msgid "purchase_order"
+msgstr "Identification de l'achat"
+
+#. module: credit_letter
+#: field:credit.letter,invoice_rel_ids:0
+msgid "sales mans"
+msgstr "sales mans"
+
+#. module: credit_letter
+#: field:credit.letter,supplier:0
+msgid "supplier"
+msgstr "Fournisseur"
+

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style_invoice_mail">  
+			table.mystyle{
+                                border-radius:14px;   
+                                border:0px; 
+                                font-size:90%;
+                                }
+                        td{
+                                border-collapse:collapse;  
+                                border-right:1px solid #08298A;
+				padding:5px;
+                                }
+                        th{
+                                border-collapse:collapse;                               
+                                border-right:1px solid #08298A;                          
+                                border-bottom:1px solid #08298A;
+                                } 
+</template>
+<template id="report_accountmailrefund">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report_qweb_invoice_mail.layout_invoice_mail">
+       <div class="page">
+	   <style type="text/css">
+             <t t-call="report_qweb_invoice_mail.style_invoice_mail"/>
+	   </style>
+	   <t t-set="i" t-value="0"/>
+	   <div style="border-radius:12px; border:1px solid #08298A; padding-left:5px">
+		<table width="100%" heigth="100%" class="mystyle">
+                        <thead>
+                            <tr >
+
+                                <th width="17%" ><font color="#08298A"><b>RÉFÉRENCE</b></font></th>
+                                <th width="44%"><font color="#08298A"><b>DÉSIGNATION</b></font></th>
+                                <th width="10%"><font color="#08298A"><b>QTY</b></font></th>
+                                <th width="10%"><font color="#08298A"><b>PU H.T</b></font></th>
+                                <th colspan="2"><font color="#08298A"><b>PRICE TOTAL</b></font></th>
+                                <th width="7%" style="border-right:0px"><font color="#08298A"><b>DISCOUNT</b></font></th>
+                            </tr>
+                        </thead>
+                      <tbody>
+                  <span t-if="o.partner_id.resident=='R'">
+                     <tr>
+                        <td  width="17%"></td>
+                        <td  width="44%"></td>
+                        <td width="10%"></td>
+                        <td width="10%"></td>
+                        <td width="6%" style="text-align:center;font-size:80%;border-right:0px">EUROS</td>
+                        <td width="6%" style="text-align:center;font-size:80%;">DINARS</td>
+                        <td width="7%" style="border-right:0px"></td>
+                    </tr>
+		  </span>
+
+			<span t-foreach="o.invoice_line" t-as="move_lines">
+			   <tr>
+			            <td>****</td>
+				    <td><span t-field="move_lines.name"/></td>
+				    <span t-if="(o.type=='out_invoice')">
+				    <td style="text-align:center"><span t-esc="decimal(move_lines.quantity)"/></td>
+				    </span>
+				    <span t-if="(o.type=='out_refund')">
+				    <td style="text-align:center"><span t-esc="decimal(move_lines.quantity)* -1"/></td>
+				    </span>
+				    <td style="text-align:center"><span t-esc="formatLang(move_lines.price_unit)"/></td>
+                                    <span t-if="(o.type=='out_invoice')">
+                                        <span t-if="o.partner_id.resident=='R'">
+                                            <td width="6%" style="text-align:center; font-size:80%; border-right:0px;"><span t-esc="formatLang(move_lines.price_unit * move_lines.quantity, digits=2)"/></td>
+                                            <td width="6%" style="text-align:center; font-size:80%;"><span t-esc="formatLang(sub_amount_currency(o.id, move_lines.price_unit , move_lines.quantity), digits=3)"/></td>
+                                       </span>
+					<span t-if="o.partner_id.resident!='R'">
+                                            <td  colspan="2" style="text-align:center;"><span t-esc="formatLang(move_lines.price_unit * move_lines.quantity, digits=2)"/></td>
+                                        </span>
+                                   </span>
+				  <span t-if="(o.type=='out_refund')">
+                                       <span t-if="o.partner_id.resident=='R'">
+                                            <td  width="6%" style="text-align:center; font-size:80%; border-right:0px;"><span t-esc="formatLang(-1* move_lines.price_unit * move_lines.quantity, digits=2)"/></td>
+                                            <td  width="6%" style="text-align:center; font-size:80%;"><span t-esc="formatLang(-1* sub_amount_currency(o.id, move_lines.price_unit , move_lines.quantity), digits=3)"/></td>
+                                       </span>
+					<span t-if="o.partner_id.resident!='R'">  
+                                            <td  colspan="2" style="text-align:center; "><span t-esc="formatLang(-1* move_lines.price_unit * move_lines.quantity, digits=2)"/></td>
+                                       </span>
+                                    </span>
+
+				    <span t-if="(move_lines.discount) > 0.0">
+				    <td style="border-right:0px;text-align:center;"><span t-esc="formatLang(move_lines.discount)"/>%</td>
+				    </span>
+				    <span t-if="not (move_lines.discount > 0.0)">
+                                    <td style="border-right:0px"></td>
+			           </span> 
+				<t t-set="i" t-value="i+1"/>   
+                            </tr>
+		       </span>
+		    
+			<tr><td ><br/><br/></td>
+                             <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td colspan="2"><br/><br/></td>
+                            <td style="border-right:0px"><br/><br/></td>
+                        </tr>
+			
+                <span t-foreach="remise(o.id)" t-as="re">
+                        <tr> 
+                            <td ></td>
+                            <td >DISCOUNT= <span t-esc="formatLang(re[0])"/>%
+                            <span t-if="(o.type=='out_invoice')"> BASE= <span t-esc="formatLang(re[1])"/></span>			    
+                            <span t-if="(o.type=='out_refund')"> BASE= <span t-esc="formatLang(-1 * re[1])"/></span>
+                            </td>
+                            <td ></td>
+                            <td ></td>
+                            <td colspan="2" style="text-align:center;">
+                             <span t-if="(o.type=='out_invoice')">
+			    <span t-esc="formatLang(-1* (re[1]) *(re[0]) / 100)"/>
+			  </span>
+			  <span t-if="(o.type=='out_refund')">
+			    <span t-esc="formatLang((re[1]) *(re[0]) / 100)"/>
+			  </span>
+                            </td>   
+                            <td style="border-right:0px"></td>
+			</tr>
+                 </span>
+		  
+                   <tr>
+                     <td  ></td>
+                     <td >GROSS WEIGHT= <span t-if="(o.poids_brut>0)">
+                                                   <span t-field="o.poids_brut"/>                                              
+						</span>
+						<span t-if="not (o.poids_brut>0)">
+                                                   <span t-field="o.poids_brut_calculated"/>
+                                               </span> Kg   PARCEL NUMBER= 
+                                                <span t-if="(o.nb_colis>0)">
+                                                     <span t-field="o.nb_colis"/>
+                                                </span>
+						<span t-if="not(o.nb_colis>0)">
+                                                     <span t-field="o.nb_colis_calculated"/>
+                                               </span></td>
+			    <td></td>
+                            <td></td>
+                            <td colspan="2" > </td>
+                            <td style="border-right:0px"></td>
+                    </tr>
+		  <span t-foreach="xrange(10 - i)" t-as="j">
+                     <tr>
+                            <td><br/></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td colspan="2">  </td>
+                            <td style="border-right:0px"></td>
+                    </tr> 
+                  </span>
+		 </tbody>
+                </table>
+	   </div>
+       </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

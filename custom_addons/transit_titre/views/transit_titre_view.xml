@@ -1,0 +1,148 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+    <!-- Transit titre -->
+
+        <record model="ir.ui.view" id="view_transit_titre_form">
+            <field name="name">Transit titre</field>
+            <field name="model">transit.titre</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	        <form string="Transit titre" version="8.0">
+                <header>
+                    <button name="action_select_invoice" string="Select Invoice" type="object" class="oe_highlight" attrs="{'invisible':[('state', '!=', 'draft')]}"/>
+                    <button name="action_validate" string="Validate" type="object" class="oe_highlight" attrs="{'invisible':[('state', '!=', 'draft')]}"/>
+                    <field name="state" widget="statusbar" clickabe="True" statusbar_visible="draft,validated"/>
+                </header>
+                <sheet>
+                    <group>
+
+                        <group>
+                           <field name="name"/>
+                           <field name="bank_domicilation_id" attrs="{'required':[('resident', '=', 'N')]}"/>
+                           <field name="domicilation_date" attrs="{'required':[('resident', '=', 'N')]}"/>
+                           <field name="validity_date" attrs="{'required':[('resident', '=', 'N')]}"/>
+                        </group>
+                        <group>
+                            <field name="amount"/>
+                            <field name="currency_id"/>
+                            <field name="amount_used"/>
+                        </group>
+                        <group>
+							<field name="partner_id"/>                            
+                            <field name="resident"/>
+							<field name="state_id"/>
+                            <field name="amount_rest"/>
+                        </group>
+                        <group>
+                            <field name="type_declaration"/>
+                            <field name="date_invoice_from"/>
+                            <field name="date_invoice_to"/>
+                            <field name="invoice_without_BL"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Invoices">
+                            <field name="invoices_ids" options="{'reload_on_button': true}">
+                                <tree string="Invoices" create="false" delete="false">
+                                    <field name="date_invoice"/>
+                                    <field name="number"/>
+                                    <field name="partner_id"/>
+                                    <field name="total" sum="Amount"/>
+                                    <field name="cc_total" sum="Amount"/>
+                                    <field name="residual" sum="Amount"/>
+                                    <field name="state"/>
+                                    <button name="disable" type="object" icon="gtk-cancel"/>
+                                 </tree>
+                            </field>
+                        </page>
+                    </notebook>
+		        </sheet>
+                <div class="oe_chatter">
+                      <field name="message_follower_ids" widget="mail_followers"/>
+                      <field name="message_ids" widget="mail_thread"/>
+                </div>
+               </form>
+            </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_transit_titre_tree">
+            <field name="name">Transit titre</field>
+            <field name="model">transit.titre</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="Transit titre">
+                    <field name="name"/>
+                    <field name="domicilation_date"/>
+                    <field name="validity_date"/>
+                    <field name="amount"/>
+                    <field name="currency_id"/>
+                    <field name="amount_used"/>
+                    <field name="amount_rest"/>
+                    <field name="state_id"/>
+                    <field name="date_invoice_from"/>
+                    <field name="date_invoice_to"/>
+                    <field name="type_declaration"/>
+                   <field name="state"/>
+                </tree>
+            </field>
+    </record>
+
+    <record id="action_transit_titre" model="ir.actions.act_window">
+        <field name="name">Transit titre</field>
+        <field name="res_model">transit.titre</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree,form</field>
+
+    </record>
+
+	<record id="view_transit_titre_filter" model="ir.ui.view">
+	<field name="name">transit.titre.filter</field>
+	<field name="model">transit.titre</field>
+	<field name="arch" type="xml">
+	<search string="Search Transit titre">
+	        <field name="name" filter_domain="[('name','=',self)]" string="Transit titre"/>
+	        <separator/>
+            <filter name="draft" string="Draft" domain="[('state','=','draft')]" icon="terp-document-new" help="Draft Transit titre"/>
+            <filter name="validated" string="Validated" domain="[('state','=','validated')]" icon="terp-camera_test" help="Validated Transit titre"/>
+            <group expand="0" string="Group By...">
+                   <filter string="Status" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'state'}"/>
+                   <filter string="State" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'state_id'}"/>
+                   <filter string="Month Titre" context="{'group_by':'domicilation_date:month'}" name="month_titre"/>
+                   <filter string="Month Invoice" context="{'group_by':'date_invoice_from:month'}" name="month_invoice"/>
+            </group>
+	</search>
+	</field>
+	</record>
+
+    <menuitem id="menu_transit_titre" name="Transit titre"   parent="transit_cmc.menu_finance_transit"   groups="group_transit_titre" action="action_transit_titre" sequence="15"/>
+
+
+
+
+    <!--display field transit titre in invoice-->
+
+    <record id="invoice_tree_inherit_titre" model="ir.ui.view">
+            <field name="name">account.invoice.tree</field>
+            <field name="model">account.invoice</field>
+            <field name="inherit_id" ref="account.invoice_tree"/>
+            <field name="arch" type="xml">
+                <field name="state" position="before">
+                    <field name="transit_titre_id"/>
+                </field>
+            </field>
+    </record>
+
+    <!--display field transit titre in paiement voucher-->
+    <record id="inherit_account_voucher_form_titre" model="ir.ui.view">
+            <field name="name">account.voucher</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="account_voucher.view_vendor_receipt_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='line_cr_ids']/tree/field[@name='account_id']" position="before">
+                    <field name="transit_titre_id"/>
+                </xpath>
+            </field>
+    </record>
+</data>
+</openerp>

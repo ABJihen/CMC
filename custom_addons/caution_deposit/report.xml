@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_caution_deposit"
+            model="caution.deposit"
+            string="Demande Caution"
+            report_type="qweb-pdf"
+            name="caution_deposit.report_cautiondeposit"
+            attachment_use="False"
+            file="caution_deposit.report_cautiondeposit"
+        />
+	<report 
+            id="action_report_caution_returned"
+            model="caution.deposit"
+            string="Recap Caution Returned"
+            report_type="qweb-pdf"
+            name="caution_deposit.report_cautionreturned"
+            attachment_use="False"
+            file="caution_deposit.report_cautionreturned"
+         />  
+    </data>
+</openerp>

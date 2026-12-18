@@ -1,0 +1,46 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_reporting_update
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-27 15:44+0000\n"
+"PO-Revision-Date: 2025-10-27 15:44+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_reporting_update
+#: field:order.customer.analysis,appro:0
+msgid "Appro Fields"
+msgstr "Champs Approvisionnement"
+
+#. module: sale_reporting_update
+#: field:order.customer.analysis,categ_id:0
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: sale_reporting_update
+#: code:addons/sale_reporting_update/wizard/sale_reporting.py:132
+#, python-format
+msgid "Follow Reliqaut"
+msgstr "SUIVI DES INSTANCES"
+
+#. module: sale_reporting_update
+#: model:ir.model,name:sale_reporting_update.model_order_customer_analysis
+#: view:stock.move:sale_reporting_update.view_order_customer_analysis_tree1
+#: view:stock.move:sale_reporting_update.view_order_customer_comptoir_analysis_tree1
+msgid "Order Customer Analysis"
+msgstr "Suivi des instances"
+
+#. module: sale_reporting_update
+#: view:stock.move:sale_reporting_update.view_order_customer_analysis_tree1
+#: view:stock.move:sale_reporting_update.view_order_customer_comptoir_analysis_tree1
+msgid "Reste"
+msgstr "Reste"
+

@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_placement,access.placement,model_placement,base.group_user,1,1,1,1 
+access_report_placement,access.report.placement,model_report_placement,base.group_user,1,1,1,1
+access_placement_type,access.placement.type,model_placement_type,base.group_user,1,1,1,1
+access_tmm_code,access.tmm.code,model_tmm_code,base.group_user,1,1,1,1
+access_report_interet_placement,access.report.interet.placement,model_report_interet_placement,base.group_user,1,1,1,1
+access_made_available,access.made.available,model_made_available,base.group_user,1,1,1,1

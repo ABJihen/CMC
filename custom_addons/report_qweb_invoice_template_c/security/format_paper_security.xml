@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data noupdate="0">
+
+   <record id="group_format_report_invoice" model="res.groups">
+        <field name="name">Format Paper Invoice</field>
+        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+   </record>
+</data>
+</openerp>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_technique_file_document">
+     <!--<t t-call="web.external_layout">-->
+    <t t-call="payment_order.layout_file_tech">
+
+    <div class="page">
+        <style type="text/css">
+             <t t-call="payment_order.style"/>
+        </style>
+        <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+        <p class="p_tech_header">(Partie à remplir par l'opérateur)</p>
+        <br/>
+        <table class="table">
+            <tr class="tr_tab">
+                <td class="td_1">
+                    <table class="tab_n3">
+                        <tr><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td></tr>
+                        <tr><td colspan="5" style="width:50px;">numéro(3)</td><td class="td_n3-1"> </td> <td colspan="4" style="width:40px;">Annexe(3)</td></tr>
+                    </table>
+                    <!--<p>numéro (3)     Annexe (3)</p>-->
+                    <br/>
+
+                    <table class="tab_n3_1">
+                        <tr><td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td></tr>
+                        <!--<tr><td colspan="10">Date d'échéance (4)</td></tr>-->
+                    </table>
+                    <p>Date d'échéance (4)</p>
+                    <br/><br/>
+                    <table class="tab_n3_2">
+                        <tr><td class="td_n3"> </td>
+                        </tr>
+                        <!--<tr><td colspan="5" class="td_n3_2">Type bénéficiaire (5)</td></tr>-->
+                    </table>
+                    <p>Type bénéficiaire (5)</p>
+                    <br/>
+                    <table class="tab_n3_3">
+                        <tr><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td>
+                        </tr>
+                    </table>
+                    <p>Code bénéficiaire (5)</p>
+                    <br/>
+                    <table class="tab_n3_4">
+                        <tr><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td>
+                        <td class="td_n3_1"> </td></tr>
+                        <!--<tr><td colspan="3">Code Pays</td></tr>-->
+                    </table>
+                    <p>Code Pays</p>
+                    <br/><br/><br/>
+                    <table class="tab_n3_5">
+                        <tr>
+                            <td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td>
+                        </tr>
+                    </table>
+                    <br/>
+                    <table class="tab_n3_2">
+                        <tr><td><td class="td_n3"> </td></td></tr>
+                    </table>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <p>Code demandeur (5)</p>
+                    <p class="p_vat"><span  t-field="o.company_id.vat"/></p>
+
+                </td>
+                <td>
+                    <table>
+                        <tr>
+                            <td class="td_1_tab_tech">
+                                <p class="p_1_tech">DOSSIER(S) DE REFERENCE(S)(3)</p>
+                                <P class="p_2_tech">...........................................................................................</P>
+                                <p class="p_2_tech">...........................................................................................</p>
+                                <br/>
+                                <br/>
+                                <br/>
+                                <p class="p_1_tech">BENEFICIAIRE</p>
+                                <p class="p_2_tech">Nom &amp; Prénom ou dénomination sociale: <span t-field="o.partner_id"/></p>
+                                <p class="p_2_tech">Nationalité: <span t-field="o.partner_id.country_id"/></p>
+                                <p class="p_2_tech">Adresse: <span t-field="o.partner_id.street"/></p>
+                                <p class="p_2_tech">Pays de destination du transfert: ........................................</p>
+                                <p class="p_1_tech">EXECUTION DE (S) TRANSFERT (S)</p>
+                                <table>
+                                    <tr><td class="td_t_2">Montant (7)</td><td class="td_t_2">Sources des réglements (8)</td><td class="td_t_2">Mode des réglements (9)</td><td class="td_t_2">Libellés Natures d'Opération (10)</td></tr>
+                                    <tr><td class="td_t_2"><span t-field="o.total_amount"/><span 
+t-field="o.currency"/></td><td></td><td></td><td></td></tr>
+                                </table>
+                                <br/>
+                                <br/>
+                                <br/>
+                                <p class="p_2_tech">Nom &amp; Prénom ou dénomination sociale: <span t-field="o.company_id"/></p>
+                                <p class="p_2_tech"><span t-field="o.company_id.street"/> <span t-field="o.company_id.city"/> <span t-field="o.company_id.state_id"/></p>
+                                <br/>
+                                <br/>
+                                <p class="p_footer_tech">Cachet et signature autorisée du demandeur</p>
+                                <br/>
+                                <br/>
+                                <br/>
+
+                            </td>
+
+                        </tr>
+                    </table>
+
+
+                </td>
+
+            </tr>
+            <tr>
+                <td>
+                    <table class="tab_n3_3">
+                        <tr>
+                            <td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td>
+                        </tr>
+                    </table>
+                    <p>Numéro</p>
+                    <br/>
+                    <table class="tab_n3">
+                        <tr>
+                            <td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td>
+                            <td class="td_n3_1"> </td>
+                            <td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td><td class="td_n3"> </td>
+                        </tr>
+                        <tr><td colspan="2">Date</td><td class="td_n3_1"> </td><td class="td_n3_1"> </td><td class="td_n3_1"> </td><td class="td_n3_1"> </td><td class="td_n3_1"> </td><td class="td_n3_1"> </td><td class="td_n3_1"> </td><td class="td_n3_1"> </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <br/>
+                    <br/>
+                    <p class="p_footer_tech">Cachet et signature autorisée de l'intermédiaire agrée</p>
+                </td>
+            </tr>
+
+        </table>
+
+
+
+    </div>
+    </t>
+</template>
+<template id="report_technique_file">
+        <!--<t t-call="report.html_container">-->
+    <t t-call="payment_order.layout_file_tech">
+        <t t-foreach="docs" t-as="o">
+            <t t-call="payment_order.report_technique_file_document"/>
+            <link rel='stylesheet' href="/payment_order/static/src/css/transfer_order.css"/>
+        </t>
+    </t>
+</template>
+
+</data>
+</openerp>

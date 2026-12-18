@@ -1,0 +1,478 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* hr_infraction
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-09-08 13:01+0000\n"
+"PO-Revision-Date: 2016-09-08 13:01+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: hr_infraction
+#: field:hr.infraction.action.wizard,action_type:0
+#: field:hr.infraction.warning,action_id:0
+msgid "Action"
+msgstr "Action"
+
+#. module: hr_infraction
+#: model:ir.model,name:hr_infraction.model_hr_infraction_action
+msgid "Action Based on Infraction"
+msgstr "Action Basée sur Infraction"
+
+#. module: hr_infraction
+#: model:mail.message.subtype,description:hr_infraction.mt_alert_infraction_action
+msgid "Action has been taken"
+msgstr "Des mesures ont été prises"
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+msgid "Action(s)"
+msgstr "Action(s)"
+
+#. module: hr_infraction
+#: selection:hr.infraction,state:0
+msgid "Actioned"
+msgstr "Mesure prise"
+
+#. module: hr_infraction
+#: view:hr.employee:hr_infraction.view_employee_form
+#: field:hr.infraction,action_ids:0
+#: model:ir.actions.act_window,name:hr_infraction.open_hr_infraction_action
+#: model:ir.ui.menu,name:hr_infraction.menu_hr_infraction_action
+msgid "Actions"
+msgstr "Actions"
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+msgid "Actions Taken"
+msgstr "Mesure prise"
+
+#. module: hr_infraction
+#: code:addons/hr_infraction/hr_infraction.py:200
+#, python-format
+msgid "Actions belonging to Infractions not in \"Draft\" state may not be removed."
+msgstr "actions à l'état brouillon ne peuvent pas être supprimé."
+
+#. module: hr_infraction
+#: field:hr.infraction,category_id:0
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: hr_infraction
+#: model:ir.model,name:hr_infraction.model_hr_infraction_action_wizard
+msgid "Choice of Actions for Infraction"
+msgstr "Choisir une action"
+
+#. module: hr_infraction
+#: view:hr.infraction.action.wizard:hr_infraction.hr_infraction_action_wizard_form
+msgid "Choose Action"
+msgstr "Choisir une action"
+
+#. module: hr_infraction
+#: field:hr.infraction.category,code:0
+msgid "Code"
+msgstr "Code"
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+msgid "Confirm"
+msgstr "Confirmer"
+
+#. module: hr_infraction
+#: selection:hr.infraction,state:0
+msgid "Confirmed"
+msgstr "Confirmé"
+
+#. module: hr_infraction
+#: field:hr.infraction,create_uid:0
+#: field:hr.infraction.action,create_uid:0
+#: field:hr.infraction.action.wizard,create_uid:0
+#: field:hr.infraction.category,create_uid:0
+#: field:hr.infraction.warning,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: hr_infraction
+#: field:hr.infraction,create_date:0
+#: field:hr.infraction.action,create_date:0
+#: field:hr.infraction.action.wizard,create_date:0
+#: field:hr.infraction.category,create_date:0
+#: field:hr.infraction.warning,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: hr_infraction
+#: field:hr.infraction,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: hr_infraction
+#: field:hr.infraction.warning,date:0
+msgid "Date Issued"
+msgstr "Date d'émission"
+
+#. module: hr_infraction
+#: help:hr.infraction,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: hr_infraction
+#: view:hr.infraction.action.wizard:hr_infraction.hr_infraction_action_wizard_form
+msgid "Departmental Transfer"
+msgstr "Transfert du département"
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+msgid "Describe the incident here..."
+msgstr "Décrir l'incident ici..."
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+#: field:hr.infraction,memo:0
+msgid "Description"
+msgstr "Description"
+
+#. module: hr_infraction
+#: view:hr.employee:hr_infraction.view_employee_form
+#: field:hr.employee,infraction_action_ids:0
+msgid "Disciplinary Actions"
+msgstr "Actions disciplinaires"
+
+#. module: hr_infraction
+#: view:hr.employee:hr_infraction.view_employee_form
+msgid "Disciplinary Information"
+msgstr "Information disciplinaire"
+
+#. module: hr_infraction
+#: selection:hr.infraction.action,type:0
+#: view:hr.infraction.action.wizard:hr_infraction.hr_infraction_action_wizard_form
+#: selection:hr.infraction.action.wizard,action_type:0
+msgid "Dismissal"
+msgstr "Congediement"
+
+#. module: hr_infraction
+#: field:hr.infraction,display_name:0
+#: field:hr.infraction.action,display_name:0
+#: field:hr.infraction.action.wizard,display_name:0
+#: field:hr.infraction.category,display_name:0
+#: field:hr.infraction.warning,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: hr_infraction
+#: selection:hr.infraction,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: hr_infraction
+#: field:hr.infraction.action.wizard,effective_date:0
+#: field:hr.infraction.action.wizard,xfer_effective_date:0
+msgid "Effective Date"
+msgstr "Date d'éxécution"
+
+#. module: hr_infraction
+#: field:hr.infraction,employee_id:0
+#: field:hr.infraction.action,employee_id:0
+#: field:hr.infraction.warning,employee_id:0
+#: model:ir.model,name:hr_infraction.model_hr_employee
+msgid "Employee"
+msgstr "Employé"
+
+#. module: hr_infraction
+#: model:ir.model,name:hr_infraction.model_hr_infraction_warning
+msgid "Employee Warning"
+msgstr "Avertissement de l'employé"
+
+#. module: hr_infraction
+#: code:addons/hr_infraction/hr_infraction.py:128
+#: code:addons/hr_infraction/hr_infraction.py:199
+#: code:addons/hr_infraction/hr_infraction.py:263
+#, python-format
+msgid "Error"
+msgstr "Erreur"
+
+#. module: hr_infraction
+#: field:hr.infraction,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: hr_infraction
+#: help:hr.infraction,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: hr_infraction
+#: field:hr.infraction,id:0
+#: field:hr.infraction.action,id:0
+#: field:hr.infraction.action.wizard,id:0
+#: field:hr.infraction.category,id:0
+#: field:hr.infraction.warning,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_infraction
+#: help:hr.infraction,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+#: field:hr.infraction.action,infraction_id:0
+#: field:hr.infraction.warning,infraction_id:0
+#: model:ir.model,name:hr_infraction.model_hr_infraction
+msgid "Infraction"
+msgstr "Infraction"
+
+#. module: hr_infraction
+#: model:mail.message.subtype,name:hr_infraction.mt_alert_infraction_action
+msgid "Infraction - Action Taken"
+msgstr "Infraction - Action prise"
+
+#. module: hr_infraction
+#: model:mail.message.subtype,name:hr_infraction.mt_alert_infraction_confirmed
+msgid "Infraction - Confirmed"
+msgstr "Infraction - Confirmé"
+
+#. module: hr_infraction
+#: model:mail.message.subtype,name:hr_infraction.mt_alert_infraction_noaction
+msgid "Infraction - No Action Taken"
+msgstr "Infraction - pas d'action prise"
+
+#. module: hr_infraction
+#: view:hr.infraction.action:hr_infraction.hr_infraction_action_form
+#: model:ir.actions.act_window,name:hr_infraction.action_action_wizard
+msgid "Infraction Action"
+msgstr "Action d'Infraction"
+
+#. module: hr_infraction
+#: view:hr.infraction.action:hr_infraction.hr_infraction_action_tree
+msgid "Infraction Actions"
+msgstr "Actions d'Infraction"
+
+#. module: hr_infraction
+#: view:hr.infraction.category:hr_infraction.hr_infraction_category_tree
+#: model:ir.actions.act_window,name:hr_infraction.open_hr_infraction_category
+#: model:ir.ui.menu,name:hr_infraction.menu_hr_infraction_category
+msgid "Infraction Categories"
+msgstr "Catégories des Infractions "
+
+#. module: hr_infraction
+#: view:hr.infraction.category:hr_infraction.hr_infraction_category_form
+msgid "Infraction Category"
+msgstr "Catégorie d'Infraction"
+
+#. module: hr_infraction
+#: model:ir.model,name:hr_infraction.model_hr_infraction_category
+msgid "Infraction Type"
+msgstr "Type d'Infraction"
+
+#. module: hr_infraction
+#: model:mail.message.subtype,description:hr_infraction.mt_alert_infraction_confirmed
+msgid "Infraction submitted"
+msgstr "infraction soumis"
+
+#. module: hr_infraction
+#: view:hr.employee:hr_infraction.view_employee_form
+#: field:hr.employee,infraction_ids:0
+#: view:hr.infraction:hr_infraction.hr_infraction_tree
+#: model:ir.actions.act_window,name:hr_infraction.open_hr_infraction
+#: model:ir.ui.menu,name:hr_infraction.menu_hr_infraction
+#: model:ir.ui.menu,name:hr_infraction.menu_hr_infraction_root
+msgid "Infractions"
+msgstr "Infractions"
+
+#. module: hr_infraction
+#: code:addons/hr_infraction/hr_infraction.py:129
+#, python-format
+msgid "Infractions that have progressed beyond \"Draft\" state may not be removed."
+msgstr "Infractions that have progressed beyond \"Draft\" state may not be removed."
+
+#. module: hr_infraction
+#: field:hr.infraction,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: hr_infraction
+#: field:hr.infraction,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: hr_infraction
+#: field:hr.infraction,__last_update:0
+#: field:hr.infraction.action,__last_update:0
+#: field:hr.infraction.action.wizard,__last_update:0
+#: field:hr.infraction.category,__last_update:0
+#: field:hr.infraction.warning,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: hr_infraction
+#: field:hr.infraction,write_uid:0
+#: field:hr.infraction.action,write_uid:0
+#: field:hr.infraction.action.wizard,write_uid:0
+#: field:hr.infraction.category,write_uid:0
+#: field:hr.infraction.warning,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: hr_infraction
+#: field:hr.infraction,write_date:0
+#: field:hr.infraction.action,write_date:0
+#: field:hr.infraction.action.wizard,write_date:0
+#: field:hr.infraction.category,write_date:0
+#: field:hr.infraction.warning,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: hr_infraction
+#: field:hr.infraction,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: hr_infraction
+#: help:hr.infraction,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: hr_infraction
+#: field:hr.infraction.category,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: hr_infraction
+#: field:hr.infraction.action.wizard,new_job_id:0
+msgid "New Job"
+msgstr "Nouveau poste"
+
+#. module: hr_infraction
+#: selection:hr.infraction,state:0
+msgid "No Action"
+msgstr "Pas Action"
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+msgid "No Further Action"
+msgstr "Aucune autre action"
+
+#. module: hr_infraction
+#: model:mail.message.subtype,description:hr_infraction.mt_alert_infraction_noaction
+msgid "No further action necessary"
+msgstr "Aucune autre mesure nécessaire"
+
+#. module: hr_infraction
+#: view:hr.infraction.action:hr_infraction.hr_infraction_action_form
+#: field:hr.infraction.action,memo:0
+#: view:hr.infraction.action.wizard:hr_infraction.hr_infraction_action_wizard_form
+#: field:hr.infraction.action.wizard,memo:0
+msgid "Notes"
+msgstr "Notes"
+
+#. module: hr_infraction
+#: view:hr.infraction.action.wizard:hr_infraction.hr_infraction_action_wizard_form
+msgid "Please choose the appropriate action from the list below"
+msgstr "Please choose the appropriate action from the list below"
+
+#. module: hr_infraction
+#: field:hr.infraction,state:0
+msgid "State"
+msgstr "Etat"
+
+#. module: hr_infraction
+#: field:hr.infraction,name:0
+#: field:hr.infraction.warning,name:0
+msgid "Subject"
+msgstr "Sujet"
+
+#. module: hr_infraction
+#: field:hr.infraction,message_summary:0
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: hr_infraction
+#: selection:hr.infraction.action,type:0
+#: selection:hr.infraction.action.wizard,action_type:0
+msgid "Suspension"
+msgstr "Suspension"
+
+#. module: hr_infraction
+#: view:hr.infraction:hr_infraction.hr_infraction_form
+#: view:hr.infraction.action.wizard:hr_infraction.hr_infraction_action_wizard_form
+msgid "Take Action"
+msgstr "Prendre une action"
+
+#. module: hr_infraction
+#: field:hr.infraction.action,transfer_id:0
+#: selection:hr.infraction.action,type:0
+#: selection:hr.infraction.action.wizard,action_type:0
+msgid "Transfer"
+msgstr "Transfert"
+
+#. module: hr_infraction
+#: field:hr.infraction.action,type:0
+#: field:hr.infraction.warning,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: hr_infraction
+#: field:hr.infraction,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: hr_infraction
+#: selection:hr.infraction.warning,type:0
+msgid "Verbal"
+msgstr "Verbal"
+
+#. module: hr_infraction
+#: selection:hr.infraction.action,type:0
+#: selection:hr.infraction.action.wizard,action_type:0
+msgid "Verbal Warning"
+msgstr "Avertissement Verbal"
+
+#. module: hr_infraction
+#: field:hr.infraction.action,warning_id:0
+#: view:hr.infraction.warning:hr_infraction.hr_infraction_warning_form
+msgid "Warning"
+msgstr "Avertissement"
+
+#. module: hr_infraction
+#: view:hr.infraction.warning:hr_infraction.hr_infraction_warning_tree
+#: model:ir.actions.act_window,name:hr_infraction.open_hr_infraction_warning
+#: model:ir.ui.menu,name:hr_infraction.menu_hr_infraction_warning
+msgid "Warnings"
+msgstr "Avertissements"
+
+#. module: hr_infraction
+#: code:addons/hr_infraction/hr_infraction.py:264
+#, python-format
+msgid "Warnings attached to Infractions not in \"Draft\" state may not be removed."
+msgstr "Warnings attached to Infractions not in \"Draft\" state may not be removed."
+
+#. module: hr_infraction
+#: field:hr.infraction,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: hr_infraction
+#: help:hr.infraction,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+
+#. module: hr_infraction
+#: selection:hr.infraction.warning,type:0
+msgid "Written"
+msgstr "Ecrit"
+
+#. module: hr_infraction
+#: selection:hr.infraction.action,type:0
+#: selection:hr.infraction.action.wizard,action_type:0
+msgid "Written Warning"
+msgstr "Avertissement écrit"
+

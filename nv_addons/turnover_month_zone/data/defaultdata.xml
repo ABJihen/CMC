@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+		<record id="type_A" model="turnover.area">
+			<field name="name">TUNIS NORD</field>
+		</record>
+		<record id="type_B" model="turnover.area">
+			<field name="name">CAP BON</field>
+		</record>
+		<record id="type_C" model="turnover.area">
+			<field name="name">CENTRE ET SUD</field>
+		</record>
+		<record id="type_D" model="turnover.area">
+			<field name="name">GAFSA</field>
+		</record>
+		<record id="type_E" model="turnover.area">
+			<field name="name">EXPORT</field>
+		</record>
+		
+		
+		
+		
+		
+		
+		
+
+	</data>
+</openerp>

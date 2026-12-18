@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+
+		<!-- ALL -->
+
+		<record id="report_transit_all_tree_view" model="ir.ui.view">
+			<field name="name">report.transit.all.tree</field>
+			<field name="model">report.transit.all</field>
+			<field name="priority" eval="50" />
+			<field name="arch" type="xml">
+				<tree string="Turnover">
+					<field name="date" />
+					<field name="partner_id" string="Partner" />
+					<field name="resident" />
+					<field name="picking_id" />
+					<field name="invoice_id" />
+					<field name="date_done" />
+					<field name="amount_eur" sum="Total"/>
+					<field name="amount_tnd" sum="Total"/>
+					
+
+				</tree>
+			</field>
+		</record>
+
+		<record id="report_transit_all_calendar_view"
+			model="ir.ui.view">
+			<field name="name">report.transit.all.calendar</field>
+			<field name="model">report.transit.all</field>
+			<field name="arch" type="xml">
+				<calendar string="Test Schedule" date_start="date"
+					date_stop="date" color="partner_id" 
+					mode="month" quick_add="False">
+					<field name="partner_id" />
+					<field name="amount_eur" />
+					
+				</calendar>
+			</field>
+		</record>
+
+		<record id="report_transit_all_act_window"
+			model="ir.actions.act_window">
+			<field name="name">Report</field>
+			<field name="type">ir.actions.act_window</field>
+			<field name="res_model">report.transit.all</field>
+			<field name="view_mode">calendar,tree</field>
+			<field name="view_type">form</field>
+			<field name="view_id" ref="report_transit_all_tree_view" />
+		</record>
+
+
+		<!--menuitem action="report_transit_all_act_window"
+			id="menu_action_transit_report_all" name="Report" sequence="11"
+			parent="transit_cmc.menu_finance_transit"
+			groups="transit_cmc.group_transit_user_cmc" /-->
+			
+			
+			
+		<!-- FIRST -->
+
+		<record id="report_transit_first_tree_view" model="ir.ui.view">
+			<field name="name">report.transit.first.tree</field>
+			<field name="model">report.transit.first</field>
+			<field name="priority" eval="50" />
+			<field name="arch" type="xml">
+				<tree string="Turnover">
+					<field name="date" />
+					<field name="partner_id" string="Partner" />
+					<field name="resident" />
+					<field name="picking_id" />
+					<field name="invoice_id" />
+					<field name="date_done" />
+					<field name="amount_eur" sum="Total"/>
+					<field name="amount_tnd" sum="Total"/>
+					<field name="date_deb" invisible="1"/>
+					<field name="date_fin" invisible="1"/>
+					<button name="print_report" string="Imprimer"  icon="gtk-print" type="object"/>
+
+				</tree>
+			</field>
+		</record>
+
+		<record id="report_transit_first_calendar_view"
+			model="ir.ui.view">
+			<field name="name">report.transit.first.calendar</field>
+			<field name="model">report.transit.first</field>
+			<field name="arch" type="xml">
+				<calendar string="Test Schedule" date_start="date"
+					date_stop="date" color="partner_id" 
+					mode="month" quick_add="False">
+					<field name="partner_id" />					
+					<field name="amount_eur" />
+					
+				</calendar>
+			</field>
+		</record>
+
+		<record id="report_transit_first_act_window"
+			model="ir.actions.act_window">
+			<field name="name">Report</field>
+			<field name="type">ir.actions.act_window</field>
+			<field name="res_model">report.transit.first</field>
+			<field name="view_mode">calendar,tree</field>
+			<field name="view_type">form</field>
+			<field name="view_id" ref="report_transit_first_tree_view" />
+		</record>
+
+	</data>
+</openerp>

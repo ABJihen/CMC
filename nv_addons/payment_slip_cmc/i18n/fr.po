@@ -1,0 +1,51 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* customer_portfolio_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-27 15:54+0000\n"
+"PO-Revision-Date: 2024-12-27 15:54+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Appured Amount (TND)"
+msgstr "Montant Appuré (TND)"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Appured Amount (€)"
+msgstr "Montant Appuré (€)"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "Invoice Amount (€)"
+msgstr "Montant Facture (€)"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+#, python-format
+msgid "Titre"
+msgstr "Titre"
+
+#. module: customer_portfolio_cmc
+#: view:website:customer_portfolio_cmc.report_paymentslip
+msgid "bank"
+msgstr "Banque Domiciliatrice"
+
+
+
+

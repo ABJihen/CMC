@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+
+<!--layout HEADEAR and fOOTER for Invoice Mail -->
+<template id="layout_invoice_mail">
+<t t-name="report_qweb_invoice_mail_stampless.layout_invoice_mail">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="report_qweb_invoice_mail.layout_header_invoice_mail"/> 
+    <t t-raw="0"/> 
+  <t t-call="report_qweb_invoice_mail_stampless.layout_footer_invoice_mail"/> 
+</t>
+</template>
+	    
+
+
+<!--layout FOOTER Invoice Mail-->
+<template id="layout_footer_invoice_mail">
+<t t-name="report_qweb_invoice_mail_stampless.layout_footer_invoice_mail">
+    <div class="footer">
+        <style type="text/css">
+            <t t-call="report_qweb_invoice_mail.style"/>
+        </style>
+  	    <script>
+				  window.onload = function() {
+				      var vars = {};
+				      var x = document.location.search.substring(1).split('&amp;');
+				      for (var i in x) {
+				          var z = x[i].split('=', 2);
+				          vars[z[0]] = unescape(z[1]);
+				      }
+				      //if current page number == last page number
+				      if (vars['page'] != vars['topage']) {
+					document.getElementById('body').innerHTML = "<div><br /><br /><br /><br /><br /><br /><br /></div>";
+				      }
+				  };
+             </script>
+	     <div id="body">       
+<br/>
+		<table width="100%" style="border:0px;"> 
+                                <tr>
+                                    <td width="45%" style="text-align:center;font-size:80%;border:0px;padding:5px">
+				      <div style="border-radius:12px; border:1px solid #08298A;">                                       
+				        <font color="#08298A"><b>DETERMINED THIS BILL TO THE SUM OF :</b></font><br />
+					<br />
+					<span t-esc="o.amount_to_text"/><br/>
+                          <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">
+					        <span t-esc="o.cc_amount_to_text"/>
+                          </span>
+                          <br></br>
+                                         <span t-if="o.payment_term.name">
+                                                    <b>MODE DE REGLEMENT</b>: <span t-field="o.payment_term.name"/>
+                                         </span>                                            
+                                          <span t-if="o.incoterm.code">
+                                                    <b>DELIVERY METHOD</b>: <span t-field="o.incoterm.code"/>
+                                          </span>
+                                         <span t-if="not o.payment_term.name">
+                                                   <br />
+                                         </span>
+                                          <span t-if="not o.incoterm.code">
+                                                   <br />
+                                          </span>
+                                         <span t-if="o.provenance">
+                                               <b>PROVENANCE</b> <span t-field="o.provenance"/>
+					                        </span>
+                                         <span t-if="o.origine">
+                                               <b>ORIGIN</b> <span t-field="o.origine"/>
+                                       </span>
+                                        <span t-if="not o.provenance">
+                                               <br />
+					                    </span>
+                                         <span t-if="not o.origine">
+                                               <br />
+                                       </span>
+				     </div>
+				    </td>
+
+                                    <td width="20%" style="border:0px; text-align:center;"><!--img t-if="get_cachet_img(o)" t-att-src="'data:image/png;base64,%s' % get_cachet_img(o).img" style="align:center;max-height:140px;max-width:140px;"/--></td>
+				    
+                                    <td width="35%" style="padding-left:5px;border:0px;font-size:80%;padding:5px">
+				     <div style="border-radius:12px; border:1px solid #08298A; padding-left:5px;">
+				      <br /><br />
+				      <table width="100%" style="border:0px"> 
+					<tr>
+					  <td width="45%" style="border:0px">TOTAL <span t-field="o.currency_id.name"/> </td>
+					  <td width="55%" style="border:0px;text-align:center;">: <span t-if="(o.type=='out_invoice')"> <span t-esc="formatLang(o.amount_total, digits=2)"/> </span>
+				                            <span t-if="(o.type=='out_refund')"> <span t-esc="formatLang(-1 * o.amount_total, digits=2)"/></span><br /></td>
+					</tr>
+					<tr>
+					   <td width="45%" style="border:0px">
+                           <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">TOTAL DINARS C.</span> </td>
+                        <td width="55%" style="border:0px;text-align:center;"><span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">:</span>
+                            <span t-if="(o.type=='out_invoice')">
+                                <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">
+                                    <span t-esc="formatLang(o.cc_amount_total, digits=3)"/>
+                                </span>
+                            </span>
+                            <span t-if="(o.type=='out_refund')">
+                                <span t-if="o.partner_id.resident=='R' or o.partner_id.show_price_inv_currency">
+                                    <span t-esc="formatLang(-1 * o.cc_amount_total, digits=3)"/>
+                                </span>
+                            </span>
+
+                       </td>
+					</tr>
+				      </table>
+                         <br></br><br></br>
+				             <span t-if="o.payment_term.name">
+					             <br />
+                             </span>
+                         <span t-if="o.incoterm.code">
+                             <br />
+                         </span>
+                         <span t-if="o.provenance">
+                             <br />
+					</span>
+                         <span t-if="o.origine">
+                             <br />
+                         </span>
+				    </div>
+				   </td>                                 
+                                </tr>
+			       </table> 
+                </div>
+		<br />
+                <div style="text-align:center;margin:0;font-size:70%;"><font color= "#08298A">The goods mentioned above remains the property of the <span t-field="company.name"/> until full payment</font></div>
+                <div style="text-align:center;margin:0; "><img t-if="get_mail_footer_img(o)" t-att-src="'data:image/png;base64,%s' % get_mail_footer_img(o).img" style="align:center;max-height:40px;"/></div>
+                <hr style="border:1px solid #08298A;"/>
+                <div style="text-align:center;font-size:70%;">
+		  <font color= "#08298A">
+                <span t-field="company.name"/> SARL IN CAPITAL <span t-field="company.capital"/><br/>
+              All Materials, parts, supplies and needles for the textile and clothing<br/>
+		Tax registration number: <span t-field="company.vat"/> - R.C: <span t-field="company.company_registry"/><br />
+		CD: <span t-field="company.partner_id.customs_code"/> - RIB: <span t-foreach="company.bank_ids" t-as="bank">
+		                                                   <span t-if="bank.footer==True" >
+		                                                      <span t-field="bank.acc_number"/> - <span t-field="bank.bank_name"/> <span t-field="bank.bank.street"/> <span t-field="bank.bank.state"/>
+								   </span>
+								</span>     
+		 </font>
+               </div>
+   </div>      
+</t>
+</template>
+
+</data>
+</openerp> 

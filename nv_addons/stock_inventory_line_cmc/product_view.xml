@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+  <data>
+
+
+      <!-- stock non inventory line -->
+    <record model="ir.ui.view" id="stock_non_inventory_line_view">
+        <field name="name">stock.non.inventory.line.view</field>
+        <field name="model">stock.non.inventory.line</field>
+        <field name="inherit_id" ref="stock_inventory_line.stock_non_inventory_line_view"/>
+        <field name="arch" type="xml">    
+            <field name="loc_rack" position="after" >   
+            <field name="loc_case" />
+            <field name="loc_row" />
+            </field>             
+      	</field>
+      
+    </record>
+
+   
+
+  </data>
+</openerp>

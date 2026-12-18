@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_report_transit_all1,access.report.transit.all1,model_report_transit_all,transit_titre.group_transit_titre,1,0,0,0
+access_report_transit_all2,access.report.transit.all2,model_report_transit_all,transit_cmc.group_transit_user_cmc,1,0,0,0
+access_report_transit_first1,access.report.transit.first1,model_report_transit_first,transit_titre.group_transit_titre,1,0,0,0
+access_report_transit_first2,access.report.transit.first2,model_report_transit_first,transit_cmc.group_transit_user_cmc,1,0,0,0

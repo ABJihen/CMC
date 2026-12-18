@@ -1,0 +1,587 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* caution_deposit
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-07-18 09:29+0000\n"
+"PO-Revision-Date: 2016-07-18 09:29+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "-The beneficiary :"
+msgstr "-Au bénéficiaire :"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "-Amount :"
+msgstr "-Montant :"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "-To ensure :"
+msgstr "-Pour garantir :"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "-Validity :"
+msgstr "-Validité :"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "0.0 not (get_caution_current_year()"
+msgstr "0.0 not (get_caution_current_year()"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "0.0 not (get_caution_pool"
+msgstr "0.0 not (get_caution_pool"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "0.0 not (get_caution_year()"
+msgstr "0.0 not (get_caution_year()"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "0.0 not(get_caution_bank"
+msgstr "0.0 not(get_caution_bank"
+
+#. module: caution_deposit
+#: field:caution.deposit,action:0
+msgid "Action"
+msgstr "Action"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: selection:caution.deposit,state:0
+msgid "Alive"
+msgstr "Vivante"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+msgid "Alive Caution"
+msgstr "Caution Vivante"
+
+#. module: caution_deposit
+#: field:caution.deposit,amount:0
+#: field:caution.deposit.move,amount:0
+msgid "Start Amount"
+msgstr "Valeur Départ"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "Year N-1"
+msgstr "Année N-1"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: field:caution.deposit,bank:0
+msgid "Bank"
+msgstr "Banque"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Bank"
+msgstr "Banque"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: field:caution.deposit,business:0
+msgid "Business"
+msgstr "Affaire"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: selection:caution.deposit,state:0
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+msgid "Cancel Caution"
+msgstr "Caution Annulée"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: model:ir.ui.menu,name:caution_deposit.menu_management_caution
+msgid "Caution"
+msgstr "Caution"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_alive_tree
+#: model:ir.actions.act_window,name:caution_deposit.caution_alive_action
+#: model:ir.ui.menu,name:caution_deposit.menu_caution_alive_deposit
+msgid "Caution Alive"
+msgstr "Caution Vivante"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+msgid "Caution Deposit Moves"
+msgstr "Mouvements du caution"
+
+#. module: caution_deposit
+#: model:ir.actions.act_window,name:caution_deposit.caution_deposit_type_action
+#: model:ir.ui.menu,name:caution_deposit.menu_caution_deposit_type
+msgid "Caution Deposit Rates"
+msgstr "Type du Caution"
+
+#. module: caution_deposit
+#: view:caution.deposit.type:caution_deposit.caution_deposit_type_form
+#: view:caution.deposit.type:caution_deposit.caution_deposit_type_tree
+msgid "Caution Deposit Type"
+msgstr "Type Caution"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: view:caution.deposit:caution_deposit.caution_deposit_tree
+#: model:ir.actions.act_window,name:caution_deposit.caution_deposit_action
+#: model:ir.ui.menu,name:caution_deposit.menu_caution_deposit
+msgid "Caution Deposits"
+msgstr "Depôt du Caution"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_echues_tree
+#: model:ir.actions.act_window,name:caution_deposit.caution_echues_action
+#: model:ir.ui.menu,name:caution_deposit.menu_caution_echues_deposit
+msgid "Caution Echues"
+msgstr "Caution Echues"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_fiscale_tree
+#: model:ir.actions.act_window,name:caution_deposit.caution_fiscale_action
+#: model:ir.ui.menu,name:caution_deposit.menu_caution_fiscale_deposit
+msgid "Caution Fiscale"
+msgstr "Caution Fiscale"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_received_tree
+#: model:ir.actions.act_window,name:caution_deposit.caution_received_action
+#: model:ir.ui.menu,name:caution_deposit.menu_caution_received_deposit
+msgid "Caution Received"
+msgstr "Caution Réçue"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_returned_tree
+#: model:ir.actions.act_window,name:caution_deposit.caution_returned_action
+#: model:ir.ui.menu,name:caution_deposit.menu_caution_returned_deposit
+msgid "Caution Returned"
+msgstr "Caution Restituées"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: selection:caution.deposit,state:0
+msgid "Closed"
+msgstr "Clôturé"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+msgid "Closed Caution"
+msgstr "Caution Clôturée"
+
+#. module: caution_deposit
+#: field:caution.deposit,closed_date:0
+msgid "Closed Date"
+msgstr "Validité"
+
+#. module: caution_deposit
+#: field:caution.deposit.type,code:0
+msgid "Code Caution"
+msgstr "Code Caution"
+
+#. module: caution_deposit
+#: field:caution.deposit,cc_amount:0
+msgid "Company Cur. Total"
+msgstr "Montant Départ TND"
+
+#. module: caution_deposit
+#: field:caution.deposit,secondary_currency_id:0
+msgid "Secondary Currency"
+msgstr "Devise secondaire"
+
+#. module: caution_deposit
+#: field:caution.deposit,amount_secondary_currency:0
+msgid "Amount Secondary Currency"
+msgstr "Montant en devise secondaire"
+
+#. module: caution_deposit
+#: field:caution.deposit,cc_balance:0
+msgid "Amount"
+msgstr "Montant TND"
+
+#. module: caution_deposit
+#: field:caution.deposit,edit:0
+msgid "Edit"
+msgstr "Prolongé"
+
+#. module: caution_deposit
+#: field:caution.deposit,balance:0
+msgid "Balance"
+msgstr "Montant"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Bank account:"
+msgstr "Compte Bancaire:"
+
+#. module: caution_deposit
+#: field:caution.deposit,create_uid:0
+#: field:caution.deposit.move,create_uid:0
+#: field:caution.deposit.type,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: caution_deposit
+#: field:caution.deposit,create_date:0
+#: field:caution.deposit.move,create_date:0
+#: field:caution.deposit.type,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "Accumulated N"
+msgstr "Cummul N"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "Accumulated deposits returned to the month M"
+msgstr "Cumul cautions restituées au mois en cours M"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: field:caution.deposit,customer:0
+msgid "Customer"
+msgstr "Client"
+
+#. module: caution_deposit
+#: field:caution.deposit.move,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: caution_deposit
+#: help:caution.deposit,message_last_post:0
+#: help:caution.deposit.type,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date du dérnier message envoyé"
+
+#. module: caution_deposit
+#: model:ir.actions.report.xml,name:caution_deposit.action_report_caution_deposit
+msgid "Demande Caution"
+msgstr "Demande Caution"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Demand submission caution"
+msgstr "Demande caution de soumission"
+
+#. module: caution_deposit
+#: field:caution.deposit.move,deposit_id:0
+msgid "Deposit"
+msgstr "Deposit"
+
+#. module: caution_deposit
+#: field:caution.deposit,currency_id:0
+msgid "Devise"
+msgstr "Devise"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: selection:caution.deposit,state:0
+msgid "Expired"
+msgstr "Echues"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+msgid "Expired Caution"
+msgstr "Caution Echues"
+
+#. module: caution_deposit
+#: field:caution.deposit,message_follower_ids:0
+#: field:caution.deposit.type,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+msgid "Group By"
+msgstr "Grouper Par"
+
+#. module: caution_deposit
+#: help:caution.deposit,message_summary:0
+#: help:caution.deposit.type,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: caution_deposit
+#: field:caution.deposit,id:0
+#: field:caution.deposit.move,id:0
+#: field:caution.deposit.type,id:0
+#: field:report.caution_deposit.report_cautiondeposit,id:0
+#: field:report.caution_deposit.report_cautionreturned,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: caution_deposit
+#: help:caution.deposit,message_unread:0
+#: help:caution.deposit.type,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: caution_deposit
+#: field:caution.deposit,message_is_follower:0
+#: field:caution.deposit.type,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "THE GENERAL DIRECTION"
+msgstr "LA DIRECTION GENERALE"
+
+#. module: caution_deposit
+#: field:caution.deposit,message_last_post:0
+#: field:caution.deposit.type,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: caution_deposit
+#: field:caution.deposit,write_uid:0
+#: field:caution.deposit.move,write_uid:0
+#: field:caution.deposit.type,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: caution_deposit
+#: field:caution.deposit,write_date:0
+#: field:caution.deposit.move,write_date:0
+#: field:caution.deposit.type,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: caution_deposit
+#: field:caution.deposit,message_ids:0
+#: field:caution.deposit.type,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: caution_deposit
+#: help:caution.deposit,message_ids:0
+#: help:caution.deposit.type,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Gentlemen,"
+msgstr "Messieurs,"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "Month outstanding M"
+msgstr "Mois encours M"
+
+#. module: caution_deposit
+#: field:caution.deposit,move_ids:0
+msgid "Money Moves"
+msgstr "Montant des Mouvements"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+msgid "Moves"
+msgstr "Mouvements"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "Nature caution"
+msgstr "Nature des cautions"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "We release our responsibility for all the consequences arising from this caution."
+msgstr "Nous dégageons votre responsabilité de toutes les conséquences pouvant découler de cette caution."
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Please deliver us a bank guarantee submission under the conditions mentioned hereinafter:"
+msgstr "Nous vous prions de nous délivrer une caution bancaire de soumission dans les conditions ci-aprés mentionnées:"
+
+#. module: caution_deposit
+#: field:caution.deposit,name:0
+msgid "Number"
+msgstr "Numéro"
+
+#. module: caution_deposit
+#: field:caution.deposit,number_business:0
+msgid "Number Business"
+msgstr "N° d'affaire"
+
+#. module: caution_deposit
+#: field:caution.deposit,number_import_folder:0
+msgid "Number Import Folder"
+msgstr "N° Dossier d'import"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Object:"
+msgstr "Objet:"
+
+#. module: caution_deposit
+#: field:caution.deposit,open_date:0
+msgid "Open Date"
+msgstr "Date d'overture"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "POOL"
+msgstr "POOL"
+
+#. module: caution_deposit
+#: field:caution.deposit,partner:0
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: caution_deposit
+#: field:caution.deposit,purchase_order:0
+msgid "Purchase order"
+msgstr "Commande Fournisseur"
+
+#. module: caution_deposit
+#: field:caution.deposit,rate:0
+msgid "Rate"
+msgstr "Tx de change"
+
+#. module: caution_deposit
+#: model:ir.actions.report.xml,name:caution_deposit.action_report_caution_returned
+msgid "Recap Caution Returned"
+msgstr "Recap Caution Restituées"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "Recap Cautions Returned on"
+msgstr "Recap Cautions restituées en"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautionreturned
+msgid "Total cautions"
+msgstr "Total des cautions"
+
+#. module: caution_deposit
+#: field:caution.deposit,receipt_date:0
+msgid "Receipt Date"
+msgstr "Date d'émission"
+
+#. module: caution_deposit
+#: field:caution.deposit,returned_date:0
+msgid "Returned Date"
+msgstr "Date de restitution"
+
+#. module: caution_deposit
+#: field:caution.deposit,hands_raised:0
+msgid "Hands Raised"
+msgstr "Mains levées"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: selection:caution.deposit,state:0
+msgid "Received"
+msgstr "Réçue"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: selection:caution.deposit,state:0
+msgid "Returned"
+msgstr "Restituées"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+msgid "Returned Caution"
+msgstr "Caution Restituées"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+msgid "Search"
+msgstr "Chercher"
+
+#. module: caution_deposit
+#: field:caution.deposit,site:0
+msgid "Site"
+msgstr "Site"
+
+#. module: caution_deposit
+#: field:caution.deposit,state:0
+msgid "State"
+msgstr "Etat"
+
+#. module: caution_deposit
+#: field:caution.deposit,message_summary:0
+#: field:caution.deposit.type,message_summary:0
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_deposit_filter
+#: field:caution.deposit,supplier:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_alive_tree
+#: view:caution.deposit:caution_deposit.caution_deposit_form
+#: view:caution.deposit:caution_deposit.caution_deposit_tree
+#: view:caution.deposit:caution_deposit.caution_echues_tree
+#: view:caution.deposit:caution_deposit.caution_fiscale_tree
+#: view:caution.deposit:caution_deposit.caution_received_tree
+#: view:caution.deposit:caution_deposit.caution_returned_tree
+msgid "Total Amount"
+msgstr "Total Montant"
+
+#. module: caution_deposit
+#: view:caution.deposit:caution_deposit.caution_alive_tree
+#: view:caution.deposit:caution_deposit.caution_deposit_tree
+#: view:caution.deposit:caution_deposit.caution_echues_tree
+#: view:caution.deposit:caution_deposit.caution_fiscale_tree
+#: view:caution.deposit:caution_deposit.caution_received_tree
+#: view:caution.deposit:caution_deposit.caution_returned_tree
+msgid "Total Amount Cur Company"
+msgstr "Total montant TND"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Tunis,"
+msgstr "Tunis, le"
+
+#. module: caution_deposit
+#: field:caution.deposit,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: caution_deposit
+#: field:caution.deposit.type,name:0
+msgid "Type Caution"
+msgstr "Type Caution"
+
+#. module: caution_deposit
+#: field:caution.deposit,message_unread:0
+#: field:caution.deposit.type,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: caution_deposit
+#: view:website:caution_deposit.report_cautiondeposit
+msgid "Please accept, Sir, our best regards."
+msgstr "Veuillez agréer, Messieurs, nos salutations distinguées."
+

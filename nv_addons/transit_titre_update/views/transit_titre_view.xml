@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+    <!-- Transit titre -->
+
+        <record model="ir.ui.view" id="view_transit_titre_form">
+            <field name="name">Transit titre</field>
+            <field name="model">transit.titre</field>
+            <field name="inherit_id" ref="transit_titre.view_transit_titre_form"/>          
+            <field name="arch" type="xml">
+	      		<tree string="Invoices" position="replace">
+                                        
+	                <tree string="Invoices" create="false" delete="false">
+	                    <field name="date_invoice"/>
+	                    <field name="number"/>
+	                    <field name="partner_id"/>
+	                    <field name="total" sum="Amount"/>
+	                    <field name="residual" sum="Amount"/>
+	                    <field name="cc_total" string="Total Facture TND" sum="Amount"/>
+	                    <field name="cc_residual" string="Balance TND" sum="Amount"/>
+	                    <field name="state"/>
+	                    <button name="disable" type="object" icon="gtk-cancel"/>
+	                 </tree>
+                 </tree>           
+            </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_transit_titre_tree">
+            <field name="name">Transit titre</field>
+            <field name="model">transit.titre</field>
+            <field name="inherit_id" ref="transit_titre.view_transit_titre_tree"/>
+            <field name="arch" type="xml">
+                
+                    <field name="validity_date" position="after"> <field name="partner_id"/></field>                                                   
+            </field>
+    </record>
+
+    
+</data>
+</openerp>

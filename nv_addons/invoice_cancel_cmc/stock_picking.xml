@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+	  
+		<record id="view_stock_picking_form" model="ir.ui.view">
+            <field name="name">stock.picking.form</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_form"/>
+            <field name="arch" type="xml">
+				<xpath expr="//field[@name='move_lines']" position="replace">
+                      <field name="move_lines" readonly="1"  context="{'address_in_id': partner_id, 'form_view_ref':'stock.view_move_picking_form', 'tree_view_ref':'stock.view_move_picking_tree', 'default_picking_type_id': picking_type_id,'default_picking_id': active_id}"/>
+
+                </xpath>
+            </field>
+        </record>
+        <record id="view_stock_picking_edit_manager_ form" model="ir.ui.view">
+            <field name="name">stock.picking.form</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="invoice_cancel_cmc.view_stock_picking_form"/>
+            <field name="groups_id"     eval="[(6, 0, [ref('invoice_cancel_cmc.edit_picking_manager')])]" /> 
+            <field name="arch" type="xml">
+            <xpath expr="//field[@name='move_lines']" position="replace">                   
+				 <field name="move_lines" readonly="0" context="{'address_in_id': partner_id, 'form_view_ref':'stock.view_move_picking_form', 'tree_view_ref':'stock.view_move_picking_tree', 'default_picking_type_id': picking_type_id,'default_picking_id': active_id}"/>		
+			</xpath>
+            </field> 
+        </record>
+        <record id="view_stock_picking_edit_form" model="ir.ui.view">
+            <field name="name">stock.picking.form</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="invoice_cancel_cmc.view_stock_picking_form"/>
+            <field name="groups_id"     eval="[(6, 0, [ref('invoice_cancel_cmc.edit_picking')])]" /> 
+            <field name="arch" type="xml">
+            <xpath expr="//field[@name='move_lines']" position="replace">                   
+				 <field name="move_lines" attrs="{'readonly': [('picking_type_code', 'in', ('incoming', 'outgoing'))]}" context="{'address_in_id': partner_id, 'form_view_ref':'stock.view_move_picking_form', 'tree_view_ref':'stock.view_move_picking_tree', 'default_picking_type_id': picking_type_id,'default_picking_id': active_id}"/>		
+			</xpath>
+            </field>
+        </record>
+        
+    </data>
+</openerp>

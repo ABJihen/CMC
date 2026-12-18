@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data noupdate="0">
+        <record model="ir.module.category" id="module_indicators">
+            <field name="name">Indicators</field>
+            <field name="sequence">19</field>
+        </record>
+        <record id="group_indicators_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators</field>
+            <field name="category_id" ref="module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+        <record id="group_indicators_purchase_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators Purchase</field>
+            <field name="category_id" ref="module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+        <record id="group_indicators_sale_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators Sale</field>
+            <field name="category_id" ref="module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+        <record id="group_indicators_commercial_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators Commercial</field>
+            <field name="category_id" ref="module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+        <record id="group_indicators_stock_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators Stock</field>
+            <field name="category_id" ref="module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+        <record id="group_indicators_logistic_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators Logistic</field>
+            <field name="category_id" ref="module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+        <record id="group_indicators_comptable_user_cmc" model="res.groups">
+            <field name="name">Menu Indicators Comptable</field>
+            <field name="category_id" ref="module_indicators"/>
+	        <field name="users" eval="[(4, ref('base.user_root'))]"/>
+        </record>
+</data>
+</openerp>

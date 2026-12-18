@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_fiche_ecart_cmc"
+            model="account.invoice"
+            string="Card Gap"
+            report_type="qweb-pdf"
+            name="report_qweb_purchase_cmc.report_ficheecartcmc"
+            attachment_use="False"
+            file="report_qweb_purchase_cmc.report_ficheecartcmc"
+        />
+        <report 
+            id="action_report_ecart_order_cmc"
+            model="purchase.order"
+            string="Card Gap Order"
+            report_type="qweb-pdf"
+            name="report_qweb_purchase_cmc.report_ecartordercmc"
+            attachment_use="False"
+            file="report_qweb_purchase_cmc.report_ecartordercmc"
+        />        
+        
+        <report 
+            id="action_report_instance_cmc"
+            model="stock.picking"
+            string="Card Balance"
+            report_type="qweb-pdf"
+            name="report_qweb_purchase_cmc.report_instancecmc"
+            attachment_use="False"
+            file="report_qweb_purchase_cmc.report_instancecmc"
+        />  
+    </data>
+</openerp>

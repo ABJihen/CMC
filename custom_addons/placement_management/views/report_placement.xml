@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+    
+       <record id="report_placement_view" model="ir.ui.view">
+            <field name="name">Report Placement</field>
+            <field name="model">report.placement</field>
+            <field name="arch" type="xml">
+             <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="date_from" />
+                        <field name="date_to" />
+                        <field name="partner_id" />
+                        <field name="bank" />
+                        <field name="type_placement" />
+                    </group>
+                    <footer>
+                        <button name="check_report" string="Print" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+           </field>
+        </record>
+        
+       <record id="action_report_placement" model="ir.actions.act_window">
+             <field name="name">Report Placement</field>
+             <field name="res_model">report.placement</field>
+             <field name="type">ir.actions.act_window</field>
+             <field name="view_type">form</field>
+             <field name="view_mode">form</field>
+             <field name="view_id" ref="report_placement_view"/>
+             <field name="context">{}</field>
+             <field name="target">new</field>
+       </record>
+      <menuitem id="menu_report_placement" name="Report Placement" parent="placement_management.menu_report_financing_placement" action="action_report_placement" sequence="17" groups="group_management_placement_cmc" /> 
+       
+          
+      
+       <record id="report_interet_placement_view" model="ir.ui.view">
+            <field name="name">Report Interet Placement</field>
+            <field name="model">report.interet.placement</field>
+            <field name="arch" type="xml">
+             <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="period_id" />
+                        <field name="tmm" />
+                        <field name="type_placement" />
+                        <field name="partner_id" />
+                    </group>
+                    <footer>
+                        <button name="check_report" string="Print" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+           </field>
+        </record>
+        
+       <record id="action_report_interet_placement" model="ir.actions.act_window">
+             <field name="name">Report Interet Placement</field>
+             <field name="res_model">report.interet.placement</field>
+             <field name="type">ir.actions.act_window</field>
+             <field name="view_type">form</field>
+             <field name="view_mode">form</field>
+             <field name="view_id" ref="report_interet_placement_view"/>
+             <field name="context">{}</field>
+             <field name="target">new</field>
+       </record>
+       
+       
+       <menuitem id="menu_report_interet_placement" name="Report Interet Placement" parent="placement_management.menu_report_financing_placement" action="action_report_interet_placement" sequence="19" groups="group_management_placement_cmc"/> 
+       
+       </data>
+</openerp> 
+ 

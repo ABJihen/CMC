@@ -1,0 +1,261 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* hr_transfer
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-09-08 10:28+0000\n"
+"PO-Revision-Date: 2016-09-08 10:28+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: hr_transfer
+#: view:hr.department.transfer:hr_transfer.department_transfer_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: hr_transfer
+#: selection:hr.department.transfer,state:0
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: hr_transfer
+#: view:hr.department.transfer:hr_transfer.department_transfer_form_view
+msgid "Confirm"
+msgstr "Confirmer"
+
+#. module: hr_transfer
+#: selection:hr.department.transfer,state:0
+msgid "Confirmed"
+msgstr "Confirmé"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,create_uid:0
+msgid "Created by"
+msgstr "Crée par"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: hr_transfer
+#: help:hr.department.transfer,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: hr_transfer
+#: model:mail.message.subtype,name:hr_transfer.mt_alert_xfer_done
+msgid "Department Transfer - Completed"
+msgstr "Changement de poste  - Terminé"
+
+#. module: hr_transfer
+#: model:mail.message.subtype,name:hr_transfer.mt_alert_xfer_confirmed
+msgid "Department Transfer - Confirmed"
+msgstr "Changement de poste  - Confirmé"
+
+#. module: hr_transfer
+#: model:mail.message.subtype,name:hr_transfer.mt_alert_xfer_pending
+msgid "Department Transfer - Pending"
+msgstr "Changement de poste  - En attente"
+
+#. module: hr_transfer
+#: view:hr.department.transfer:hr_transfer.department_transfer_form_view
+#: model:ir.model,name:hr_transfer.model_hr_department_transfer
+msgid "Departmental Transfer"
+msgstr "Changement de poste"
+
+#. module: hr_transfer
+#: view:hr.department.transfer:hr_transfer.department_transfer_tree_view
+#: model:ir.actions.act_window,name:hr_transfer.open_hr_department_transfer
+#: model:ir.ui.menu,name:hr_transfer.menu_hr_department_transfer
+msgid "Departmental Transfers"
+msgstr "Changement de poste"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,dst_id:0
+msgid "Destination"
+msgstr "Nouveau poste"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,dst_contract_id:0
+msgid "Destination Contract"
+msgstr "Contrat de destination "
+
+#. module: hr_transfer
+#: field:hr.department.transfer,dst_department_id:0
+msgid "Destination Department"
+msgstr "Département Destination"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: hr_transfer
+#: selection:hr.department.transfer,state:0
+msgid "Done"
+msgstr "Terminé"
+
+#. module: hr_transfer
+#: selection:hr.department.transfer,state:0
+msgid "Draft"
+msgstr "Broullion"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,date:0
+msgid "Effective Date"
+msgstr "Date du transfers "
+
+#. module: hr_transfer
+#: field:hr.department.transfer,employee_id:0
+msgid "Employee"
+msgstr "Employé"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,src_id:0
+msgid "From"
+msgstr "Ancien poste"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,src_contract_id:0
+msgid "From Contract"
+msgstr "Contart source"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,src_department_id:0
+msgid "From Department"
+msgstr "Département source"
+
+#. module: hr_transfer
+#: help:hr.department.transfer,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: hr_transfer
+#: field:hr.department.transfer,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_transfer
+#: help:hr.department.transfer,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: hr_transfer
+#: field:hr.department.transfer,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: hr_transfer
+#: help:hr.department.transfer,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: hr_transfer
+#: selection:hr.department.transfer,state:0
+msgid "Pending"
+msgstr "En attente"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,state:0
+msgid "State"
+msgstr "Etat"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: hr_transfer
+#: code:addons/hr_transfer/hr_transfer.py:157
+#, python-format
+msgid "The contract end date is on or before the effective date of the transfer."
+msgstr "The contract end date is on or before the effective date of the transfer."
+
+#. module: hr_transfer
+#: code:addons/hr_transfer/hr_transfer.py:146
+#, python-format
+msgid "The current state of the contract does not permit changes."
+msgstr "The current state of the contract does not permit changes."
+
+#. module: hr_transfer
+#: view:hr.department.transfer:hr_transfer.department_transfer_form_view
+msgid "Transfer"
+msgstr "Changement"
+
+#. module: hr_transfer
+#: model:mail.message.subtype,description:hr_transfer.mt_alert_xfer_done
+msgid "Transfer complete"
+msgstr "Changement complete"
+
+#. module: hr_transfer
+#: code:addons/hr_transfer/hr_transfer.py:106
+#, python-format
+msgid "Transfer has been initiated. Either cancel the transfer or create another transfer to undo it."
+msgstr "Transfer has been initiated. Either cancel the transfer or create another transfer to undo it."
+
+#. module: hr_transfer
+#: model:mail.message.subtype,description:hr_transfer.mt_alert_xfer_pending
+msgid "Transfer pending effective date"
+msgstr "Changement en attente"
+
+#. module: hr_transfer
+#: model:mail.message.subtype,description:hr_transfer.mt_alert_xfer_confirmed
+msgid "Transfer submitted"
+msgstr "Changement envoyé"
+
+#. module: hr_transfer
+#: code:addons/hr_transfer/hr_transfer.py:105
+#, python-format
+msgid "Unable to Delete Transfer!"
+msgstr "Unable to Delete Transfer!"
+
+#. module: hr_transfer
+#: field:hr.department.transfer,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: hr_transfer
+#: code:addons/hr_transfer/hr_transfer.py:145
+#: code:addons/hr_transfer/hr_transfer.py:156
+#, python-format
+msgid "Warning!"
+msgstr "Warning!"
+

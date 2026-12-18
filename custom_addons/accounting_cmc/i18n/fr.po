@@ -1,0 +1,613 @@
+# Translation of OpenERP Server.
+# This file contains the translation of the following modules:
+#	* accounting_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenERP Server 7.0-20140804-231303\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-11-13 09:39+0000\n"
+"PO-Revision-Date: 2014-11-13 09:39+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: accounting_cmc
+#: field:account.invoice,date_ee:0
+msgid "date VE ou EE"
+msgstr "date VE ou EE"
+
+#. module: accounting_cmc
+#: view:account.invoice:0
+msgid "Pickings"
+msgstr "Les Bons"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Partner's"
+msgstr "partenaire"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Filter By"
+msgstr "Filtrer par"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Au:"
+msgstr "Au:"
+
+#. module: accounting_cmc
+#: model:res.groups,name:accounting_cmc.group_transit_user_cmc
+msgid "Transit User CMC"
+msgstr "Transit User CMC"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "ARRETEE LA PRESENTE FACTURE A LA SOMME DE:"
+msgstr "ARRETEE LA PRESENTE FACTURE A LA SOMME DE:"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Journals"
+msgstr "Journals"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/report/partner_balance.py:306
+#, python-format
+msgid "Receivable and Payable Accounts"
+msgstr "Comptes débiteurs et créditeurs"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/report/partner_balance.py:120
+#, python-format
+msgid "Unknown Partner"
+msgstr "Client inconnu"
+
+#. module: accounting_cmc
+#: view:account.transit:0
+#: field:account.transit,state_id:0
+msgid "Region"
+msgstr "Région"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:69
+#, python-format
+msgid "Cannot find a chart of accounts for this company, you should create one."
+msgstr "Vous ne trouvez pas un plan comptable pour cette société, vous devez créer un."
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:238
+#: code:addons/accounting_cmc/accounting_cmc.py:272
+#: code:addons/accounting_cmc/report/common_report_header.py:92
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_invoice_confirm
+msgid "Confirm the selected invoices"
+msgstr "Confirmer les factures sélectionnées"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "Poids"
+msgstr "Poids"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_bank_statement_line
+msgid "Bank Statement Line"
+msgstr "Ligne de relevé de banque"
+
+#. module: accounting_cmc
+#: field:account.invoice,customs_code:0
+msgid "Customs code"
+msgstr "Code en douane"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/report/partner_balance.py:302
+#, python-format
+msgid "Receivable Accounts"
+msgstr "débiteurs"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "CLIENTS NON RESIDENTS"
+msgstr "CLIENTS NON RESIDENTS"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:68
+#, python-format
+msgid "Configuration Error!"
+msgstr "Erreur de configuration!"
+
+#. module: accounting_cmc
+#: view:account.invoice:0
+msgid "Customer Invoices"
+msgstr "Factures client"
+
+#. module: accounting_cmc
+#: view:account.voucher.cancel:0
+msgid "Cancel Selected Voucher"
+msgstr "Cancel Selected Voucher"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:261
+#, python-format
+msgid "Bad Total!"
+msgstr "Bad Total!"
+
+#. module: accounting_cmc
+#: view:account.voucher.cancel:0
+#: model:ir.actions.act_window,name:accounting_cmc.action_account_voucher_cancel
+msgid "Cancel Voucher"
+msgstr "Cancel Bon"
+
+#. module: accounting_cmc
+#: field:account.invoice,state_id:0
+#: field:account.partner.balance,state_id:0
+msgid "State"
+msgstr "Région"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Debit"
+msgstr "Débit"
+
+#. module: accounting_cmc
+#: view:account.assurance:0
+#: view:account.transit:0
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Ref"
+msgstr "Réf"
+
+#. module: accounting_cmc
+#: model:ir.ui.menu,name:accounting_cmc.menu_finance_assurance
+msgid "Assurance"
+msgstr "Assurance"
+
+#. module: accounting_cmc
+#: field:account.bank.statement.line,val_date:0
+msgid "Date valeur"
+msgstr "Date valeur"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "Prix U"
+msgstr "Prix U"
+
+#. module: accounting_cmc
+#: selection:account.assurance,resident:0
+#: selection:account.invoice,resident:0
+#: selection:account.transit,resident:0
+msgid "Non Resident"
+msgstr "Non Résident"
+
+#. module: accounting_cmc
+#: view:account.assurance:0
+#: view:account.transit:0
+msgid "Report"
+msgstr "Report"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:648
+#, python-format
+msgid "Warning!"
+msgstr "Warning!"
+
+#. module: accounting_cmc
+#: view:account.assurance:0
+#: view:account.transit:0
+msgid "Dates"
+msgstr "Dates"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "NBRE COLIS:"
+msgstr "NBRE COLIS:"
+
+#. module: accounting_cmc
+#: view:account.invoice:0
+msgid "Customer Refunds"
+msgstr "Avoirs client"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "End Period"
+msgstr "Fin de Période"
+
+#. module: accounting_cmc
+#: selection:account.invoice,insured:0
+msgid "Suspendu"
+msgstr "Suspendu"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:358
+#, python-format
+msgid "You cannot create an invoice on a centralized journal. Uncheck the centralized counterpart box in the related journal from the configuration menu."
+msgstr "Vous ne pouvez pas créer une facture sur un journal centralisé. Décochez la case de contrepartie centralisée dans la revue connexes dans le menu de configuration."
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:272
+#, python-format
+msgid "Cannot create the invoice.\n"
+"The related payment term is probably misconfigured as it gives a computed amount greater than the total invoiced amount. In order to avoid rounding issues, the latest line of your payment term must be of type 'balance'."
+msgstr "Cannot create the invoice.\n"
+"The related payment term is probably misconfigured as it gives a computed amount greater than the total invoiced amount. In order to avoid rounding issues, the latest line of your payment term must be of type 'balance'."
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/report/common_report_header.py:92
+#, python-format
+msgid "Not implemented."
+msgstr "No implimenté."
+
+#. module: accounting_cmc
+#: model:ir.actions.report.xml,name:accounting_cmc.recap_facture
+msgid "Recap Facture"
+msgstr "Récapitulatif Facture"
+
+#. module: accounting_cmc
+#: selection:account.invoice,insured:0
+msgid "Non assure"
+msgstr "Non assuré"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/report/partner_balance.py:304
+#, python-format
+msgid "Payable Accounts"
+msgstr "créditeurs"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_invoice_line
+msgid "Invoice Line"
+msgstr "Lignes de facture"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:648
+#, python-format
+msgid "Selected invoice(s) cannot be confirmed as they are not in 'Draft' or 'Pro-Forma' state."
+msgstr "Factures sélectionnée (s) ne peut être confirmée car ils ne sont ni «brouillons» ni «Pro-Forma» ."
+
+#. module: accounting_cmc
+#: field:account.assurance,date_from:0
+#: field:account.transit,date_from:0
+#: report:partner.balance:0
+msgid "Start Date"
+msgstr "Date Début"
+
+#. module: accounting_cmc
+#: view:account.assurance:0
+#: view:account.transit:0
+#: view:account.voucher.cancel:0
+msgid "or"
+msgstr "ou"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/report/common_report_header.py:67
+#, python-format
+msgid "All Entries"
+msgstr "Tous les entrèes"
+
+#. module: accounting_cmc
+#: model:ir.actions.report.xml,name:accounting_cmc.facture_globale
+#: model:ir.ui.menu,name:accounting_cmc.menu_facture_globale
+msgid "Facture Globale"
+msgstr "Facture Globale"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Totaux"
+msgstr "Totaux"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:174
+#, python-format
+msgid "You have to define an analytic journal on the '%s' journal!"
+msgstr "Vous devez définir une revue analytique sur les \"% s\" du journal!"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "Valeur"
+msgstr "Valeur"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_partner_balance
+msgid "Print Account Partner Balance"
+msgstr "Imprimer le solde du partenaire"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_transit
+msgid "account.transit"
+msgstr "account.transit"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Chart of Accounts"
+msgstr "Plan comptable"
+
+#. module: accounting_cmc
+#: field:account.invoice,insured:0
+msgid "Insured"
+msgstr "Assuré"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "Designation Article"
+msgstr "Désignation Article"
+
+#. module: accounting_cmc
+#: view:account.voucher:0
+msgid "Sales Receipts"
+msgstr "Reçues de vente"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:238
+#, python-format
+msgid "Please define sequence on the journal related to this invoice."
+msgstr "S'il vous plaît définir la séquence sur le journal liées à cette facture."
+
+#. module: accounting_cmc
+#: model:res.groups,name:accounting_cmc.group_assurance_user_cmc
+msgid "Assurance User CMC"
+msgstr "Assurance User CMC"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Recapitulatif des factures assurees du:"
+msgstr "Récapitulatif des factures assurées du:"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "MODE LIVRAISON="
+msgstr "MODE LIVRAISON="
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "Quantite"
+msgstr "Quantité"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+#: report:partner.balance:0
+msgid "Total:"
+msgstr "Total:"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/report/common_report_header.py:68
+#, python-format
+msgid "All Posted Entries"
+msgstr "All Posted Entries"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:261
+#, python-format
+msgid "Please verify the price of the invoice!\n"
+"The encoded total does not match the computed total."
+msgstr "Please verify the price of the invoice!\n"
+"The encoded total does not match the computed total."
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Credit"
+msgstr "Crédit"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Client"
+msgstr "Client"
+
+#. module: accounting_cmc
+#: view:account.voucher:0
+msgid "Customer Payments"
+msgstr "Réglements client"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "(Account/Partner) Name"
+msgstr "(Compte/Partenaire) Nom"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_voucher_cancel
+msgid "Cancel the Selected Vouchers"
+msgstr "Cancel les bons selectionnés"
+
+#. module: accounting_cmc
+#: model:ir.ui.menu,name:accounting_cmc.menu_recap_facture
+msgid "Recapitulatif des factures"
+msgstr "Récapitulatif des factures"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_invoice_tax
+msgid "Invoice Tax"
+msgstr "Taxe"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Code"
+msgstr "Code"
+
+#. module: accounting_cmc
+#: model:ir.actions.report.xml,name:accounting_cmc.report_partner_balance
+#: report:partner.balance:0
+msgid "Partner Balance"
+msgstr "Balance des tiers"
+
+#. module: accounting_cmc
+#: field:account.invoice,num_ve_ee:0
+msgid "Numero VE ou  EE"
+msgstr "Numero VE ou  EE"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: accounting_cmc
+#: view:account.assurance:0
+#: view:account.transit:0
+#: view:account.voucher.cancel:0
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: accounting_cmc
+#: field:account.invoice,num_ss_cf:0
+msgid "Numero SS ou CF"
+msgstr "Numero SS ou CF"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "POIDS BRUT"
+msgstr "POIDS BRUT"
+
+#. module: accounting_cmc
+#: view:account.invoice:0
+#: model:ir.ui.menu,name:accounting_cmc.menu_finance_transit
+msgid "Transit"
+msgstr "Transit"
+
+#. module: accounting_cmc
+#: view:account.invoice:0
+msgid "Other Info"
+msgstr "Autres informations"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:240
+#, python-format
+msgid "No Invoice Lines!"
+msgstr "Pas de lignes factures!"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "In dispute"
+msgstr "En litige"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:240
+#, python-format
+msgid "Please create some invoice lines."
+msgstr "S'il vous plaît créer des lignes de facture."
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "TOTAL REMISE="
+msgstr "TOTAL REMISE="
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:174
+#, python-format
+msgid "No Analytic Journal!"
+msgstr "Pas de Journal analytique!"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "CLIENTS RESIDENTS"
+msgstr "CLIENTS RESIDENTS"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Balance"
+msgstr "Balance"
+
+#. module: accounting_cmc
+#: report:facture.globale:0
+msgid "PAIEMENT="
+msgstr "PAIEMENT="
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Target Moves"
+msgstr "Target Moves"
+
+#. module: accounting_cmc
+#: field:account.assurance,date_to:0
+#: field:account.transit,date_to:0
+#: report:partner.balance:0
+msgid "End Date"
+msgstr "Date Fin"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Start Period"
+msgstr "Début de Période"
+
+#. module: accounting_cmc
+#: model:ir.model,name:accounting_cmc.model_account_assurance
+msgid "account.assurance"
+msgstr "account.assurance"
+
+#. module: accounting_cmc
+#: field:account.invoice,num_archive:0
+msgid "Numero archive"
+msgstr "Numéro archive"
+
+#. module: accounting_cmc
+#: report:partner.balance:0
+msgid "Fiscal Year"
+msgstr "Fiscal Year"
+
+#. module: accounting_cmc
+#: code:addons/accounting_cmc/accounting_cmc.py:357
+#, python-format
+msgid "User Error!"
+msgstr "Erreur d'utilisateur!"
+
+#. module: accounting_cmc
+#: field:account.invoice,date_ss:0
+msgid "date SS ou CF"
+msgstr "date SS ou CF"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Reste"
+msgstr "Reste"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Regles"
+msgstr "Regles"
+
+#. module: accounting_cmc
+#: selection:account.invoice,insured:0
+msgid "Assure"
+msgstr "Assuré"
+
+#. module: accounting_cmc
+#: view:account.assurance:0
+#: field:account.assurance,resident:0
+#: selection:account.assurance,resident:0
+#: field:account.invoice,resident:0
+#: selection:account.invoice,resident:0
+#: view:account.transit:0
+#: field:account.transit,resident:0
+#: selection:account.transit,resident:0
+msgid "Resident"
+msgstr "Résident"
+
+#. module: accounting_cmc
+#: model:ir.actions.act_window,name:accounting_cmc.action_transit
+msgid "Facture globale"
+msgstr "Facture globale"
+
+#. module: accounting_cmc
+#: report:recap.facture:0
+msgid "Total net"
+msgstr "Total net"
+
+#. module: accounting_cmc
+#: view:account.assurance:0
+#: view:account.transit:0
+msgid "Filters"
+msgstr "Filtres"
+
+#. module: accounting_cmc
+#: model:ir.actions.act_window,name:accounting_cmc.action_assurance
+msgid "Recap facture"
+msgstr "Récapitulatif facture"
+

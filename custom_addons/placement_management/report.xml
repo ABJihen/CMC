@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+       
+     
+     
+     <report 
+            id="action_report_placement"
+            model="placement"
+            string="Rport Placement"
+            report_type="qweb-pdf"
+            name="placement_management.report_placement"
+            attachment_use="False"
+            file="placement_management.report_placement"
+        />
+
+        
+     
+      <record id="paperformat_placement" model="report.paperformat">
+	  <field name="name">Report Placement</field>
+	  <field name="default" eval="True"/>
+	 
+      </record>
+
+     
+      <record id="placement_management.action_report_placement" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="placement_management.paperformat_placement" />
+     </record>
+     
+     <report 
+            id="action_report_interet_placement"
+            model="placement"
+            string="Rport Interet Placement"
+            report_type="qweb-pdf"
+            name="placement_management.report_interet_placement"
+            attachment_use="False"
+            file="placement_management.report_interet_placement"
+        />
+
+        
+     
+      <record id="paperformat_interet_placement" model="report.paperformat">
+	  <field name="name">Report Interet Placement</field>
+	  <field name="default" eval="True"/>
+	 
+      </record>
+
+     
+      <record id="placement_management.action_report_interet_placement" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="placement_management.paperformat_interet_placement" />
+     </record>
+     
+     
+    </data>
+</openerp> 
+ 
+ 

@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data> 
+<template id="style_id">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  			    
+<template id="report_turnoverspecial_category">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout"> 
+        <div class="page">
+           <style type="text/css">
+            <t t-call="accounting_reporting.style_id"/>
+           </style>         
+              <br/> <br/> 
+                 <span> <b>Turnover by category of the month <span t-esc="get_mois()"/> in dinars :</b></span> 
+                   <br/>
+		<table border="1">
+	          <thead>
+                        <tr>
+                            <th width="11%">Points</th>
+                            <th width="11%">Pieces</th>
+                            <th width="11%">Glues</th>
+                            <th width="11%">Gerber</th>
+                            <th width="11%">Ironing</th>
+                            <th width="11%">Quilting</th>
+                            <th width="11%">Supply</th>
+                            <th width="11%">Lining</th>
+                            <th width="11%">Service</th>
+			</tr>
+		  </thead>
+		  <tbody>
+		       <tr>
+                           <span t-foreach="get_aiguille()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[0])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            <span t-foreach="get_pieces()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[0])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            <span t-foreach="get_colles()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[0])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            
+                           <span t-foreach="get_gerber()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[0])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            
+                            <span t-foreach="get_repassage()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[0])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            
+                            <span t-foreach="get_machine()" t-as="a">
+                                  <span t-foreach="get_thermocollage()" t-as="b"> 
+                                        <span t-if="a[0] and not b[0]" >
+                                           <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                                       </span> 
+                                            <span t-if="a[0] and b[0]" >
+                                           <td width="11%" > <span t-esc="formatLang(a[0]-b[0], digits=3)"/> </td>
+                                       </span> 
+                                 </span>
+                             </span>
+                            
+                            <span t-foreach="get_fourniture()" t-as="a">
+                                  <span t-foreach="get_doublure()" t-as="b"> 
+                                        <span t-foreach="get_emballage()" t-as="c">   
+                                            <span t-if="a[0] or b[0] or c[0]" >
+                                                <span t-if="a[0]">
+                                                    <t t-set="x" t-value="a[0]"/>
+                                                </span>
+                                                <span t-if="b[0]">
+                                                     <t t-set="y" t-value="b[0]"/>
+                                                   </span>
+                                                <span t-if="c[0]">
+                                                     <t t-set="z" t-value="c[0]"/>
+                                                   </span>
+                                                <span t-if="not(a[0])">
+                                                    <t t-set="x" t-value="0"/>
+                                                </span>
+                                                <span t-if="not(b[0])">
+                                                     <t t-set="y" t-value="0"/>
+                                                   </span>
+                                                <span t-if="not(c[0])">
+                                                     <t t-set="z" t-value="0"/>
+                                                   </span>
+                                               <td width="11%" > <span t-esc="formatLang(x-y+z, digits=3)"/> </td>
+                                           </span>
+                                            <span t-if="not (a[0] or b[0] or c[0])">
+                                                 <td width="11%" > 0.0 </td>
+                                            </span>
+                                       </span>     
+                                 </span>
+                             </span>
+                            
+                          <span t-foreach="get_doublure()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[0])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                           
+                           <span t-foreach="get_service()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[0], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[0])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                                                       
+                       </tr>
+                   </tbody>
+		</table>
+
+
+
+                <br/> <br/> 
+                 <span> <b>Turnover by category of the month <span t-esc="get_mois()"/>  in euro :</b></span> 
+                   <br/> 
+		<table border="1">
+	          <thead>
+                         <tr>
+                            <th width="11%">Points</th>
+                            <th width="11%">Pieces</th>
+                            <th width="11%">Glues</th>
+                            <th width="11%">Gerber</th>
+                            <th width="11%">Ironing</th>
+                            <th width="11%">Quilting</th>
+                            <th width="11%">Supply</th>
+                            <th width="11%">Lining</th>
+                            <th width="11%">Service</th>
+			</tr>
+		  </thead>
+                    <tbody>
+		       <tr>
+                           <span t-foreach="get_aiguille()" t-as="a">
+                               <span t-if="a[1]">
+                                   <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[1])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            <span t-foreach="get_pieces()" t-as="a">
+                               <span t-if="a[1]">
+                                   <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[1])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            <span t-foreach="get_colles()" t-as="a">
+                               <span t-if="a[1]">
+                                   <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[1])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            
+                           <span t-foreach="get_gerber()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[1])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            
+                            <span t-foreach="get_repassage()" t-as="a">
+                               <span t-if="a[0]">
+                                   <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[1])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                            
+                            <span t-foreach="get_machine()" t-as="a">
+                                  <span t-foreach="get_thermocollage()" t-as="b"> 
+                                        <span t-if="a[1] and not b[1]" >
+                                           <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                                       </span> 
+				       <span t-if="a[1] and b[1]" >
+                                           <td width="11%" > <span t-esc="formatLang(a[1]-b[1], digits=3)"/> </td>
+                                       </span> 
+                                 </span>
+                             </span>
+                            
+                            <span t-foreach="get_fourniture()" t-as="a">
+                                  <span t-foreach="get_doublure()" t-as="b"> 
+                                        <span t-foreach="get_emballage()" t-as="c">
+
+                                            <span t-if="a[1] or b[1] or c[1]" >
+                                                <span t-if="a[1]">
+                                                    <t t-set="x" t-value="a[1]"/>
+                                                </span>
+                                                <span t-if="b[1]">
+                                                     <t t-set="y" t-value="b[1]"/>
+                                                   </span>
+                                                <span t-if="c[1]">
+                                                     <t t-set="z" t-value="c[1]"/>
+                                                   </span>
+                                                <span t-if="not(a[1])">
+                                                    <t t-set="x" t-value="0"/>
+                                                </span>
+                                                <span t-if="not(b[1])">
+                                                     <t t-set="y" t-value="0"/>
+                                                   </span>
+                                                <span t-if="not(c[1])">
+                                                     <t t-set="z" t-value="0"/>
+                                                   </span>
+                                               <td width="11%" > <span t-esc="formatLang(x-y+z, digits=3)"/> </td>
+                                           </span>
+                                            <span t-if="not (a[1] or b[1] or c[1])">
+                                                 <td width="11%" > 0.0 </td>
+                                            </span>
+                                       </span>     
+                                 </span>
+                             </span>
+                            
+                          <span t-foreach="get_doublure()" t-as="a">
+                               <span t-if="a[1]">
+                                   <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[1])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                           
+                           <span t-foreach="get_service()" t-as="a">
+                               <span t-if="a[1]">
+                                   <td width="11%" > <span t-esc="formatLang(a[1], digits=3)"/> </td>
+                               </span>
+                                <span t-if="not (a[1])">
+                                     <td width="11%" > 0.0 </td>
+				</span>
+                            </span>
+                                                       
+                       </tr>
+                   </tbody>
+		</table>              		
+          
+           </div>
+     </t>
+   </t> 
+  </t>
+</template>
+</data>
+</openerp> 
+ 
+ 

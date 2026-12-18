@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+
+	<record forcecreate="0" id="seq_type_carrier" model="ir.sequence.type">
+	  <field name="name">Carrier Type</field>
+	  <field name="code">seq.number.carrier</field>
+	</record>
+	<record id="seq_reg" model="ir.sequence">
+	    <field name="name">Carrier Seq</field>
+	    <field name="code">seq.number.carrier</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sPRG</field>
+	</record>
+
+    </data>
+</openerp>

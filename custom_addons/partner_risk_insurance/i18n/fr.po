@@ -1,0 +1,127 @@
+# Translation of OpenERP Server.
+# This file contains the translation of the following modules:
+#	* nan_partner_risk_insurance
+#
+# Albert Cervera i Areny <albert@nan-tic.com>, 2009.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenERP Server 7\n"
+"Report-Msgid-Bugs-To: support@openerp.com\n"
+"POT-Creation-Date: 2013-01-11 18:14+0000\n"
+"PO-Revision-Date: 2013-01-11 07:55+0000\n"
+"Last-Translator: Albert Cervera i Areny - http://www.NaN-tic.com <albert@nan-"
+"tic.com>\n"
+"Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2012-11-24 07:18+0000\n"
+"X-Generator: Launchpad (build 16293)\n"
+
+#. module: nan_partner_risk_insurance
+#: field:res.partner,risk_insurance_code_2:0
+msgid "Insurance Code 2"
+msgstr "Code d'assurance 2"
+
+#. module: nan_partner_risk_insurance
+#: constraint:ir.ui.view:0
+msgid "Invalid XML for View Architecture!"
+msgstr "XML non valide pour l'architecture View!"
+
+#. module: nan_partner_risk_insurance
+#: help:res.partner,company_credit_limit:0
+msgid "Credit limit granted by the company."
+msgstr "Limite de crédit accordée par la société."
+
+#. module: nan_partner_risk_insurance
+#: field:res.partner,risk_insurance_code:0
+msgid "Insurance Code"
+msgstr "Code d'assurance"
+
+#. module: nan_partner_risk_insurance
+#: field:res.partner,company_credit_limit:0
+msgid "Company's Credit Limit"
+msgstr "Limite de crédit Société"
+
+#. module: nan_partner_risk_insurance
+#: help:res.partner,risk_insurance_requested:0
+msgid ""
+"Mark this field if an insurance was requested for the credit of this partner."
+msgstr ""
+"Cochez cette case si une assurance a été demandé pour le crédit de ce partenaire. "
+
+#. module: nan_partner_risk_insurance
+#: help:res.partner,risk_insurance_coverage_percent:0
+msgid "Percentage of the credit covered by the insurance."
+msgstr "Pourcentage du crédit couvert par l'assurance."
+
+#. module: nan_partner_risk_insurance
+#: field:res.partner,risk_insurance_grant_date:0
+msgid "Insurance Grant Date"
+msgstr "Date d'assurance"
+
+#. module: nan_partner_risk_insurance
+#: field:res.partner,insurance_credit_limit:0
+msgid "Insurance's Credit Limit"
+msgstr "Limite de crédit d'assurance"
+
+#. module: nan_partner_risk_insurance
+#: field:res.partner,risk_insurance_requested:0
+msgid "Insurance Requested"
+msgstr "Assurance demandé"
+
+#. module: nan_partner_risk_insurance
+#: help:res.partner,risk_insurance_grant_date:0
+msgid "Date when the insurance was granted by the insurance company."
+msgstr "Date à laquelle l'assurance a été accordée par la compagnie d'assurance."
+
+#. module: nan_partner_risk_insurance
+#: help:res.partner,risk_insurance_code_2:0
+msgid ""
+"This fields is needed because some risk insurance companies require a "
+"supplementary code for each partner."
+msgstr ""
+"Ce champ est nécessaire parce que certaines compagnies d'assurance des risques nécessitent un"
+"code supplémentaire »pour chaque partenaire."
+
+#. module: nan_partner_risk_insurance
+#: view:res.partner:0
+msgid "Credit Insurance"
+msgstr "Crédit Assurance"
+
+#. module: nan_partner_risk_insurance
+#: help:res.partner,risk_insurance_code:0
+msgid ""
+"This fields is used to store the code the risk insurance company assigns to "
+"this partner."
+msgstr "Ce champs est utilisé pour stocker le code de la compagnie d'assurance des risques attribue à"
+"ce partenaire."
+
+#. module: nan_partner_risk_insurance
+#: view:res.partner:0
+msgid "Accounting"
+msgstr "Comptabilité"
+
+#. module: nan_partner_risk_insurance
+#: help:res.partner,insurance_credit_limit:0
+msgid "Credit limit granted by the insurance company."
+msgstr "Limite de crédit accordée par la compagnie d'assurance."
+
+#. module: nan_partner_risk_insurance
+#: field:res.partner,risk_insurance_coverage_percent:0
+msgid "Insurance's Credit Coverage"
+msgstr "La couverture d'assurance-crédit"
+
+#. module: nan_partner_risk_insurance
+#: model:ir.module.module,description:nan_partner_risk_insurance.module_meta_information
+msgid ""
+"This module adds a new tab in the partner form to introduce risk insurance "
+"information."
+msgstr ""
+"Ce module ajoute un nouvel onglet dans le formulaire de partenariat pour introduire des renseignements sur l'assurance" 
+"des risques"
+
+#. module: nan_partner_risk_insurance
+#: model:ir.module.module,shortdesc:nan_partner_risk_insurance.module_meta_information
+msgid "Partner Risk Insurance"
+msgstr "Assurance contre les risques partenaire"

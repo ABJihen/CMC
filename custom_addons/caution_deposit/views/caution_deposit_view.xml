@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+      <menuitem id="menu_management_caution" name="Caution"
+        parent="account.menu_finance" sequence="10" groups="group_caution_user_cmc"/>
+
+<!-- caution deposits   -->  
+ 
+      <record id="caution_deposit_tree" model="ir.ui.view">
+            <field name="name">caution.deposit.tree</field>
+            <field name="model">caution.deposit</field>
+            <field name="arch" type="xml">
+            	<tree string="Caution Deposits">
+		        <field name="name"/>
+            		<field name="bank"/>
+            		<field name="partner"/>
+            		<field name="type"/>
+
+            		<field name="amount"  sum="Total Amount"/>
+					<field name="currency_id"/>
+					<field name="amount_secondary_currency"  sum="Total Amount"/>
+					<field name="secondary_currency_id"/>
+			<field name="rate"/>
+			<field name="cc_amount"  sum="Total Amount Cur Company"/>
+			<field name="open_date"/>
+			<field name="closed_date"/>
+			<field name="state"/>
+            	</tree>
+            </field>
+        </record>
+        
+  	    <record id="caution_deposit_form" model="ir.ui.view">
+            <field name="name">caution.deposit.form</field>
+            <field name="model">caution.deposit</field>
+            <field name="arch" type="xml">
+            	<form string="Caution Deposits">
+            		<header>
+			        <button name="action_received" string="Received" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'received')]}"/>
+				<button name="action_closed" string="Closed" type="object" class="oe_highlight" attrs="{'invisible':[('state', 'in', ('expired','returned','closed'))]}"/>
+				<button name="action_expired" string="Expired" type="object" class="oe_highlight" attrs="{'invisible':[('state', 'in', ('closed','expired'))]}"/>
+				<button name="action_returned" string="Returned" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'returned')]}"/>
+                                <button name="action_cancel" string="Cancel" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'cancel')]}"/>                               
+            			<field name="state" widget="statusbar" statusbar_visible="alive,received,closed,expired,returned,cancel"/>
+            		</header>
+            		<sheet>
+			        <div class="oe_title">
+				    <h1>
+					<field name="name" class="oe_inline" readonly="1"/>
+				    </h1>
+				</div>
+	            		<group>
+	            			<group>			            		
+						<field name="type" required="1"/>
+						<field name="bank" required="1"/>
+					</group>
+		            		<group>							
+			            		<field name="partner" required="1"/>
+						<field name="partner_type" invisible="1"/>
+						<field name="customer" attrs="{'invisible':['|','|',('partner_type','=', True),('supplier','=', True),('partner','=', False)], 'required':[('partner_type','=', False)]}"/>
+						<field name="supplier" attrs="{'invisible':['|','|',('partner_type','=', True),('customer','=', True),('partner','=', False)], 'required':[('partner_type','=', False)]}"/>			            								
+		            		</group>
+		            		<group>
+
+			            		<field name="amount" required="1"/>
+								<field name="currency_id" required="1"/>
+								<field name="amount_secondary_currency"  sum="Total Amount"/>
+								<field name="secondary_currency_id"/>
+						<field name="rate"/>
+						<field name="cc_amount"/>
+					</group>
+					<group>	
+						<field name="open_date" required="1"/>
+						<field name="closed_date"/>
+						<field name="receipt_date"/>
+						<field name="returned_date"/>
+		            		</group>
+					<group>	
+						<field name="edit"/>
+		            		</group>
+	            		</group>
+			        <notebook>
+	            			<page string="Moves">
+			            		<group>
+			            			<field name="move_ids" nolabel="1">
+						            	<tree string="Caution Deposit Moves" editable="top">						            	
+						            		<field name="date"/>
+						            		<field name="amount"  sum="Total Amount"/>
+						            	</tree>
+						            	<form string="Caution Deposit Moves">
+						            		<group>
+							            		<field name="date"/>
+							            		<field name="amount"/>
+						            		</group>
+						            	</form>
+			            			</field>
+			            		</group>
+			            	</page>
+				        <page string="Business">
+			            	  <group>
+						<field name="number_business"/>
+						<field name="business"/>
+						<field name="site"/>
+						<field name="action"/>
+					  </group>
+			            	</page>
+					  <page string="Douane">
+			            	  <group>
+						<field name="purchase_order"/>
+						<field name="number_import_folder"/>
+					  </group>
+			            	</page>
+	            		</notebook>
+			        <group>
+				  <group>
+			            <field name="balance" sum="Total Balance"/>
+				    <field name="cc_balance" sum="Total Amount"/>
+				   </group>
+				   <group>
+				    <field name="hands_raised"/>
+				  </group>
+			       </group>	
+            		</sheet>
+			<div class="oe_chatter">
+			      <field name="message_follower_ids" widget="mail_followers"/>
+			      <field name="message_ids" widget="mail_thread"/>
+			</div>  
+            	</form>
+            </field>
+        </record>	    
+	    
+	<record id="caution_deposit_filter" model="ir.ui.view">
+            <field name="name">caution.deposit.select</field>
+            <field name="model">caution.deposit</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">
+                <search string="Search">
+		        <field name="name" string="Caution"/>
+			<filter icon="terp-document-new" string="Alive" domain="[('state','=','alive')]" help="Alive Caution"/>
+			<filter icon="terp-document-new" string="Received" domain="[('state','=','received')]" help="Expired Caution"/>
+			<filter icon="terp-camera_test" string="Closed" domain="[('state','=','closed')]" help="Closed Caution"/>
+			<filter icon="terp-document-new" string="Expired" domain="[('state','=','expired')]" help="Expired Caution"/>
+			<filter icon="terp-camera_test" string="Returned" domain="[('state','=','returned')]" help="Returned Caution"/>
+			<filter icon="terp-camera_test" string="Cancel" domain="[('state','=','cancel')]" help="Cancel Caution"/>
+			<filter icon="terp-document-new" string="Supplier" domain="[('supplier','=',True)]" help="Supplier"/>
+			<filter icon="terp-camera_test" string="Customer" domain="[('customer','=',True)]" help="Customer"/>
+                    <group expand="0" string="Group By">
+                        <filter string="Bank" icon="terp-partner" domain="[]" context="{'group_by':'bank'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+	
+        <record id="caution_deposit_action" model="ir.actions.act_window">
+            <field name="name">Caution Deposits</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">caution.deposit</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="caution_deposit_tree"/>
+	    <field name="search_view_id" ref="caution_deposit_filter"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem id="menu_caution" name="Caution"
+            parent="menu_management_caution" sequence="1" groups="group_caution_user_cmc"/>
+	    
+        <menuitem action="caution_deposit_action" id="menu_caution_deposit"
+            parent="menu_caution"
+            sequence="1" groups="group_caution_user_cmc"/>
+
+      <menuitem id="menu_report_caution" name="Report Caution"
+        parent="menu_management_caution" sequence="2" groups="group_caution_user_cmc"/>            
+                      
+<!-- caution alive -->  
+     
+      <record id="caution_alive_tree" model="ir.ui.view">
+            <field name="name">caution.alive.tree</field>
+            <field name="model">caution.deposit</field>
+            <field name="arch" type="xml">
+            	<tree string="Caution Alive">
+            		<field name="bank" invisible="1"/>
+            		<field name="partner"/>
+            		<field name="type"/>
+			<field name="currency_id"/>
+            		<field name="balance"  sum="Total Balance"/>
+			<field name="rate"/>
+			<field name="cc_balance"  sum="Total Amount"/>
+			<field name="number_business"/>
+			<field name="open_date"/>
+			<field name="closed_date"/>
+            	</tree>
+            </field>
+        </record>
+	
+        <record id="caution_alive_action" model="ir.actions.act_window">
+            <field name="name">Caution Alive</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">caution.deposit</field>
+            <field name="context">{'group_by':'bank'}</field>
+            <field name="domain">[('state','=','alive')]</field>
+	    <field name="view_id" ref="caution_alive_tree"/>
+	    <field name="search_view_id" ref="caution_deposit_filter"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem action="caution_alive_action" id="menu_caution_alive_deposit"
+            parent="menu_report_caution"
+            sequence="1" groups="group_caution_user_cmc"/>    
+	
+ <!-- caution echues -->  
+	
+      <record id="caution_echues_tree" model="ir.ui.view">
+            <field name="name">caution.echues.tree</field>
+            <field name="model">caution.deposit</field>
+            <field name="arch" type="xml">
+            	<tree string="Caution Echues">
+            		<field name="bank" invisible="1"/>
+            		<field name="partner"/>
+            		<field name="type"/>
+			<field name="currency_id"/>
+            		<field name="balance" sum="Total Balance"/>
+			<field name="rate"/>
+			<field name="cc_balance" sum="Total Amount"/>
+			<field name="number_business"/>
+			<field name="open_date"/>
+			<field name="closed_date"/>
+			<field name="action"/>
+            	</tree>
+            </field>
+        </record>
+	
+	<record id="caution_echues_action" model="ir.actions.act_window">
+            <field name="name">Caution Echues</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">caution.deposit</field>
+            <field name="context">{'group_by':'bank'}</field>
+            <field name="domain">[('state','=','expired')]</field>
+	    <field name="view_id" ref="caution_echues_tree"/>
+	    <field name="search_view_id" ref="caution_deposit_filter"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem action="caution_echues_action" id="menu_caution_echues_deposit"
+            parent="menu_report_caution"
+            sequence="2" groups="group_caution_user_cmc"/> 
+
+<!-- caution fiscale -->  
+	
+      <record id="caution_fiscale_tree" model="ir.ui.view">
+            <field name="name">caution.fiscale.tree</field>
+            <field name="model">caution.deposit</field>
+            <field name="arch" type="xml">
+            	<tree string="Caution Fiscale">
+		        <field name="name"/>
+            		<field name="bank"/>
+            		<field name="partner"/>
+            		<field name="type"/>
+			<field name="currency_id"/>
+			<field name="purchase_order"/>
+			<field name="number_import_folder"/>
+            		<field name="balance" sum="Total Balance"/>
+			<field name="rate"/>
+			<field name="cc_balance" sum="Total Amount"/>
+			<field name="open_date"/>
+			<field name="closed_date"/>
+			<field name="hands_raised"/>
+			<field name="amount" sum="Total Amount"/>
+			<field name="code_type" invisible="1"/>
+            	</tree>
+            </field>
+        </record>
+	
+	<record id="caution_fiscale_action" model="ir.actions.act_window">
+            <field name="name">Caution Fiscale</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">caution.deposit</field>
+            <field name="context">{}</field>
+            <field name="domain">[('code_type','=','CF')]</field>
+	    <field name="view_id" ref="caution_fiscale_tree"/>
+	    <field name="search_view_id" ref="caution_deposit_filter"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem action="caution_fiscale_action" id="menu_caution_fiscale_deposit"
+            parent="menu_report_caution"
+            sequence="5" groups="group_caution_user_cmc"/> 
+
+<!-- caution received -->  
+	
+      <record id="caution_received_tree" model="ir.ui.view">
+            <field name="name">caution.received.tree</field>
+            <field name="model">caution.deposit</field>
+            <field name="arch" type="xml">
+            	<tree string="Caution Received">
+		        <field name="name"/>
+            		<field name="partner"/>
+            		<field name="type"/>
+			<field name="currency_id"/>
+            		<field name="balance" sum="Total Balance"/>
+			<field name="rate"/>
+			<field name="cc_balance"  sum="Total Amount"/>
+			<field name="open_date"/>
+			<field name="closed_date"/>
+			<field name="bank"/>
+			<field name="state"/>
+            	</tree>
+            </field>
+        </record>
+	
+	<record id="caution_received_action" model="ir.actions.act_window">
+            <field name="name">Caution Received</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">caution.deposit</field>
+            <field name="context">{}</field>
+            <field name="domain">[('state','=','received')]</field>
+	    <field name="view_id" ref="caution_received_tree"/>
+	    <field name="search_view_id" ref="caution_deposit_filter"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem action="caution_received_action" id="menu_caution_received_deposit"
+            parent="menu_report_caution"
+            sequence="3" groups="group_caution_user_cmc"/> 
+
+<!-- caution returned -->  
+	
+      <record id="caution_returned_tree" model="ir.ui.view">
+            <field name="name">caution.returned.tree</field>
+            <field name="model">caution.deposit</field>
+            <field name="arch" type="xml">
+            	<tree string="Caution Returned">
+		        <field name="receipt_date"/>
+            		<field name="partner"/>
+            		<field name="business"/>
+			<field name="site"/>
+			<field name="name"/>
+			<field name="type"/>
+            		<field name="balance" sum="Total Balance"/>
+			<field name="cc_balance" sum="Total Amount"/>
+			<field name="closed_date"/>
+			<field name="state" invisible="1"/>
+            	</tree>
+            </field>
+        </record>
+	
+	<record id="caution_returned_action" model="ir.actions.act_window">
+            <field name="name">Caution Returned</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">caution.deposit</field>
+            <field name="context">{'group_by':'type'}</field>
+            <field name="domain">[('state','=','returned')]</field>
+	    <field name="view_id" ref="caution_returned_tree"/>
+	    <field name="search_view_id" ref="caution_deposit_filter"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem action="caution_returned_action" id="menu_caution_returned_deposit"
+            parent="menu_report_caution"
+            sequence="4" groups="group_caution_user_cmc"/>   
+	    
+<!-- type caution -->  
+
+  	    <record id="caution_deposit_type_tree" model="ir.ui.view">
+            <field name="name">caution.deposit.type.tree</field>
+            <field name="model">caution.deposit.type</field>
+            <field name="arch" type="xml">
+            	<tree string="Caution Deposit Type">
+		        <field name="code"/>
+            		<field name="name"/>
+            	</tree>
+            </field>
+        </record>
+
+         <record id="caution_deposit_type_form" model="ir.ui.view">
+            <field name="name">caution.deposit.type.form</field>
+            <field name="model">caution.deposit.type</field>
+            <field name="arch" type="xml">
+            	<form string="Caution Deposit Type">
+     		        <sheet>
+	            		<group>
+				        <field name="code" required="1"/>
+            				<field name="name" required="1"/>
+           			</group>
+          		</sheet>
+			<div class="oe_chatter">
+			      <field name="message_follower_ids" widget="mail_followers"/>
+			      <field name="message_ids" widget="mail_thread"/>
+			</div>
+            	</form>
+            </field>
+        </record>
+        
+        <record id="caution_deposit_type_action" model="ir.actions.act_window">
+            <field name="name">Caution Deposit Rates</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">caution.deposit.type</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <menuitem action="caution_deposit_type_action" id="menu_caution_deposit_type"
+            parent="menu_caution"
+            sequence="2" groups="group_caution_user_cmc"/>	
+    
+    </data>
+</openerp>

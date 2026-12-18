@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data noupdate="0">
+ 
+   <record id="group_picking_sale_report" model="res.groups">
+        <field name="name">PICKING SALES</field>
+       
+   </record>
+   
+   
+</data>
+</openerp>

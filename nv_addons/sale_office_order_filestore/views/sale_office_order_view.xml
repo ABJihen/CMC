@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+		<record id="sale_office_order_form_view" model="ir.ui.view">
+			<field name="name">sale.office.order.form.view</field>
+			<field name="model">sale.office.order</field>
+			<field name="inherit_id" ref="sale_office_order.sale_office_order_form_view" />
+			<field name="arch" type="xml">
+				<field name="data_file" position="after">					
+					<field name="attachment_id"/>
+   					<!--AVEC MODIFICATION DU FICHER addons/web/static/src/xmlbase.xml-->
+				</field>
+			</field>
+		</record>
+
+		<record id="sale_office_order_tree_view" model="ir.ui.view">
+			<field name="name">sale.office.order.tree.view</field>
+			<field name="model">sale.office.order</field>
+			<field name="inherit_id"
+				ref="sale_office_order.sale_office_order_tree_view" />
+			<field name="arch" type="xml">
+				<field name="data_file" position="after">				
+					<field name="attachment_id" widget="many2many_binary"/>
+					<!--field name="attach_binary" /-->					
+					<button string="Save" type="object" class="oe_finesse_highlight" name="emp_system_save" icon="gtk-floppy"/>
+				</field>
+			</field>
+		</record>
+
+	</data>
+</openerp>
+ 

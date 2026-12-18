@@ -1,0 +1,4 @@
+.oe_attachments_file .oe_attachments .oe_attachment { width: auto !important; min-height: auto !important; }
+.oe_attachments_file .oe_attachments { float: left !important; width: 50% !important; border: none !important;}
+.oe_attachments_file .oe_add { float: left !important; width: 50% !important; }
+.oe_kanban_view.oe_kanban_ungrouped { padding: 2px 45px 2px 45px;}

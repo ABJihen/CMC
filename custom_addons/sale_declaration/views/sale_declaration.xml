@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+        <record model="ir.ui.view" id="sale_declaration_form_view">
+            <field name="name">sale_declaration.form</field>
+            <field name="model">sale.declaration</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+                <form string="sale declaration Form">
+                    <sheet>
+                        <group>
+                            <field name="date_declaration"/>
+                            <field name="num_declaration"/>
+                            <field name="type_selection"/>
+                        </group>
+                        <notebook>
+                            <page string="Transit Titre">
+                                <field name="transit_titre_ids">
+                                    <tree>
+                                        <field name="name"/>
+                                        <field name="domicilation_date"/>
+                                        <field name="validity_date"/>
+                                        <field name="amount"/>
+                                        <field name="currency_id"/>
+                                        <field name="amount_used"/>
+                                        <field name="amount_rest"/>
+                                        <field name="state"/>
+                                    </tree>
+                                </field>
+                            </page>
+                            <page string="Invoice">
+                                <field name="invoice_ids">
+                                    <tree>
+                                        <field name="partner_id"/>
+                                        <field name="date_invoice"/>
+                                        <field name="number"/>
+                                        <field name="date_due"/>
+                                        <field name="origin"/>
+                                        <field name="residual" sum="Residual Amount"/>
+                                        <field name="amount_untaxed" sum="Untaxed Amount"/>
+                                        <field name="amount_total" sum="Total Amount"/>
+                                        <field name="state"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+
+         <!-- sale_declaration tree/list view -->
+        <record model="ir.ui.view" id="sale_declaration_tree_view">
+            <field name="name">sale_declaration.tree</field>
+            <field name="model">sale.declaration</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="date_declaration"/>
+                    <field name="num_declaration"/>
+                    <field name="type_selection"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- window action -->
+        <!--
+            The following tag is an action definition for a "window action",
+            that is an action opening a view or a set of views
+        -->
+        <record model="ir.actions.act_window" id="sale_declaration_list_action">
+            <field name="name" >Sale declaration</field>
+            <field name="res_model">sale.declaration</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+
+        </record>
+
+
+        <menuitem id="sale_declaration_menu" name="Sale declaration" parent="transit_cmc.menu_finance_transit"
+                  groups="transit_titre.group_transit_titre" action="sale_declaration_list_action" sequence="25"/>
+
+
+
+    </data>
+</openerp>

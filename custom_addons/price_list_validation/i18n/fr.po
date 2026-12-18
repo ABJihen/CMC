@@ -1,0 +1,58 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* price_list_validation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-12-23 15:18+0000\n"
+"PO-Revision-Date: 2019-12-23 15:18+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: price_list_validation
+#: code:addons/price_list_validation/model/pricelist.py:317
+#, python-format
+msgid " Error price list: "
+msgstr " Erreur dans la définition de la liste de prix: "
+
+#. module: price_list_validation
+#: code:addons/price_list_validation/model/pricelist.py:317
+#, python-format
+msgid " erros \n"
+""
+msgstr " erreurs \n"
+""
+
+#. module: price_list_validation
+#: view:product.pricelist:price_list_validation.product_pricelist_view_form_cmc
+msgid "Check the price list"
+msgstr "Vérifier la liste de prix"
+
+#. module: price_list_validation
+#: code:addons/price_list_validation/model/pricelist.py:315
+#, python-format
+msgid "No error the price list is validated"
+msgstr "Aucune erreur la liste de prix est valide"
+
+#. module: price_list_validation
+#: model:ir.model,name:price_list_validation.model_product_pricelist
+msgid "Pricelist"
+msgstr "Liste de prix"
+
+#. module: price_list_validation
+#: model:ir.model,name:price_list_validation.model_product_pricelist_item
+msgid "Pricelist item"
+msgstr "Élément de la liste de prix"
+
+#. module: price_list_validation
+#: code:addons/price_list_validation/model/pricelist.py:327
+#, python-format
+msgid "cannot modify list price , you don't have permission: 'belong to group' "
+msgstr "Vous ne pouvez pas modifier la liste de prix, vous n'avez pas l'accées: 'appartient au groupe' "
+

@@ -1,0 +1,168 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* mrp_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20161118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-01-25 09:39+0000\n"
+"PO-Revision-Date: 2017-01-25 09:39+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Bill Of Material"
+msgstr "Nomenclature"
+
+#. module: mrp_cmc
+#: model:ir.model,name:mrp_cmc.model_mrp_bom
+msgid "Bill of Material"
+msgstr "Nomenclature"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Consumed Products"
+msgstr "Articles consommés"
+
+#. module: mrp_cmc
+#: field:mrp.bom.line,purchase_cost_price:0
+msgid "Cost price"
+msgstr "Coût de revient"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Destination Location"
+msgstr "Emplacement de destination"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Input Stock:"
+msgstr "Entrée Production demandée:"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "List Machine users:"
+msgstr "Liste Utilisateurs Machine:"
+
+#. module: mrp_cmc
+#: field:mrp.production,machinery_id:0
+msgid "Machine"
+msgstr "Machine"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Machine:"
+msgstr "Machine:"
+
+#. module: mrp_cmc
+#: model:ir.model,name:mrp_cmc.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "Ordre de production"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Output Stock:"
+msgstr "Sortie Matiére à consommés:"
+
+#. module: mrp_cmc
+#: view:mrp.production:mrp_cmc.mrp_production_form
+#: view:mrp.production:mrp_cmc.mrp_production_tree_view1
+#: field:mrp.production,partner_id:0
+msgid "Partner"
+msgstr "Client"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Product:"
+msgstr "Article:"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Production Order N° :"
+msgstr "Ordre de production n°"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Quantity Real"
+msgstr "Quantité Réelle"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Quantity Real:"
+msgstr "Quantité Réelle:"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Quantity:"
+msgstr "Quantité:"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Unit"
+msgstr "Unité"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Unit:"
+msgstr "Unité:"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "SO Number:"
+msgstr "Numéro de commande :"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Scheduled Date:"
+msgstr "Date planifiée"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Section:"
+msgstr "Section:"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Signature"
+msgstr "Signature"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Signature User"
+msgstr "Signature Utilisateur Machine"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Signature Warehouse"
+msgstr "Signature Magasinier"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Source Location"
+msgstr "Emplacement Source"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "State:"
+msgstr "État:"
+
+#. module: mrp_cmc
+#: view:mrp.bom:mrp_cmc.mrp_bom_form_inherit
+msgid "Total"
+msgstr "Total"
+
+#. module: mrp_cmc
+#: view:website:mrp.report_mrporder
+msgid "Users"
+msgstr "Utilisateurs"

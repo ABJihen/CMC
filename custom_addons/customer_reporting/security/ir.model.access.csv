@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_customer_account,access.customer.account,model_customer_account,base.group_user,1,0,0,0
+access_customer_balance,access.customer.balance,model_customer_balance,base.group_user,1,0,0,0
+access_supplier_account,access.supplier.account,model_supplier_account,base.group_user,1,0,0,0
+access_supplier_balance,access.supplier.balance,model_supplier_balance,base.group_user,1,0,0,0
+access_supplier_statement,access.supplier.statement,model_supplier_statement,base.group_user,1,0,0,0
+access_report_invoice_unpaid,access.report.invoice.unpaid,model_report_invoice_unpaid,base.group_user,1,0,0,0
+access_balance_invoice_unpaid,access.balance.invoice.unpaid,model_balance_invoice_unpaid,base.group_user,1,0,0,0
+access_paiement_unpaid,access.paiement.unpaid,model_paiement_unpaid,base.group_user,1,0,0,0

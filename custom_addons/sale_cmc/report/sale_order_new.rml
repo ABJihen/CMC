@@ -1,0 +1,288 @@
+<?xml version="1.0"?>
+<document filename="Sales Order.pdf">
+  <template title="Sales Order" author="OpenERP S.A.(sales@openerp.com)" allowSplitting="20">
+    <pageTemplate id="first">
+      <frame id="first" x1="15.0" y1="42.0" width="539" height="758"/>
+    </pageTemplate>
+  </template>
+  <stylesheet>
+    <blockTableStyle id="Standard_Outline">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table1">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table2">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBEFORE" colorName="#e6e6e6" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#e6e6e6" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="0,-1" stop="0,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#e6e6e6" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#e6e6e6" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="1,-1" stop="1,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#e6e6e6" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#e6e6e6" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="2,-1" stop="2,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#e6e6e6" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#e6e6e6" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#e6e6e6" start="3,0" stop="3,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#e6e6e6" start="3,-1" stop="3,-1"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table3">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBEFORE" colorName="#ffffff" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#ffffff" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#ffffff" start="0,-1" stop="0,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#ffffff" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#ffffff" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#ffffff" start="1,-1" stop="1,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#ffffff" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#ffffff" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#ffffff" start="2,-1" stop="2,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#ffffff" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#ffffff" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#ffffff" start="3,0" stop="3,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#ffffff" start="3,-1" stop="3,-1"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table4">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="0,-1" stop="0,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="1,-1" stop="1,-1"/> 
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="2,-1" stop="2,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="3,0" stop="3,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="3,-1" stop="3,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="4,0" stop="4,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="4,0" stop="4,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="4,-1" stop="4,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="5,0" stop="5,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="5,0" stop="5,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="5,-1" stop="5,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="5,0" stop="5,-1"/>
+       <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="6,0" stop="6,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="6,0" stop="6,0"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="6,-1" stop="6,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="6,0" stop="6,-1"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table5">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="1,0" stop="1,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="2,0" stop="2,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="4,0" stop="4,-1"/>
+   
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="5,0" stop="5,-1"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="6,0" stop="6,-1"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table6">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+      <lineStyle kind="LINEBEFORE" colorName="#9E9E9E" start="0,0" stop="0,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="0,0" stop="0,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="1,0" stop="1,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="2,0" stop="2,0"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="3,0" stop="3,0"/>
+      <lineStyle kind="LINEBEFORE" colorName="#ffffff" start="0,1" stop="0,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="0,-1" stop="0,-1"/>
+      <lineStyle kind="LINEBEFORE" colorName="#ffffff" start="0,2" stop="0,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="1,-1" stop="1,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="2,-1" stop="2,-1"/>
+      <lineStyle kind="LINEBELOW" colorName="#9E9E9E" start="3,-1" stop="3,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="1,2" stop="1,2"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="2,2" stop="2,2"/>
+      <lineStyle kind="LINEAFTER" colorName="#9E9E9E" start="3,0" stop="3,-1"/>
+      <lineStyle kind="LINEABOVE" colorName="#9E9E9E" start="3,3" stop="3,3"/>
+    </blockTableStyle>
+    <blockTableStyle id="Table7">
+      <blockAlignment value="LEFT"/>
+      <blockValign value="TOP"/>
+    </blockTableStyle>
+    <initialize>
+      <paraStyle name="all" alignment="justify"/>
+    </initialize>
+    <paraStyle name="terp_header" fontSize="15.0" leading="19" alignment="LEFT" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_header_center" fontSize="16.0" leading="19" alignment="CENTER" spaceBefore="12.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_8" fontSize="9.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Bold_9" fontSize="9.0" leading="11" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_9" fontSize="11.0" leading="11" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_tblheader_General_Centre" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_Centre_8" fontSize="8.0" leading="10" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Left_8" fontSize="8.0" leading="10" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_tblheader_Details" fontSize="9.0" leading="11" alignment="LEFT" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_Details_Centre" fontSize="9.0" leading="11" alignment="CENTER" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_tblheader_Details_Right" fontSize="9.0" leading="11" alignment="RIGHT" spaceBefore="6.0" spaceAfter="6.0"/>
+    <paraStyle name="terp_default_Centre_9" fontSize="11.0" leading="11" alignment="CENTER" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Right_9" fontSize="11.0" leading="11" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_1" fontSize="2.0" leading="3" alignment="LEFT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <paraStyle name="terp_default_Right_9_Bold" fontSize="10.0" leading="11" alignment="RIGHT" spaceBefore="0.0" spaceAfter="0.0"/>
+    <images/>
+  </stylesheet>
+
+ <story>
+  <pto>
+  <para style="terp_default_8">[[repeatIn(objects,'o')]]</para>
+  <para style="terp_default_8">[[ setLang(o.partner_id.lang) ]]</para>
+  <pto_header>
+
+  </pto_header>
+    <spacer length="80"/>
+    <para style="terp_header_center"><b>[[ o.state not in ['draft','sent'] and removeParentNode('para') ]] PROFORMA INVOICE</b></para>
+    <para style="terp_default_Centre_9">[[ o.state not in ['draft','sent'] and removeParentNode('para') ]] Number: [[ o.name ]]  The: [[ formatLang(o.date_order,date = True) ]]</para>
+
+
+    <para style="terp_default_8"><font color="white"> </font></para>
+    <para style="terp_default_8"><font color="white"> </font></para>
+    <spacer length="10"/>
+ <blockTable colWidths="177.0,179.0,180.0" style="Table3">
+      <tr>
+        <td>
+          <para style="terp_default_8"></para>
+        </td>
+        <td>
+          <para style="terp_default_8"></para>
+        </td>
+        <td>
+          <para style="terp_default_8"><b>[[ o.partner_id.name ]]</b> </para>
+          <para style="terp_default_8">[[ o.partner_id.street]] </para>
+          <para style="terp_default_8">Phone: [[ o.partner_id.phone]] </para>
+          <para style="terp_default_8">Fax : [[ o.partner_id.fax]]</para>
+          <para style="terp_default_8">MF [[ o.partner_id.customs_code ]]</para>
+        </td>
+      </tr>
+    </blockTable>
+    
+    <para style="terp_default_8"><font color="white"> </font></para>
+    <para style="terp_default_8">To the attention of: [[ o.contact.name or '' ]]
+                                 Your contact: [[ (o.user_id and o.user_id.name) or '' ]]
+                                 E-mail: [[ (o.user_id and o.user_id.email) or '' ]]
+                                 Phone: [[ (o.user_id and o.user_id.partner_id.phone) or '' ]]
+    </para>
+    <spacer length="20"/>
+
+ <blockTable colWidths="115.0,185.0,45.0,55.0,45.0,65.0,29.0" repeatRows="1" style="Table4">
+      <tr>
+        <td>
+          <para style="terp_tblheader_Details_Centre"><b>Reference</b></para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details_Centre"><b>Designation</b></para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details_Centre"><b>Qty</b>
+          </para>
+        </td>
+
+        <td>
+          <para style="terp_tblheader_Details_Centre"><b>PU</b></para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details_Centre"><b>Discount</b></para>
+        </td>
+        <td>
+          <para style="terp_tblheader_Details_Centre"><b>Price</b></para>
+        </td>
+         <td>
+          <para style="terp_tblheader_Details_Centre"><b>Available</b>
+          </para>
+        </td>
+      </tr>
+    </blockTable>
+
+    <section>
+      <para style="terp_default_1">[[repeatIn(o.order_line,'line')]]</para>
+      <blockTable colWidths="115.0,185.0,45.0,55.0,45.0,65.0,29.0" style="Table5">
+        <tr>
+          <td>
+            <para style="terp_default_Left_8">[[ letterSpacing(line.product_id.default_code )]] </para>
+          </td>
+          <td>
+            <para style="terp_default_Left_8">[[ format(line.name) ]]</para>
+          </td>
+          <td>
+            <para style="terp_default_Left_8">[[ line.product_uom_qty ]]</para>
+          </td>
+
+          <td>
+            <para style="terp_default_Left_8">[[ formatLang(line.price_unit , digits=get_digits(dp='Product Price'))]]</para>
+          </td>
+          <td>
+            <para style="terp_default_Left_8">[[show_discount(user.id) and formatLang(line.discount, digits=get_digits(dp='Discount')) or '']]</para>
+          </td>
+          <td>
+            <para style="terp_default_Left_8">[[ formatLang(line.price_subtotal, digits=get_digits(dp='Account'), currency_obj=o.pricelist_id.currency_id) ]] </para>
+          </td>
+           <td>
+            <para style="terp_default_Left_8">[[ line.disponible ]]</para>
+          </td>
+        </tr>
+      </blockTable>
+    </section>
+
+      <blockTable colWidths="371.0,52.0,96.0,20.0" style="Table6">
+      <tr>
+        <td>
+          <para style="terp_default_9">
+            <font color="white"> </font>
+          </para>
+        </td>
+        <td>
+          <para style="terp_default_Bold_9"><b>Total :</b></para>
+        </td>
+        <td>
+          <para style="terp_default_Right_9_Bold"><b>[[ formatLang(o.amount_total, dp='Account', currency_obj=o.pricelist_id.currency_id) ]]</b></para>
+        </td>
+         <td>
+          <para style="terp_default_9">
+            <font color="white"> </font>
+          </para>
+        </td>
+      </tr>
+    </blockTable>
+    <para style="terp_default_8">
+      <font color="white"> </font>
+    </para>
+    <para style="terp_default_9">[[ format(o.note or '') ]]</para>
+
+    <blockTable colWidths="533.0" style="Table7">
+      <tr>
+        <td>
+          <para style="terp_default_9">[[ format(o.payment_term and o.payment_term.note or (o.partner_id.property_payment_term and o.partner_id.property_payment_term.note or '')) ]]</para>
+        </td>
+      </tr>
+    </blockTable>
+    <spacer length="20"/>
+    <para style="terp_default_8">STOPPED THIS PROFORMA INVOICE FOR THE SUM OF: [[ o.amount_to_text]]</para>
+    <para style="terp_default_8">
+      <font color="white"> </font>
+    </para>
+    <para style="terp_default_8">
+        <setFont name="Helvetica-bold">OFFER VALID 15 DAYS</setFont></para>
+    <para style="terp_default_8">
+      <font color="white"> </font>
+    </para>
+    <para style="terp_default_8">REMAINING AT YOUR ENTIRE DISPOSAL FOR ALL ADDITIONAL INFORMATION</para>
+    <para style="terp_default_8">
+      <font color="white"> </font>
+    </para>
+    <para style="terp_default_8">WAITING FOR YOUR CONFIRMATION Please accept, Sir, OUR DISTINGUISHED GREETINGS</para>
+   
+    <spacer length="30"/>
+    <para style="terp_default_Right_9_Bold"><b>COMMERCIAL SERVICE</b></para>
+  </pto>
+  </story>
+</document>
+

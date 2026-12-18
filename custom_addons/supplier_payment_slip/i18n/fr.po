@@ -1,0 +1,151 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* supplier_payment_slip
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170505\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-07-14 09:34+0000\n"
+"PO-Revision-Date: 2018-07-14 09:34+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Amount"
+msgstr "Montant"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Amount Payed:"
+msgstr "Montant payé:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Bank transmitter:"
+msgstr "Banque de l'émetteur:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Credits"
+msgstr "Crédits"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Currency"
+msgstr "Devise"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Date"
+msgstr "Date"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Date due:"
+msgstr "Date d'échéance:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Date:"
+msgstr "Date:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Debits"
+msgstr "Débits"
+
+#. module: supplier_payment_slip
+#: field:report.supplier_payment_slip.report_supplierpaymentslip,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Full Reconcile"
+msgstr "Lettrage complet"
+
+#. module: supplier_payment_slip
+#: field:report.supplier_payment_slip.report_supplierpaymentslip,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Journal Item"
+msgstr "Écriture comptable"
+
+#. module: supplier_payment_slip
+#: field:report.supplier_payment_slip.report_supplierpaymentslip,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Memo:"
+msgstr "Mémo:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Method payment:"
+msgstr "Méthode de paiement:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "On:"
+msgstr "Le: "
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Open Balance"
+msgstr "Restant dû"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Open Invoice Balance"
+msgstr "Restant en devise facture"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Original Amount"
+msgstr "Montant original"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Original Invoice Amount"
+msgstr "Montant en devise facture"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Reference voucher:"
+msgstr "Réference de réglement:"
+
+#. module: supplier_payment_slip
+#: model:ir.actions.report.xml,name:supplier_payment_slip.action_report_supplierpaymentslip
+msgid "Supplier payment slip"
+msgstr "Bordereau de règlement fournisseur"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Supplier payment slip:"
+msgstr "Bordereau de règlement fournisseur:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Supplier:"
+msgstr "Fournisseur:"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "Yes"
+msgstr "Oui"
+
+#. module: supplier_payment_slip
+#: view:website:supplier_payment_slip.report_supplierpaymentslip
+msgid "No"
+msgstr "Non"

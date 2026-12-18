@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+         
+         <record id="insurance_invoice_form_view" model="ir.ui.view">
+            <field name="name">insurance.invoice.form</field>
+            <field name="model">invoice.insurance</field>
+            <field name="arch" type="xml">
+                <form string="Properties categories" version="7.0" >
+                    <group col="4" string="General Information">                                     
+                        <field name="from_date" />
+                        <field name="to_date" /> 
+                        <field name="partner_id" domain="[('customer', '=', True)]"/> 
+                        <field name="insured" string="insured"/> 
+                        <field name="resident" /> 
+                        <field name="state_invoice" />                                              
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Result" type="object"  class="oe_highlight"  />
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+	
+        <act_window name="Invoice Insurance"
+            res_model="invoice.insurance"
+            src_model="commercial.balance"
+            view_mode="form"
+            key2="client_action_multi"
+            target="new"
+            id="action_insurance_invoice"/>
+
+         <menuitem id="menu_invoice_insurance" name="Invoice insurance" parent="menu_finance_assurance" action="action_insurance_invoice" sequence="18" groups="group_insurance_user_cmc"/>
+
+       
+
+
+    </data>
+</openerp>

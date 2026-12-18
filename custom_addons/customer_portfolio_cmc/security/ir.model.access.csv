@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_receipt_book,access.receipt.book,model_receipt_book,base.group_user,1,1,1,1
+access_receipt_book_line,access.receipt.book.line,model_receipt_book_line,base.group_user,1,1,1,1
+access_payment_slip,access.payment.slip,model_payment_slip,base.group_user,1,1,1,1

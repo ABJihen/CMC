@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+<data>
+    <record model="ir.ui.view" id="view_product_category_form">
+      <field name="name">product.category.form.inherit1</field>
+      <field name="model">product.category</field>
+      <field name="inherit_id" ref="product_cmc.view_product_category_form1"/>
+      <field name="arch" type="xml">    
+            <field name="poids" position="after" >   
+            <field name="subclasse" />
+            </field>             
+      </field>
+    </record>
+    
+    <record id="product_template_tree_view" model="ir.ui.view">
+            <field name="name">product.template.tree</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product_cmc_search.product_template_barcode_tree"/>
+            <field name="arch" type="xml">
+                
+                <field name="classe" position= "after">
+                    <field name="sub_class"/>
+                    
+                </field>
+               
+            </field>
+        </record>
+  
+  		<record id="product_template_search_view" model="ir.ui.view">
+            <field name="name">product.template.search</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_search_view"/>
+            <field name="arch" type="xml">
+                
+                
+                <filter string="Category" position="after">
+                    <filter string="Classe" name="groupby_class" domain="[]" context="{'group_by' : 'classe'}"/>
+                    <filter string="Sous Classe" name="groupby_subclass" domain="[]" context="{'group_by' : 'sub_class'}"/>
+                </filter>
+               
+            </field>
+        </record>
+                
+	
+        <record id="view_report_category_turnover_filter" model="ir.ui.view">
+            <field name="name">report.category.turnover.select</field>
+            <field name="model">report.category.turnover</field>
+            <field name="inherit_id" ref="accounting_reporting_group.view_report_category_turnover_filter"/>
+            <field name="arch" type="xml">
+                    <search string="Search Turnover" position= 'replace'>
+                         <search string="Search Turnover">
+			                    <group expand="0" string="Extended Filters...">			                    
+				                    <field name="product_id"/>
+				                    <field name="partner_id"/>
+				                    <field name="categ_id" />
+				                    <field name="product_classe_id"/>
+				                    <field name="product_subclasse_id"/>
+				                    <field name="group_id" string="Group"/>
+			                   </group> 
+				           		<group expand="0" string="Group By..."> 
+				                    <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+				                    <filter name="group_id" string="Group" icon="terp-go-month" context="{'group_by':'group_id'}"/>
+				                    <filter name="group_product" string="Product" icon="terp-accessories-archiver" context="{'group_by':'product_id'}"/>
+				                    <filter name="group_category" string="Category" icon="terp-accessories-archiver" context="{'group_by':'categ_id'}"/>                    
+				                    <filter name="group_product_classe_id" string="Product Classe" icon="terp-accessories-archiver" context="{'group_by':'product_classe_id'}"/>
+				                    <filter name="group_subclass" string="Sub Classe" icon="terp-accessories-archiver" context="{'group_by':'product_subclasse_id'}"/>		      
+			                   </group>
+	        			</search>
+                    	
+                       
+                    </search>
+            </field>
+       </record>  
+
+
+
+</data>
+</openerp>
+
+

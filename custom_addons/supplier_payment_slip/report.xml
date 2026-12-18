@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report
+            id="action_report_supplierpaymentslip"
+            model="account.voucher"
+            string="Supplier payment slip"
+            report_type="qweb-pdf"
+            name="supplier_payment_slip.report_supplierpaymentslip"
+            attachment_use="False"
+            file="supplier_payment_slip.report_supplierpaymentslip"
+        />
+    </data>
+</openerp> 

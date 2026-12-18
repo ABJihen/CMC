@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data> 
+	<record model="ir.ui.view" id="view_product_template_form">
+        <field name="name">product.template.inherit1</field>
+        <field name="model">product.template</field>       
+        <field name="inherit_id" ref="product_cmc.view_product_template_form"/>
+        <field name="arch" type="xml">
+                <page string="Accounting"  position="after">
+                    <page string="Web" groups="product_web.group_product_web">                      
+                        <group name="properties">
+                            <group>
+                                <field name="most_sold" />
+                            </group>
+                            <group>
+                                <field name="web_description" />
+                                <field name="web_price" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            </group>
+                        </group>
+                    </page>
+                </page>
+                
+        </field>
+    </record>
+    </data>
+</openerp>
+

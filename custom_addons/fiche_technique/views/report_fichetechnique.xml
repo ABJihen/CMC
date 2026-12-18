@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data> 
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Helvetica, Arial;
+			    font-size:15px;
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template> 
+<template id="report_fichetechnique">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="fiche_technique.layout">
+       <div class="page">
+	<style type="text/css">
+            <t t-call="fiche_technique.style"/>
+        </style>
+           <table width="100%" border="1">
+	     <tr><td><b>DEFINITION:</b>
+	     <br /> 
+	     <table width="100%">
+                 <tr>
+			    <th width="15%">REFERENCE</th>
+                            <td width="85%"><span t-field="o.default_code"/></td>
+		</tr>   
+	        <tr>
+			    <th width="15%">CATEGORIE</th>
+                            <td width="85%"><span t-field="o.categ_id.name"/></td>
+		</tr>
+                 <tr>
+			    <th width="15%">DESIGNATION</th>
+                            <td width="85%"><span t-field="o.name"/></td>
+		</tr> 
+                 <tr>
+			    <th width="15%">COMPOSITION</th>
+                            <td width="85%"><span t-field="o.composition"/></td>
+		</tr> 
+                 <tr>
+			    <th width="15%">SPECIFICATION TECHNIQUE</th>
+                            <td width="85%" ><table width="100%">
+			                            <tr>
+			                                <th width="20%">SEMI FINI</th>
+                                                        <td width="80%"><span t-field="o.semi_finished"/></td>
+		                                    </tr> 
+			                            <tr>
+			                                <th width="20%">COULEUR</th>
+                                                        <td width="80%"><span t-field="o.packing"/></td>
+		                                    </tr>
+			                            <tr>
+			                                <th width="20%">TRAITEMENT IMPRESSION</th>
+                                                        <td width="80%">Trasparent: <span t-field="o.transparent"/> <br /> coleur: <span t-field="o.color"/></td>
+		                                    </tr>
+			                            <tr>
+			                                <th width="20%">TYPE DE FERMETURE</th>
+                                                        <td width="80%">Adhesif: <span t-field="o.adhesif"/> <br /> largeur: <span t-field="o.width"/> <br /> Zip: <span t-field="o.zip"/> <br /> bouton: <span t-field="o.bouton"/></td>
+		                                    </tr>
+			                            <tr>
+			                                <th width="20%">MICRONAGE</th>
+                                                        <td width="80%"><span t-field="o.micronas"/></td>
+		                                    </tr>
+			                            <tr>
+			                                <th width="20%">DIMENSION</th>
+                                                        <td width="80%"><span t-field="o.dimension"/></td>
+		                                    </tr>
+			                            <tr>
+			                                <th width="20%">POIDS THEORIQUE</th>
+                                                        <td width="80%"><span t-field="o.theoretical_weight"/></td>
+		                                    </tr>
+			                            <tr>
+			                                <th width="20%">PERFORATION</th>
+                                                        <td width="80%">Forme: <span t-field="o.shape"/> Diametre: <span t-field="o.diameter"/> Nbre: <span t-field="o.number"/></td>
+		                                    </tr>
+			                            <tr>
+			                                <th width="20%">IMPRESSION</th>
+							<td width="80%"><span t-field="o.printing"/> <br /> 
+							       <span t-foreach="o.cliche_ids" t-as="line">
+								 Code cliche: <span t-field="line.code_cliche"/>/ Couleur: <span t-field="line.color_cliche"/><br />
+							       </span>
+							</td>
+		                                    </tr>
+						  </table>
+		               </td>
+		
+		
+		</tr> 
+                 <tr>
+			    <th width="40%">CONDITIONNEMENT</th>
+                            <td width="40%"><span t-field="o.packing"/></td>
+		</tr> 		
+	      </table>
+	      <br />
+	      <b>COMMENTAIRE:</b> <span t-field="o.packing"/>
+	      <br />
+	      <br />
+	      <b>GAMME DE MONTAGE:</b>
+	                <table width="100%">
+			                           <tr>
+			                                <th width="25%">OPERATION</th>
+                                                        <th width="25%">MACHINE</th>
+							<th width="25%">TEMPS (min/1000 PIECES)</th>
+							<th width="25%">POIDS (Kg/min)</th>
+		                                    </tr>
+						    <span t-foreach="o.operating_range_ids" t-as="line">
+			                               <tr>
+			                                <td width="25%"><span t-field="line.operation_id.name"/></td>
+                                                        <td width="25%"><span t-field="line.machine_id.name"/></td>
+							<td width="25%"><span t-field="line.temps"/></td>
+							<td width="25%"><span t-field="line.weight"/></td>
+		                                       </tr>
+						  </span>			            
+                        </table>
+		<br />				  
+		<center><b>Photo:</b></center>
+		<br />
+		<center><img t-if="o.image" t-att-src="'data:image/png;base64,%s' % o.image" style="max-height: 300px;"/></center>
+	      </td></tr>	       
+          </table>  
+        </div>
+     </t>
+     </t>
+  </t>
+</template>
+</data>
+</openerp>

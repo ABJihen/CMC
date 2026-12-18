@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<openerp>
+  <data>
+        <record id="view_invoice_generate_quotation" model="ir.ui.view">
+            <field name="name">invoice.generate.quotation.form</field>
+            <field name="model">invoice.generate.quotation</field>
+            <field name="arch" type="xml">
+                <form string="Generate Quotation">
+                    <group>
+                         <group>
+                             <field name="partner_id"/>
+                         </group>                       
+                    </group>
+                    <footer>
+                        <button string='Generate Quotation' name="generate_quotation" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+        <record id="action_invoice_generate_quotation" model="ir.actions.act_window">
+            <field name="name">Generate Quotation</field>
+            <field name="res_model">invoice.generate.quotation</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+           <field name="view_id" ref="view_invoice_generate_quotation"/>
+           <field name="target">new</field>
+        </record>      
+  </data>
+</openerp>

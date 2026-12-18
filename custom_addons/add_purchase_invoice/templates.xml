@@ -1,0 +1,29 @@
+<openerp>
+    <data>
+        <record id="view_invoice_supplier_purchase_form" model="ir.ui.view">
+            <field name="name">account.invoice.supplier.purchase</field>
+            <field name="model">account.invoice</field>
+            <field name="inherit_id" ref="account.invoice_supplier_form"/>
+            <field name="arch" type="xml">
+                <field name="origin" position="after" >
+                     <field name="purchase_id" attrs="{'invisible': [('state', '=', 'purchase')]}" class="oe_edit_only"
+                        options="{'no_create': True}"  domain="[('partner_id', '=', partner_id),('shipped','=',True),('invoice_ids','=',False),('state','=','approved'),('name', 'not like', origin)]"/>
+                </field>
+                <xpath expr="//field[@name='invoice_line']/tree/field[@name='quantity']" position="after">
+                    <field name="purchase_id" invisible="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="view_invoice_line_form_inherit_purchase" model="ir.ui.view">
+            <field name="name">account.invoice.line.form.inherit.purchase</field>
+            <field name="model">account.invoice.line</field>
+            <field name="inherit_id" ref="account.view_invoice_line_form"/>
+            <field name="arch" type="xml">
+                <field name="account_id" position="before">
+                    <field name="purchase_id"/>
+                </field>
+            </field>
+        </record>
+    </data>
+</openerp>

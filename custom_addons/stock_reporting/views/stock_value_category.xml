@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>	
+<template id="stock_value_category">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="stock_reporting.layout_stock_value_category">
+       <div class="page"> 
+	  <style type="text/css">
+            <t t-call="stock_reporting.style"/>
+          </style>
+              <br/> <br/> <br/> 
+               <p> <b>stock value by categories in dinars:</b> </p>
+		<table>
+	          <thead>
+                        <tr>
+                            <th width="11%">Points</th>
+                            <th width="11%">Pieces</th>
+                            <th width="11%">Glues</th>
+                            <th width="11%">Gerber</th>
+                            <th width="11%">Ironing</th>
+                            <th width="11%">Quilting</th>
+                            <th width="11%">Supply</th>
+                            <th width="11%">Lining</th>
+			</tr>
+		  </thead>
+		  <tbody>
+		       <tr>
+			 <span t-if="get_aiguille()">
+			   <td width="11%"><span t-esc="formatLang(get_aiguille(), digits=3)"/></td>
+			 </span>
+			 <span t-if="not get_aiguille()">
+                            <td width="11%">0.0</td>   
+                         </span>
+			 <span t-if="get_pieces()">  
+                            <td width="11% "><span t-esc="formatLang(get_pieces(), digits=3)"/></td> 
+                         </span>
+			 <span t-if="not get_pieces()">
+                            <td width="11%">0.0</td> 
+                         </span>
+                         <span t-if="get_colles()">   
+                            <td width="11%"><span t-esc="formatLang(get_colles(), digits=3)"/></td> 
+                         </span>
+			 <span t-if="not get_colles()"> 
+                            <td width="11%">0.0</td>               
+                         </span>
+                           
+                         <span t-if="get_gerber()">
+                           <td width="11%"><span t-esc="formatLang(get_gerber(), digits=3)"/></td>
+			 </span>
+                         <span t-if=" not get_gerber()"> 
+                            <td width="11%">0.0</td>               
+                          </span>             
+                           
+                         <span t-if="get_repassage()">
+                            <td width="11%"><span t-esc="formatLang(get_repassage(), digits=3)"/></td> 
+                          </span> 
+			  <span t-if="not get_repassage()">    
+                            <td width="11%">0.0</td>               
+                          </span>                 
+                            
+                          <span t-if="get_machine()-get_repassage()">                  
+                            <td width="11% "><span t-esc="formatLang(get_machine()-get_repassage(),digits=3)"/></td>
+                          </span> 
+			   <span t-if="not (get_machine()-get_repassage())">    
+                            <td width="11%">0.0</td>               
+                          </span> 
+                            
+                         <span t-if="get_fourniture()-get_doublure()+get_emballage()">
+                             <td width="11%"><span t-esc="formatLang(get_fourniture()-get_doublure()+get_emballage(),digits=3)"/></td>
+                         </span> 
+			<span t-if="not (get_fourniture()-get_doublure()+get_emballage())">
+                            <td width="11%">0.0</td>               
+                        </span>                
+                                            
+                         <span t-if="get_doublure()">                   
+                            <td width="11%"><span t-esc="formatLang(get_doublure(), digits=3)"/></td>
+                          </span> 
+			  <span t-if="not get_doublure()">  
+                            <td width="11%">0.0</td>               
+                          </span>   
+                       </tr>
+                   </tbody>
+		</table>		
+      </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 
+

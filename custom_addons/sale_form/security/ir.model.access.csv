@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_machine_serial_number,access.machine.serial.number,model_machine_serial_number,sale_form.group_sale_form,1,1,1,1
+access_voucher_assembly,access.voucher.assembly,model_voucher_assembly,sale_form.group_voucher_assembly,1,1,1,1
+access_product_machine_details,access.product.machine.details,model_product_machine_details,sale_form.group_voucher_assembly,1,1,1,1

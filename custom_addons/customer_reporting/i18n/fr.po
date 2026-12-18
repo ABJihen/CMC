@@ -1,0 +1,878 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* customer_reporting
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-10-28 13:48+0000\n"
+"PO-Revision-Date: 2016-10-28 13:48+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_footer_customer_balance
+#: view:website:customer_reporting.layout_footer_invoice_unpaid
+msgid "RC:"
+msgstr "-R.C:"
+
+#. module: customer_reporting
+#: model:ir.model,name:customer_reporting.model_customer_account
+msgid "ACCOUNT CUSTOMER"
+msgstr "EXTRAIT COMPTE CLIENT (Balance)"
+
+#. module: customer_reporting
+#: model:ir.model,name:customer_reporting.model_supplier_account
+msgid "ACCOUNT SUPPLIER"
+msgstr "EXTRAIT COMPTE FOURNISSEUR (Balance)"
+
+#. module: customer_reporting
+#: field:customer.statement,actif:0
+#: selection:customer.statement,actif:0
+msgid "Actif"
+msgstr "Actif"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,credit:0
+#: field:report.invoice.unpaid,credit:0
+#: field:report.invoice.unpaid.avance,credit:0
+#: field:report.invoice.unpaid.avoir,credit:0
+#: field:report.invoice.unpaid.facture,credit:0
+#: field:report.invoice.unpaid.recu.unpaid,credit:0
+#: field:report.invoice.unpaid.reg.unpaid,credit:0
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "CREDIT"
+msgstr "CRÉDIT (TND)"
+
+#. module: customer_reporting
+#: model:ir.model,name:customer_reporting.model_customer_balance
+msgid "CUSTOMER"
+msgstr "Client"
+
+#. module: customer_reporting
+#: model:ir.ui.menu,name:customer_reporting.menu_action_customer_statement
+msgid "CUSTOMER STATEMENT"
+msgstr "EXTRAIT COMPTE CLIENT (Balance)"
+
+#. module: customer_reporting
+#: model:ir.ui.menu,name:customer_reporting.menu_action_customer_unpaid_invoice
+msgid "CUSTOMER UNPAID INVOICE"
+msgstr "FACTURE NON REGLEES"
+
+#. module: customer_reporting
+#: view:customer.statement:customer_reporting.customer_statement_form_view
+#: view:customer.unpaid.invoice:customer_reporting.customer_invoice_unpaid_form_view
+#: view:supplier.statement:customer_reporting.supplier_statement_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Cancelled"
+msgstr "Annuler"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Customer"
+msgstr "Client"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Confirmed"
+msgstr "Confirmé"
+
+#. module: customer_reporting
+#: field:customer.statement,create_uid:0
+#: field:customer.unpaid.invoice,create_uid:0
+#: field:supplier.statement,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: customer_reporting
+#: field:customer.statement,create_date:0
+#: field:customer.unpaid.invoice,create_date:0
+#: field:supplier.statement,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: field:customer.account,credit:0
+#: field:customer.balance,credit:0
+#: field:supplier.account,credit:0
+#: field:supplier.balance,credit:0
+msgid "Credit"
+msgstr "Crédit (TND)"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Credit"
+msgstr "Crédit"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_tree
+#: view:balance.invoice.unpaid:customer_reporting.view_customer_invoice_unpaid_search
+#: field:balance.invoice.unpaid,partner_id:0
+#: field:customer.account,partner_id:0
+#: field:customer.balance,partner_id:0
+#: field:report.invoice.unpaid,partner_id:0
+#: field:report.invoice.unpaid.avance,partner_id:0
+#: field:report.invoice.unpaid.avoir,partner_id:0
+#: field:report.invoice.unpaid.facture,partner_id:0
+#: field:report.invoice.unpaid.recu.unpaid,partner_id:0
+#: field:report.invoice.unpaid.reg.unpaid,partner_id:0
+msgid "Customer"
+msgstr "Client"
+
+#. module: customer_reporting
+#: model:res.groups,name:customer_reporting.group_customer_reporting
+msgid "Customer Account"
+msgstr "Compte Client Détaillé"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:customer.balance:customer_reporting.view_customer_statement_graph
+#: view:customer.balance:customer_reporting.view_customer_statement_tree
+msgid "Customer Analysis"
+msgstr "Etat Factures non réglées"
+
+#. module: customer_reporting
+#: model:ir.actions.report.xml,name:customer_reporting.action_report_customer_statement_region
+msgid "Customer Blance By Region"
+msgstr "Customer Blance By Region"
+
+#. module: customer_reporting
+#: model:ir.actions.report.xml,name:customer_reporting.action_report_customer_balance
+msgid "Customer Solde"
+msgstr "Solde Commercial (TND)"
+
+#. module: customer_reporting
+#: code:addons/customer_reporting/wizard/customer_reporting.py:75
+#: code:addons/customer_reporting/wizard/customer_reporting.py:146
+#: model:ir.actions.act_window,name:customer_reporting.customer_statement_act_window
+#: model:ir.model,name:customer_reporting.model_customer_statement
+#, python-format
+msgid "Customer Statement"
+msgstr "EXTRAIT COMPTE CLIENT (Balance)"
+
+#. module: customer_reporting
+#: view:customer.balance:customer_reporting.view_customer_statement_search
+msgid "Customer Status"
+msgstr "EXTRAIT COMPTE CLIENT (Balance)"
+
+#. module: customer_reporting
+#: code:addons/customer_reporting/wizard/customer_reporting.py:182
+#: model:ir.actions.act_window,name:customer_reporting.customer_unpaid_invoice_act_window
+#: model:ir.model,name:customer_reporting.model_customer_unpaid_invoice
+#, python-format
+msgid "Customer Unpaid Invoice"
+msgstr "FACTURE NON REGLÉES"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,date:0
+#: field:customer.account,date:0
+#: field:customer.balance,date:0
+#: field:report.invoice.unpaid,date:0
+#: field:report.invoice.unpaid.avance,date:0
+#: field:report.invoice.unpaid.avoir,date:0
+#: field:report.invoice.unpaid.facture,date:0
+#: field:report.invoice.unpaid.recu.unpaid,date:0
+#: field:report.invoice.unpaid.reg.unpaid,date:0
+#: field:supplier.account,date:0
+#: field:supplier.balance,date:0
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "DATE"
+msgstr "DATE"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,debit:0
+#: field:balance.invoice.unpaid,debit_calc:0
+#: field:report.invoice.unpaid,debit:0
+#: field:report.invoice.unpaid.avance,debit:0
+#: field:report.invoice.unpaid.avoir,debit:0
+#: field:report.invoice.unpaid.facture,debit:0
+#: field:report.invoice.unpaid.recu.unpaid,debit:0
+#: field:report.invoice.unpaid.reg.unpaid,debit:0
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "DEBIT"
+msgstr "DÉBIT (TND)"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+msgid "Date"
+msgstr "Date"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: field:customer.account,debit:0
+#: field:customer.balance,debit:0
+#: field:supplier.account,debit:0
+#: field:supplier.balance,debit:0
+msgid "Debit"
+msgstr "Débit (TND)"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,display_name:0
+#: field:customer.account,display_name:0
+#: field:customer.balance,display_name:0
+#: field:customer.statement,display_name:0
+#: field:customer.unpaid.invoice,display_name:0
+#: field:paiement.confirmed.unpaid,display_name:0
+#: field:paiement.unpaid,display_name:0
+#: field:report.customer_reporting.customer_balance,display_name:0
+#: field:report.customer_reporting.customer_statement_region,display_name:0
+#: field:report.customer_reporting.invoice_unpaid,display_name:0
+#: field:report.invoice.unpaid,display_name:0
+#: field:report.invoice.unpaid.avance,display_name:0
+#: field:report.invoice.unpaid.avoir,display_name:0
+#: field:report.invoice.unpaid.facture,display_name:0
+#: field:report.invoice.unpaid.recu.unpaid,display_name:0
+#: field:report.invoice.unpaid.reg.unpaid,display_name:0
+#: field:supplier.account,display_name:0
+#: field:supplier.balance,display_name:0
+#: field:supplier.statement,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Draft"
+msgstr "Broullion"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Debit"
+msgstr "Débit"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_balance
+msgid "STATE"
+msgstr "ÉTAT"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_header_customer_balance
+msgid "EXTRACT OF ACCOUNTS"
+msgstr "EXTRAIT DES COMPTES CLIENTS"
+
+#. module: customer_reporting
+#: field:customer.statement,exl_inc:0
+#: field:supplier.statement,exl_inc:0
+msgid "Exclude Tags"
+msgstr "Exclure Tags"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_customer_invoice_unpaid_search
+#: view:customer.balance:customer_reporting.view_customer_statement_search
+#: view:supplier.balance:customer_reporting.view_supplier_statement_search
+msgid "Extended Filters..."
+msgstr "Recherche avancées..."
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_header_invoice_unpaid
+msgid "INVOICE NOT PAID:"
+msgstr "FACTURE NON RÉGLÉE:"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_header_customer_balance
+#: view:website:customer_reporting.layout_header_invoice_unpaid
+msgid "FAX:"
+msgstr "FAX:"
+
+#. module: customer_reporting
+#: field:customer.statement,from_date:0
+#: field:customer.unpaid.invoice,from_date:0
+#: field:supplier.statement,from_date:0
+msgid "From Date"
+msgstr "Date Début"
+
+#. module: customer_reporting
+#: view:customer.statement:customer_reporting.customer_statement_form_view
+#: view:customer.unpaid.invoice:customer_reporting.customer_invoice_unpaid_form_view
+#: view:supplier.statement:customer_reporting.supplier_statement_form_view
+msgid "General Information"
+msgstr "Information générale"
+
+#. module: customer_reporting
+#: view:customer.balance:customer_reporting.view_customer_statement_search
+#: view:supplier.balance:customer_reporting.view_supplier_statement_search
+msgid "Group By..."
+msgstr "Groupé par..."
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,id:0
+#: field:customer.account,id:0
+#: field:customer.balance,id:0
+#: field:customer.statement,id:0
+#: field:customer.unpaid.invoice,id:0
+#: field:paiement.confirmed.unpaid,id:0
+#: field:paiement.unpaid,id:0
+#: field:report.customer_reporting.customer_balance,id:0
+#: field:report.customer_reporting.customer_statement_region,id:0
+#: field:report.customer_reporting.invoice_unpaid,id:0
+#: field:report.invoice.unpaid,id:0
+#: field:report.invoice.unpaid.avance,id:0
+#: field:report.invoice.unpaid.avoir,id:0
+#: field:report.invoice.unpaid.facture,id:0
+#: field:report.invoice.unpaid.recu.unpaid,id:0
+#: field:report.invoice.unpaid.reg.unpaid,id:0
+#: field:supplier.account,id:0
+#: field:supplier.balance,id:0
+#: field:supplier.statement,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: customer_reporting
+#: view:customer.statement:customer_reporting.customer_statement_form_view
+msgid "Imprimer Balance Par Region"
+msgstr "Imprimer Balance Par Région"
+
+#. module: customer_reporting
+#: selection:customer.statement,actif:0
+msgid "Inactif"
+msgstr "Inactif"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: field:balance.invoice.unpaid,invoice_id:0
+#: field:customer.account,invoice_id:0
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: field:customer.balance,invoice_id:0
+#: field:report.invoice.unpaid,invoice_id:0
+#: field:report.invoice.unpaid.avance,invoice_id:0
+#: field:report.invoice.unpaid.avoir,invoice_id:0
+#: field:report.invoice.unpaid.facture,invoice_id:0
+#: field:report.invoice.unpaid.recu.unpaid,invoice_id:0
+#: field:report.invoice.unpaid.reg.unpaid,invoice_id:0
+#: field:supplier.account,invoice_id:0
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: field:supplier.balance,invoice_id:0
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: customer_reporting
+#: model:ir.actions.report.xml,name:customer_reporting.action_report_invoice_unpaid
+msgid "Invoice Unpaid"
+msgstr "Factures non reglées"
+
+#. module: customer_reporting
+#: field:customer.account,journal_id:0
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: field:customer.balance,journal_id:0
+#: field:supplier.account,journal_id:0
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: field:supplier.balance,journal_id:0
+msgid "Journal"
+msgstr "Journal"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "FINANCIAL SERVICE"
+msgstr "LE SERVICE FINANCIER"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,__last_update:0
+#: field:customer.account,__last_update:0
+#: field:customer.balance,__last_update:0
+#: field:customer.statement,__last_update:0
+#: field:customer.unpaid.invoice,__last_update:0
+#: field:paiement.confirmed.unpaid,__last_update:0
+#: field:paiement.unpaid,__last_update:0
+#: field:report.customer_reporting.customer_balance,__last_update:0
+#: field:report.customer_reporting.customer_statement_region,__last_update:0
+#: field:report.customer_reporting.invoice_unpaid,__last_update:0
+#: field:report.invoice.unpaid,__last_update:0
+#: field:report.invoice.unpaid.avance,__last_update:0
+#: field:report.invoice.unpaid.avoir,__last_update:0
+#: field:report.invoice.unpaid.facture,__last_update:0
+#: field:report.invoice.unpaid.recu.unpaid,__last_update:0
+#: field:report.invoice.unpaid.reg.unpaid,__last_update:0
+#: field:supplier.account,__last_update:0
+#: field:supplier.balance,__last_update:0
+#: field:supplier.statement,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: customer_reporting
+#: field:customer.statement,write_uid:0
+#: field:customer.unpaid.invoice,write_uid:0
+#: field:supplier.statement,write_uid:0
+msgid "Last Updated by"
+msgstr "dérniére date de modification par"
+
+#. module: customer_reporting
+#: field:customer.statement,write_date:0
+#: field:customer.unpaid.invoice,write_date:0
+#: field:supplier.statement,write_date:0
+msgid "Last Updated on"
+msgstr "dérniére date de modification en"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_header_customer_balance
+#: view:website:customer_reporting.layout_header_invoice_unpaid
+msgid "MF"
+msgstr "M.F"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,mouvement:0
+#: field:customer.account,mouvement:0
+#: field:customer.balance,mouvement:0
+#: field:report.invoice.unpaid,mouvement:0
+#: field:report.invoice.unpaid.avance,mouvement:0
+#: field:report.invoice.unpaid.avoir,mouvement:0
+#: field:report.invoice.unpaid.facture,mouvement:0
+#: field:report.invoice.unpaid.recu.unpaid,mouvement:0
+#: field:report.invoice.unpaid.reg.unpaid,mouvement:0
+#: field:supplier.account,mouvement:0
+#: field:supplier.balance,mouvement:0
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "MOUVEMENT"
+msgstr "Mouvement"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_footer_customer_balance
+#: view:website:customer_reporting.layout_footer_invoice_unpaid
+msgid "Tax identification number"
+msgstr "Matricule Fiscal"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+msgid "Movement"
+msgstr "Movement"
+
+#. module: customer_reporting
+#: selection:customer.statement,exl_inc:0
+#: selection:supplier.statement,exl_inc:0
+msgid "No (Include)"
+msgstr "Non (Inclure)"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Open"
+msgstr "Ouverte"
+
+#. module: customer_reporting
+#: view:customer.statement:customer_reporting.customer_statement_form_view
+#: view:customer.unpaid.invoice:customer_reporting.customer_invoice_unpaid_form_view
+#: view:supplier.statement:customer_reporting.supplier_statement_form_view
+msgid "Open Result"
+msgstr "Résultat"
+
+#. module: customer_reporting
+#: model:ir.model,name:customer_reporting.model_paiement_confirmed_unpaid
+msgid "PAIEMENT CONFIRMED UNPAID"
+msgstr "PAIEMENT CONFIRMÉ IMPAYÉ"
+
+#. module: customer_reporting
+#: model:ir.model,name:customer_reporting.model_paiement_unpaid
+msgid "PAIEMENT UNPAID"
+msgstr "PAIEMENT IMPAYÉ"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_footer_customer_balance
+#: view:website:customer_reporting.layout_footer_invoice_unpaid
+msgid "Page"
+msgstr "Page"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Paid"
+msgstr "Payé"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:customer.balance:customer_reporting.view_customer_statement_search
+#: field:customer.statement,partner_id:0
+#: field:customer.unpaid.invoice,partner_id:0
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_search
+#: field:supplier.statement,partner_id:0
+msgid "Partner"
+msgstr "Client"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Posted"
+msgstr "Payé"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Pro-forma"
+msgstr "Pro-forma"
+
+#. module: customer_reporting
+#: view:customer.statement:customer_reporting.customer_statement_form_view
+#: view:customer.unpaid.invoice:customer_reporting.customer_invoice_unpaid_form_view
+#: view:supplier.statement:customer_reporting.supplier_statement_form_view
+msgid "Properties categories"
+msgstr "Propriétés catégories"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Recap by Region"
+msgstr "Récap par Région"
+
+#. module: customer_reporting
+#: field:customer.account,state_id:0
+#: view:customer.balance:customer_reporting.view_customer_statement_search
+#: field:customer.balance,state_id:0
+#: field:customer.statement,state_id:0
+#: field:supplier.statement,state_id:0
+msgid "Region"
+msgstr "Région"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Region:"
+msgstr "Région:"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+msgid "Reglement"
+msgstr "Réglement"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Replaced"
+msgstr "Remplacé"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Returned"
+msgstr "Retourné"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,solde_calc:0
+#: field:balance.invoice.unpaid,solde_sum:0
+#: field:report.invoice.unpaid,solde_sum:0
+msgid "SOLDE"
+msgstr "Solde Cumulatif (TND) "
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "BALANCE"
+msgstr "Solde Cumulatif (TND) "
+
+#. module: customer_reporting
+#: model:ir.model,name:customer_reporting.model_supplier_balance
+msgid "SUPPLIER"
+msgstr "FOURNISSEUR"
+
+#. module: customer_reporting
+#: model:ir.ui.menu,name:customer_reporting.menu_action_supplier_statement
+msgid "SUPPLIER STATEMENT"
+msgstr "EXTRAIT COMPTE FOURNISSEUR (Balance)"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "Except error or omission of receipt of your payment,\n"
+"          We ask you to pay your balance detailed below as soon as possible."
+msgstr "Sauf omission ou erreur de réception de votre réglement,\n"
+"          Nous vous prions de régler votre solde ci-dessous détaillé dans les meilleurs délais."
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "best regard"
+msgstr "Sincères salutations"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_tree
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:website:customer_reporting.customer_statement_region
+msgid "Solde"
+msgstr "Solde"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Balance"
+msgstr "Solde"
+
+#. module: customer_reporting
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: field:customer.balance,solde_commercial:0
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: field:supplier.balance,solde_commercial:0
+msgid "Solde Commercial"
+msgstr "Solde Commercial (TND)"
+
+#. module: customer_reporting
+#: field:customer.balance,solde:0
+#: field:supplier.balance,solde:0
+msgid "Solde Cumulatif"
+msgstr "Solde Cumulatif (TND)"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Balance:"
+msgstr "Solde:"
+
+#. module: customer_reporting
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+msgid "State"
+msgstr "État"
+
+#. module: customer_reporting
+#: field:customer.account,state:0
+#: field:customer.balance,state:0
+#: field:supplier.account,state:0
+#: field:supplier.balance,state:0
+msgid "Status"
+msgstr "État"
+
+#. module: customer_reporting
+#: field:supplier.account,partner_id:0
+#: field:supplier.balance,partner_id:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: customer_reporting
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_tree
+msgid "Supplier Analysis"
+msgstr "Extrait Fournisseur"
+
+#. module: customer_reporting
+#: model:ir.actions.act_window,name:customer_reporting.supplier_statement_act_window
+#: model:ir.model,name:customer_reporting.model_supplier_statement
+msgid "Supplier Statement"
+msgstr "EXTRAIT COMPTE FOURNISSEUR (Balance)"
+
+#. module: customer_reporting
+#: view:supplier.balance:customer_reporting.view_supplier_statement_search
+msgid "Supplier Status"
+msgstr "Status Fournisseur"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.layout_header_customer_balance
+#: view:website:customer_reporting.layout_header_invoice_unpaid
+msgid "PHONE:"
+msgstr "TÉL:"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_balance
+#: view:website:customer_reporting.invoice_unpaid
+msgid "TOTALS"
+msgstr "TOTAUX"
+
+#. module: customer_reporting
+#: field:customer.statement,category_id:0
+#: field:supplier.statement,category_id:0
+msgid "Tags"
+msgstr "Tags"
+
+#. module: customer_reporting
+#: view:customer.statement:customer_reporting.customer_statement_form_view
+msgid "Tags..."
+msgstr "Tags..."
+
+#. module: customer_reporting
+#: field:customer.statement,to_date:0
+#: field:customer.unpaid.invoice,to_date:0
+#: field:supplier.statement,to_date:0
+msgid "To Date"
+msgstr "Date Fin"
+
+#. module: customer_reporting
+#: view:website:customer_reporting.customer_statement_region
+msgid "Total"
+msgstr "Total"
+
+#. module: customer_reporting
+#: field:paiement.confirmed.unpaid,amount_total:0
+#: field:paiement.unpaid,amount_total:0
+msgid "Total dinars"
+msgstr "Total dinars"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_tree
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:customer.balance:customer_reporting.view_customer_statement_tree
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_tree
+msgid "Total_credit"
+msgstr "Total Crédit"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_tree
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:customer.balance:customer_reporting.view_customer_statement_tree
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_tree
+msgid "Total_debit"
+msgstr "Total Débit"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_tree
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:customer.balance:customer_reporting.view_customer_statement_tree
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_tree
+msgid "Total_solde"
+msgstr "Total Solde"
+
+#. module: customer_reporting
+#: view:balance.invoice.unpaid:customer_reporting.view_balance_invoice_unpaid_form
+#: field:customer.account,type:0
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: field:customer.balance,type:0
+#: field:supplier.account,type:0
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: field:supplier.balance,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: customer_reporting
+#: selection:customer.account,state:0
+#: selection:customer.balance,state:0
+#: selection:supplier.account,state:0
+#: selection:supplier.balance,state:0
+msgid "Unpaid"
+msgstr "Impayé"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,voucher_id:0
+#: field:customer.account,voucher_id:0
+#: field:customer.balance,voucher_id:0
+#: field:report.invoice.unpaid,voucher_id:0
+#: field:report.invoice.unpaid.avance,voucher_id:0
+#: field:report.invoice.unpaid.avoir,voucher_id:0
+#: field:report.invoice.unpaid.facture,voucher_id:0
+#: field:report.invoice.unpaid.recu.unpaid,voucher_id:0
+#: field:report.invoice.unpaid.reg.unpaid,voucher_id:0
+#: field:supplier.account,voucher_id:0
+#: field:supplier.balance,voucher_id:0
+msgid "Voucher"
+msgstr "Réglement"
+
+#. module: customer_reporting
+#: selection:customer.statement,exl_inc:0
+#: selection:supplier.statement,exl_inc:0
+msgid "Yes (Exclude)"
+msgstr "Oui (Exclure)"
+
+#. module: customer_reporting
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:customer.balance:customer_reporting.view_customer_statement_tree
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_tree
+msgid "credit"
+msgstr "Crédit (TND)"
+
+#. module: customer_reporting
+#: view:customer.balance:customer_reporting.view_customer_statement_form
+#: view:customer.balance:customer_reporting.view_customer_statement_tree
+#: view:supplier.balance:customer_reporting.view_supplier_statement_form
+#: view:supplier.balance:customer_reporting.view_supplier_statement_tree
+msgid "debit"
+msgstr "Débit (TND)"
+
+#. module: customer_reporting
+#: field:customer.account,invoice_voucher_id:0
+#: field:customer.balance,invoice_voucher_id:0
+#: field:supplier.account,invoice_voucher_id:0
+#: field:supplier.balance,invoice_voucher_id:0
+msgid "invoice_voucher_id"
+msgstr "invoice_voucher_id"
+
+#. module: customer_reporting
+#: field:paiement.confirmed.unpaid,number:0
+#: field:paiement.unpaid,number:0
+msgid "number"
+msgstr "numéro"
+
+#. module: customer_reporting
+#: view:customer.statement:customer_reporting.customer_statement_form_view
+#: view:customer.unpaid.invoice:customer_reporting.customer_invoice_unpaid_form_view
+#: view:supplier.statement:customer_reporting.supplier_statement_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,state:0
+#: field:report.invoice.unpaid,state:0
+#: field:report.invoice.unpaid.avance,state:0
+#: field:report.invoice.unpaid.avoir,state:0
+#: field:report.invoice.unpaid.facture,state:0
+#: field:report.invoice.unpaid.recu.unpaid,state:0
+#: field:report.invoice.unpaid.reg.unpaid,state:0
+msgid "state"
+msgstr "État"
+
+#. module: customer_reporting
+#: field:paiement.confirmed.unpaid,total_confirmed_unpaid:0
+msgid "total confirmed unpaid"
+msgstr "total inpayé confirmé"
+
+#. module: customer_reporting
+#: field:paiement.unpaid,total_unpaid:0
+msgid "total unpaid"
+msgstr "total inpayé"
+
+#. module: customer_reporting
+#: field:balance.invoice.unpaid,type:0
+#: field:report.invoice.unpaid,type:0
+#: field:report.invoice.unpaid.avance,type:0
+#: field:report.invoice.unpaid.avoir,type:0
+#: field:report.invoice.unpaid.facture,type:0
+#: field:report.invoice.unpaid.recu.unpaid,type:0
+#: field:report.invoice.unpaid.reg.unpaid,type:0
+msgid "type"
+msgstr "Type"
+
+#. module: customer_reporting
+#: field:report.invoice.unpaid,type_movment:0
+#: field:report.invoice.unpaid.avance,type_movment:0
+#: field:report.invoice.unpaid.avoir,type_movment:0
+#: field:report.invoice.unpaid.facture,type_movment:0
+#: field:report.invoice.unpaid.recu.unpaid,type_movment:0
+#: field:report.invoice.unpaid.reg.unpaid,type_movment:0
+msgid "type mouvment"
+msgstr "type mouvment"
+

@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+    <openerp>
+        <data>
+
+            <record model="ir.ui.view" id="view_event_training_form">
+                <field name="name">Events</field>
+                <field name="model">event.event</field>
+                <field name="inherit_id" ref="event.view_event_form"/>
+                <field name="arch" type="xml">
+                    <xpath expr="//page[@string='Registrations']" position="before">
+                        <page string="Informations">
+                            <group name="Informations">
+                                <group>
+                                    <field name="cost"/>
+                                    <field name="organization"/>
+                                    <field name="approval"/>
+                                    <field name="cv"/>
+                                </group>
+                                <group>
+                                    <field name="program"/>
+                                    <field name="presence"/>
+                                    <field name="certificate"/>
+                                    <field name="invoice"/>
+                                </group>
+                            </group>
+                        </page>
+                    </xpath>
+
+                </field>
+            </record>
+            <record model="ir.ui.view" id="view_event_training_tree">
+                <field name="name">event.event.tree</field>
+                <field name="model">event.event</field>
+                <field name="inherit_id" ref="event.view_event_tree"/>
+                <field name="arch" type="xml">
+                    <field name="user_id" position="after">
+                        <field name="cost"/>
+                        <field name="organization"/>
+                        <field name="approval"/>
+                        <field name="cv"/>
+                        <field name="program"/>
+                        <field name="presence"/>
+                        <field name="certificate"/>
+                        <field name="invoice"/>
+                    </field>
+                </field>
+            </record>
+        </data>
+    </openerp>

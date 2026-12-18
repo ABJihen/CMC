@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<!--layout HEADEAR and fOOTER-->
+<template id="layout_file_tech">
+<t t-name="payment_order.file_tech">
+  <t t-if="o and 'company_id' in o">
+    <t t-set="company" t-value="o.company_id"/>
+  </t>
+
+  <t t-if="not o or not 'company_id' in o">
+    <t t-set="company" t-value="res_company"/>
+  </t>
+    <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+
+    <t t-call="payment_order.layout_header_file_tech"/>
+    <t t-raw="0"/>
+  <t t-call="payment_order.layout_footer_file_tech"/>
+</t>
+</template>
+<!--layout HEADEAR-->
+<template id="layout_header_file_tech">
+<t t-name="payment_order.layout_header_file_tech">
+   <div class="header">
+       <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+       <t t-foreach="docs" t-as="o">
+           <p class="p_lay_header">BANQUE CENTRALE DE TUNISIE</p>
+           <p class="p_lay_header">ANNEXE A LA CIRCULAIRE AUX I.A N° 97-02 DU 24/01/1997 1/2 </p>
+           <hr style=" border: 1px solid"/>
+           <h3 class="h3_tech_header">FICHE D'INFORMATION</h3>
+           <!--<h3 class="h33_tech_header">BIAT</h3>-->
+           <p class="p_tech_header">(Partie à remplir par l'Intermédiaire Agrée)</p>
+           <br/>
+           <br/>
+           <br/>
+       </t>
+   </div>
+</t>
+</template>
+
+<!--layout FOOTER Invoice Mail-->
+<template id="layout_footer_file_tech">
+<t t-name="payment_order.layout_footer_file_tech">
+    <div class="footer">
+        <style type="text/css">
+             <t t-call="payment_order.style"/>
+        </style>
+        <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+
+
+   </div>
+</t>
+</template>
+
+</data>
+</openerp>

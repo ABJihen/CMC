@@ -1,0 +1,67 @@
+<?xml version="1.0" ?>
+<openerp>
+	
+	<data noupdate="1">
+		<record id="ir_cron_export_stock" model="ir.cron">
+			<field eval="&quot;&quot;&quot;export_stock&quot;&quot;&quot;" name="function"/>
+			<field eval="&quot;&quot;&quot;days&quot;&quot;&quot;" name="interval_type"/>
+			<field name="user_id" ref="base.user_root"/>
+			<field eval="&quot;&quot;&quot;Export Stock Value&quot;&quot;&quot;" name="name"/>
+			<field eval="-1" name="numbercall"/>
+			<field eval="&quot;&quot;&quot;2023-05-18 22:59:00&quot;&quot;&quot;" name="nextcall"/>
+			<field eval="5" name="priority"/>
+			<field eval="0" name="doall"/>
+			<field eval="True" name="active"/>
+			<field eval="1" name="interval_number"/>
+			<field eval="&quot;&quot;&quot;export.stock.value&quot;&quot;&quot;" name="model"/>
+		</record>
+	</data>
+	
+	<data noupdate="1">
+		<record id="ir_cron_export_turnover_month" model="ir.cron">
+			<field eval="&quot;&quot;&quot;export_monthly_turnover&quot;&quot;&quot;" name="function"/>
+			<field eval="&quot;&quot;&quot;days&quot;&quot;&quot;" name="interval_type"/>
+			<field name="user_id" ref="base.user_root"/>
+			<field eval="&quot;&quot;&quot;Export Monthly Turnover&quot;&quot;&quot;" name="name"/>
+			<field eval="-1" name="numbercall"/>
+			<field eval="&quot;&quot;&quot;2023-05-18 22:59:00&quot;&quot;&quot;" name="nextcall"/>
+			<field eval="5" name="priority"/>
+			<field eval="0" name="doall"/>
+			<field eval="True" name="active"/>
+			<field eval="1" name="interval_number"/>
+			<field eval="&quot;&quot;&quot;export.month.turnover&quot;&quot;&quot;" name="model"/>
+		</record>
+	</data>
+	
+	<data noupdate="1">
+		<record id="ir_cron_export_category_turnover" model="ir.cron">
+			<field eval="&quot;&quot;&quot;export_category_turnover&quot;&quot;&quot;" name="function"/>
+			<field eval="&quot;&quot;&quot;days&quot;&quot;&quot;" name="interval_type"/>
+			<field name="user_id" ref="base.user_root"/>
+			<field eval="&quot;&quot;&quot;Export Category Turnover&quot;&quot;&quot;" name="name"/>
+			<field eval="-1" name="numbercall"/>
+			<field eval="&quot;&quot;&quot;2023-05-18 22:59:00&quot;&quot;&quot;" name="nextcall"/>
+			<field eval="5" name="priority"/>
+			<field eval="0" name="doall"/>
+			<field eval="True" name="active"/>
+			<field eval="1" name="interval_number"/>
+			<field eval="&quot;&quot;&quot;export.category.turnover&quot;&quot;&quot;" name="model"/>
+		</record>
+	</data>
+	
+	<data noupdate="1">
+		<record id="ir_cron_export_sale_margin" model="ir.cron">
+			<field eval="&quot;&quot;&quot;export_sale_margin&quot;&quot;&quot;" name="function"/>
+			<field eval="&quot;&quot;&quot;days&quot;&quot;&quot;" name="interval_type"/>
+			<field name="user_id" ref="base.user_root"/>
+			<field eval="&quot;&quot;&quot;Export Sale Margin&quot;&quot;&quot;" name="name"/>
+			<field eval="-1" name="numbercall"/>
+			<field eval="&quot;&quot;&quot;2023-05-18 22:59:00&quot;&quot;&quot;" name="nextcall"/>
+			<field eval="5" name="priority"/>
+			<field eval="0" name="doall"/>
+			<field eval="True" name="active"/>
+			<field eval="1" name="interval_number"/>
+			<field eval="&quot;&quot;&quot;export.sale.margin&quot;&quot;&quot;" name="model"/>
+		</record>
+	</data>
+</openerp>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+         <!-- change payment terms-->
+
+        <record id="wizard_form_view" model="ir.ui.view">
+            <field name="name">Change payment term</field>
+            <field name="model">payment.term.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Change payment term">
+                    <group>
+                        <field name="payment_term" />
+                    </group>
+
+                    <footer>
+                        <button name="change_payment_term" string="Confirm" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+
+        <record id="action_payment_terms" model="ir.actions.act_window">
+            <field name="name">Change payment term</field>
+            <field name="res_model">payment.term.wizard</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+           <field name="view_id" ref="wizard_form_view"/>
+           <field name="target">new</field>
+        </record>
+
+
+    </data>
+</openerp>

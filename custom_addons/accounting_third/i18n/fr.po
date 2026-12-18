@@ -1,0 +1,1390 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* accounting_third
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160804\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-10-29 10:31+0000\n"
+"PO-Revision-Date: 2016-10-29 10:31+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_approved_external
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_not_approved_external
+msgid " outsanding supplier external"
+msgstr " Encour fournisseurs"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_approved_local
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_not_approved_local
+msgid " outsanding supplier local"
+msgstr " Encour fournisseurs"
+
+#. module: accounting_third
+#: field:account.invoice,invoice_slip_ids:0
+#: field:invoice.slip,invoice_ids:0
+msgid "Account Invoice"
+msgstr "Factures"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_accounting_third
+msgid "Accounting Third"
+msgstr "Comptabilité des tiers"
+
+#. module: accounting_third
+#: model:res.groups,name:accounting_third.group_accounting_third_cmc
+msgid "Accounting third"
+msgstr "Comptabilité des tiers"
+
+#. module: accounting_third
+#: field:report.bill.cashing,amount:0
+#: field:report.bill.supplier,amount:0
+msgid "Amount"
+msgstr "Total"
+
+#. module: accounting_third
+#: field:outsanding.supplier.approved.external,amount_approved:0
+#: field:outsanding.supplier.approved.local,amount_approved:0
+#: field:report.outsanding.supplier.external,amount_approved:0
+#: field:report.outsanding.supplier.local,amount_approved:0
+msgid "Amount approved"
+msgstr "Montant approuvé"
+
+#. module: accounting_third
+#: field:outsanding.supplier.not.approved.external,amount_not_approved:0
+#: field:outsanding.supplier.not.approved.local,amount_not_approved:0
+#: field:report.outsanding.supplier.external,amount_not_approved:0
+#: field:report.outsanding.supplier.local,amount_not_approved:0
+msgid "Amount not approved"
+msgstr "Montant non approuvé"
+
+#. module: accounting_third
+#: field:outsanding.supplier.external,amount_oustanding:0
+#: field:outsanding.supplier.local,amount_oustanding:0
+#: field:report.outsanding.supplier.external,amount_oustanding:0
+#: field:report.outsanding.supplier.local,amount_oustanding:0
+msgid "Amount outsanding"
+msgstr "Encours"
+
+#. module: accounting_third
+#: field:outsanding.supplier.paiement.external,amount_paiement:0
+#: field:outsanding.supplier.paiement.local,amount_paiement:0
+#: field:report.outsanding.supplier.external,amount_paiement:0
+#: field:report.outsanding.supplier.local,amount_paiement:0
+msgid "Amount paiement"
+msgstr "RG"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Amount payment"
+msgstr "RG"
+
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Amount tax"
+msgstr " MT TVA"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Amount total"
+msgstr "MT TTC"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Amount untaxed"
+msgstr "Mt Factures HT"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "Analytic Acoount"
+msgstr "Imput Analytique"
+
+#. module: accounting_third
+#: field:account.invoice,analytic_account:0
+msgid "Analytic Compte"
+msgstr "Imput Analytique"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_approved_supplier
+msgid "Approbation Frs"
+msgstr "Approbation Frs"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+#: selection:invoice.slip,state:0
+msgid "Approved"
+msgstr "Apprové"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_slip_supplier_invoice
+msgid "Approvel supplier Invoice"
+msgstr "Approbation factures frns"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.approvel_supplier_invoice_tree_view
+msgid "Approvel supplier invoice"
+msgstr "Approbation factures frns"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Approving:"
+msgstr "Approbateur:"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "August"
+msgstr "Aout"
+
+#. module: accounting_third
+#: view:report.bill.cashing:accounting_third.report_bill_cashing_filter
+#: view:report.bill.supplier:accounting_third.report_bill_supplier_filter
+msgid "Bank"
+msgstr "Banque"
+
+#. module: accounting_third
+#: model:ir.actions.act_window,name:accounting_third.action_slip_approvel_supplier_inv
+msgid "Invoice Approval slip supplier"
+msgstr "Borderau Approbation Facture frns"
+
+#. module: accounting_third
+#: model:ir.actions.report.xml,name:accounting_third.action_report_slip_sent
+msgid "Bordereau Envoi"
+msgstr "Bordereau Envoi"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+#: selection:invoice.slip,state:0
+#: view:report.outstandingsupplier:accounting_third.report_outstandingsupplier_view
+#: view:report.slipapproved:accounting_third.report_slipapproved_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: accounting_third
+#: field:commitment.check,check:0
+#: field:commitment.leasing,leasing:0
+msgid "Check"
+msgstr "Chèque"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Code SUPPLIER"
+msgstr "Code FRS"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipsent
+msgid "Comment"
+msgstr "Note"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_slip_committment
+msgid "Committment Recipie"
+msgstr "Engagement et recettes"
+
+#. module: accounting_third
+#: field:invoice.slip,create_uid:0
+#: field:report.outstandingsupplier,create_uid:0
+#: field:report.slipapproved,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: accounting_third
+#: field:invoice.slip,create_date:0
+#: field:report.outstandingsupplier,create_date:0
+#: field:report.slipapproved,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,currency:0
+msgid "Currency"
+msgstr "Devise"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_accounting_third_customer
+msgid "Customer"
+msgstr "Client"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,date_invoice:0
+msgid "DATE"
+msgstr "DATE"
+
+#. module: accounting_third
+#: field:commitment,date:0
+#: field:commitment.check,date:0
+#: field:commitment.external.virement,date:0
+#: field:commitment.leasing,date:0
+#: field:commitment.local.virement,date:0
+#: field:commitment.traite,date:0
+#: field:invoice.slip,date_slip:0
+#: field:outsanding.supplier.approved.external,date:0
+#: field:outsanding.supplier.approved.local,date:0
+#: field:outsanding.supplier.external,date:0
+#: field:outsanding.supplier.local,date:0
+#: field:outsanding.supplier.not.approved.external,date:0
+#: field:outsanding.supplier.not.approved.local,date:0
+#: field:outsanding.supplier.paiement.external,date:0
+#: field:outsanding.supplier.paiement.local,date:0
+#: field:report.bill.cashing,date:0
+#: field:report.bill.supplier,date:0
+#: field:report.commitment.receipe,date:0
+#: field:report.outsanding.supplier.external,date:0
+#: field:report.outsanding.supplier.local,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Date Invoice"
+msgstr "Date Facture"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Date approved"
+msgstr "Date arrivée"
+
+#. module: accounting_third
+#: field:turnover,date:0
+msgid "Date due"
+msgstr "Date d'échéance"
+
+#. module: accounting_third
+#: help:invoice.slip,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipsent
+msgid "Date sent"
+msgstr "Date Envoi"
+
+#. module: accounting_third
+#: field:commitment,day:0
+#: field:commitment.check,day:0
+#: field:commitment.external.virement,day:0
+#: field:commitment.leasing,day:0
+#: field:commitment.local.virement,day:0
+#: field:commitment.traite,day:0
+#: field:outsanding.supplier.approved.external,day:0
+#: field:outsanding.supplier.approved.local,day:0
+#: field:outsanding.supplier.external,day:0
+#: field:outsanding.supplier.local,day:0
+#: field:outsanding.supplier.not.approved.external,day:0
+#: field:outsanding.supplier.not.approved.local,day:0
+#: field:outsanding.supplier.paiement.external,day:0
+#: field:outsanding.supplier.paiement.local,day:0
+#: field:report.bill.cashing,day:0
+#: field:report.bill.supplier,day:0
+#: field:report.commitment.receipe,day:0
+#: field:report.outsanding.supplier.external,day:0
+#: field:report.outsanding.supplier.local,day:0
+#: field:turnover,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: accounting_third
+#: field:report.commitment.receipe,designation:0
+msgid "Designation"
+msgstr "Désignation"
+
+#. module: accounting_third
+#: field:commitment,display_name:0
+#: field:commitment.check,display_name:0
+#: field:commitment.external.virement,display_name:0
+#: field:commitment.leasing,display_name:0
+#: field:commitment.local.virement,display_name:0
+#: field:commitment.traite,display_name:0
+#: field:invoice.slip,display_name:0
+#: field:outsanding.supplier.approved.external,display_name:0
+#: field:outsanding.supplier.approved.local,display_name:0
+#: field:outsanding.supplier.external,display_name:0
+#: field:outsanding.supplier.local,display_name:0
+#: field:outsanding.supplier.not.approved.external,display_name:0
+#: field:outsanding.supplier.not.approved.local,display_name:0
+#: field:outsanding.supplier.paiement.external,display_name:0
+#: field:outsanding.supplier.paiement.local,display_name:0
+#: field:report.accounting_third.report_outstandingsupplier,display_name:0
+#: field:report.accounting_third.report_slipapproved,display_name:0
+#: field:report.accounting_third.report_slipsent,display_name:0
+#: field:report.bill.cashing,display_name:0
+#: field:report.bill.supplier,display_name:0
+#: field:report.commitment.receipe,display_name:0
+#: field:report.outsanding.supplier.external,display_name:0
+#: field:report.outsanding.supplier.local,display_name:0
+#: field:report.outstandingsupplier,display_name:0
+#: field:report.slipapproved,display_name:0
+#: field:report.supplier.invoice,display_name:0
+#: field:turnover,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: accounting_third
+#: selection:invoice.slip,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_invoice_slip
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: accounting_third
+#: view:website:accounting_third.layout_footer_slip
+msgid "Expeditor"
+msgstr "Expéditeur"
+
+#. module: accounting_third
+#: view:report.bill.cashing:accounting_third.report_bill_cashing_filter
+#: view:report.bill.supplier:accounting_third.report_bill_supplier_filter
+#: view:report.commitment.receipe:accounting_third.report_committment_filter
+#: view:report.supplier.invoice:accounting_third.report_supplier_invoice_edi_filter
+msgid "Extended Filters..."
+msgstr "Extended Filters..."
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "External"
+msgstr "Etranger"
+
+#. module: accounting_third
+#: field:commitment.external.virement,virement_external:0
+msgid "External Virement"
+msgstr "Virement étrangers"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: accounting_third
+#: field:invoice.slip,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: accounting_third
+#: field:report.outstandingsupplier,date_from:0
+#: field:report.slipapproved,date_from:0
+msgid "From"
+msgstr "Du"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "From:"
+msgstr "Du: "
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "GENERAL TOTAL"
+msgstr "GENERAL TOTAL"
+
+#. module: accounting_third
+#: view:report.outstandingsupplier:accounting_third.report_outstandingsupplier_view
+#: view:report.slipapproved:accounting_third.report_slipapproved_view
+msgid "General Information"
+msgstr "Information générale"
+
+#. module: accounting_third
+#: view:report.bill.cashing:accounting_third.report_bill_cashing_filter
+#: view:report.bill.supplier:accounting_third.report_bill_supplier_filter
+#: view:report.commitment.receipe:accounting_third.report_committment_filter
+#: view:report.supplier.invoice:accounting_third.report_supplier_invoice_edi_filter
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: accounting_third
+#: help:invoice.slip,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: accounting_third
+#: field:commitment,id:0
+#: field:commitment.check,id:0
+#: field:commitment.external.virement,id:0
+#: field:commitment.leasing,id:0
+#: field:commitment.local.virement,id:0
+#: field:commitment.traite,id:0
+#: field:invoice.slip,id:0
+#: field:outsanding.supplier.approved.external,id:0
+#: field:outsanding.supplier.approved.local,id:0
+#: field:outsanding.supplier.external,id:0
+#: field:outsanding.supplier.local,id:0
+#: field:outsanding.supplier.not.approved.external,id:0
+#: field:outsanding.supplier.not.approved.local,id:0
+#: field:outsanding.supplier.paiement.external,id:0
+#: field:outsanding.supplier.paiement.local,id:0
+#: field:report.accounting_third.report_outstandingsupplier,id:0
+#: field:report.accounting_third.report_slipapproved,id:0
+#: field:report.accounting_third.report_slipsent,id:0
+#: field:report.bill.cashing,id:0
+#: field:report.bill.supplier,id:0
+#: field:report.commitment.receipe,id:0
+#: field:report.outsanding.supplier.external,id:0
+#: field:report.outsanding.supplier.local,id:0
+#: field:report.outstandingsupplier,id:0
+#: field:report.slipapproved,id:0
+#: field:report.supplier.invoice,id:0
+#: field:turnover,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: accounting_third
+#: help:invoice.slip,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+#: view:website:accounting_third.report_slipsent
+msgid "Imput Analytic"
+msgstr "Imput Analytique"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Invoice Approved"
+msgstr "Total factures approuvées"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "Invoice Slip"
+msgstr "Bordereau des factures frs"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "Invoice Supplier"
+msgstr "Factures Frns"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Invoice not approved"
+msgstr "Total factures non approuvées"
+
+#. module: accounting_third
+#: field:invoice.slip,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: accounting_third
+#: field:commitment.check,journal_id:0
+#: field:commitment.external.virement,journal_id:0
+#: field:commitment.leasing,journal_id:0
+#: field:commitment.local.virement,journal_id:0
+#: field:commitment.traite,journal_id:0
+#: field:report.bill.cashing,journal_id:0
+#: field:report.bill.supplier,journal_id:0
+msgid "Journal"
+msgstr "Journal"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: accounting_third
+#: field:invoice.slip,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: accounting_third
+#: field:commitment,__last_update:0
+#: field:commitment.check,__last_update:0
+#: field:commitment.external.virement,__last_update:0
+#: field:commitment.leasing,__last_update:0
+#: field:commitment.local.virement,__last_update:0
+#: field:commitment.traite,__last_update:0
+#: field:invoice.slip,__last_update:0
+#: field:outsanding.supplier.approved.external,__last_update:0
+#: field:outsanding.supplier.approved.local,__last_update:0
+#: field:outsanding.supplier.external,__last_update:0
+#: field:outsanding.supplier.local,__last_update:0
+#: field:outsanding.supplier.not.approved.external,__last_update:0
+#: field:outsanding.supplier.not.approved.local,__last_update:0
+#: field:outsanding.supplier.paiement.external,__last_update:0
+#: field:outsanding.supplier.paiement.local,__last_update:0
+#: field:report.accounting_third.report_outstandingsupplier,__last_update:0
+#: field:report.accounting_third.report_slipapproved,__last_update:0
+#: field:report.accounting_third.report_slipsent,__last_update:0
+#: field:report.bill.cashing,__last_update:0
+#: field:report.bill.supplier,__last_update:0
+#: field:report.commitment.receipe,__last_update:0
+#: field:report.outsanding.supplier.external,__last_update:0
+#: field:report.outsanding.supplier.local,__last_update:0
+#: field:report.outstandingsupplier,__last_update:0
+#: field:report.slipapproved,__last_update:0
+#: field:report.supplier.invoice,__last_update:0
+#: field:turnover,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: accounting_third
+#: field:invoice.slip,write_uid:0
+#: field:report.outstandingsupplier,write_uid:0
+#: field:report.slipapproved,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: accounting_third
+#: field:invoice.slip,write_date:0
+#: field:report.outstandingsupplier,write_date:0
+#: field:report.slipapproved,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Local"
+msgstr "Local"
+
+#. module: accounting_third
+#: field:commitment.local.virement,virement_local:0
+msgid "Local Virement"
+msgstr "Virement Locaux"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: accounting_third
+#: field:invoice.slip,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: accounting_third
+#: help:invoice.slip,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: accounting_third
+#: field:commitment,month:0
+#: field:commitment.check,month:0
+#: field:commitment.external.virement,month:0
+#: field:commitment.leasing,month:0
+#: field:commitment.local.virement,month:0
+#: field:commitment.traite,month:0
+#: field:outsanding.supplier.approved.external,month:0
+#: field:outsanding.supplier.approved.local,month:0
+#: field:outsanding.supplier.external,month:0
+#: field:outsanding.supplier.local,month:0
+#: field:outsanding.supplier.not.approved.external,month:0
+#: field:outsanding.supplier.not.approved.local,month:0
+#: field:outsanding.supplier.paiement.external,month:0
+#: field:outsanding.supplier.paiement.local,month:0
+#: view:report.bill.cashing:accounting_third.report_bill_cashing_filter
+#: field:report.bill.cashing,month:0
+#: view:report.bill.supplier:accounting_third.report_bill_supplier_filter
+#: field:report.bill.supplier,month:0
+#: view:report.commitment.receipe:accounting_third.report_committment_filter
+#: field:report.commitment.receipe,month:0
+#: field:report.outsanding.supplier.external,month:0
+#: field:report.outsanding.supplier.local,month:0
+#: field:turnover,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: accounting_third
+#: view:website:accounting_third.layout_header_slip
+msgid "NO Slip:"
+msgstr "N° Bordereau:"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "NUM SLIP"
+msgstr "N° Bordereau"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "Note"
+msgstr "Obs"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: accounting_third
+#: field:invoice.slip,slip_invoice_num:0
+msgid "Num Bordereau"
+msgstr "Num Bordereau"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipsent
+msgid "Num Invoice"
+msgstr "N° Facture"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,number:0
+msgid "Number"
+msgstr "N° Facture"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipsent
+msgid "Num Ident Invoice"
+msgstr "N°Identif Facture"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Obs"
+msgstr "Obs"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_paiement_external
+msgid "Outsanding supplier external"
+msgstr "Etat Encour fournisseur"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_paiement_local
+msgid "Outsanding supplier local"
+msgstr "Etat Encour fournisseur"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Outstanding"
+msgstr "Encours"
+
+#. module: accounting_third
+#: model:ir.actions.act_window,name:accounting_third.action_report_outstandingsupplier
+#: model:ir.model,name:accounting_third.model_report_outstandingsupplier
+msgid "Outstanding supplier"
+msgstr "Etat Encour fournisseur"
+
+#. module: accounting_third
+#: selection:invoice.slip,state:0
+msgid "Partially Approved"
+msgstr "Partellement approuvé"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "Partialy Approved"
+msgstr "Partellement approuvé"
+
+#. module: accounting_third
+#: view:report.supplier.invoice:accounting_third.report_supplier_invoice_edi_filter
+msgid "Partner"
+msgstr "Partnaire"
+
+#. module: accounting_third
+#: view:report.outstandingsupplier:accounting_third.report_outstandingsupplier_view
+#: view:report.slipapproved:accounting_third.report_slipapproved_view
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: accounting_third
+#: view:report.outstandingsupplier:accounting_third.report_outstandingsupplier_view
+#: view:report.slipapproved:accounting_third.report_slipapproved_view
+msgid "Properties"
+msgstr "Properties"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,reference:0
+msgid "REF"
+msgstr "Code FRS"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,supplier_invoice_number:0
+msgid "RS FRS"
+msgstr "RS FRS"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "RS SUPPLIER"
+msgstr "RS FRS"
+
+#. module: accounting_third
+#: view:website:accounting_third.layout_footer_slip
+msgid "Receipie"
+msgstr "Destinataire"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,cc_reglement:0
+msgid "Reglement"
+msgstr "Reglement"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_payment_supplier
+msgid "Reglement Frs"
+msgstr "Reglement Frs"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,reglement:0
+msgid "Reglement cur"
+msgstr "Réglement cur"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_commitment
+#: model:ir.model,name:accounting_third.model_commitment_check
+#: model:ir.model,name:accounting_third.model_commitment_external_virement
+#: model:ir.model,name:accounting_third.model_commitment_leasing
+#: model:ir.model,name:accounting_third.model_commitment_local_virement
+#: model:ir.model,name:accounting_third.model_commitment_traite
+#: model:ir.model,name:accounting_third.model_report_bill_cashing
+#: model:ir.model,name:accounting_third.model_report_bill_supplier
+#: model:ir.model,name:accounting_third.model_report_commitment_receipe
+#: model:ir.model,name:accounting_third.model_report_supplier_invoice
+#: model:ir.model,name:accounting_third.model_turnover
+msgid "Report"
+msgstr "Rapport"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_outstandingsupplier
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Report Outstanding Supplier"
+msgstr "Recap Encours Fournisseurs"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_slipapproved
+msgid "Report Slip Approved"
+msgstr "Etat Bordereau d'approbation"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_slipapproved
+msgid "Report Slip Approving for Supplier Invoice"
+msgstr "Etat de bordereau d'approbation des Factures Fournisseurs"
+
+#. module: accounting_third
+#: model:ir.actions.act_window,name:accounting_third.action_report_supplier_invoice_tree_edi_view
+msgid "Report Supplier Invoice"
+msgstr "Etats des factures FRS "
+
+#. module: accounting_third
+#: view:report.bill.cashing:accounting_third.report_bill_cashing_graph_view
+msgid "Report bill cashing"
+msgstr "Etat des traites à l'encaissement"
+
+#. module: accounting_third
+#: model:ir.actions.act_window,name:accounting_third.action_report_bill_cashing_tree_view
+msgid "Report bill cashing"
+msgstr "Etat des traites à l'encaissement "
+
+#. module: accounting_third
+#: view:report.bill.supplier:accounting_third.report_bill_supplier_graph_view
+msgid "Report bill supplier"
+msgstr "Report bill supplier"
+
+#. module: accounting_third
+#: model:ir.actions.act_window,name:accounting_third.action_report_bill_supplier_tree_view
+msgid "Report bill supplier"
+msgstr "Report bill supplier"
+
+#. module: accounting_third
+#: model:ir.actions.act_window,name:accounting_third.action_report_committment_view
+msgid "Report comittment"
+msgstr "Etat Engagement"
+
+#. module: accounting_third
+#: view:report.commitment.receipe:accounting_third.report_committment_graph_view
+msgid "Report committment recipie"
+msgstr "Etat engagement et recettes"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_report_outsanding_supplier_external
+msgid "Report outsanding supplier external"
+msgstr "Encour fournisseur"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_report_outsanding_supplier_local
+msgid "Report outsanding supplier local"
+msgstr "Encour fournisseur"
+
+#. module: accounting_third
+#: view:report.supplier.invoice:accounting_third.report_supplier_invoice_tree_edi_view
+msgid "Report supplier invoice"
+msgstr "Etat des factures FRS"
+
+#. module: accounting_third
+#: model:ir.actions.report.xml,name:accounting_third.action_report_slip_approved
+msgid "SLIP APPROVED"
+msgstr "Boredeau Approbartion"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "SUPPLIER"
+msgstr "Fournisseurs"
+
+#. module: accounting_third
+#: view:report.bill.cashing:accounting_third.report_bill_cashing_filter
+#: view:report.bill.supplier:accounting_third.report_bill_supplier_filter
+msgid "Search bill"
+msgstr "Search bill"
+
+#. module: accounting_third
+#: view:report.supplier.invoice:accounting_third.report_supplier_invoice_edi_filter
+msgid "Search invoice"
+msgstr "Search invoice"
+
+#. module: accounting_third
+#: view:report.commitment.receipe:accounting_third.report_committment_filter
+msgid "Search slip"
+msgstr "Search slip"
+
+#. module: accounting_third
+#: field:account.invoice,date_sent:0
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "Sent Date"
+msgstr "Date Envoi"
+
+#. module: accounting_third
+#: selection:commitment,month:0
+#: selection:commitment.check,month:0
+#: selection:commitment.external.virement,month:0
+#: selection:commitment.leasing,month:0
+#: selection:commitment.local.virement,month:0
+#: selection:commitment.traite,month:0
+#: selection:outsanding.supplier.approved.external,month:0
+#: selection:outsanding.supplier.approved.local,month:0
+#: selection:outsanding.supplier.external,month:0
+#: selection:outsanding.supplier.local,month:0
+#: selection:outsanding.supplier.not.approved.external,month:0
+#: selection:outsanding.supplier.not.approved.local,month:0
+#: selection:outsanding.supplier.paiement.external,month:0
+#: selection:outsanding.supplier.paiement.local,month:0
+#: selection:report.bill.cashing,month:0
+#: selection:report.bill.supplier,month:0
+#: selection:report.commitment.receipe,month:0
+#: selection:report.outsanding.supplier.external,month:0
+#: selection:report.outsanding.supplier.local,month:0
+#: selection:turnover,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: accounting_third
+#: model:ir.actions.act_window,name:accounting_third.action_report_slipapproved
+#: model:ir.model,name:accounting_third.model_report_slipapproved
+msgid "Slip Approved"
+msgstr "Bordereau d'approbation"
+
+#. module: accounting_third
+#: view:website:accounting_third.layout_header_slip
+msgid "Slip Sent"
+msgstr "Bordereau d'envoi/décharge"
+
+#. module: accounting_third
+#: field:account.invoice,state_approved:0
+#: field:invoice.slip,state:0
+msgid "Status"
+msgstr "Status"
+
+#. module: accounting_third
+#: field:invoice.slip,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+#: model:ir.ui.menu,name:accounting_third.menu_report_accounting_third_supplier
+#: field:outsanding.supplier.approved.external,partner_id:0
+#: field:outsanding.supplier.approved.local,partner_id:0
+#: field:outsanding.supplier.external,partner_id:0
+#: field:outsanding.supplier.local,partner_id:0
+#: field:outsanding.supplier.not.approved.external,partner_id:0
+#: field:outsanding.supplier.not.approved.local,partner_id:0
+#: field:outsanding.supplier.paiement.external,partner_id:0
+#: field:outsanding.supplier.paiement.local,partner_id:0
+#: field:report.bill.cashing,bank_transmitter:0
+#: field:report.bill.supplier,bank_transmitter:0
+#: field:report.outsanding.supplier.external,partner_id:0
+#: field:report.outsanding.supplier.local,partner_id:0
+#: field:report.supplier.invoice,partner_id:0
+#: view:website:accounting_third.report_slipsent
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: accounting_third
+#: field:report.outstandingsupplier,date_to:0
+#: field:report.slipapproved,date_to:0
+msgid "To"
+msgstr "To"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "To:"
+msgstr "Au: "
+
+#. module: accounting_third
+#: field:report.commitment.receipe,total:0
+msgid "Total"
+msgstr "Total"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Total Local"
+msgstr "Total Local"
+
+#. module: accounting_third
+#: view:website:accounting_third.report_outstandingsupplier
+msgid "Total external"
+msgstr "Total Etranger"
+
+#. module: accounting_third
+#: field:commitment.traite,traite:0
+msgid "Traite"
+msgstr "Traite"
+
+#. module: accounting_third
+#: field:outsanding.supplier.approved.external,type:0
+#: field:outsanding.supplier.approved.local,type:0
+#: field:outsanding.supplier.external,type:0
+#: field:outsanding.supplier.local,type:0
+#: field:outsanding.supplier.not.approved.external,type:0
+#: field:outsanding.supplier.not.approved.local,type:0
+#: field:outsanding.supplier.paiement.external,type:0
+#: field:outsanding.supplier.paiement.local,type:0
+#: field:report.outsanding.supplier.external,type:0
+#: field:report.outsanding.supplier.local,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: accounting_third
+#: field:invoice.slip,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: accounting_third
+#: field:invoice.slip,user_id:0
+msgid "User id"
+msgstr "Expéditeur"
+
+#. module: accounting_third
+#: field:invoice.slip,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: accounting_third
+#: help:invoice.slip,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+
+#. module: accounting_third
+#: field:commitment,year:0
+#: field:commitment.check,year:0
+#: field:commitment.external.virement,year:0
+#: field:commitment.leasing,year:0
+#: field:commitment.local.virement,year:0
+#: field:commitment.traite,year:0
+#: field:outsanding.supplier.approved.external,year:0
+#: field:outsanding.supplier.approved.local,year:0
+#: field:outsanding.supplier.external,year:0
+#: field:outsanding.supplier.local,year:0
+#: field:outsanding.supplier.not.approved.external,year:0
+#: field:outsanding.supplier.not.approved.local,year:0
+#: field:outsanding.supplier.paiement.external,year:0
+#: field:outsanding.supplier.paiement.local,year:0
+#: view:report.bill.cashing:accounting_third.report_bill_cashing_filter
+#: field:report.bill.cashing,year:0
+#: view:report.bill.supplier:accounting_third.report_bill_supplier_filter
+#: field:report.bill.supplier,year:0
+#: field:report.commitment.receipe,year:0
+#: field:report.outsanding.supplier.external,year:0
+#: field:report.outsanding.supplier.local,year:0
+#: field:turnover,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,analytic_account:0
+msgid "analytic_account"
+msgstr "Imput analytique"
+
+#. module: accounting_third
+#: field:report.slipapproved,approving:0
+msgid "approving"
+msgstr "approbateur"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_slip_cashing
+msgid "bill Cashing"
+msgstr "Etat des traites"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_slip_supplier
+msgid "bill supplier"
+msgstr "Etat des traites"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,cc_amount_tax:0
+msgid "cc Amount Tax"
+msgstr "TVA"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,amount_tax:0
+msgid "cc Amount Tax cur"
+msgstr "TVA cur"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,cc_amount_total:0
+msgid "cc Amount Total"
+msgstr "TTC"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,amount_total:0
+msgid "cc Amount Total cur"
+msgstr "TTC cur"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,cc_residual:0
+msgid "cc Residual"
+msgstr "Solde"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,residual:0
+msgid "cc Residual cur"
+msgstr "Solde cur"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,cc_amount_untaxed:0
+msgid "cc amount untaxed"
+msgstr "Mt HT"
+
+#. module: accounting_third
+#: field:report.supplier.invoice,amount_untaxed:0
+msgid "cc amount untaxed cur"
+msgstr "Mt HT cur"
+
+#. module: accounting_third
+#: field:commitment,committment:0
+msgid "committment"
+msgstr "Engagement"
+
+#. module: accounting_third
+#: view:report.commitment.receipe:accounting_third.report_committment_filter
+msgid "date"
+msgstr "Date"
+
+#. module: accounting_third
+#: view:report.commitment.receipe:accounting_third.report_committment_filter
+msgid "designation"
+msgstr "Désignation"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "ident invoice"
+msgstr "N° Ident Facture"
+
+#. module: accounting_third
+#: view:invoice.slip:accounting_third.view_invoice_slip_form
+msgid "number invoice"
+msgstr "N°Facture"
+
+#. module: accounting_third
+#: view:report.outstandingsupplier:accounting_third.report_outstandingsupplier_view
+#: view:report.slipapproved:accounting_third.report_slipapproved_view
+msgid "or"
+msgstr "or"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_external
+msgid "outsanding supplier external"
+msgstr "Encour fournisseur"
+
+#. module: accounting_third
+#: model:ir.model,name:accounting_third.model_outsanding_supplier_local
+msgid "outsanding supplier local"
+msgstr "Encour fournisseur"
+
+#. module: accounting_third
+#: field:invoice.slip,recepie_id:0
+msgid "recipient"
+msgstr "Destinataire"
+
+#. module: accounting_third
+#: model:ir.ui.menu,name:accounting_third.menu_report_supplier_invoice_edi
+msgid "report supplier Invoice"
+msgstr "Etats Facture Frns"
+
+#. module: accounting_third
+#: field:commitment,amount_commitement:0
+msgid "total committment"
+msgstr "Total engagement"
+
+#. module: accounting_third
+#: field:turnover,amount_turnover:0
+msgid "total turnover"
+msgstr "Recettes(Ventes)"
+
+#. module: accounting_third
+#: field:commitment.check,amount_check:0
+#: field:commitment.leasing,amount_leasing:0
+msgid "total_check"
+msgstr "Total cheque"
+
+#. module: accounting_third
+#: field:commitment.external.virement,amount_external_virement:0
+msgid "total_external"
+msgstr "Virement étrangers"
+
+#. module: accounting_third
+#: field:commitment.local.virement,amount_local_virement:0
+msgid "total_local"
+msgstr "Virement locaux"
+
+#. module: accounting_third
+#: field:commitment.traite,amount_traite:0
+msgid "total_traite"
+msgstr "Total traite"
+
+#. module: accounting_third
+#: field:report.commitment.receipe,trie:0
+msgid "trie"
+msgstr "trie"
+
+#. module: accounting_third
+#: field:turnover,turnover:0
+msgid "turnover"
+msgstr "Recettes(Ventes)"
+
+#. module: accounting_third
+#: view:report.commitment.receipe:accounting_third.report_committment_filter
+msgid "year"
+msgstr "Année"
+

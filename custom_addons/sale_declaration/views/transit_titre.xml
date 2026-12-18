@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <openerp>
+    <data>
+        <!-- Add instructor field to existing view -->
+        <record model="ir.ui.view" id="view_transit_titre_form_inherit">
+            <field name="name">transit_titre.inherit</field>
+            <field name="model">transit.titre</field>
+            <field name="inherit_id" ref="transit_titre.view_transit_titre_form"/>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+                    <field name="amount_rest" position="after">
+                        <field name="sale_declaration_id"/>
+                    </field>
+            </field>
+        </record>
+            <record model="ir.ui.view" id="view_transit_titre_tree_form_inherit">
+                <field name="name">transit_titre.inherit</field>
+                <field name="model">transit.titre</field>
+                <field name="inherit_id" ref="transit_titre.view_transit_titre_tree"/>
+                <field name="type">tree</field>
+                <field name="arch" type="xml">
+                    <field name="type_declaration" position="after">
+                        <field name="sale_declaration_id"/>
+                    </field>
+                </field>
+            </record>
+
+
+    </data>
+</openerp>

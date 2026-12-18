@@ -1,0 +1,115 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* cash_bank_operation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-10-13 11:35+0000\n"
+"PO-Revision-Date: 2023-10-13 11:35+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: cash_bank_operation
+#: model:ir.model,name:cash_bank_operation.model_account_bank_statement
+msgid "Bank Statement"
+msgstr "Relevé bancaire"
+
+#. module: cash_bank_operation
+#: model:ir.model,name:cash_bank_operation.model_account_bank_statement_line
+msgid "Bank Statement Line"
+msgstr "Ligne de Relevé Bancaire"
+
+#. module: cash_bank_operation
+#: view:website:bank_cash.report_cash_voucher_document
+#: view:website:cash_bank_operation.report_cash_voucher_document
+msgid "Beneficiary:"
+msgstr "Bénéficiaire:"
+
+#. module: cash_bank_operation
+#: field:account.bank.statement.line,code:0
+msgid "Code Journal"
+msgstr "Code Journal"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: cash_bank_operation
+#: field:bank.statement.user,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: cash_bank_operation
+#: view:website:bank_cash.report_cash_voucher_document
+msgid "N°:"
+msgstr "N°:"
+
+#. module: cash_bank_operation
+#: field:account.bank.statement.line,op_number:0
+msgid "Operation Number"
+msgstr "Numéro"
+
+#. module: cash_bank_operation
+#: field:account.bank.statement.line,op_number_seq:0
+msgid "Operation Number Seq"
+msgstr "Operation Number Seq"
+
+#. module: cash_bank_operation
+#: view:website:bank_cash.report_cash_voucher_document
+#: view:website:cash_bank_operation.report_cash_voucher_document
+msgid "Pourer:"
+msgstr "Verseur:"
+
+#. module: cash_bank_operation
+#: help:account.bank.statement.line,code:0
+msgid "The code will be displayed on reports."
+msgstr "The code will be displayed on reports."
+
+#. module: cash_bank_operation
+#: field:account.bank.statement.line,user_id:0
+msgid "User"
+msgstr "Verseur"
+
+#. module: cash_bank_operation
+#: view:website:bank_cash.report_cash_voucher_document
+#: view:website:cash_bank_operation.report_cash_voucher_document
+msgid "voucher N°:"
+msgstr "Bon de Caisse N°:"
+

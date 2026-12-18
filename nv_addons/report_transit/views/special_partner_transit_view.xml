@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+<!-- Delivery carrier Program -->
+
+
+        <record model="ir.ui.view" id="res_partner_special_tree_view">
+            <field name="name">res.partner.special.tree</field>
+            <field name="model">res.partner.special</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+	        	<tree string="Special Partner Report Transit" editable="bottom">               
+	                <field name="partner_id" domain="[('customer','=',True)]"/>
+	    			 <field name="resident"/>
+	   				                             
+               </tree>
+            </field>
+    </record>
+       
+
+    <record id="res_partner_special_action"
+			model="ir.actions.act_window">
+			<field name="name">Special Partner Report Transit</field>
+			<field name="type">ir.actions.act_window</field>
+			<field name="res_model">res.partner.special</field>
+			<field name="view_type">form</field>
+			<field name="view_id" ref="res_partner_special_tree_view" />
+			<field name="view_mode">tree</field>
+		</record>
+				
+		<menuitem action="res_partner_special_action"
+			id="menu_res_partner_special_report_transit"
+			parent="account.menu_configuration_misc"
+			groups="account.group_account_manager"
+			sequence="50" />
+			
+
+       
+       
+	
+
+   
+</data>
+</openerp>

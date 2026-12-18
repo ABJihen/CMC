@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <record id="view_cmc_picking_autorise_form" model="ir.ui.view">
+                <field name="name">stock.picking.form</field>
+                <field name="model">stock.picking</field>
+                <field name="inherit_id" ref="stock.view_picking_form"/>
+                <field name="arch" type="xml">   
+                    <xpath expr="/form/header//button[@name='rereserve_pick']" position="after">
+                        <field name="over_credit" invisible="1"/>
+			            <button name="action_autoriser" string="Autoriser" attrs="{'invisible': ['|','|', ('over_credit','=',True), ('state','!=','confirmed'),('picking_type_code','=','internal')]}" type="object" class="oe_highlight" groups="stock_picking_approval_cmc.group_stock_picking_autorise_plafond_exoner"/>
+                    </xpath>
+                    <xpath expr="/form/header//button[@name='force_assign']" position="replace">
+                        <button name="force_assign" states="confirmed,waiting,partially_available" string="Force Availability" type="object" class="oe_highlight" groups="stock_picking_approval_cmc.group_stock_picking_autorise_negative"/>
+                    </xpath>
+                </field>
+        </record>  
+    </data>
+</openerp>

@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+         <record model="ir.ui.view" id="view_partner_form1">
+           <field name="name">res.partner.form.inherit1</field>
+           <field name="model">res.partner</field>
+           <field name="inherit_id" ref="base.view_partner_form"/>
+	   <field name="priority">36</field>
+           <field name="arch" type="xml">
+		<data>
+		   <page string="Internal Notes" position="before">
+		      <page string="Commercial">
+			<group>
+			 <field name="salesman"/>
+		        </group>
+			<group string="List Salesman" attrs="{'invisible': [('salesman', '=', True)]}">
+			 <field name="categ_rel_ids" context="{'default_partner_id': id}" string="Salesman" nolabel="1">
+			   <tree string="Salesmans" editable="bottom">		     
+			      <field name="partner_id"  invisible="1"/>
+			      <field name="salesman_id" />
+			      <field name="categ_id" />
+			   </tree>
+			 </field>
+			</group>
+			<group string="List Partner" attrs="{'invisible': [('salesman', '=', False)]}">
+			 <field name="categ_part_rel_ids" context="{'default_salesman_id': id}" string="Partner" nolabel="1">
+			   <tree string="Salesmans" editable="bottom">		     
+			      <field name="partner_id"/>
+			      <field name="salesman_id" invisible="1"/>
+			      <field name="categ_id"/>
+			   </tree>
+			 </field>
+			</group> 
+		      </page>
+                 </page>
+		</data>
+           </field>
+         </record>
+
+	  <record id="view_res_partner_filter_inherit1" model="ir.ui.view">
+            <field name="name">res.partner.inherit.select</field>
+            <field name="model">res.partner</field>
+	    	<field name="inherit_id" ref="base.view_res_partner_filter"/>
+            <field name="arch" type="xml">
+                <data>
+		  			<filter name="customer" position="before">					
+					<filter string="List salesman not defined" name="categ_rel_ids" domain="[('categ_rel_ids', '=', False)]" help="List salesman not defined"/>
+					<separator/>
+                  </filter>
+              </data>
+	    </field>
+        </record>
+
+	<record model="ir.ui.view" id="inherit_product_category_form">
+	  <field name="name">inherit_product_category_form</field>
+	  <field name="model">product.category</field>
+	  <field name="inherit_id" ref="product.product_category_form_view"/>
+	  <field name="priority">36</field>
+	  <field name="arch" type="xml">
+	    <data> 
+	     <sheet position="inside">
+	       <notebook>	  
+	          <page string="List Salesman by Partner">
+		    <field name="partner_rel_ids" nolabel="1" readonly="1" string="Salesmans">
+		       <tree >		     
+			  <field name="salesman_id" />
+			  <field name="partner_id"/>
+		      </tree>
+		    </field>
+	          </page>		  		                     
+	      </notebook>		                     
+	    </sheet>
+	   </data> 
+	 </field>
+	</record>          
+
+   <menuitem name="Salesman"
+	    id="salesman"
+            parent="base.menu_base_partner"
+            sequence="10"/>
+
+    
+    <record model="ir.ui.view" id="view_salesman_category_tree">
+            <field name="name">Salesman By Product Category</field>
+            <field name="model">partner.categ.rel</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="Salesman By Product Category">
+		    		<field name="partner_id" />
+		    		<field name="state_id" />
+                    <field name="salesman_id" />
+		    		<field name="categ_id" />
+					<field name="partner_potentiel" />
+					<field name="salesman_goal_n" />
+                </tree>
+            </field>
+    </record>
+    
+     <record id="view_salesman_category_filter" model="ir.ui.view">
+            <field name="name">salesman.product.categ.select</field>
+            <field name="model">partner.categ.rel</field>
+            <field name="arch" type="xml">
+                <search string="Search Salesman By Product Category">
+	           <group expand="0" string="Group By..."> 
+                    <filter name="group_salesman" string="Salesman" icon="terp-accessories-archiver" context="{'group_by':'salesman_id'}"/>	     
+                    <filter name="group_category" string="Product Category" icon="terp-accessories-archiver" context="{'group_by':'categ_id'}"/> 
+		    <filter name="group_state" string="Region" icon="terp-accessories-archiver" context="{'group_by':'state_id'}"/>  		    
+		    <filter name="group_partner" string="Partner" icon="terp-accessories-archiver" context="{'group_by':'partner_id'}"/>  
+                   </group>
+	        </search>
+            </field>
+        </record>      
+
+    <record id="salesman_product_category_action" model="ir.actions.act_window">
+        <field name="name">Salsmen By category</field>
+        <field name="res_model">partner.categ.rel</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree</field>
+	
+    </record>	
+    
+        <menuitem
+            action="salesman_product_category_action"
+            id="menu_salesman_products_category"
+            parent="salesman"
+            sequence="0"/> 
+	    		
+	
+</data>
+</openerp>
+ 
+ 

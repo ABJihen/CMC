@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style">  
+  		table.mystyle{  
+                                border:0px; 
+                                font-size:90%;
+                                }
+                        td{
+                                border-collapse:collapse;  
+                                border-right:1px solid #000000;
+				border-left:1px solid #000000;  
+				border-bottom:1px solid #000000;
+				border-top:1px solid #000000;
+				padding:5px;
+                                }
+                        th{
+                                border-collapse:collapse;
+				border-top:1px solid #000000;
+                                border-right:1px solid #000000;
+				border-left:1px solid #000000;
+                                border-bottom:1px solid #000000;
+				padding:5px;
+				text-align:center;
+                                } 
+</template>				
+<template id="report_recovery_program_document">
+    <t t-call="report.external_layout">
+        <div class="page">
+	  <style type="text/css">
+            <t t-call="recovery_program.style"/>
+        </style>
+            <p class="text-right">Tunis le: <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p>
+            <h4 class="text-center">
+                <strong >Recovery Program</strong>:
+                <span t-field="o.name"/>
+            </h4>
+                    <strong>Name of deliverer</strong>:
+                    <span t-field="o.partner_id"/><br></br>
+		    <br></br>
+                    <strong>Region</strong>:
+                    <span t-field="o.region"/><br></br>
+            <br></br>
+            <table width="100%" heigth="100%" class="mystyle">
+                <thead>
+                    <tr>
+                        <th>Partner</th>
+                        <th>Payment Term</th>
+                        <th>Observation</th>
+                        <th>Note</th>
+                    </tr>
+                </thead>
+                <tbody>
+		  <span t-foreach="o.line_ids" t-as="l">
+                    <tr>
+                       <td><span t-field="l.partner_id"/></td>
+                       <td><span t-field="l.property_payment_term"/></td>
+		       <td><span t-field="l.observation"/></td>
+		       <td><br></br></td>
+                    </tr>
+		  </span>
+                </tbody>
+            </table>
+
+        </div>
+    </t>
+</template>
+
+<template id="report_recovery_program">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'partner_id.lang', 'recovery_program.report_recovery_program_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

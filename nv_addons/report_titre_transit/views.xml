@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+        <!-- Vue pour le formulaire -->
+        <record model="ir.ui.view" id="view_suivi_titre_wizard_form">
+            <field name="name">suivi.titre.wizard.form</field>
+            <field name="model">suivi.titre.wizard</field>
+            <field name="arch" type="xml">
+                <form>
+					  <notebook colspan="2">
+                    <page >
+                        <group string="Date Domiciliation">
+                            <group >
+                                <field name="date_from" />
+                                <field name="date_to"  />
+                            </group>
+                        </group>
+
+                    </page>
+                </notebook>
+                <footer>
+		            <button name="action_suivi_titre" string="Suivi Titre" type="object" default_focus="1" class="oe_highlight"/>
+                    or
+                    <button string="Annuler" class="oe_link" special="cancel" />
+                </footer>
+                </form>
+            </field>
+        </record>
+        
+ 		<record id="action_suivi_titre_wizard" model="ir.actions.act_window">
+            <field name="name">Suivi Titre</field>
+            <field name="res_model">suivi.titre.wizard</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_suivi_titre_wizard_form"/>
+            <field name="context">{}</field>
+            <field name="target">new</field>
+       </record>
+            
+      <menuitem id="menu_suivi_titre_wizard" name="Suivi Titre1" parent="transit_cmc.menu_finance_transit" action="action_suivi_titre_wizard"/>
+       
+    </data>
+</openerp>

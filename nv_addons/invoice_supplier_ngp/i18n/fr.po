@@ -1,0 +1,77 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* invoice_supplier_ngp
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-14 08:35+0000\n"
+"PO-Revision-Date: 2024-10-14 08:35+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "Class"
+msgstr "Classe"
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "Date"
+msgstr "Date"
+
+#. module: invoice_supplier_ngp
+#: field:report.invoice_supplier_ngp.report_accountinvoicengp,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: invoice_supplier_ngp
+#: field:report.invoice_supplier_ngp.report_accountinvoicengp,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: invoice_supplier_ngp
+#: model:ir.actions.report.xml,name:invoice_supplier_ngp.action_report_invoice_supplier_ngp
+msgid "Invoice NGP"
+msgstr "NGP Facture"
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "Invoice Supplier"
+msgstr "Facture Fournisseur"
+
+#. module: invoice_supplier_ngp
+#: field:report.invoice_supplier_ngp.report_accountinvoicengp,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "NGP"
+msgstr "NGP"
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "Price ("
+msgstr "Prix ("
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: invoice_supplier_ngp
+#: view:website:invoice_supplier_ngp.report_accountinvoicengp
+msgid "user"
+msgstr "Responsable"
+

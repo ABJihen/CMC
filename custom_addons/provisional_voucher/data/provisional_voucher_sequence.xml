@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+
+	<record forcecreate="0" id="seq_type_provisional_voucher" model="ir.sequence.type">
+	  <field name="name">Provisional Voucher Type</field>
+	  <field name="code">seq.number.provisional.voucher</field>
+	</record>
+	<record id="seq_reg" model="ir.sequence">
+	    <field name="name">Provisional Voucher Seq</field>
+	    <field name="code">seq.number.provisional.voucher</field>
+            <field eval="1" name="number_increment"/>
+            <field eval= "5" name= "padding"/>
+            <field name="prefix">%(y)sP</field>
+	</record>
+
+    </data>
+</openerp>

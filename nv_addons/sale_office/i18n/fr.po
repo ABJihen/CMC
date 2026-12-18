@@ -1,0 +1,469 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_office
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-10-31 08:26+0000\n"
+"PO-Revision-Date: 2022-10-31 08:26+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_office
+#: view:mail.to.office.order.wizard:sale_office.mail_office_order_wizard_form_view
+msgid "Apply"
+msgstr "Appliquer"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: sale_office
+#: field:sale.office.order,assigned_to_so:0
+msgid "Assigned to sale order"
+msgstr "Assigné au BC"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,attachment_ids:0
+msgid "Attachments"
+msgstr "Pièces jointes"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "August"
+msgstr "Août"
+
+#. module: sale_office
+#: field:message.order,email_cc:0
+msgid "CC"
+msgstr "CC"
+
+#. module: sale_office
+#: model:ir.model,name:sale_office.model_report_office_order
+msgid "CMC Statistics"
+msgstr "CMC Statistics"
+
+#. module: sale_office
+#: view:mail.to.office.order.wizard:sale_office.mail_office_order_wizard_form_view
+#: view:message.order:sale_office.view_message_order_form
+#: view:office.order.wizard:sale_office.office_order_wizard_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: sale_office
+#: selection:message.order,state:0
+msgid "Cancel"
+msgstr "Annulé"
+
+#. module: sale_office
+#: code:addons/sale_office/message_order.py:82
+#: model:ir.actions.act_window,name:sale_office.action_mail_office_order_wizard
+#, python-format
+msgid "Create Saisie CMD"
+msgstr "Créer Saisie CMD"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,create_uid:0
+#: field:message.order,create_uid:0
+#: field:office.order.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,create_date:0
+#: field:message.order,create_date:0
+#: field:office.order.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: sale_office
+#: field:message.order,date:0
+#: field:report.office.order,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: sale_office
+#: field:report.office.order,order_date:0
+msgid "Date Order"
+msgstr "Date BC"
+
+#. module: sale_office
+#: help:message.order,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: sale_office
+#: view:report.office.order:sale_office.view_report_office_order_filter
+#: field:report.office.order,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: sale_office
+#: field:message.order,description:0
+msgid "Description"
+msgstr "Description"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,display_name:0
+#: field:message.order,display_name:0
+#: field:office.order.wizard,display_name:0
+#: field:report.office.order,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: sale_office
+#: model:ir.model,name:sale_office.model_message_order
+#: model:ir.model,name:sale_office.model_sale_office_order
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: sale_office
+#: code:addons/sale_office/wizard/mail_to_office_order.py:57
+#: code:addons/sale_office/wizard/mail_to_office_order.py:60
+#, python-format
+msgid "Error"
+msgstr "Erreur"
+
+#. module: sale_office
+#: view:report.office.order:sale_office.view_report_office_order_filter
+msgid "Extended Filters..."
+msgstr "Filtre Avancées..."
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: sale_office
+#: field:message.order,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: sale_office
+#: field:message.order,email_from:0
+#: field:office.order.wizard,from_date:0
+msgid "From"
+msgstr "De"
+
+#. module: sale_office
+#: view:office.order.wizard:sale_office.office_order_wizard_form_view
+msgid "General Information"
+msgstr "Information Générale"
+
+#. module: sale_office
+#: view:report.office.order:sale_office.view_report_office_order_filter
+msgid "Group By..."
+msgstr "Groupés Par..."
+
+#. module: sale_office
+#: help:message.order,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: sale_office
+#: view:report.office.order:sale_office.view_report_office_order_filter
+#: field:report.office.order,hour:0
+msgid "Hour"
+msgstr "Heure"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,id:0
+#: field:message.order,id:0
+#: field:office.order.wizard,id:0
+#: field:report.office.order,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_office
+#: help:message.order,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: sale_office
+#: field:message.order,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: sale_office
+#: field:message.order,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,__last_update:0
+#: field:message.order,__last_update:0
+#: field:office.order.wizard,__last_update:0
+#: field:report.office.order,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,write_uid:0
+#: field:message.order,write_uid:0
+#: field:office.order.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,write_date:0
+#: field:message.order,write_date:0
+#: field:office.order.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: sale_office
+#: model:ir.actions.act_window,name:sale_office.message_order_action
+#: model:ir.ui.menu,name:sale_office.menu_message_order
+#: view:message.order:sale_office.view_message_order_tree
+msgid "Mails SO"
+msgstr "Emails BC"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,message_id:0
+msgid "Message"
+msgstr "Message"
+
+#. module: sale_office
+#: field:message.order,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: sale_office
+#: help:message.order,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: sale_office
+#: view:report.office.order:sale_office.view_report_office_order_filter
+#: field:report.office.order,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: sale_office
+#: field:message.order,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: sale_office
+#: code:addons/sale_office/message_order.py:109
+#, python-format
+msgid "No Subject"
+msgstr "Pas de sujet"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: sale_office
+#: field:ir.attachment,office_id:0
+msgid "Office"
+msgstr "Office"
+
+#. module: sale_office
+#: view:office.order.wizard:sale_office.office_order_wizard_form_view
+msgid "Office Order"
+msgstr "Saisie CMD"
+
+#. module: sale_office
+#: view:office.order.wizard:sale_office.office_order_wizard_form_view
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,order_date:0
+msgid "Order date"
+msgstr "Date BC"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,partner_id:0
+#: view:message.order:sale_office.view_message_order_form
+#: view:message.order:sale_office.view_message_order_tree
+#: view:report.office.order:sale_office.view_report_office_order_filter
+#: view:report.office.order:sale_office.view_report_office_order_tree
+msgid "Partner"
+msgstr "Client"
+
+#. module: sale_office
+#: field:report.office.order,partner_id:0
+msgid "Partner id"
+msgstr "Client"
+
+#. module: sale_office
+#: field:mail.to.office.order.wizard,product_number:0
+msgid "Product count"
+msgstr "Nbre produits"
+
+#. module: sale_office
+#: code:addons/sale_office/wizard/office_order_wizard.py:34
+#, python-format
+msgid "REPORT OFFICE ORDER"
+msgstr "Rapport saisie CMD"
+
+#. module: sale_office
+#: selection:message.order,state:0
+msgid "Received"
+msgstr "Reçu"
+
+#. module: sale_office
+#: model:ir.actions.act_window,name:sale_office.office_order_wizard_act_window
+#: model:ir.ui.menu,name:sale_office.menu_office_order_wizard
+#: view:report.office.order:sale_office.view_report_office_order_tree
+msgid "Report Office Order"
+msgstr "Rapport saisie CMD"
+
+#. module: sale_office
+#: view:message.order:sale_office.view_message_order_form
+msgid "SAISIE BC"
+msgstr "SAISIE BC"
+
+#. module: sale_office
+#: model:ir.model,name:sale_office.model_sale_order
+msgid "Sales Order"
+msgstr "Bon de commande"
+
+#. module: sale_office
+#: view:report.office.order:sale_office.view_report_office_order_filter
+msgid "Search Report Office Order"
+msgstr "Search Report Office Order"
+
+#. module: sale_office
+#: field:message.order,partner_id:0
+msgid "Sender"
+msgstr "Expéditeur"
+
+#. module: sale_office
+#: selection:report.office.order,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: sale_office
+#: field:message.order,state:0
+msgid "State"
+msgstr "État"
+
+#. module: sale_office
+#: field:message.order,subject:0
+msgid "Subject"
+msgstr "Sujet"
+
+#. module: sale_office
+#: field:message.order,message_summary:0
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: sale_office
+#: field:report.office.order,time:0
+msgid "Time"
+msgstr "Temps"
+
+#. module: sale_office
+#: field:office.order.wizard,to_date:0
+msgid "To"
+msgstr "à"
+
+#. module: sale_office
+#: selection:message.order,state:0
+msgid "Treated"
+msgstr "Traité"
+
+#. module: sale_office
+#: field:message.order,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: sale_office
+#: field:message.order,user_id:0
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: sale_office
+#: field:message.order,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: sale_office
+#: help:message.order,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+
+#. module: sale_office
+#: view:report.office.order:sale_office.view_report_office_order_filter
+#: field:report.office.order,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: sale_office
+#: code:addons/sale_office/wizard/mail_to_office_order.py:57
+#, python-format
+msgid "You must attach one file only !"
+msgstr "Vous devez joindre un seul fichier !"
+
+#. module: sale_office
+#: code:addons/sale_office/wizard/mail_to_office_order.py:60
+#, python-format
+msgid "You must attach the BC file !"
+msgstr "Vous devez joindre le fichier BC !"
+
+#. module: sale_office
+#: model:ir.model,name:sale_office.model_mail_to_office_order_wizard
+msgid "mail_to_office_order_wizard"
+msgstr "mail_to_office_order_wizard"
+
+#. module: sale_office
+#: field:report.office.order,name:0
+msgid "name"
+msgstr "Nom"
+
+#. module: sale_office
+#: model:ir.model,name:sale_office.model_office_order_wizard
+msgid "office_order_wizard"
+msgstr "office_order_wizard"
+
+#. module: sale_office
+#: view:office.order.wizard:sale_office.office_order_wizard_form_view
+msgid "or"
+msgstr "ou"
+

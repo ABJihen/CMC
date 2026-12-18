@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+		<!-- FACT/AVR NORMAL -->
+		<template id="report_accountinvoice" inherit_id="report_qweb_invoice_template_c.report_accountinvoice">
+			<xpath expr="//div[@class='page']/table[1]/span[2]/span/span/tr[1]/td[2]" position="replace">
+				<td width="40%">
+					<div  style="page-break-inside:avoid;text-align:left;padding:5px;">
+						<t t-set="lots" t-value="0"/>
+						<span t-foreach="move_lines.linked_move_operation_ids" t-as="move_link">
+							<span t-if="move_link.operation_id.lot_id">
+								<span t-if="lots!=0"><t t-set="lots" t-value="lots+'/'+move_link.operation_id.lot_id.name"/></span>
+								<span t-if="lots==0"><t t-set="lots" t-value="move_link.operation_id.lot_id.name"/></span>
+							</span>					
+						</span>	
+						<span t-field="move_lines.product_id.name"/>
+						<span t-if="lots!=0"><br/>NS: <span t-esc="lots"/></span>
+					</div>
+				</td>
+                
+				
+			</xpath>
+		</template>
+		
+		<!-- FACT/AVR SIMPLE -->
+		<template id="report_accountinvoicessimple" inherit_id="report_qweb_invoice_template_c.report_accountinvoicessimple">
+			<xpath expr="//div[@class='page']/table[1]/span[2]/span/span/tr[1]/td[2]" position="replace">
+				<td width="40%">
+					<div  style="page-break-inside:avoid;text-align:left;padding:5px;">
+						<t t-set="lots" t-value="0"/>
+						<span t-foreach="move_lines.linked_move_operation_ids" t-as="move_link">
+							<span t-if="move_link.operation_id.lot_id">
+								<span t-if="lots!=0"><t t-set="lots" t-value="lots+'/'+move_link.operation_id.lot_id.name"/></span>
+								<span t-if="lots==0"><t t-set="lots" t-value="move_link.operation_id.lot_id.name"/></span>
+							</span>					
+						</span>	
+						<span t-field="move_lines.product_id.name"/>
+						<span t-if="lots!=0"><br/>NS: <span t-esc="lots"/></span>
+					</div>
+				</td>
+				
+			</xpath>
+		</template>
+		
+		<!-- FACT MAIL -->
+		<!--<template id="report_accountmailinvoice" inherit_id="report_qweb_invoice_mail.report_accountmailinvoice">
+			<span t-field="move_lines.product_id.name" position="replace">
+				<t t-set="lots" t-value="0"/>
+					<span t-foreach="move_lines.linked_move_operation_ids" t-as="move_link">
+						<span t-if="move_link.operation_id.lot_id">
+							<span t-if="lots!=0"><t t-set="lots" t-value="lots+'/'+move_link.operation_id.lot_id.name"/></span>
+							<span t-if="lots==0"><t t-set="lots" t-value="move_link.operation_id.lot_id.name"/></span>
+						</span>					
+					</span>	
+					<span t-field="move_lines.product_id.name"/>
+					<span t-if="lots!=0"><br/>NS: <span t-esc="lots"/></span>
+				
+			</span>
+		</template>-->
+		
+	</data>
+</openerp>

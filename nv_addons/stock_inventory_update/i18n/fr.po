@@ -1,0 +1,49 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* stock_inventory_update
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-06-03 21:22+0000\n"
+"PO-Revision-Date: 2024-06-03 21:22+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_inventory_update
+#: code:addons/stock_inventory_update/model/stock_inventory.py:33
+#, python-format
+msgid "Error"
+msgstr "Erreur"
+
+#. module: stock_inventory_update
+#: model:ir.model,name:stock_inventory_update.model_stock_inventory_line
+msgid "Inventory Line"
+msgstr "Ligne d'inventaire"
+
+#. module: stock_inventory_update
+#: code:addons/stock_inventory_update/model/stock_inventory.py:33
+#, python-format
+msgid "No negatif quantity allowed!"
+msgstr "Aucune quantité négative autorisée !"
+
+#. module: stock_inventory_update
+#: view:stock.inventory:stock_inventory_update.stock_inventory_form_view
+msgid "UoM"
+msgstr "UdM"
+
+#. module: stock_inventory_update
+#: field:stock.inventory.line,qty:0
+msgid "quantity"
+msgstr "Quantité"
+
+#. module: stock_inventory_update
+#: field:stock.inventory.line,signal:0
+msgid "signal"
+msgstr "Signe"
+

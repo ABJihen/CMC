@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>			    
+<template id="customer_statement_region">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="customer_reporting.layout_customer_balance">
+       <div class="page">
+	 <style type="text/css">
+            <t t-call="customer_reporting.style"/>
+         </style> 
+	 <br/> <br/> <br/>	 
+	     <span t-if="get_state_id(data)">
+		<span t-foreach="get_balance_state(data)" t-as="a">
+		  <span t-if="get_state_id(data) == a[0]">
+		    <table>		      
+                        <tr>
+                            <th width="80%" colspan="3">Region: <span t-esc="a[0]"/></th>
+                            <th width="20%">Balance: <span t-esc="(a[1]-a[2])"/></th>                        
+			</tr>			
+			<tr>			   
+				<th width="40%">Customer</th>
+				<th width="20%">Debit</th>
+				<th width="20%">Credit</th>
+				<th width="20%">Balance</th>
+			</tr>			
+			<span t-foreach="get_balance_partner(data)" t-as="b">
+			  <span t-if="a[0] == b[0] and (b[2]-b[3]) > 1">
+			   <tr>
+				<td width="40%"><span t-esc="b[1]"/></td>
+				<td width="20%"><span t-esc="b[2]"/></td>
+				<td width="20%"><span t-esc="b[3]"/></td>
+				<td width="20%"><span t-esc="(b[2]-b[3])"/></td>
+			   </tr>
+			 </span>
+			</span>						
+		    </table>
+		    <br/>
+		 </span>
+                </span> 
+	      </span>	      
+	     <span t-if="not get_state_id(data)">
+		<span t-foreach="get_balance_state(data)" t-as="a">
+		    <table>
+                        <tr>
+                            <th width="80%" colspan="3">Region: <span t-esc="a[0]"/></th>
+                            <th width="20%">Balance: <span t-esc="(a[1]-a[2])"/></th>                        
+			</tr>			
+			<tr>			   
+				<th width="40%">Customer</th>
+				<th width="20%">Debit</th>
+				<th width="20%">Credit</th>
+				<th width="20%">Balance</th>
+			</tr>			
+			<span t-foreach="get_balance_partner(data)" t-as="b">
+			  <span t-if="a[0] == b[0] and (b[2]-b[3]) > 1">
+			   <tr>
+				<td width="40%"><span t-esc="b[1]"/></td>
+				<td width="20%"><span t-esc="b[2]"/></td>
+				<td width="20%"><span t-esc="b[3]"/></td>
+				<td width="20%"><span t-esc="(b[2]-b[3])"/></td>
+			   </tr>
+			 </span>
+			</span>			
+		    </table>
+		    <br/>
+
+
+
+			</span>
+		 </span>
+		<span t-if="not get_state_id(data)">
+			<t t-set="total" t-value="0"/>
+		   <br/> <br/> <br/>
+			<h3>Recap by Region</h3>
+
+		    	<table>
+					<tr>
+						<th>Region</th>
+						<th>Balance</th>
+					</tr>
+
+					<span t-foreach="get_balance_state(data)" t-as="a">
+						<tr>
+								<td><span t-esc="a[0]"/></td>
+								<td><span t-esc="(a[1]-a[2])"/></td>
+								<t t-set="total" t-value="total+(a[1]-a[2])"/>
+						</tr>
+					</span>
+					<td><b>Total</b></td>
+					<td><span t-esc="total"/></td>
+				</table>
+		</span>
+
+	   </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 

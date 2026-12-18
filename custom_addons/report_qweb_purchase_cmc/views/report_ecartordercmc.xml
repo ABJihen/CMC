@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report.-->
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_ecartordercmc">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="report_qweb_purchase_cmc.style"/>
+        </style>
+           <h2><center>Card Gap</center></h2>
+		<table>
+                        <tr>
+                            <th width="30%" align="center">Num Invoice</th>
+                            <th width="50%" align="center">Supllier</th>
+                            <th width="20%" align="center">Date Card Gap</th>
+			</tr>
+		
+                        <tr>
+                            <td width="30%" align="center"><span t-field="o.name"/></td>
+                            <td width="50%" align="center"><span t-field="o.partner_id.name"/></td>
+                            <td width="20%" align="center"><span t-esc="time.strftime('%d-%m-%Y')"/></td>
+			</tr>
+			<tr>
+			<td colspan='3'><b>The list of Good Reception:</b>
+			  <span t-foreach="o.picking_ids" t-as="picking">  
+			    <span t-field="picking.name"/> (<span t-esc="time.strftime('%d-%m-%Y', time.strptime(picking.date, '%Y-%m-%d %H:%M:%S'))"/>);
+			  </span> 
+			</td>
+			</tr>	       			
+		</table>
+		<br/><br/><br/>	
+	        <table>
+	          <thead>
+                        <tr>
+                            <th width="20%">REFERENCE</th>
+                            <th width="30%">DESIGNATION</th>
+                            <th width="8%">Q.CMDEE</th>
+                            <th width="8%">Unit</th>
+                            <th width="26%">Q.CONST</th>
+                            <th width="8%">GAP</th>
+			</tr>
+		  </thead>
+		  <tbody>
+		    <span t-foreach="o.order_line" t-as="line">
+		      <span t-if="line.product_id.product_tmpl_id.type != 'service'">
+                        <tr>
+                            <td width="20%"><span t-field="line.product_id.default_code"/></td>
+                            <td width="30%"><span t-field="line.product_id.name"/></td>
+                            <td width="8%"><span t-esc="float(line.product_qty)"/></td>
+                            <td width="8%"><span t-field="line.product_uom.name"/></td>
+                            <td width="26%">
+                               <span t-foreach="o.picking_ids" t-as="picking">
+								   <t t-set="product" t-value="test"/>
+                                   <span t-foreach="picking.move_lines" t-as="move">
+									   <span t-if="move.purchase_line_id == line">
+										 [<span t-field="picking.name"/>] <span t-esc="float(move.product_uos_qty)"/><br />
+									   </span>
+									   <span t-if="not move.purchase_line_id and move.product_id == line.product_id and product != line.product_id">
+									     <t t-set="product" t-value="move.product_id"/>
+										 [<span t-field="picking.name"/>] <span t-esc="float(move.product_uom_qty)"/><br />
+									   </span>
+								   </span>
+                              </span>                             
+                            </td>
+                            <td width="8%">
+			      				<span t-esc="float(quantity_in(o, line)) - (float(quantity_out(line.move_ids)) + (float(line.product_qty)))"/>
+			    			</td>
+
+                       </tr>
+		     </span>
+		    </span> 
+		</tbody>
+		</table>
+		
+		<br />
+           </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

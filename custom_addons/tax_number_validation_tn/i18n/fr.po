@@ -1,0 +1,40 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* tax_number_validation_tn
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170505\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-08-30 14:01+0000\n"
+"PO-Revision-Date: 2018-08-30 14:01+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tax_number_validation_tn
+#: model:ir.model,name:tax_number_validation_tn.model_res_partner
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: tax_number_validation_tn
+#: code:addons/tax_number_validation_tn/res_partner.py:25
+#, python-format
+msgid "The tax number must be unique by partner."
+msgstr "Le matricule fiscal doit être unique par partenaire."
+
+#. module: tax_number_validation_tn
+#: code:addons/tax_number_validation_tn/res_partner.py:15
+#, python-format
+msgid "The tax number of a Tunisian partner must be 13 characters long."
+msgstr "Le matricule fiscal d'un partenaire Tunisien doit comporter 13 caractères."
+
+#. module: tax_number_validation_tn
+#: code:addons/tax_number_validation_tn/res_partner.py:21
+#, python-format
+msgid "The tax number of a Tunisian partner must match the following format: 7 digits + 3 uppercase letters + 3 digits"
+msgstr "Le matricule fiscal d'un partenaire Tunisien doit correspondre au format suivant: 7 chiffres + 3 lettres en majuscules + 3 chiffres"
+

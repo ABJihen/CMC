@@ -1,0 +1,77 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* report_limite_credit
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-27 08:52+0000\n"
+"PO-Revision-Date: 2025-11-27 08:52+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "CA N"
+msgstr "CA N"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "CA N-1"
+msgstr "CA N-1"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "CA N-2"
+msgstr "CA N-2"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "Code assurance"
+msgstr "Code assurance"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "Customer:"
+msgstr "Client:"
+
+#. module: report_limite_credit
+#: view:indicator.turnover.insurance:report_limite_credit.view_indicator_turnover_insurance_tree_inherit
+msgid "Imprimer"
+msgstr "Imprimer"
+
+#. module: report_limite_credit
+#: model:ir.model,name:report_limite_credit.model_indicator_turnover_insurance
+msgid "Indicator turnover insurance"
+msgstr "Suivi des limites de crédit"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "Limite Crédit assurance"
+msgstr "Limite Crédit assurance"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "Limite Crédit société"
+msgstr "Limite Crédit société"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "Mode de paiement"
+msgstr "Mode de paiement"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "Solde"
+msgstr "Solde"
+
+#. module: report_limite_credit
+#: view:website:report_limite_credit.report_turnover_insurance
+msgid "Solde 31/12/N-1"
+msgstr "Solde 31/12/N-1"
+

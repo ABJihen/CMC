@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_line_invoice_refund,access.line.invoice.refund,model_line_invoice_refund,base.group_user,1,0,0,0
+access_report_category_turnover,access.report.category.turnover,model_report_category_turnover,base.group_user,1,0,0,0
+access_report_invoice_refund,access.report.invoice.refund,model_report_invoice_refund,base.group_user,1,0,0,0
+access_report_month_turnover,access.report.month.turnover,model_report_month_turnover,base.group_user,1,0,0,0
+access_report_salesman_turnover,access.report.salesman.turnover,model_report_salesman_turnover,base.group_user,1,0,0,0
+access_report_salesman_categ_turnover_null,access.report.salesman.categ.turnover.null,model_report_salesman_categ_turnover_null,base.group_user,1,0,0,0
+access_line_invoice_margin,access.line.invoice.margin,model_line_invoice_margin,base.group_user,1,0,0,0
+access_report_salesman_user_categ_turnover_null,access.report.salesman.user.categ.turnover.null,model_report_salesman_user_categ_turnover_null,base.group_user,1,0,0,0
+access_product_variation_price,access.product.variation.price,model_product_variation_price,base.group_user,1,0,0,0

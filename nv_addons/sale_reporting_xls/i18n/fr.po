@@ -1,0 +1,140 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_reporting_xls
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-05-13 14:32+0000\n"
+"PO-Revision-Date: 2024-05-13 14:32+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:66
+#, python-format
+msgid "Quantite en Stock"
+msgstr "Quantité en Stock"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:60
+#, python-format
+msgid "Categorie"
+msgstr "Catégorie"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:59
+#, python-format
+msgid "Classe"
+msgstr "Classe"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:67
+#, python-format
+msgid "Quantite Commande Confirmee"
+msgstr "Quantité Commande Confirmée"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:63
+#, python-format
+msgid "Quantite Commandee"
+msgstr "Quantité Commandée"
+
+#. module: sale_reporting_xls
+#: field:order.customer.analysis,company_id:0
+msgid "Company"
+msgstr "Société"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:62
+#, python-format
+msgid "Contact"
+msgstr "Contact"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:54
+#, python-format
+msgid "Date"
+msgstr "Date"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:64
+#, python-format
+msgid "Quantite Livree"
+msgstr "Quantité Livrée"
+
+#. module: sale_reporting_xls
+#: view:order.customer.analysis:sale_reporting_xls.instances_xls_wizard_form
+msgid "Export"
+msgstr "Exporter XLS"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:53
+#, python-format
+msgid "Reference"
+msgstr "Référence"
+
+#. module: sale_reporting_xls
+#: model:ir.model,name:sale_reporting_xls.model_order_customer_analysis
+msgid "Order Customer Analysis"
+msgstr "Suivi des Instances"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:55
+#, python-format
+msgid "Partnaire"
+msgstr "Partnaire"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:56
+#, python-format
+msgid "Ref Partnaire"
+msgstr "Ref Partnaire"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:58
+#, python-format
+msgid "Produit"
+msgstr "Produit"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:65
+#, python-format
+msgid "Reste"
+msgstr "Reste"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:68
+#, python-format
+msgid "Prix de Vente"
+msgstr "Prix de Vente"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:57
+#, python-format
+msgid "Commercial"
+msgstr "Commercial"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:69
+#, python-format
+msgid "Prix de Revient"
+msgstr "Prix de Revient"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:70
+#, python-format
+msgid "Etat"
+msgstr "État"
+
+#. module: sale_reporting_xls
+#: code:addons/sale_reporting_xls/report/instances_xls.py:61
+#, python-format
+msgid "Fournisseur"
+msgstr "Fournisseur"
+

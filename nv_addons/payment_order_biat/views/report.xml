@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report
+                id="transfer_order_bte"
+                model="payment.order"
+                string="Transfer order BTE"
+                report_type="qweb-pdf"
+                name="payment_order_2020.report_transfer_order_bte"
+                file="transfer_order_bte"
+        />
+
+                <!--  report
+                id="sworn_statement"
+                model="payment.order"
+                string="sworn statement"
+                report_type="qweb-pdf"
+                name="payment_order.report_sworn_statement"
+                file="sworn_statement"
+        />
+                <report
+                id="financial_currency"
+                model="payment.order"
+                string="financial currency"
+                report_type="qweb-pdf"
+                name="payment_order.report_financial_currency"
+                file="financial_currency"
+        />
+
+                        <report
+                id="technique_file"
+                model="payment.order"
+                string="technique file"
+                report_type="qweb-pdf"
+                name="payment_order.report_technique_file"
+                file="technique_file"
+        />
+
+                        <report
+                    id="payment_order"
+                    model="payment.order"
+                    string="Payment Order"
+                    report_type="qweb-pdf"
+                    name="payment_order.report_payment_order"
+                    file="payment_order"
+                /-->
+
+        <!--  record id="paperformat_payment_order" model="report.paperformat">
+            <field name="name">Payment Order</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">30</field>
+            <field name="margin_bottom">30</field>
+            <field name="margin_left">3</field>
+            <field name="margin_right">3</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">20</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="payment_order" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="payment_order.paperformat_payment_order"/>
+        </record-->
+
+
+
+  </data>
+</openerp>

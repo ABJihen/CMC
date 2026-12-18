@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	<report 
+            id="action_report_account_mail_invoice"
+            model="account.invoice"
+            string="FACTURE MAIL (SANS CACHET)"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_mail_stampless.report_accountmailinvoice"
+            attachment_use="False"
+            file="report_qweb_invoice_mail_stampless.report_accountmailinvoice"
+        />
+	
+	<report 
+            id="action_report_account_mail_simple"
+            model="account.invoice"
+            string="FACTURE SIMPLE MAIL (SANS CACHET)"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_mail_stampless.report_accountmailsimpleinvoice"
+            attachment_use="False"
+            file="report_qweb_invoice_mail_stampless.report_accountmailsimpleinvoice"
+        />
+
+      <!--record id="paperformat_invoice_mail" model="report.paperformat">
+	  <field name="name">Invoice Mail</field>
+	  <field name="default" eval="True"/>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record-->
+
+      <record id="report_qweb_invoice_mail_stampless.action_report_account_mail_invoice" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_mail.paperformat_invoice_mail" />
+     </record>
+
+      <record id="report_qweb_invoice_mail_stampless.action_report_account_mail_simple" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_mail.paperformat_invoice_mail" />
+     </record>
+     
+    </data>
+</openerp> 

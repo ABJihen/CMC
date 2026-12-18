@@ -1,0 +1,278 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+
+        <!-- bc_voucher -->
+        <record model="ir.ui.view" id="view_bc_voucher_form">
+            <field name="name">bc.voucher.form</field>
+            <field name="model">bc.voucher</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	        <form string="BC Voucher" version="8.0">
+                <header>
+                    <button name="action_generate_bc" string="Generate BC" type="object" class="oe_highlight"/>
+                </header>
+                <sheet>
+
+                    <h1>
+                        <field name="name" class="oe_inline" readonly="1"/>
+                    </h1>
+                    <group>
+                        <group>
+                            <field name="first_number"/>
+                            <field name="last_number"/>
+                        </group>
+                        <group>
+                            <field name="receipt_date"/>
+                        </group>
+                     </group>
+                        <notebook>
+                           <page string="Bc signed">
+                                <field name="bc_signed_ids">
+                                    <tree editable="bottom">
+                                        <field name="name" readonly="1"/>
+                                        <field name="number" readonly="1"/>
+                                        <field name="date_bc"/>
+                                        <field name="observation"/>
+                                        <field name="yearly"/>
+                                        <field name="partner_id" readonly="1"/>
+                                    </tree>
+                                </field>
+                           </page>
+                        </notebook>
+
+                </sheet>
+            </form>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="view_bc_voucher_tree">
+            <field name="name">bc.voucher.tree</field>
+            <field name="model">bc.voucher</field>
+            <field name="priority" eval="1"/>
+            <field name="arch" type="xml">
+                <tree string="bc voucher">
+                    <field name="name"/>
+                    <field name="first_number"/>
+                    <field name="last_number"/>
+                </tree>
+            </field>
+        </record>
+        <record id="bc_voucher_action" model="ir.actions.act_window">
+            <field name="name">BC Voucher</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">bc.voucher</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+            <field name="view_id" ref="view_bc_voucher_tree"/>
+        </record>
+
+
+        <!-- bc_list -->
+        <record model="ir.ui.view" id="view_bc_signed_form">
+            <field name="name">bc.signed.form</field>
+            <field name="model">bc.signed</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	        <form string="BC Signed" create="false" version="8.0">
+                <sheet>
+                    <h1>
+                        <field name="name" class="oe_inline" readonly="1"/>
+                    </h1>
+                    <group>
+                        <group>
+                            <field name="number"/>
+                             <field name="partner_id"/>
+                        </group>
+                        <group>
+                            <field name="date_bc"/>
+                            <field name="yearly"/>
+                        </group>
+                        <group>
+                            <field name="bc_voucher_id" readonly="1"/>
+                            <field name="quarter_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="observation"/>
+                        </group>
+                    </group>
+                      <notebook>
+                           <page string="Invoices">
+                                <field name="invoices_ids" domain="[('type','=','in_invoice'),('partner_id','=',partner_id),('state','!=','draft')]">
+                                    <tree>
+                                        <field name="partner_id" readonly="1"/>
+                                        <field name="date_invoice" readonly="1"/>
+                                        <field name="number" readonly="1"/>
+                                        <field name="supplier_invoice_number" readonly="1"/>
+                                        <field name="amount_total" sum="Total" readonly="1"/>
+                                    </tree>
+                                </field>
+                           </page>
+                        </notebook>
+                </sheet>
+            </form>
+            </field>
+        </record>
+        <record model="ir.ui.view" id="view_bc_signed_tree">
+            <field name="name">bc.signed.tree</field>
+            <field name="model">bc.signed</field>
+            <field name="priority" eval="1"/>
+            <field name="arch" type="xml">
+                <tree string="bc signed" create="false">
+                    <field name="name"/>
+                    <field name="number"/>
+                    <field name="date_bc"/>
+                    <field name="observation"/>
+                    <field name="yearly"/>
+                    <field name="bc_voucher_id" />
+                    <field name="partner_id"/>
+                    <field name="quarter_id"/>
+                </tree>
+            </field>
+        </record>
+        <record id="bc_list_action" model="ir.actions.act_window">
+            <field name="name">BC Signed</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">bc.signed</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+            <field name="view_id" ref="view_bc_signed_tree"/>
+        </record>
+
+
+        <!-- bc_quarter -->
+        <record model="ir.ui.view" id="view_bc_quarter_form">
+            <field name="name">bc.quarter.form</field>
+            <field name="model">bc.quarter</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	        <form string="BC Quarter" version="8.0">
+                <header>
+                    <button name="action_generate_file" string="Generate File" type="object" class="oe_highlight"/>
+                    <button name="action_test_bc" string="Test BC" type="object" class="oe_highlight"/>
+                </header>
+                <sheet>
+                    <h1>
+                        <field name="name" class="oe_inline" readonly="1"/>
+                    </h1>
+                    <group>
+                        <group>
+                            <field name="quarter"/>
+                            <field name="start_date"/>
+                            <field name="txt_filename" invisible="1"/>
+                            <field name="txt_binary" filename="txt_filename" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="tva_inv"/>
+                            <field name="end_date"/>
+                        </group>
+                        <group>
+                            <field name="amount_ht"/>
+                            <field name="amount_tax"/>
+                        </group>
+                        <group>
+                            <field name="bc_number"/>
+                            <field name="inv_number"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Bc signed">
+                            <field name="bc_signed_ids"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+            </field>
+        </record>
+        <record model="ir.ui.view" id="view_bc_quarter_tree">
+            <field name="name">bc.quarter.tree</field>
+            <field name="model">bc.quarter</field>
+            <field name="priority" eval="1"/>
+            <field name="arch" type="xml">
+                <tree string="bc quarter">
+                    <field name="name"/>
+                    <field name="txt_filename"/>
+                    <field name="quarter"/>
+                    <field name="amount_ht"/>
+                    <field name="amount_tax"/>
+                    <field name="bc_number"/>
+                    <field name="inv_number"/>
+                </tree>
+            </field>
+        </record>
+        <record id="bc_quarter_action" model="ir.actions.act_window">
+            <field name="name">Quarter</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">bc.quarter</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+            <field name="view_id" ref="view_bc_quarter_tree"/>
+        </record>
+
+        <!-- menu -->
+        <menuitem id="menu_bc_signed" name="BC Signed" parent="base.menu_purchase_root" sequence="2" />
+        <menuitem  action="bc_voucher_action" id="menu_bc_voucher"  parent="bc_txt_cd.menu_bc_signed" sequence="1" />
+        <menuitem  action="bc_list_action" id="menu_bc_list"  parent="bc_txt_cd.menu_bc_signed" sequence="2" />
+        <menuitem  action="bc_quarter_action" id="menu_bc_quarter"  parent="bc_txt_cd.menu_bc_signed" sequence="3" />
+
+
+
+    <!-- supplier account invoice form-->
+         <record id="invoice_supplier_bc_signed_form" model="ir.ui.view">
+            <field name="name">account.invoice.supplier.bc.form</field>
+            <field name="model">account.invoice</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="account.invoice_supplier_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='payment_term']" position="after">
+                     <field name="purchase_suspension"/>
+                </xpath>
+                <page string="Other Info" position="after">
+                    <page string="Bc signed">
+                        <field name="bc_signed_ids" colspan="4" nolabel="1" attrs="{'required':[('purchase_suspension', '==', True)]}">
+                            <tree editable="bottom">
+                                <field name="name" readonly="1"/>
+                                <field name="number" readonly="1"/>
+                                <field name="date_bc"/>
+                                <field name="yearly"/>
+                            </tree>
+                        </field>
+
+                    </page>
+                </page>
+
+            </field>
+        </record>
+
+         <!-- supplier purchase order form-->
+         <record id="purchase_order_form_bc_signed_form" model="ir.ui.view">
+            <field name="name">purchase.order.supplier.bc.form</field>
+            <field name="model">purchase.order</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="purchase.purchase_order_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='partner_ref']" position="after">
+                     <field name="purchase_suspension"/>
+                </xpath>
+            </field>
+         </record>
+
+        <record id="view_company_form_inherit" model="ir.ui.view">
+            <field name="name">res.company.form.inherit</field>
+            <field name="model">res.company</field>
+            <field name="inherit_id" ref="base.view_company_form"/>
+            <field name="arch" type="xml">
+                <field name="website" position = "after">
+		            <field name="activity"/>
+                </field>
+            </field>
+        </record>
+
+    </data>
+</openerp>

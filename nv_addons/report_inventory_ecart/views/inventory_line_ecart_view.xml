@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+  
+<!-- Turnover By Month -->   
+
+        <record id="view_report_stock_inventory_line_ecart_tree" model="ir.ui.view">
+            <field name="name">report.stock.inventory.line.ecart.tree</field>
+            <field name="model">report.stock.inventory.line.ecart</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Ecart Inventaire">
+		            <field name="date"/>
+                    <!--field name="date_done" /-->
+                    <field name="inventory_id"/>
+                    <field name="user_id"/>
+                    <field name="product_id"/>
+                    <field name="classe"/>
+                    <field name="loc_case"/>
+                    <field name="loc_rack"/>
+                    <!--field name="categ_id" /-->
+                    <field name="theoretical_qty"/>
+                    <field name="product_qty" />
+                    <field name="currency_list_price" />
+                    <!--field name="list_price" /-->
+                    <!--field name="last_purchase_price" /-->
+                    <field name="standard_price" />
+                    <field name="discrepancy_qty" string="Ecart"/>
+                    <!--field name="discrepancy_percent" string="Ecart %"/-->
+                   
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_stock_inventory_line_ecart_filter" model="ir.ui.view">
+            <field name="name">report.stock.inventory.line.ecart.select</field>
+            <field name="model">report.stock.inventory.line.ecart</field>
+            <field name="arch" type="xml">
+                <search string="Search">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="user_id"/>
+                        <field name="classe" string="Classe"/>
+                        <field name="categ_id" string="Category"/>
+                   </group> 
+                      <filter name="user_id" string="User" icon="terp-go-month" context="{'group_by':'user_id'}"/>
+                      <filter name="classe" string="Classe" icon="terp-go-month" context="{'group_by':'classe'}"/>
+                      <filter name="category" string="Category" icon="terp-go-month" context="{'group_by':'categ_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+  		<record id="action_report_stock_inventory_line_ecart" model="ir.actions.act_window">
+            <field name="name">INVENTORY LINE ECART</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.stock.inventory.line.ecart</field>
+            <field name="view_mode">tree</field>
+            <field name="view_type">form</field>
+            <field name="view_id" ref="view_report_stock_inventory_line_ecart_tree"/>
+        </record>
+</data>
+</openerp>

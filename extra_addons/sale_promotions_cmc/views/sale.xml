@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <record model="ir.ui.view" id="view_sale_promo_form">
+            <field name="name">sale.order.promo.form</field>
+            <field name="model">sale.order</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="sale.view_order_form" />
+            <field name="arch" type="xml">
+                <xpath expr="/form/sheet/notebook/page[@string='Other Information']" position="inside">
+                    <field name='coupon_code' attrs="{'readonly':[('state','!=','draft')]}" />
+                </xpath>
+            </field>
+        </record>
+    </data>
+</openerp>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+<template id="report_financial_currency_document">
+     <!--<t t-call="web.external_layout">-->
+    <!--<t t-call="payment_order.layout_financial">-->
+        <div class="page">
+            <link href="/payment_order/static/src/css/transfer_order.css" rel="stylesheet"/>
+            <h4 class="p_header_f">Ksar Saïd le <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></h4>
+            <br/>
+            <h2 class="h1_f">BIAT</h2>
+            <h3 class="h2_f">Banque Internationale Arabe</h3>
+            <h3 class="h2_f">De Tunisie agence 51</h3>
+            <h3 class="h2_f">Fax : 71351009</h3>
+            <br/><br/>
+            <h2 class="h1_title">A L’ATTENTION DE <span t-field="o.bank_service"/></h2>
+            <br/><br/><br/>
+            <h3 class="p_style_f">Objet : Demande de financement en devises</h3>
+            <h3 class="p_style_f">COMPTE N°: <span t-field="o.bank_ids"/> </h3>
+            <br/><br/>
+            <h3 class="p2_style_f">Madame/Monsieur,</h3>
+            <h4 class="p_f">Nous avons l’honneur de venir par la présente vous demander de bien vouloir nous accorder un financement en devises de
+                <span t-field="o.nbr_month"/> mois pour le virement suivant :</h4>
+            <br/>
+            <table class="table_f" align="center">
+                <tr class="tr_f"><th class="th_f">Fournisseur</th><th  class="th_f">Montant</th><th  class="th_f">Date</th><th  class="th_f">Echéance</th></tr>
+                <tr class="tr_f"><td class="td_f"><span t-field="o.partner_id"/></td><td class="td_f"><span t-field="o.total"/><span t-field="o.currency"/></td>
+                    <td class="td_f"><span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></td><td class="td_f"><span t-field="o.new_date_maturity"/></td></tr>
+            </table>
+            <br/>
+            <h4 class="p_f">Veuillez agréer, Madame, nos salutations les plus distinguées.</h4>
+            <p class="h3_f">Le Gérant</p>
+        </div>
+    <!--</t>-->
+</template>
+<template id="report_financial_currency">
+        <!--<t t-call="report.html_container">-->
+    <!--<t t-call="payment_order.layout_financial">-->
+        <t t-foreach="docs" t-as="o">
+            <t t-call="payment_order.report_financial_currency_document"/>
+            <link rel='stylesheet' href="/payment_order/static/src/css/transfer_order.css"/>
+        </t>
+    <!--</t>-->
+</template>
+
+</data>
+</openerp>

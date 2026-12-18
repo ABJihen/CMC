@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style_bl">  
+  			table, td, div {
+			    font-family: Helvetica Neue,Helvetica,Arial,sans-serif; 
+			    font-size: 17px; 
+			    font-style: normal;
+                            margin:0;
+			#	border:1px solid black;
+			}
+			.header {
+				margin:0;				
+			}
+			table {
+                           
+                            table-layout:fixed; 
+              
+                            }
+			td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                           #     overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }  
+</template>		        
+
+<!--layout HEADEAR and fOOTER for BL -->
+<template id="layout_bl_d">
+<t t-name="report_qweb_bl_template_d.bl_d">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="report_qweb_bl_template_d.layout_header_bl_d"/> 
+    <t t-raw="0"/> 
+  <t t-call="report_qweb_bl_template_d.layout_footer_bl_d"/> 
+</t>
+</template>
+
+<!--layout HEADEAR BL-->
+<template id="layout_header_bl_d">
+<t t-name="report_qweb_bl_template_d.layout_header_bl_d">
+   <div class="header">
+		     <style type="text/css">
+		         <t t-call="report_qweb_bl_template_d.style_bl"/>
+		     </style>
+                     <table width="100%">
+                                    <tr>
+                                        <td width="57%"></td>
+                                        <td style="text-align:center;vertical-align:bottom;width=43%"> <span t-field="o.name"/> le: <span t-esc="formatLang(o.date_done ,date=True)"/></td>
+                                    </tr>
+                      </table>
+		      <br /><br /><br /><br />
+                      <table width="100%">			          
+                               <tr>
+                                    <td width="20%"></td>
+                                    <td width="47%"></td>
+                                    <td style="text-align:center;width=33%">           
+                                      <span t-field="o.partner_id.customs_code"/><br/>
+                                    </td>
+                                </tr>
+                                <tr>				     
+                                    <td style="text-align:right;vertical-align:bottom;width=25%">  BC No: <span t-field="o.sale_id.client_order_ref"/>                                    
+                                    </td>
+                                    <td style="text-align:center;vertical-align:bottom;width=24%">  
+                                         Page: <span class="page"></span> / <span class="topage"></span>
+                                    </td>
+                                    <td width="51%" class="td_f10" style="text-align:center;">                                  
+				      <span t-field="o.partner_id.name"/><br />
+                                      <span t-field="o.partner_id.street"/> <span t-field="o.partner_id.city"/><br />
+                                      <span t-field="o.partner_id.state_id.code"/> <span t-field="o.partner_id.state_id.name"/> <span t-field="o.partner_id.zip"/><br />                                   
+                                      <span t-if="o.partner_id.tax_number">
+                                            M.F<span t-field="o.partner_id.tax_number"/>
+				      </span>
+				      <span t-if="not (o.partner_id.tax_number)">
+                                            <br />
+				      </span>
+                                    </td>
+                                </tr>                
+                    </table>
+		    
+   </div>
+</t>
+</template>
+
+<!--layout FOOTER BL-->
+<template id="layout_footer_bl_d">
+<t t-name="report_qweb_bl_template_d.layout_footer_bl_d">
+    <div class="footer">
+        <style type="text/css">
+          <t t-call="report_qweb_bl_template_d.style_bl"/>
+	</style>
+        <script>
+				  window.onload = function() {
+				      var vars = {};
+				      var x = document.location.search.substring(1).split('&amp;');
+				      for (var i in x) {
+				          var z = x[i].split('=', 2);
+				          vars[z[0]] = unescape(z[1]);
+				      }
+				      //if current page number == last page number
+				      if (vars['page'] != vars['topage']) {
+					document.getElementById('body').innerHTML = "<div></div>";
+				      }
+				  };
+        </script> 
+        <div id="body">
+  	<table width="100%">      
+        <tr>
+            <td width="73%"><div style="text-align:left">MODE DE REGLEMENT : <span t-field="o.sale_id.payment_term.name"/></div></td>
+            <span t-if="o.partner_id.bl_price==True">
+                <td width="13%"><div style="text-align:center;padding:5px;padding-left:3px"><span t-esc="formatLang(o.amount_total, digits=2)"/></div></td>
+                <td><div style="text-align:left;padding:5px">EUROS</div></td>
+            </span>
+        </tr>
+        <tr>
+            <td colspan="3"><br /><br /></td>
+        </tr>
+        <span t-if="o.partner_id.bl_price==True">
+            <tr>
+                <td colspan="3">*** LES PRIX ET LE TOTAL SONT EN EUROS ***</td>
+            </tr>
+        </span>
+        <tr>
+            <td colspan="3"><br /><br /><br /><br /><br /><br /></td>
+        </tr>
+        <tr>
+            <td colspan="3"><div style="text-align:left"><span t-field="company.info_douane"/><br/>LIVRE CONFORME SANS PLOMB</div></td>
+        </tr>
+        </table>
+	<br /><br /><br /> 
+	</div>  
+    </div>      
+</t>
+</template>
+
+</data>
+</openerp> 

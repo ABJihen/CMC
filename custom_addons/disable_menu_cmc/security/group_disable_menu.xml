@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="0">
+       <record id="group_disable_menu" model="res.groups">
+            <field name="name">Menu disabled</field>
+       </record>
+        <record id="group_menu_companies" model="res.groups">
+            <field name="name">Menu Companies</field>
+       </record>
+
+    </data>
+</openerp>

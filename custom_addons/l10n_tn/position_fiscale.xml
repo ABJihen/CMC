@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+    
+    <!-- = = = = = = = = = = = = = = = -->
+        <!-- Fiscal Position Templates     -->
+    <!-- = = = = = = = = = = = = = = = -->
+
+<!-- Position Géographique du partenaire -->
+        <record id="fiscal_position_template_1" model="account.fiscal.position.template">
+            <field name="name">Société Tunisienne</field>
+            <field name="chart_template_id" ref="tunisia_chart_template"/>
+        </record>
+        
+        <record id="fiscal_position_template_2" model="account.fiscal.position.template">
+            <field name="name">Société Offshore</field>
+            <field name="chart_template_id" ref="tunisia_chart_template"/>
+        </record>
+        
+        <record id="fiscal_position_template_3" model="account.fiscal.position.template">
+            <field name="name">Société Exportatrice</field>
+            <field name="chart_template_id" ref="tunisia_chart_template"/>
+        </record>
+
+        <record id="fiscal_position_template_4" model="account.fiscal.position.template">
+            <field name="name">Particulier</field>
+            <field name="chart_template_id" ref="tunisia_chart_template"/>
+        </record>
+
+
+
+	<record id="fiscal_position_tax_template_1" model="account.fiscal.position.tax.template">
+		<field name="position_id" ref="fiscal_position_template_1" />
+		<field name="tax_src_id" ref="tva_1" />
+		<field name="tax_dest_id" ref="tva_1" />
+	</record>
+
+	<record id="fiscal_position_tax_template_2" model="account.fiscal.position.tax.template">
+		<field name="position_id" ref="fiscal_position_template_1" />
+		<field name="tax_src_id" ref="tva_2" />
+		<field name="tax_dest_id" ref="tva_2" />
+	</record>
+
+	<record id="fiscal_position_tax_template_3" model="account.fiscal.position.tax.template">
+		<field name="position_id" ref="fiscal_position_template_1" />
+		<field name="tax_src_id" ref="tva_3" />
+		<field name="tax_dest_id" ref="tva_3" />
+	</record>
+
+	<record id="fiscal_position_tax_template_5" model="account.fiscal.position.tax.template">
+                <field name="position_id" ref="fiscal_position_template_1" />
+                <field name="tax_src_id" ref="timbre_fiscal" />
+                <field name="tax_dest_id" ref="timbre_fiscal" />
+        </record>
+
+	<record id="fiscal_position_tax_template_6" model="account.fiscal.position.tax.template">
+                <field name="position_id" ref="fiscal_position_template_2" />
+                <field name="tax_src_id" ref="timbre_fiscal" />
+                <field name="tax_dest_id" ref="timbre_fiscal" />
+        </record>
+
+	<record id="fiscal_position_tax_template_7" model="account.fiscal.position.tax.template">
+                <field name="position_id" ref="fiscal_position_template_2" />
+                <field name="tax_src_id" ref="tva_exonere" />
+                <field name="tax_dest_id" ref="tva_exonere" />
+        </record>
+
+	 <record id="fiscal_position_tax_template_8" model="account.fiscal.position.tax.template">
+                <field name="position_id" ref="fiscal_position_template_3" />
+                <field name="tax_src_id" ref="tva_exonere" />
+                <field name="tax_dest_id" ref="tva_exonere" />
+        </record>
+
+         <record id="fiscal_position_tax_template_9" model="account.fiscal.position.tax.template">
+                <field name="position_id" ref="fiscal_position_template_4" />
+                <field name="tax_src_id" ref="tva_maj_1" />
+                <field name="tax_dest_id" ref="tva_maj_1" />
+        </record>
+
+         <record id="fiscal_position_tax_template_10" model="account.fiscal.position.tax.template">
+                <field name="position_id" ref="fiscal_position_template_4" />
+                <field name="tax_src_id" ref="tva_maj_2" />
+                <field name="tax_dest_id" ref="tva_maj_2" />
+        </record>
+         <record id="fiscal_position_tax_template_9" model="account.fiscal.position.tax.template">
+                <field name="position_id" ref="fiscal_position_template_4" />
+                <field name="tax_src_id" ref="tva_maj_3" />
+                <field name="tax_dest_id" ref="tva_maj_3" />
+        </record>
+
+</data>
+</openerp>

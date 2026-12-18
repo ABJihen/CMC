@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style_invoice_comed">  
+			table.mystyle{
+                                border-radius:14px;   
+                                border:0px; 
+                                font-size:90%;
+				font-family: Dejavu Sans;
+                                }
+                        td{
+                                border-collapse:collapse;  
+                                border-right:1px solid #000000;
+				padding:5px;
+				font-family: Dejavu Sans;
+                                }
+                        th{
+                                border-collapse:collapse;                               
+                                border-right:1px solid #000000;                          
+                                border-bottom:1px solid #000000;
+				padding:5px;
+				font-family: Dejavu Sans;
+                                } 
+</template>
+
+<template id="report_accountinvoice">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report_qweb_comedcom.layout_invoice">
+       <div class="page">
+	 <style type="text/css">
+            <t t-call="report_qweb_comedcom.style_invoice_comed"/>
+        </style>
+             <t t-set="i" t-value="0"/>
+	   <div style="border-radius:12px; border:1px solid #000000; padding-left:5px">
+		<table width="100%" heigth="100%" class="mystyle">
+                        <thead>
+                            <tr >
+                                <th width="17%" style="text-align:center;"><font color="#000000"><b>Reference</b></font></th>
+                                <th width="44%" style="text-align:center;"><font color="#000000"><b>Designation</b></font></th>
+                                <th width="10%" style="text-align:center;"><font color="#000000"><b>Quantite</b></font></th>
+                                <th width="10%" style="text-align:center;"><font color="#000000"><b>P.U.EUR </b></font></th>
+                                <th colspan="2" style="text-align:center;"><font color="#000000"><b>Valeur EUR</b></font></th>
+                                <th width="7%" style="text-align:center;border-right:0px"><font color="#000000"><b>Remise</b></font></th>
+                            </tr>
+                        </thead>
+                      <tbody>
+                  <span t-if="o.partner_id.resident=='R'">
+                     <tr>
+                        <td  width="17%"></td>
+                        <td  width="44%"></td>
+                        <td width="10%"></td>
+                        <td width="10%"></td>
+                        <td width="6%" style="text-align:center;font-size:80%;border-right:0px">EUROS</td>
+                        <td width="6%" style="text-align:center;font-size:80%;"></td>
+                        <td width="7%" style="border-right:0px"></td>
+                    </tr>
+		  </span>
+                <span t-foreach="o.picking_ids" t-as="picking">
+		        <tr>
+                            <td >**************</td>
+                            <td>BL NO: <span t-field="picking.name"/>  DU: <span t-esc="time.strftime('%d-%m-%Y', time.strptime(picking.date_done, '%Y-%m-%d %H:%M:%S'))"/> BC No: <span t-field="picking.sale_id.client_order_ref"/></td>
+                            <td></td>
+                            <td></td>
+                            <td  colspan="2"></td>
+                            <td style="border-right:0px"></td>
+			</tr>
+			<span t-foreach="picking.move_lines" t-as="move_lines">
+			   <tr>
+				    <td><span t-field="move_lines.product_id.default_code"/></td>
+				    <td><span t-field="move_lines.product_id.name"/></td>
+				    <span t-if="(o.type=='out_invoice')">
+				    <td style="text-align:center"><span t-esc="decimal(move_lines.product_qty)"/></td>
+				    </span>
+				    <span t-if="(o.type=='out_refund')">
+				    <td style="text-align:center"><span t-esc="decimal(move_lines.product_qty)* -1"/></td>
+				    </span>
+				    <td style="text-align:center"><span t-esc="formatLang(move_lines.invoice_line_id.price_unit, digits=3)"/></td>
+                                    <span t-if="(o.type=='out_invoice')">
+                                        <span t-if="o.partner_id.resident=='R'">
+                                            <td width="6%" style="text-align:center; font-size:80%; border-right:0px;"><span t-esc="formatLang(move_lines.invoice_line_id.price_unit * move_lines.product_qty, digits=3)"/></td>
+                                            <td width="6%" style="text-align:center; font-size:80%;"></td>
+                                       </span>
+					<span t-if="o.partner_id.resident!='R'">
+                                            <td  colspan="2" style="text-align:center;"><span t-esc="formatLang(move_lines.invoice_line_id.price_unit * move_lines.product_qty, digits=3)"/></td>
+                                        </span>
+                                   </span>
+				  <span t-if="(o.type=='out_refund')">
+                                       <span t-if="o.partner_id.resident=='R'">
+                                            <td  width="6%" style="text-align:center; font-size:80%; border-right:0px;"><span t-esc="formatLang(-1* move_lines.invoice_line_id.price_unit * move_lines.product_qty, digits=3)"/></td>
+                                            <td  width="6%" style="text-align:center; font-size:80%;"></td>
+                                       </span>
+					<span t-if="o.partner_id.resident!='R'">  
+                                            <td  colspan="2" style="text-align:center; "><span t-esc="formatLang(-1* move_lines.invoice_line_id.price_unit * move_lines.product_qty, digits=3)"/></td>
+                                       </span>
+                                    </span>
+
+				    <span t-if="(move_lines.invoice_line_id.discount) > 0.0">
+				    <td style="border-right:0px;text-align:center;"><span t-esc="formatLang(move_lines.invoice_line_id.discount)"/>%</td>
+				    </span>
+				    <span t-if="not (move_lines.invoice_line_id.discount > 0.0)">
+                                    <td style="border-right:0px"></td>
+			           </span> 
+				<t t-set="i" t-value="i+1"/>   
+                            </tr>
+		       </span>
+		 </span>
+		    
+			<tr><td ><br/><br/></td>
+                             <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td><br/><br/></td>
+                            <td colspan="2"><br/><br/></td>
+                            <td style="border-right:0px"><br/><br/></td>
+                        </tr>
+			
+                <span t-foreach="remise(o.id)" t-as="re">
+                        <tr> 
+                            <td ></td>
+                            <td >REMISE= <span t-esc="formatLang(re[0])"/>%
+                            <span t-if="(o.type=='out_invoice')"> BASE= <span t-esc="formatLang(re[1])"/></span>			    
+                            <span t-if="(o.type=='out_refund')"> BASE= <span t-esc="formatLang(-1 * re[1])"/></span>
+                            </td>
+                            <td ></td>
+                            <td ></td>
+                            <td colspan="2" style="text-align:center;">
+                             <span t-if="(o.type=='out_invoice')">
+			    <span t-esc="formatLang(-1* (re[1]) *(re[0]) / 100)"/>
+			  </span>
+			  <span t-if="(o.type=='out_refund')">
+			    <span t-esc="formatLang((re[1]) *(re[0]) / 100)"/>
+			  </span>
+                            </td>   
+                            <td style="border-right:0px"></td>
+			</tr>
+                 </span>
+		  
+                   <tr>
+                     <td  ></td>
+                     <td ></td>
+			    <td></td>
+                            <td></td>
+                            <td colspan="2" > </td>
+                            <td style="border-right:0px"></td>
+                    </tr>
+		  <span t-foreach="xrange(10 - i)" t-as="j">
+                     <tr>
+                            <td><br/></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td colspan="2">  </td>
+                            <td style="border-right:0px"></td>
+                    </tr> 
+                  </span>
+		 </tbody>
+                </table>
+	   </div>
+       </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp> 

@@ -1,0 +1,353 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+  
+    <menuitem id="base.menu_management_declaration" name="Declaration"
+        parent="base.menu_purchase_root" sequence="15"/>
+
+    <record model="ir.ui.view" id="view_declaration_form">
+            <field name="name">declaration.form</field>
+            <field name="model">declaration</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+	    <form string="Declaration">
+            <header>
+                 <button name="action_validate" string="validate" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'validate')]}"/>
+		         <field name="state" widget="statusbar" clickabe="True" statusbar_visible="draft,validate"/>
+		     </header>
+		<sheet>
+		  <group>
+		     <group>
+			<field name="name"/>						
+			<field name="date" />
+			<field name="type" />
+			<field name="valeur_facture" string="VMP"/>  						
+	       	     </group>
+		     <group>
+			<field name="partner_id" domain="[('supplier','=',1)]"/>
+			<field name="supplier_invoice_number" />
+			<field name="date_invoice"/>						                   
+			<field name="transit_charges_previsionnel"/>
+		     </group>				
+		     </group>
+            <notebook>
+                <page string="Declaration line">
+                    <field name="line_ids"  >
+                        <tree string="Declaration line" editable="bottom">
+                            <field name="code_ngp_id"/>
+                            <field name="code_ngp"/>
+                            <field name="quantity"/>
+                            <field name="value" sum="Total"/>
+                        </tree>
+			        </field>
+                </page>
+            </notebook>
+		</sheet>				
+		<div class="oe_chatter">
+                      <field name="message_follower_ids" widget="mail_followers"/>
+                      <field name="message_ids" widget="mail_thread"/>
+                </div>   
+            </form>
+            </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_declaration_tree">
+            <field name="name">declaration.tree</field>
+            <field name="model">declaration</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="declaration">
+                    <field name="name"/>                 
+                    <field name="partner_id"/>
+                    <field name="date"/>
+                    <field name="supplier_invoice_number" />
+                    <field name="valeur_facture"/>
+                    <field name="state"/>
+                </tree>
+            </field>
+    </record>
+
+    <record id="action_declaration" model="ir.actions.act_window">
+        <field name="name">declaration</field>
+        <field name="res_model">declaration</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree,form</field>
+
+    </record>
+
+    <menuitem id="base.menu_procurement_management_declaration_name" name="Declaration"
+        parent="base.menu_management_declaration"
+        action="action_declaration" sequence="15"/>
+
+    <record model="ir.ui.view" id="view_declaration_line_form">
+        <field name="name">declaration.line.form</field>
+        <field name="model">declaration.line</field>
+        <field name="type">form</field>
+        <field name="arch" type="xml">
+            <form string="Appurement">
+             <header>
+                 <button name="action_appured" string="Appured" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'appured')]}"/>
+                 <button name="action_force_appured" string="Force Appured" type="object" class="oe_highlight" attrs="{'invisible':[('state', '=', 'appured')]}"/>
+		         <field name="state" widget="statusbar" clickabe="True" statusbar_visible="not_appured,appured"/>
+		     </header>
+             <sheet>
+		        <group>
+		         <group>
+		          <field name="name" readonly="1"/>
+			      <field name="code_ngp_id" readonly="1"/>
+			      <field name="code_ngp" readonly="1"/>
+	       	     </group>
+		         <group>
+			      <field name="quantity" readonly="1"/>
+                  <field name="value" readonly="1"/>
+		         </group>
+		        </group>
+		      <notebook>
+                  <page string="Invoice Line">
+                      <field name="invoice_lines" >
+			           <tree editable="bottom">
+				        <field name="invoice_line_id" domain="[('type','=','out_invoice'),('state','in',('open','paid'))]"/>
+				        <field name="quantity" sum="Quantity invoice"/>
+				        <field name="price_subtotal" sum="Total Value Invoice"/>
+                        <field name="quantity_appured" sum="Total Quantity Appured"/>
+				        <field name="value_appured" sum="Total Value Appured"/>
+                        <field name="quantity_rest_invoice" sum="Total Quantity Rest"/>
+                        <field name="value_rest_invoice" sum="Total Value Rest"/>
+			           </tree>
+                      </field>
+                  </page>
+              </notebook>
+             </sheet>
+		     <div class="oe_chatter">
+                 <field name="message_follower_ids" widget="mail_followers"/>
+                 <field name="message_ids" widget="mail_thread"/>
+             </div>
+            </form>
+        </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_declaration_line_tree">
+            <field name="name">declaration.line.tree</field>
+            <field name="model">declaration.line</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="Appurement">
+                    <field name="name"/>
+                    <field name="date"/>
+                    <field name="code_ngp_id"/>
+                    <field name="code_ngp"/>
+                    <field name="quantity" sum="Total Quantity"/>
+                    <field name="value" sum="Total Value"/>
+                    <field name="quantity_rest" sum="Total Rest Quantity"/>
+                    <field name="value_rest" sum="Total Rest Value"/>
+                    <field name="state"/>
+                </tree>
+            </field>
+    </record>
+    <record id="declaration_line_filter" model="ir.ui.view">
+            <field name="name">declaration.line.select</field>
+            <field name="model">declaration.line</field>
+            <field name="arch" type="xml">
+	         <search string="Search">
+              <group expand="0" string="Group By...">
+                  <filter string="Status" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'state'}"/>
+                  <filter string="declaration" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'name'}"/>
+                  <filter string="Code NGP" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'code_ngp'}"/>
+                  <filter string="Description NGP" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'code_ngp_id'}"/>
+              </group>
+	         </search>
+	        </field>
+	</record>
+    <record id="action_declaration_line" model="ir.actions.act_window">
+        <field name="name">Appurement</field>
+        <field name="res_model">declaration.line</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem id="management_declaration_line" name="Appurement"
+        parent="base.menu_management_declaration"
+        action="action_declaration_line" sequence="16"/>
+
+    <record model="ir.ui.view" id="view_appurement_line_tree">
+            <field name="name">appurement.line.tree</field>
+            <field name="model">appurement.line</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="Appurement line">
+                    <field name="invoice_line_id"/>
+                    <field name="quantity"/>
+                    <field name="price_subtotal"/>
+		            <field name="quantity_appured"/>
+                    <field name="value_appured"/>
+                    <field name="quantity_rest_invoice"/>
+                    <field name="value_rest_invoice"/>
+                </tree>
+            </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_account_form1">
+      <field name="name">account.invoice</field>
+      <field name="model">account.invoice</field>
+      <field name="inherit_id" ref="account.invoice_supplier_form"/>
+      <field name="arch" type="xml">
+       <field name="supplier_invoice_number" position="replace"/>
+	      <field name="partner_id" position="after">
+	      <field name="supplier_invoice_number" on_change="onchange_supplier_invoice_number(partner_id, supplier_invoice_number)" required="1"/>
+          <field name="declaration_id"/>
+	   </field>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_invoice_line_tree_declaration">
+      <field name="name">account.invoice.line</field>
+      <field name="model">account.invoice.line</field>
+      <field name="priority" eval="1"/>
+      <field name="arch" type="xml">
+          <tree string="Invoice line">
+              <field name="number_invoice"/>
+              <field name="name"/>
+              <field name="quantity"/>
+              <field name="price_subtotal"/>
+              <field name="quantity_rest_appured"/>
+              <field name="value_rest_appured"/>
+          </tree>
+      </field>
+    </record>
+
+    <record id="account_invoice_line_filter" model="ir.ui.view">
+            <field name="name">account.invoice.line.select</field>
+            <field name="model">account.invoice.line</field>
+            <field name="priority" eval="1"/>
+            <field name="arch" type="xml">
+              <search string="Search">
+                <field name="name" string="Name" filter_domain="['|',('name','ilike',self),('number_invoice','ilike',self)]"/>
+		        <filter name="type" string="Type" domain="[('type','=','out_invoice')]"/>
+                <filter name="state" string="State open and paid" domain="[('state','in',('open','paid'))]"/>
+		      </search>
+            </field>
+    </record>
+
+    <record id="action_account_invoice_line_tree1" model="ir.actions.act_window">
+            <field name="name">Invoice Line</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">account.invoice.line</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            <field name="limit">20</field>
+            <field name="domain">[]</field>
+            <field name="context">{'search_default_type':1, 'search_default_state':1}</field>
+            <field name="view_id" ref="view_invoice_line_tree_declaration"/>
+            <field name="search_view_id" ref="account_invoice_line_filter"/>
+    </record>
+
+
+    <!--Customs Clearance-->
+
+    <record model="ir.ui.view" id="view_customs_clearance_form">
+        <field name="name">customs.clearance.form</field>
+        <field name="model">customs.clearance</field>
+        <field name="type">form</field>
+        <field name="arch" type="xml">
+            <form string="Customs Clearance">
+                 <header>
+                     <button name="action_validate" string="Validate" type="object" class="oe_highlight" attrs="{'invisible':[('state', '!=', 'draft')]}"/>
+                     <field name="state" widget="statusbar" clickabe="True" statusbar_visible="draft,validated"/>
+                 </header>
+                 <sheet>
+                    <group>
+                        <field name="record_number"/>
+                        <field name="clearance_date"/>
+
+                    </group>
+
+                  <notebook>
+                      <page string="Invoices">
+                          <field name="invoice_ids" domain="[('type','=','out_invoice'),('state','in',('open','paid')),('customs_clearance_id','=',False)]" options="{'create': false, 'create_edit': false}"
+                                 context="{'tree_view_ref' : 'declaration_cmc.account_invoice_clearance_tree_view'}" on_change="onchange_invoice_update_clearance_line(invoice_ids)" >
+                              <tree>
+                                  <field name="partner_id"/>
+                                  <field name="date_invoice"/>
+                                  <field name="number"/>
+                                  <field name="amount_total" sum="Total"/>
+                                  <field name="currency_id"/>
+                                  <field name='cc_amount_total' sum="Total"/>
+                                  <field name="state"/>
+                              </tree>
+                          </field>
+                      </page>
+                      <page string="Customs Clearance Line">
+                          <field name="clearance_line_ids" >
+                                <tree editable="bottom">
+                                    <field name="declaration_id" />
+                                    <field name="code_ngp_id" />
+                                    <field name="code_ngp" />
+                                    <field name="value_saled" sum="Total"/>
+                                    <field name="quantity_saled" sum="Total"/>
+                                    <field name="value_appured" sum="Total"/>
+                                    <field name="quantity_appured" sum="Total"/>
+                                </tree>
+                          </field>
+                      </page>
+                  </notebook>
+                 </sheet>
+		     <div class="oe_chatter">
+                 <field name="message_follower_ids" widget="mail_followers"/>
+                 <field name="message_ids" widget="mail_thread"/>
+             </div>
+            </form>
+        </field>
+    </record>
+
+
+    <record id="account_invoice_clearance_tree_view" model="ir.ui.view">
+            <field name="name">account.invoice.clearance.tree.view</field>
+            <field name="model">account.invoice</field>
+            <field name="priority" eval="1000"/>
+            <field name="arch" type="xml">
+                <tree string="Invoices">
+                     <field name="partner_id"/>
+                     <field name="date_invoice"/>
+                     <field name="number"/>
+                     <field name="amount_total" sum="Total"/>
+                     <field name="currency_id"/>
+                     <field name='cc_amount_total' sum="Total"/>
+                     <field name="state"/>
+                </tree>
+            </field>
+        </record>
+
+    <record model="ir.ui.view" id="view_customs_clearance_tree">
+            <field name="name">customs.clearance.tree</field>
+            <field name="model">customs.clearance</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+                <tree string="Customs Clearance">
+                    <field name="record_number"/>
+                    <field name="clearance_date"/>
+                    <field name="state"/>
+                </tree>
+            </field>
+    </record>
+    <record id="customs_clearance_filter" model="ir.ui.view">
+            <field name="name">customs.clearance.select</field>
+            <field name="model">customs.clearance</field>
+            <field name="arch" type="xml">
+	         <search string="Search">
+              <group expand="0" string="Group By...">
+                  <filter string="Status" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'state'}"/>
+              </group>
+	         </search>
+	        </field>
+	</record>
+    <record id="action_customs_clearance" model="ir.actions.act_window">
+        <field name="name">Customs Clearance</field>
+        <field name="res_model">customs.clearance</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+
+     <!--<menuitem id="management_customs_clearance" name="Customs Clearance"  parent="base.menu_management_declaration" action="action_customs_clearance" sequence="16"/>-->
+</data>
+</openerp>

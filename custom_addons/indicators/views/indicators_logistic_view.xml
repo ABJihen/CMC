@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+        <!-- deliveries_tracking -->
+
+        <record id="view_deliveries_tracking_graph" model="ir.ui.view">
+            <field name="name">deliveries.tracking.graph</field>
+            <field name="model">deliveries.tracking</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Deliveries Tracking" type="pivot" stacked="False">
+                        <field name="month" type="row"/>
+			            <field name='partner_id' type="col"/>
+                        <field name="nb_deliveries" type="measure"/>
+                        <field name="value_bl" type="measure"/>
+                        <field name="nb_customers" type="measure"/>
+                        <field name="mileage" type="measure"/>
+
+                 </graph>
+            </field>
+        </record>
+        <record id="deliveries_tracking_filter" model="ir.ui.view">
+                <field name="name">deliveries.tracking.select</field>
+                <field name="model">deliveries.tracking</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+		                <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+                    </search>
+                </field>
+        </record>
+        <record id="deliveries_tracking_action" model="ir.actions.act_window">
+                <field name="name">Deliveries Tracking</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">deliveries.tracking</field>
+                <field name="context">{'search_default_current_year': 1, 'measures': ['nb_deliveries']}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_deliveries_tracking_graph"/>
+                <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="deliveries_tracking_action" id="menu_deliveries_tracking" parent="menu_indicators_logistic" sequence="1" groups="group_indicators_logistic_user_cmc"/>
+
+
+         <!-- deliveries_tracking_recap -->
+
+        <record id="view_deliveries_tracking_recap_graph" model="ir.ui.view">
+            <field name="name">deliveries.tracking.recap.graph</field>
+            <field name="model">deliveries.tracking.recap</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Deliveries Tracking Recap" type="pivot" stacked="False">
+                        <field name="month"  type="row"/>
+                        <field name="type_program"  type="col"/>
+                        <field name="nb_bl" type="measure"/>
+                        <field name="value_bl" type="measure"/>
+                        <field name="nb_customers" type="measure"/>
+                        <field name="mileage" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+        <record id="deliveries_tracking_recap_filter" model="ir.ui.view">
+                <field name="name">deliveries.tracking.recap.select</field>
+                <field name="model">deliveries.tracking.recap</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+		                <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+                    </search>
+                </field>
+        </record>
+        <record id="deliveries_tracking_recap_action" model="ir.actions.act_window">
+                <field name="name">Deliveries Tracking Recap</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">deliveries.tracking.recap</field>
+                <field name="context">{'search_default_current_year': 1, 'measures': ['nb_deliveries']}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_deliveries_tracking_recap_graph"/>
+                <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="deliveries_tracking_recap_action" id="menu_deliveries_tracking_recap" parent="menu_indicators_logistic" sequence="1" groups="group_indicators_logistic_user_cmc"/>
+
+    </data>
+</openerp>

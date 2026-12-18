@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data noupdate="0">
+
+        <record id="c5_autorise" model="res.groups">
+            <field name="name">Autoriser Classification </field>
+        <field name="category_id" ref="base.module_category_warehouse_management"/>
+	    
+        </record>
+        
+</data>
+</openerp>

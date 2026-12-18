@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+    <template id="comparative_report_template">
+        <t t-call="report.html_container">
+            <t t-foreach="docs" t-as="o">
+                 <t t-call="report.internal_layout">
+                     <div class="page">
+                          <style type="text/css">
+                                <t t-call="transit_cmc.style"/>
+                          </style>
+                         <h3 class="text-center">Comparative report :</h3>
+                          <h3 class="text-center">From :<span t-esc="get_start_date(data)"/> To: <span t-esc="get_end_date(data)"/></h3>
+                         <h3 class="text-center">Partner :<span t-if="get_resident(data)=='R'">Resident</span>
+                             <span t-if="get_resident(data)!='R'">Non resident</span></h3>
+                          <h3 class="text-center">State : <t t-if="get_state(data)"><span t-esc="get_state(data)[1]"/></t></h3>
+
+                     <table>
+	                    <thead>
+                            <tr>
+                                <th >Date invoice</th>
+                                <th >Partner</th>
+                                <th >Number</th>
+                                <th >Total inv</th>
+                                <th >Total Bl</th>
+                                <th>Ecart</th>
+                                <th >BL</th>
+                                <th >Date</th>
+                                <th >Type</th>
+                                <th >Amount</th>
+                            </tr>
+                        </thead>
+
+		                 <tbody>
+                            <span t-foreach="get_invoices(data)" t-as="inv">
+                                <t t-set="ecart" t-value="round(inv.amount_total, 3) - round(get_total_pick(inv), 3)"/>
+                                <tr>
+                                    <td t-att-rowspan="len(inv.picking_ids)"><span t-field="inv.date_invoice"/></td>
+                                    <td t-att-rowspan="len(inv.picking_ids)"><span t-field="inv.partner_id"/></td>
+                                    <td t-att-rowspan="len(inv.picking_ids)"><span t-field="inv.number"/></td>
+                                    <td t-att-rowspan="len(inv.picking_ids)"><span t-field="inv.amount_total"/></td>
+                                    <td t-att-rowspan="len(inv.picking_ids)"><span t-esc="get_total_pick(inv)"/></td>
+                                    <t t-if="ecart != 0">
+                                        <td t-att-rowspan="len(inv.picking_ids)"><div style="background-color: #FA5858;"><span t-esc="round(ecart, 3)"/></div></td>
+                                    </t>
+                                     <t t-if="ecart == 0">
+                                        <td t-att-rowspan="len(inv.picking_ids)">0</td>
+                                    </t>
+                                    <td><span t-field="inv.picking_ids[0].name"/></td>
+                                    <td><span t-field="inv.picking_ids[0].date_done"/></td>
+                                    <td><span t-field="inv.picking_ids[0].type_declaration"/></td>
+                                    <td><span t-field="inv.picking_ids[0].amount_total"/></td>
+
+                                </tr>
+                                    <span t-foreach="inv.picking_ids" t-as="picking">
+                                        <span t-if="picking.name != inv.picking_ids[0].name">
+                                            <tr>
+                                                <td><span t-field="picking.name"/></td>
+                                                <td><span t-field="picking.date_done"/></td>
+                                                <td><span t-field="picking.type_declaration"/></td>
+                                                <td><span t-field="picking.amount_total"/></td>
+                                            </tr>
+                                        </span>
+                                    </span>
+                            </span>
+                         </tbody>
+                     </table>
+                     </div>
+                </t>
+            </t>
+        </t>
+    </template>
+    </data>
+</openerp>

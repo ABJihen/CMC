@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+	<data>
+
+		<record id="product_template_barcode_search" model="ir.ui.view">
+			<field name="name">product.template.barcode.search</field>
+			<field name="model">product.template</field>
+			<field name="arch" type="xml">
+				<search string="Product">
+					<field name="baracode_cmc" string="Code à barre" filter_domain="[('baracode_cmc','ilike',self)]"/>
+					<field name="name" string="Product"
+						filter_domain="['|',('default_code','ilike',self),('name','ilike',self)]" />
+					<separator />
+					<field name="categ_id"
+						filter_domain="[('categ_id', 'child_of', self)]" />
+					<group expand="0" string="Group by...">
+						<filter string="Code A Barre" name="groupby_baracode_cmc"
+							domain="[]" context="{'group_by' : 'baracode_cmc'}" />
+						<filter string="Category" domain="[]"
+							context="{'group_by' : 'categ_id'}" />
+						<filter string="Default Unit of Measure" icon="terp-mrp"
+							domain="[]" context="{'group_by' : 'uom_id'}" />
+						<filter string="Type" icon="terp-stock_symbol-selection"
+							domain="[]" context="{'group_by' : 'type'}" />
+					</group>
+				</search>
+
+
+			</field>
+		</record>
+		
+		<record id="product_template_barcode_tree" model="ir.ui.view">
+			<field name="name">product.template.barcode.tree</field>
+			<field name="model">product.template</field>
+			<field name="arch" type="xml">
+					<tree string="Product" create="false" edit="false" delete="false" duplicate="false" import="false">
+                    <!--field name="id"/-->
+                    <field name="name"/>
+                    <field name="product_brand_id"/>
+					<field name="default_code"/>
+                    <field name="classe"/>
+                    <field name="categ_id"/>
+                    <field name="type"/>
+                    <field name="uom_id" invisible="1"/>
+                </tree>
+
+			</field>
+		</record>
+		
+		<record id="product_template_barcode_form" model="ir.ui.view">
+			<field name="name">product.template.barcode.form</field>
+			<field name="model">product.template</field>
+			<field name="arch" type="xml">
+			<form string="Product" create="false" edit="false" delete="false" duplicate="false" import="false">
+                  
+                    <field name="is_product_variant" invisible="1"/>
+                    <field name="product_variant_count" invisible="1"/>
+                    <sheet>
+                        <field name="id" invisible="True"/>
+                       
+                        <div class="oe_left" style="width: 500px;">
+                            <field name="image_medium" widget="image" class="oe_avatar oe_left"/>
+                            <div class="oe_title" style="width: 390px;">
+                                <label class="oe_edit_only" for="name" string="Product Name"/>
+                                <h1><field name="name" class="oe_inline"/></h1>
+                            </div>
+                            <div class="oe_left" name="options" groups="base.group_user">
+                                <div>
+                                    <field name="sale_ok"/>
+                                    <label for="sale_ok"/>
+                                </div>
+                            </div>
+                        </div>
+                        <notebook>
+                            
+                             <page string="Image" class="page_oe_center">
+                                <field name="image" widget="image"/>
+					 		</page>
+                        </notebook>
+                    </sheet>
+                    
+                </form>
+			</field>
+		</record>
+		
+		<record id="product_template_barcode_actions" model="ir.actions.act_window">
+			<field name="name">Articles Photo</field>
+			<field name="res_model">product.template</field>
+			<!--field name="view_id" ref="product_template_barcode_tree" /-->
+			<field name="view_mode">tree,form</field>
+			<!--  field name="view_ids" eval="[(6, False, [ref('product_template_barcode_tree'), ref('product_template_barcode_form')])]"/-->
+			<field name="view_ids" eval="[(5, 0, 0),
+    (0, 0, {'view_mode': 'tree', 'view_id': ref('product_template_barcode_tree')}),
+    (0, 0, {'view_mode': 'form', 'view_id': ref('product_template_barcode_form')})]"/>
+			
+		</record>
+
+		
+		<menuitem id="product_template_barcode_menuitem" name="Articles Photo" sequence="5"
+			parent="base.menu_product" action="product_template_barcode_actions" groups="product_template_webcam.product_photo"/>
+
+
+
+	</data>
+</openerp>

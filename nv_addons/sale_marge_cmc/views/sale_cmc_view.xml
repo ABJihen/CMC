@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        
+
+        <record id="cmc_view_order_form" model="ir.ui.view">
+            <field name="name">sale.order.form</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale_cmc.cmc_view_order_form"/>
+            <field name="arch" type="xml">  	
+                
+                <xpath expr="/form/header//button[@name='action_button_autoriser']" position="after">
+                    <button name="action_button_min_autoriser" states="draft,sent" string="Allow Sale1" class="oe_highlight" type="object" groups="base.group_min_marge_negative"/>
+                </xpath>  
+                
+                <xpath expr="//page[@string='Order Lines']/field[@name='order_line']/tree[@string='Sales Order Lines']/field[@name='tax_id']" position="before">
+                       <field name="margin_pr" groups="base.group_marge_negative,base.group_min_marge_negative"/>
+                </xpath>    
+           </field>
+        </record> 
+
+       
+       
+
+       
+	
+      
+      
+       </data>
+</openerp>
+ 

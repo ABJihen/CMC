@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+       <!-- report facture Global Pour Transit -->
+
+       <record id="listebls_view" model="ir.ui.view">
+            <field name="name">List Bls</field>
+            <field name="model">transit.listbls</field>
+            <field name="arch" type="xml">
+                <form string="Report" >
+                 <notebook colspan="2">
+                    <page string="Filters" name="filters">
+                        <group>
+                            <group>
+                                <field name="date_from" required="1"/>
+                                <field name="date_to"  required="1"/>
+                            </group>
+                           
+                            <group>
+                             <field name="partner_id" domain="[('customer','=',True)]"/>
+                             <field name="state_id" invisible="1"/>
+                             <field name="resident" invisible="0"/>
+                            </group>
+                        </group>
+
+                    </page>
+                </notebook>
+                <footer>
+		            <button name="check_report_listbls" string="Print List Bls Customers" type="object" default_focus="1" class="oe_highlight"/>
+                   <!--or
+                    <button name="check_report_listbls_state" string="Print List Bls States" type="object"  class="oe_highlight"/>
+                    -->or
+                    <button string="Cancel" class="oe_link" special="cancel" />
+                </footer>
+            </form>
+            </field>
+        </record>
+
+       <record id="action_listebls" model="ir.actions.act_window">
+            <field name="name">List Bls</field>
+            <field name="res_model">transit.listbls</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="listebls_view"/>
+            <field name="context">{}</field>
+            <field name="target">new</field>
+       </record>
+
+        <menuitem id="menu_listebls"  name="List Bls" parent="transit_cmc.menu_finance_transit" action="action_listebls" sequence="1" groups="transit_cmc.group_transit_user_cmc"/>
+	
+	       </data>
+    </openerp>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_carrier_program_document">
+    <t t-call="report.external_layout">
+        <div class="page">
+            <p class="text-right">Tunis le: <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p>
+            <h4 class="text-center">
+                <strong >Carrier Program</strong>:
+                <span t-field="o.sequence"/>
+            </h4>
+                    <strong>Name of deliverer</strong>:
+                    <span t-field="o.partner_id"/><br></br>
+
+            <br></br>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Reference</th>
+                        <th>Partner</th>
+                        <th>Adress</th>
+                        <th>Weight (KG)</th>
+                        <th>Product Type</th>
+                        <th width="50%">Observation</th>
+
+                    </tr>
+                </thead>
+                <tbody class="carrier_tbody">
+                    <tr t-foreach="o.picking_ids.sorted(key=lambda r:r.partner_id.id)" t-as="l">
+                            <td><span t-field="l.name"/></td>
+                            <td><span t-field="l.partner_id"/></td>
+                            <td>
+                                    <span t-field="l.partner_id.street"/>
+                                    <span t-field="l.partner_id.state_id.name"/><br />
+                            </td>
+                            <td><span t-field="l.poids_brut_calculated"/></td>
+                            <td><span t-field="l.product_type"/></td>
+                            <td></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <p t-if="o.observation">
+                <strong>Observation:</strong>
+                <span t-field="o.observation"/>
+            </p>
+
+        </div>
+    </t>
+</template>
+
+<template id="report_carrier_program">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'partner_id.lang', 'delivery_carrier.report_carrier_program_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

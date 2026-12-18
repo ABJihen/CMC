@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <!-- Activity -->
+        <record id="act_validate" model="workflow.activity">
+            <field name="wkf_id" ref="sale.wkf_sale"/>
+            <field name="name">validate</field>
+            <field name="kind">function</field>
+            <field name="action">write({'state':'confirmed'})</field>
+        </record>
+ 
+        <!-- Transistion -->
+
+        <record id="trans_draft_validate" model="workflow.transition">
+            <field name="act_from" ref="sale.act_draft"/>
+            <field name="act_to" ref="act_validate"/>
+            <field name="signal">order_validate</field>
+        </record>
+        <record id="trans_sent_router" model="workflow.transition">
+            <field name="act_from" ref="sale.act_sent"/>
+            <field name="act_to" ref="act_validate"/>
+            <field name="signal">order_validate</field>
+        </record>
+      
+    </data>
+</openerp>

@@ -1,0 +1,188 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* transit_partner_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-09-15 17:15+0000\n"
+"PO-Revision-Date: 2021-09-15 17:15+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: transit_partner_report
+#: field:report.transit.all,amount_eur:0
+#: field:report.transit.first,amount_eur:0
+msgid "Amount EUR"
+msgstr "Total EUR"
+
+#. module: transit_partner_report
+#: field:report.transit.all,amount_tnd:0
+#: field:report.transit.first,amount_tnd:0
+msgid "Amount TND"
+msgstr "Total TND"
+
+#. module: transit_partner_report
+#: view:transit.report.wizard:transit_partner_report.transit_report_wizard_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: transit_partner_report
+#: field:transit.report.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: transit_partner_report
+#: field:transit.report.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: transit_partner_report
+#: code:addons/transit_partner_report/wizard/transit_report_wizard.py:52
+#: code:addons/transit_partner_report/wizard/transit_report_wizard.py:65
+#, python-format
+msgid "DATE LIMITE DECLARATION"
+msgstr "DATE LIMITE DECLARATION"
+
+#. module: transit_partner_report
+#: field:report.transit.all,date:0
+#: field:report.transit.first,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: transit_partner_report
+#: field:report.transit.all,date_done:0
+#: field:report.transit.first,date_done:0
+msgid "Date Transfert"
+msgstr "Date Transfert"
+
+#. module: transit_partner_report
+#: field:report.transit.all,display_name:0
+#: field:report.transit.first,display_name:0
+#: field:transit.report.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: transit_partner_report
+#: view:transit.report.wizard:transit_partner_report.transit_report_wizard_form_view
+msgid "General Information"
+msgstr "Informations Générales"
+
+#. module: transit_partner_report
+#: field:report.transit.all,id:0
+#: field:report.transit.first,id:0
+#: field:transit.report.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: transit_partner_report
+#: field:report.transit.all,invoice_id:0
+#: field:report.transit.first,invoice_id:0
+msgid "Invoice id"
+msgstr "Facture"
+
+#. module: transit_partner_report
+#: field:report.transit.all,__last_update:0
+#: field:report.transit.first,__last_update:0
+#: field:transit.report.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: transit_partner_report
+#: field:transit.report.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: transit_partner_report
+#: field:transit.report.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: transit_partner_report
+#: selection:transit.report.wizard,resident:0
+msgid "Non Resident"
+msgstr "Non Résident"
+
+#. module: transit_partner_report
+#: view:transit.report.wizard:transit_partner_report.transit_report_wizard_form_view
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: transit_partner_report
+#: view:report.transit.all:transit_partner_report.report_transit_all_tree_view
+#: view:report.transit.first:transit_partner_report.report_transit_first_tree_view
+#: field:transit.report.wizard,partner_id:0
+msgid "Partner"
+msgstr "Client"
+
+#. module: transit_partner_report
+#: field:report.transit.all,partner_id:0
+#: field:report.transit.first,partner_id:0
+msgid "Partner id"
+msgstr "Client"
+
+#. module: transit_partner_report
+#: field:report.transit.all,picking_id:0
+#: field:report.transit.first,picking_id:0
+msgid "Picking id"
+msgstr "Bon de Livraison"
+
+#. module: transit_partner_report
+#: view:transit.report.wizard:transit_partner_report.transit_report_wizard_form_view
+msgid "Properties Turnover"
+msgstr "Properties Turnover"
+
+#. module: transit_partner_report
+#: model:ir.actions.act_window,name:transit_partner_report.report_transit_all_act_window
+#: model:ir.actions.act_window,name:transit_partner_report.report_transit_first_act_window
+#: model:ir.actions.act_window,name:transit_partner_report.transit_report_wizard_act_window
+#: model:ir.ui.menu,name:transit_partner_report.menu_action_transit_report_all
+msgid "Report"
+msgstr "Report"
+
+#. module: transit_partner_report
+#: model:ir.ui.menu,name:transit_partner_report.menu_action_transit_report_wizard
+msgid "Report2"
+msgstr "Calendrier Déclarations"
+
+#. module: transit_partner_report
+#: field:report.transit.all,resident:0
+#: field:report.transit.first,resident:0
+#: field:transit.report.wizard,resident:0
+#: selection:transit.report.wizard,resident:0
+msgid "Resident"
+msgstr "Résident"
+
+#. module: transit_partner_report
+#: view:report.transit.all:transit_partner_report.report_transit_all_calendar_view
+#: view:report.transit.first:transit_partner_report.report_transit_first_calendar_view
+msgid "Test Schedule"
+msgstr "Test Schedule"
+
+#. module: transit_partner_report
+#: view:report.transit.all:transit_partner_report.report_transit_all_tree_view
+#: view:report.transit.first:transit_partner_report.report_transit_first_tree_view
+msgid "Total"
+msgstr "Total"
+
+#. module: transit_partner_report
+#: field:transit.report.wizard,all:0
+msgid "Tous les Bls"
+msgstr "Tous les Bls"
+
+#. module: transit_partner_report
+#: view:report.transit.all:transit_partner_report.report_transit_all_tree_view
+#: view:report.transit.first:transit_partner_report.report_transit_first_tree_view
+msgid "Turnover"
+msgstr "Turnover"
+
+#. module: transit_partner_report
+#: view:transit.report.wizard:transit_partner_report.transit_report_wizard_form_view
+msgid "or"
+msgstr "ou"
+

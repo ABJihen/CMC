@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stock_tracking,access.stock.tracking,model_product_product,base.group_user,1,0,0,0
+access_product_sale_lower,access.product.sale.lower,model_product_sale_lower,base.group_user,1,0,0,0
+access_product_non_sold,access.product.non.sold,model_product_non_sold,base.group_user,1,0,0,0

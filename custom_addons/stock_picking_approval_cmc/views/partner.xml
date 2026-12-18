@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <record id="view_over_credit_form" model="ir.ui.view">
+            <field name="name">partner.over.credit.limit.form.inherit</field>
+            <field name="model">res.partner</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="account.view_partner_property_form"/>
+            <field name="arch" type="xml">
+                <field name="credit_limit" position="after">
+                    <field name="over_credit" groups="stock_picking_approval_cmc.group_stock_picking_autorise_plafond_exoner"/>
+                </field> 
+            </field>
+        </record>
+		
+       <record id="inherit_res_partner_cmc_form" model="ir.ui.view">
+            <field name="name">res.inherit.partner.form</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="base.view_partner_form"/>
+	        <field name="groups_id" eval="[(4, ref('account.group_account_invoice'))]"/>
+            <field name="arch" type="xml">
+                 <field name="property_payment_term" position="replace">
+                    <field name="property_payment_term" attrs="{'required': [('customer', '=', True)]}"/>
+                </field>
+	            <!--<field name="property_account_receivable" position="after">
+		         <label for="property_account_receivable_bill"/>
+                            <div>
+			      <field name="property_account_receivable_bill" class="oe_inline" readonly="True"/>
+			      <button name="action_account_bill_partner" string="⇒ Update" type="object" class="oe_link" attrs="{'invisible': [('property_account_receivable_bill', '!=', False)]}"/>
+			    </div>
+                    </field>
+                    <field name="property_account_payable" position="after">
+                       <field name="property_account_receivable_discount_bill" readonly="True"/>
+                    </field>
+                    <field name="credit" position="after">
+                       <field name="commercial_credit"/>
+                    </field> -->
+            </field>
+    </record>
+    
+    </data>
+</openerp>

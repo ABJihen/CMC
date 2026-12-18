@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+		<!-- Turnover By Category -->
+
+		<record id="view_report_category_turnover_tree"
+			model="ir.ui.view">
+			<field name="name">report.category.turnover.tree</field>
+			<field name="model">report.category.turnover</field>
+			<field name="inherit_id" ref="accounting_reporting.view_report_category_turnover_tree" />
+			<field name="arch" type="xml">
+				<field name="cc_turnover" position="replace">
+					<field name="cc_turnover" sum="CC Turnover" digits="(16,3)" />
+				</field>
+			</field>
+		</record>
+
+		<!-- Turnover By Month -->
+
+		<record id="view_report_month_turnover_tree" model="ir.ui.view">
+			<field name="name">report.month.turnover.tree</field>
+			<field name="model">report.month.turnover</field>
+			<field name="inherit_id" ref="accounting_reporting.view_report_month_turnover_tree" />
+			<field name="arch" type="xml">
+				<field name="cc_turnover" position="replace">
+					<field name="cc_turnover" sum="CC Turnover" digits="(16,3)" />
+				</field>
+			</field>
+		</record>
+
+		<!-- Turnover By Salesman -->
+
+		<record id="view_report_salesman_turnover_tree"
+			model="ir.ui.view">
+			<field name="name">report.salesman.turnover.tree</field>
+			<field name="model">report.salesman.categ.turnover.null</field>
+			<field name="inherit_id" ref="accounting_reporting.view_report_salesman_turnover_tree" />
+			<field name="arch" type="xml">
+				<field name="cc_turnover" position="replace">
+					<field name="cc_turnover" sum="CC Turnover" digits="(16,3)" />
+				</field>
+			</field>
+		</record>
+
+		<!-- Turnover By Salesman By user -->
+
+		<record id="view_report_salesman_user_turnover_tree"
+			model="ir.ui.view">
+			<field name="name">report.salesman.user.turnover.tree</field>
+			<field name="model">report.salesman.user.categ.turnover.null</field>
+			<field name="inherit_id" ref="accounting_reporting.view_report_salesman_user_turnover_tree" />
+			<field name="arch" type="xml">
+				<field name="cc_turnover" position="replace">
+					<field name="cc_turnover" sum="CC Turnover" digits="(16,3)" />
+				</field>
+			</field>
+		</record>
+
+
+		<!-- Turnover By Picking -->
+		<record id="view_report_pickings_turnover_tree"
+			model="ir.ui.view">
+			<field name="name">report.pickings.turnover.tree</field>
+			<field name="model">report.pickings.turnover</field>
+			<field name="inherit_id" ref="report_sale_picking.view_report_pickings_turnover_tree" />
+			<field name="arch" type="xml">
+				<field name="cc_total" sum="cctotal" position="replace">
+					<field name="cc_total" sum="cctotal" digits="(16,3)" />
+
+				</field>
+			</field>
+		</record>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	</data>
+</openerp>

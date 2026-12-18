@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="report_sale_form_document">
+    <t t-call="report.external_layout">
+        <div class="page">
+            <p class="text-right">On: <span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/></p>
+            <h4 class="text-center">
+                <strong >Sale form</strong>
+            </h4>
+            <br></br>
+
+            <table width="100%">
+                <tr>
+                    <td width="50%"><strong>Order Date</strong>:   <span t-field="o.order_date"/></td>
+                    <td width="50%"><strong>Order ref</strong>:   <span t-field="o.order_id"/></td>
+                </tr>
+                <tr>
+                    <td> <strong>Partner</strong>:   <span t-field="o.order_partner_id"/></td>
+                    <td><strong>Adress</strong>:    <span t-field="o.order_partner_id.street"/>, <span t-field="o.order_partner_id.state_id"/>, <span t-field="o.order_partner_id.country_id"/></td>
+                </tr>
+                <tr>
+                    <td><strong>Resident</strong>:   <span t-field="o.resident"/></td>
+                    <td><strong>Isured</strong>:   <span t-field="o.insured"/></td>
+                </tr>
+                <tr>
+                    <td> <strong>Insurance credit limit</strong>:   <span t-field="o.insurance_credit_limit"/></td>
+                    <td><strong>Credit</strong>:   <span t-field="o.credit"/></td>
+                </tr>
+                <tr>
+                    <td><strong>Payment term</strong>:   <span t-field="o.payment_term"/></td>
+                    <td> <strong>Special payment term</strong>:   <span t-field="o.special_payment_term"/></td>
+                </tr>
+                <tr>
+                    <td><strong>Salesman</strong>:   <span t-field="o.salesman_order_line_id"/> </td>
+                    <td> <strong>Supplier warrenty date</strong>:   <span t-field="o.supplier_warrenty_date"/> </td>
+                </tr>
+                <tr>
+                    <td><strong>Company warrenty date</strong>:   <span t-field="o.company_warrenty_date"/></td>
+                    <td></td>
+                </tr>
+            </table>
+
+
+
+
+
+
+
+            <br></br><br></br>
+            <table width="100%" class="table table-bordered">
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Serial number</th>
+                    <th>Price unit</th>
+                    <th>CC Price unit</th>
+                    <th>Cost price</th>
+                    <th>Margin (PV-PR)</th>
+                    <th>Margin rate/CA</th>
+                    <th>Margin rate/PR</th>
+                </tr>
+
+                <span t-foreach="o.order_id.order_line" t-as="line">
+                    <tr>
+                        <td><span t-field="line.product_id"/></td>
+                        <td><span t-field="line.product_uom_qty"/></td>
+                        <td>
+                            <span t-foreach="line.serial_number_ids" t-as="a">
+                                <span t-field="a.serial_number"/>,
+                            </span>
+                        </td>
+                        <td><span t-field="line.price_unit"/></td>
+                        <td><span t-field="line.cc_sale_price"/></td>
+                        <td><span t-field="line.purchase_cost_price"/></td>
+                        <td><span t-esc="line.cc_sale_price - line.purchase_cost_price"/></td>
+                        <td><span t-field="line.margin"/></td>
+                        <td><span t-field="line.cost_margin"/></td>
+                    </tr>
+
+                </span>
+
+            </table>
+
+            <br/> <br/> <br/> <br/> <br/>
+            <table width="100%" class="table table-bordered">
+
+                <tr>
+                    <td width="17%" class="text-center"><b>Salesmen</b></td>
+                    <td width="17%" class="text-center"><b>R.Purchase</b></td>
+                    <td width="17%" class="text-center"><b>R.Salesmen</b></td>
+                    <td width="17%" class="text-center"><b>Direction</b></td>
+                    <td width="17%" class="text-center"><b>D.A.F</b></td>
+                    <td width="17%" class="text-center"><b>D.G</b></td>
+			    </tr>
+			    <tr>
+                    <td width="17%"><br /><br /><br /><br /></td>
+                    <td width="17%"><br /><br /><br /><br /></td>
+                    <td width="17%"><br /><br /><br /><br /></td>
+                    <td width="17%"><br /><br /><br /><br /></td>
+                    <td width="17%"><br /><br /><br /><br /></td>
+                    <td width="17%"><br /><br /><br /><br /></td>
+
+			    </tr>
+
+		    </table>
+        </div>
+
+
+    </t>
+</template>
+
+<template id="report_sale_form">
+    <t t-call="report.html_container">
+        <t t-foreach="doc_ids" t-as="doc_id">
+            <t t-raw="translate_doc(doc_id, doc_model, 'order_partner_id.lang', 'sale_form.report_sale_form_document')"/>
+        </t>
+    </t>
+</template>
+</data>
+</openerp>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data> 
+<template id="report_cautiondeposit">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+       <div class="page">
+	<p align="right">Tunis, <span t-esc="time.strftime('%d/%m/%Y')"/></p>
+	<br />
+	<br />
+	<p style="color:blue;"><b>Bank <span t-field="o.bank.bank_name"/></b></p>
+	<p><b><u>Object:</u></b> Demand submission caution</p>
+	<br />
+	<br />
+	<br />
+	<p>Gentlemen,</p>
+	<br />
+        <p>Please deliver us a bank guarantee submission under the conditions mentioned hereinafter:</p>
+	<br />
+	<p>-Amount : <span t-field="o.amount"/></p>
+	<br />
+	<p>-The beneficiary : <span t-field="o.partner"/></p>
+	<br />
+	<p>-To ensure : <span t-field="o.business"/></p>
+	<br />
+	<p>-Validity : <span t-field="o.closed_date"/></p>
+	<br />
+	<p>We release our responsibility for all the consequences arising from this caution.</p>
+	<br />
+	<p>Please accept, Sir, our best regards.</p>
+	<br />
+	<p><b>Bank account: <span t-field="o.bank.acc_number"/></b></p>
+	<br />
+	<br />
+	<br />
+	<br />
+	<br />
+	<p align="right"><b>THE GENERAL DIRECTION</b></p>
+      </div>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

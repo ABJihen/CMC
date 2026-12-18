@@ -1,0 +1,217 @@
+<?xml version="1.0" ?>
+<openerp>
+    <data>
+      
+      
+      <!-- Account partner bank-->  
+  
+      <record id="view_partner_bank_form_edi" model="ir.ui.view">
+            <field name="name">res.partner.bank.form.edi</field>
+            <field name="model">res.partner.bank</field>
+	    <field name="inherit_id" ref="base.view_partner_bank_form"/>
+            <field name="arch" type="xml">
+	          <xpath expr="//group[@name='bank']" position="after"> 
+
+                       <group name="fees" string="Bank fees">
+			 <group>
+                 <field name="autorisation"/>
+
+				<field name="current_account_keeping_fees"/>
+				<field name="bill_cashing_local" />
+				<field name="bill_cashing_external" />			  
+                                <field name="bill_payment" />
+                                <field name="recuperation_effet_impayed" />
+				<field name="autre" />
+				<field name="mise_opposition_effet" />
+				<field name="bill_discount" />
+				<field name="effet_place" />
+				<field name="effet_hors_place" />
+				<field name="delivrance_effet" />
+			        <field name="check_caching_local" />
+                                <field name="check_cashing_external" />
+				<field name="certified_check" />
+				<field name="mise_opposition_cheque" />
+				<field name="check_not_fees_povision" />
+				<field name="avis_cheque_not_povision" />
+				<field name="reconstitution_cheque_not_povision" />
+			       <field name="transfer_issued_local" />
+                               <field name="transfer_issued_external" />
+			       <field name="transfer_interbanq_telecompense" />
+			       <field name="support_papier" />
+                               <field name="support_electronique" />
+			       <field name="prelevement_received" />
+			       <field name="prelevement_emis" />
+			       <field name="transfer_received_local" />
+                               <field name="transfer_received_external" />
+			       <field name="caution_bloked_provision" />
+                               <field name="caution_not_bloked_provision" />			       
+			       <field name="internet_banking" />
+			       <field name="title_importation_exportation" />
+			       <field name="information_investissement" />
+			       <field name="open_commission_bloked_provision" />
+                               <field name="open_commission_not_bloked_provision" />	
+			</group>
+			<group>		       
+			       <field name="update_commission_bloked_provision" />
+                               <field name="update_commission_not_bloked_provision" />
+			       <field name="update_amount" />
+                               <field name="update_autre" />
+			       <field name="commision_engagement" />
+                               <field name="commission_realisation" />		       
+			       <field name="commision_transmission_doc" />
+                               <field name="commission_confirmed" />		       
+			       <field name="amount_doc_export" />
+                               <field name="update_doc_export" />
+			       <field name="commission_realisation_doc_export" />
+			       <field name="commission_notification_doc_export" />
+			       <field name="commission_leve_doc_export" />
+			       <field name="commission_payment" />		       
+			       <field name="commission_acceptation_doc_import" />
+			       <field name="commission_realisation_doc_import" />
+			       <field name="commission_endos" />			      			       
+			       <field name="commission_change_realisation_doc_export" />
+			       <field name="commission_acceptation_encaissement_doc_export" />			      		       
+			       <field name="commission_encaissement_check_devise_local" />
+			       <field name="commission_encaissement_check_devise_external" />		      		       
+			       <field name="reglement_tnd" />
+			       <field name="reglement_devise" />
+			       <field name="virement_emis" />                          
+			       <field name="bill_expect_local" />
+				<field name="bill_expect_external" />			                     
+				<field name="check_account_keeping_fees" />
+				<field name="saving_account_keeping_fees" />
+				<field name="electronic_card" />
+				<field name="local_card" />
+				<field name="international_card" />
+				<field name="reglement_succession_resident" />
+				<field name="reglement_succession_not_resident" />
+				<field name="research_account_partner" />                           
+		         </group>
+                    </group>  
+                 </xpath>  
+                    
+
+             
+            </field>
+        </record>
+                         
+       <!--  bank situation--> 
+      
+      
+       <record id="bank_statement_report_cmc_tree_view" model="ir.ui.view">
+            <field name="name">bank.statement.repor.cmc.tree</field>
+            <field name="model">res.partner.bank</field>
+	    <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Bank Statement" create="false" delete="false">   
+                        <field name='journal_id' string ='bank name'/>
+                        <field name='autorisation' string ='Autorisation' />
+                        <field name='real_solde' string ='Real Solde'/>
+                        <field name='bank_solde' string ='Bank Solde'/>
+                        <field name='versement' string ='Instaces Versement'/>
+                        <field name='payment' string ='Instances Paiement'/>
+                        <field name='day' string ='day'/>
+                        <field name='week_one' string ='Week 1'/>
+                        <field name='week_two' string ='Week 2'/>
+                        <field name='engagement' string ='Engagement Month'/>
+                        <field name='debt' string ='Creances Partners'/>
+                        <field name='eng_month' string ='Eng Month+1'/>
+                        <field name='debt_month' string ='Creances Partners Month +1'/>
+                        <field name='debt_expired' string ='Creances Expired'/>
+		</tree>       
+            </field>
+       </record>
+    
+  
+    <record id="bank_statement_report_cmc_search" model="ir.ui.view">
+        <field name="name">bank.statement.report.cmc.search</field>
+        <field name="model">res.partner.bank</field>
+        <field name="arch" type="xml">
+            <search string="Bank Situaton">
+                <field name="bank_name" default_focus="1"/>            
+                <group expand="0" string="Extended Filters...">               
+                    <field name="bank_name" domain="[('customer', '=', True)]"/>                  
+                </group>
+                <group expand="1" string="Group By...">       
+                    <filter name="group_bank" string="Bank" icon="terp-stock_symbol-selection" context="{'group_by':'bank_name'}"/>
+                    
+                </group>
+            </search>
+        </field>
+    </record>
+    
+
+        <record id="action_bank_statement_report" model="ir.actions.act_window">
+            <field name="name">Bank Situation</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">res.partner.bank</field>
+            <field name="view_type">form</field>
+            <field name="view_mode">tree,form</field>
+            <field name="view_id" ref="bank_statement_report_cmc_tree_view"/>
+            
+        </record>
+
+        <menuitem id="menu_bank_statement_report" parent="account.menu_finance_bank_and_cash" action="action_bank_statement_report" sequence="10" groups="group_bank_statement_report"/>
+
+        
+        
+        
+       <!--  monthly.schedule.payment.supplier.instance-->   
+        
+        
+        
+        <record id="monthly_schedule_payment_supplier_instance_graph_view" model="ir.ui.view">
+            <field name="name">monthly.schedule.payment.supplier.instance.tree</field>
+            <field name="model">monthly.schedule.payment.supplier.instance</field>
+	    <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="monthly schedule payment supplier instance" type="pivot" stacked="True">   
+                        <field name='virement' type="row"/>
+                        <field name='date' interval="year" type="col"/>
+                        <field name="amount" type="measure"/>
+                        
+		</graph> 
+            </field>
+       </record>
+    
+  
+    <record id="monthly_schedule_payment_supplier_instance_search" model="ir.ui.view">
+        <field name="name">monthly.schedule.payment.supplier.instance.search</field>
+        <field name="model">monthly.schedule.payment.supplier.instance</field>
+        <field name="arch" type="xml">
+            <search string="Payment Supplier">
+                <field name="virement" default_focus="1"/>            
+                <group expand="0" string="Extended Filters...">               
+                    <field name="virement" />                  
+                </group>
+                <group expand="1" string="Group By...">       
+                    <filter name="group_virement" string="Virement" icon="terp-stock_symbol-selection" context="{'group_by':'virement'}"/>
+                    
+                </group>
+            </search>
+        </field>
+    </record>
+    
+
+        <record id="action_monthly_schedule_payment_supplier_instance" model="ir.actions.act_window">
+            <field name="name">Payment Supplier</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">monthly.schedule.payment.supplier.instance</field>
+	    <field name="view_mode">graph</field>
+	    <field name="search_view_id" ref="monthly_schedule_payment_supplier_instance_search"/>
+            <field name="view_id" ref="monthly_schedule_payment_supplier_instance_graph_view"/>
+           
+            
+        </record>
+
+        <menuitem id="menu_payment_supplier_report" parent="account.menu_finance_bank_and_cash" action="action_monthly_schedule_payment_supplier_instance" sequence="11" groups="group_bank_statement_report"/>
+    
+    
+    
+    <!--  monthly.schedule.payment.supplier-->
+    
+ 
+    
+    </data>
+
+    </openerp>

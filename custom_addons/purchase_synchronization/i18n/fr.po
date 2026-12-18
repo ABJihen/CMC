@@ -1,0 +1,209 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* purchase_synchronization
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-12-05 13:56+0000\n"
+"PO-Revision-Date: 2019-12-05 13:56+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:77
+#, python-format
+msgid "%s is already synchronized with %s."
+msgstr "%s est déjà synchronisé avec %s."
+
+#. module: purchase_synchronization
+#: view:purchase.synchronize:purchase_synchronization.view_purchase_synchronize
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,create_uid:0
+#: field:purchase.synchronize,create_uid:0
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,create_date:0
+#: field:purchase.synchronize,create_date:0
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,db_name:0
+msgid "Database"
+msgstr "Base de données"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,display_name:0
+#: field:purchase.synchronize,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:140
+#, python-format
+msgid "Error in synchronize. Product missing!"
+msgstr "Erreur de synchronisation. Des produit manquant!"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:77
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,host:0
+msgid "Host"
+msgstr "Hôte"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,id:0
+#: field:purchase.synchronize,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,__last_update:0
+#: field:purchase.synchronize,__last_update:0
+msgid "Last Modified on"
+msgstr "Dernière modification le"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,write_uid:0
+#: field:purchase.synchronize,write_uid:0
+msgid "Last Updated by"
+msgstr "Dernière mise à jour par"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,write_date:0
+#: field:purchase.synchronize,write_date:0
+msgid "Last Updated on"
+msgstr "Dernière mise à jour le"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: purchase_synchronization
+#: sql_constraint:purchase.synchronization.target.server:0
+msgid "Only one target server by partner"
+msgstr "Un seul serveur cible par partenaire"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,partner_id:0
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,password:0
+msgid "Password"
+msgstr "Mot de passe"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,port:0
+msgid "Port"
+msgstr "Port"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:94
+#, python-format
+msgid "Products not found!"
+msgstr "Produits introuvables!"
+
+#. module: purchase_synchronization
+#: model:res.groups,name:purchase_synchronization.group_purchase_synchro
+msgid "Purchase Synchro"
+msgstr "Purchase Synchro"
+
+#. module: purchase_synchronization
+#: model:ir.actions.act_window,name:purchase_synchronization.action_purchase_synchronize
+#: view:purchase.synchronize:purchase_synchronization.view_purchase_synchronize
+#: view:stock.picking:purchase_synchronization.invoice_synchronize_form
+msgid "Synchronize Purchase"
+msgstr "Synchroniser achat"
+
+#. module: purchase_synchronization
+#: view:purchase.synchronization.target.server:purchase_synchronization.purchase_synchronization_target_server_form
+msgid "Target server configuration form"
+msgstr "Formulaire de configuration du serveur cible"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:24
+#, python-format
+msgid "Target server not configured for partner %s."
+msgstr "Serveur cible non configuré pour le partenaire %s."
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:24
+#, python-format
+msgid "Target server not found!"
+msgstr "Serveur cible introuvable!"
+
+#. module: purchase_synchronization
+#: view:purchase.synchronization.target.server:purchase_synchronization.purchase_synchronization_target_server_tree
+msgid "Target servers"
+msgstr "Serveurs cibles"
+
+#. module: purchase_synchronization
+#: model:ir.actions.act_window,name:purchase_synchronization.action_purchase_synchronization_target_server
+#: model:ir.ui.menu,name:purchase_synchronization.menu_purchase_synchronization_target_server
+msgid "Target servers for purchase synchronization"
+msgstr "Serveurs cibles pour synchronisation achat"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:50
+#, python-format
+msgid "Unable to Connect to Database. 'Error: %s'"
+msgstr "Impossible de se connecter à la base de données. 'Error: %s'"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:143
+#, python-format
+msgid "Unable to create purchase order. 'Error: %s'"
+msgstr "Impossible de créer une demande de prix. 'Error: %s'"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:60
+#, python-format
+msgid "Unable to search the partner. 'Error: %s'"
+msgstr "Impossible de rechercher le partenaire. 'Error: %s'"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:68
+#, python-format
+msgid "Unable to search the pricelist. 'Error: %s'"
+msgstr "Impossible de rechercher la liste de prix. 'Error: %s'"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:73
+#, python-format
+msgid "Unable to search the stock picking type. 'Error: %s'"
+msgstr "Impossible de rechercher le type de prélèvement de la réception. 'Error: %s'"
+
+#. module: purchase_synchronization
+#: code:addons/purchase_synchronization/wizard/purchase_synchronize.py:96
+#, python-format
+msgid "Units of measure not found!"
+msgstr "Unités de mesure introuvables!"
+
+#. module: purchase_synchronization
+#: field:purchase.synchronization.target.server,user:0
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: purchase_synchronization
+#: view:purchase.synchronize:purchase_synchronization.view_purchase_synchronize
+msgid "or"
+msgstr "ou"
+

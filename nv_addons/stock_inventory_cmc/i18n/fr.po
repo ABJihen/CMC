@@ -1,0 +1,204 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* stock_inventory_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-09-10 15:33+0000\n"
+"PO-Revision-Date: 2021-09-10 15:33+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_inventory_cmc
+#: model:ir.actions.act_window,help:stock_inventory_cmc.action_inventory_barcode
+msgid "<p class=\"oe_view_nocontent_create\">\n"
+"                Click to start an inventory. \n"
+"              </p><p>\n"
+"                Periodical Inventories are used to count the number of products\n"
+"                available per location. You can use it once a year when you do\n"
+"                the general inventory or whenever you need it, to adapt the\n"
+"                current inventory level of a product.\n"
+"              </p>\n"
+"            "
+msgstr "<p class=\"oe_view_nocontent_create\">\n"
+"                Cliquez pour démarrer un inventaire\n"
+"              </p><p>\n"
+"                Les inventaires périodiques sont utilisés pour compter le nombre\n"
+"                de produits disponibles sur les emplacements de stock . Vous \n"
+"                pouvez l'utiliser une fois par an quand vous effectuez l'inventaire\n"
+"                général ou dès que vous en avez besoin, pour mettre à jour\n"
+"                le niveau de produit actuellement disponible.\n"
+"              </p>\n"
+"            "
+
+#. module: stock_inventory_cmc
+#: field:stock.inventory.line,product_barcode:0
+msgid "Barcode"
+msgstr "Code à Barre"
+
+#. module: stock_inventory_cmc
+#: code:addons/stock_inventory_cmc/stock_cmc.py:36
+#, python-format
+msgid "Can't find any product with this barcode."
+msgstr "Can't find any product with this barcode."
+
+#. module: stock_inventory_cmc
+#: code:addons/stock_inventory_cmc/stock_cmc.py:51
+#, python-format
+msgid "You cannot have two inventory adjustements in state 'in Progess' with the same product(%s), same location(%s), same package, same owner and same lot. Please first validate the first inventory adjustement with this product before creating another one."
+msgstr "Vous ne pouvez pas avoir deux ajustements de stocks dans l'Ã©tat \"en cours\" avec le mÃªme article( %s ), mÃªme emplacement( %s ), mÃªme emballage, mÃªme propriÃ©taire et mÃªme lot. Validez d'abord le premier ajustement de stock sur cet article avant d'en crÃ©er un autre."
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Cancel Inventory"
+msgstr "Annuler l'inventaire"
+
+#. module: stock_inventory_cmc
+#: code:addons/stock_inventory_cmc/stock_cmc.py:36
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_filter
+msgid "Group By"
+msgstr "Grouper par"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "If a product is not at the right place, set the checked quantity to 0 and create a new line with correct location."
+msgstr "Si l'article n'est pas au bon endroit, mettez la quantité à 0 et créez une nouvelle ligne avec l'emplacement correct."
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_filter
+msgid "Inventories Month"
+msgstr "Mois d'inventaire"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Inventory Adjustment"
+msgstr "Inventaire"
+
+#. module: stock_inventory_cmc
+#: model:ir.actions.act_window,name:stock_inventory_cmc.action_inventory_barcode
+#: model:ir.ui.menu,name:stock_inventory_cmc.menu_action_inventory_barcode
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Inventory Adjustments"
+msgstr "Inventaires"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Inventory Details"
+msgstr "Détails de stock"
+
+#. module: stock_inventory_cmc
+#: model:ir.model,name:stock_inventory_cmc.model_stock_inventory_line
+msgid "Inventory Line"
+msgstr "Ligne d'inventaire"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_filter
+msgid "Inventory Reference"
+msgstr "Référence de l'inventaire"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Inventory adjustments will be made by comparing the theoretical and the checked quantities."
+msgstr "Les ajustements de stock seront faits en comparant le théorique à la quantité vérifiée."
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Inventory of"
+msgstr "Inventaire de"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_tree
+msgid "Lot Inventory"
+msgstr "Inventaire par lot"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Notes"
+msgstr "Notes"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_filter
+msgid "Physical Inventories by Month"
+msgstr "Inventaires physiques par mois"
+
+#. module: stock_inventory_cmc
+#: field:stock.inventory.line,product_id_copy:0
+msgid "Product"
+msgstr "Article"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Real Quantity"
+msgstr "Quantité réelle"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Scrap Products"
+msgstr "Mettre au rebut"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_filter
+msgid "Search Inventory"
+msgstr "Rechercher un inventaire"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Set to Draft"
+msgstr "Mettre en brouillon"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Start Inventory"
+msgstr "Démarrer l'inventaire"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_filter
+msgid "Status"
+msgstr "État"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Stock Moves"
+msgstr "Mouvements de stocks"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Unit of Measure"
+msgstr "Unité de mesure"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "UoM"
+msgstr "UdM"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "Validate Inventory"
+msgstr "Valider l'inventaire"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "You can delete lines to ignore some products."
+msgstr "Vous pouvez supprimer des lignes pour ignorer certains articles."
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "e.g. Annual inventory"
+msgstr "par ex. inventaire annuel"
+
+#. module: stock_inventory_cmc
+#: view:stock.inventory:stock_inventory_cmc.view_inventory_barcode_form
+msgid "⇒ Set quantities to 0"
+msgstr "⇒ Mettre les quantités à 0"
+

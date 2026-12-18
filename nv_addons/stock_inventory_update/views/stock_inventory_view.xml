@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+
+		<!--For Backend-->
+		<template id="assets_backend" inherit_id="web.assets_backend"> 
+		     <xpath expr="." position="inside">
+		         <link rel="stylesheet" href="/stock_inventory_update/static/src/css/inventory.css"/> 
+		     </xpath>        
+		</template>
+		<!--For Frontkend-->
+		<!-- template id="assets_frontend" inherit_id="website.assets_frontend">
+		      <xpath expr="." position="inside">
+		          <link rel="stylesheet" href="/supplier_invoice_attachment/static/src/css/invoice.css"/>
+		      </xpath>
+		</template-->
+
+		<record id="stock_inventory_form_view" model="ir.ui.view">
+			<field name="name">stock.inventory.form.view</field>
+			<field name="model">stock.inventory</field>
+			<field name="inherit_id" ref="stock.view_inventory_form" />
+			<field name="arch" type="xml">
+				<xpath expr="//tree[@string='Inventory Details']/field[@name='location_id']" position="replace">  
+					<field name="location_id" invisible="1" domain="[('id', 'child_of', parent.location_id)]" groups="stock.group_locations" on_change="onchange_createline(location_id, product_id, product_uom_id, package_id, prod_lot_id, partner_id)"/>
+				</xpath>
+				<xpath expr="//tree[@string='Inventory Details']/field[@name='product_uom_id']" position="replace">  
+					<field name="product_uom_id" readonly="1" groups="product.group_uom" string="UoM" on_change="onchange_createline(location_id, product_id, product_uom_id, package_id, prod_lot_id, partner_id)"/>
+				</xpath>
+				<xpath expr="//tree[@string='Inventory Details']/field[@name='theoretical_qty']" position="after">                  
+						<field name="signal" widget="radio"  class="radio_y_n" groups="stock.group_stock_manager"/>
+						<field name="qty" groups="stock.group_stock_manager"/>
+                </xpath>					
+
+   <!--        AVEC MODIFICATION DU FICHER addons/web/static/src/xmlbase.xml            -->
+
+			</field>
+		</record>
+
+		
+
+
+
+	</data>
+</openerp>
+ 

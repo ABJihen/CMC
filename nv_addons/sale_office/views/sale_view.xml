@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+	<data>	
+		<record model="ir.ui.view" id="sale_office_order_tree_view">
+			<field name="name">sale.office.order.tree.view</field>
+			<field name="model">sale.office.order</field>
+			 <field name="inherit_id" ref="sale_cmc.sale_office_order_tree_view"/>
+            <field name="arch" type="xml">
+            		<field name="assigned_to_sale_order" position="replace">
+            			<field name="assigned_to_so"/>
+            		</field>
+            </field>
+		</record>
+		
+		<record model="ir.ui.view" id="sale_order_form_view">
+			<field name="name">sale.order.form.view</field>
+			<field name="model">sale.order</field>
+			 <field name="inherit_id" ref="sale_cmc.cmc_view_order_form"/>
+            <field name="arch" type="xml">
+            		<field name="office_order_number" position="replace">
+            			 <field name="office_order_number" attrs="{'required':[('state','=','progress')]}" domain="[('partner_id','=',partner_id),('assigned_to_so','=',False)]"/>
+            		</field>
+                   
+            </field>
+		</record>
+		
+		<!--  REPORT -->	
+		<record id="view_report_office_order_tree" model="ir.ui.view">
+            <field name="name">report.office.order.tree</field>
+            <field name="model">report.office.order</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Report Office Order">
+		            <field name="date" />
+                    <field name="year" invisible="1" />
+                    <field name="month" invisible="1"/>
+                    <field name="day" invisible="1"/>
+                    <field name="hour" invisible="1"/> 
+                    <field name="time" invisible="1"/>                   
+                    <field name="name"/>
+                    <field name="partner_id" string="Partner"/>
+                    <field name="order_date"/>
+		            
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_office_order_filter" model="ir.ui.view">
+            <field name="name">report.office.order.select</field>
+            <field name="model">report.office.order</field>
+            <field name="arch" type="xml">
+                <search string="Search Report Office Order">
+                    <group expand="0" string="Extended Filters...">
+                    <field name="hour"/>
+                    <field name="partner_id"/>
+                   </group> 
+	           <group expand="0" string="Group By..."> 
+                    <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                    <filter name="group_year" string="Year" icon="terp-accessories-archiver" context="{'group_by':'year'}"/>
+                    <filter name="group_month" string="Month" icon="terp-accessories-archiver" context="{'group_by':'month'}"/>                    
+                    <filter name="group_day" string="Day" icon="terp-accessories-archiver" context="{'group_by':'day'}"/>	
+                    <filter name="group_hour" string="Hour" icon="terp-accessories-archiver" context="{'group_by':'hour'}"/>		      
+                   </group>
+	        </search>
+            </field>
+        </record>  
+
+    <!-- record id="view_report_office_order_graph" model="ir.ui.view">
+         <field name="name">report.office.order.graph</field>
+         <field name="model">report.office.order</field>
+         <field name="arch" type="xml">
+             <graph string="Office Order Analysis" type="bar">
+                 <field name="categ_id"/>
+                 <field name="turnover" operator="+"/>
+             </graph>
+         </field>
+    </record-->
+	</data>
+</openerp>  

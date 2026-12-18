@@ -1,0 +1,150 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* cash_bank_operation_xls
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-12-18 14:48+0000\n"
+"PO-Revision-Date: 2023-12-18 14:48+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: cash_bank_operation_xls
+#: selection:cash.payment.wizard,cash_select:0
+msgid "All Cash Payments"
+msgstr "Toutes les caisses"
+
+#. module: cash_bank_operation_xls
+#: model:ir.model,name:cash_bank_operation_xls.model_account_bank_statement
+msgid "Bank Statement"
+msgstr "Relevé bancaire"
+
+#. module: cash_bank_operation_xls
+#: view:cash.payment.wizard:cash_bank_operation_xls.cash_payment_wizard_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,cash_select:0
+msgid "Cash Payments"
+msgstr "Caisses"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,company_id:0
+msgid "Company"
+msgstr "Company"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: cash_bank_operation_xls
+#: code:addons/cash_bank_operation_xls/report/cash_payment_xls.py:67
+#, python-format
+msgid "Credit"
+msgstr "Crédit"
+
+#. module: cash_bank_operation_xls
+#: code:addons/cash_bank_operation_xls/report/cash_payment_xls.py:63
+#, python-format
+msgid "Date"
+msgstr "Date"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: cash_bank_operation_xls
+#: code:addons/cash_bank_operation_xls/report/cash_payment_xls.py:66
+#, python-format
+msgid "Debit"
+msgstr "Débit"
+
+#. module: cash_bank_operation_xls
+#: view:cash.payment.wizard:cash_bank_operation_xls.cash_payment_wizard_view
+msgid "Export"
+msgstr "Exporter"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: cash_bank_operation_xls
+#: field:cash.payment.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: cash_bank_operation_xls
+#: code:addons/cash_bank_operation_xls/report/cash_payment_xls.py:64
+#, python-format
+msgid "Libelle"
+msgstr "Libellé"
+
+#. module: cash_bank_operation_xls
+#: code:addons/cash_bank_operation_xls/report/cash_payment_xls.py:65
+#, python-format
+msgid "Nom"
+msgstr "Nom"
+
+#. module: cash_bank_operation_xls
+#: code:addons/cash_bank_operation_xls/report/cash_payment_xls.py:62
+#, python-format
+msgid "Numero"
+msgstr "Numéro"
+
+#. module: cash_bank_operation_xls
+#: model:ir.model,name:cash_bank_operation_xls.model_cash_payment_wizard
+msgid "Print Cash Payment"
+msgstr "Imprimer Caisses"
+
+#. module: cash_bank_operation_xls
+#: view:cash.payment.wizard:cash_bank_operation_xls.cash_payment_wizard_view
+#: model:ir.actions.act_window,name:cash_bank_operation_xls.action_cash_payment_wizard
+msgid "Print Cash Payments"
+msgstr "Imprimer Caisses"
+
+#. module: cash_bank_operation_xls
+#: view:cash.payment.wizard:cash_bank_operation_xls.cash_payment_wizard_view
+msgid "Print Cash Payments Selection Criteria :"
+msgstr "Selection Critères :"
+
+#. module: cash_bank_operation_xls
+#: selection:cash.payment.wizard,cash_select:0
+msgid "Selected Cash Payments"
+msgstr "Caisses selectionées"
+
+#. module: cash_bank_operation_xls
+#: code:addons/cash_bank_operation_xls/report/cash_payment_xls.py:68
+#, python-format
+msgid "Solde"
+msgstr "Solde"
+
+#. module: cash_bank_operation_xls
+#: view:cash.payment.wizard:cash_bank_operation_xls.cash_payment_wizard_view
+msgid "or"
+msgstr "ou"
+

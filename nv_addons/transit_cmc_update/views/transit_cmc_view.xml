@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+       <!-- report facture Global Pour Transit -->
+
+       <record id="account_transit_view" model="ir.ui.view">
+            <field name="name">Invoice Globale</field>
+            <field name="model">account.transit</field>
+            <field name="inherit_id" ref="transit_cmc.account_transit_view" />
+            <field name="arch" type="xml">
+            	<field name="resident" position="replace">
+            		<field name="resident" invisible="0"/>
+            	</field>
+            	<field name="state_id" position="replace">
+            		<field name="state_id" invisible="1"/>
+            	</field>
+            	<field name="invoice_id" position="replace">
+            		<field name="invoice_id" invisible="1"/>
+            	</field>
+               <xpath expr="//group/group[3]" position="after">
+                      <group>
+                             <field name="view_cl_only" invisible="1"/>
+                             <field name="view_invoices" invisible="1"/>                        
+                      </group>
+
+                </xpath>          
+            </field>
+        </record>
+        
+        <record id="paperformat_report_globale" model="report.paperformat">
+		            <field name="name">Facture Globale</field>
+		            <field name="default" eval="True"/>
+		            <field name="format">A4</field>
+		        	<field name="page_height">0</field>
+		        	<field name="page_width">0</field>
+		            <field name="orientation">Portrait</field>
+		            <field name="margin_top">45</field>
+		            <field name="margin_bottom">23</field>
+		            <field name="margin_left">5</field>
+		            <field name="margin_right">5</field>
+		            <field name="header_line" eval="False"/>
+		            <field name="header_spacing">40</field>
+		            <field name="dpi">90</field>
+		        </record>
+		
+		        
+		        <record id="transit_cmc.action_report_facture_globale_partner" model="ir.actions.report.xml">
+		            <field name="paperformat_id" ref="transit_cmc_update.paperformat_report_globale"/>
+		        </record>
+		        
+		        <record id="transit_cmc.action_report_facture_globale_transit" model="ir.actions.report.xml">
+		            <field name="paperformat_id" ref="transit_cmc_update.paperformat_report_globale"/>
+		        </record>
+		        
+       </data>
+    </openerp>

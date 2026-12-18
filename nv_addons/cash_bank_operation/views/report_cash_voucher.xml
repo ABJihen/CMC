@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+     <record id="report_cash_voucher_document" model="ir.ui.view">
+			<field name="name">cash_bank_operation.report_cash_voucher_document</field>
+			<field name="inherit_id" ref="bank_cash.report_cash_voucher_document" />
+			<field eval="10" name="priority" />
+			<field name="type">qweb</field>
+			<field name="arch" type="xml">
+				<data>
+					<xpath expr="//div[contains(@class, 'page')]/p[2]" position="replace">
+			            <p style="border: 1px solid; margin-left:100px;margin-right:100px;padding:10px;text-align: center;">
+			            	<b>voucher N°: <span t-field="o.op_number"/><br/>
+			            				   <span t-field="o.statement_id.journal_id.name"/> N°:  
+			            				   <span t-field="o.statement_id.name"/>/
+			            				   <span t-field="o.sequence"/></b>
+			            </p>
+			            
+					</xpath>
+					<xpath expr="//div[contains(@class, 'page')]/div[3]" position="replace">
+			            <div class="row">
+			                <div class="col-xs-4"><b>Beneficiary:</b></div>
+			                <div class="col-xs-8"><span t-field="o.partner_id"/></div>
+			            </div><br/>
+			            <div class="row">
+			                <div class="col-xs-4"><b>Pourer:</b></div>
+			                <div class="col-xs-8"><span t-field="o.user_id"/></div>
+			            </div><br/>
+					</xpath>
+				</data>
+			</field>
+		</record>
+		
+		<record id="report_bankstatement" model="ir.ui.view">
+			<field name="name">cash_bank_operation.report_bankstatement</field>
+			<field name="inherit_id" ref="account_bank_statement_print.report_bankstatement" />
+			<field eval="10" name="priority" />
+			<field name="type">qweb</field>
+			<field name="arch" type="xml">
+				<data>
+					<xpath expr="//table[contains(@class, 'table table-condensed')][1]/thead/tr/th[1]" position="replace">
+						<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+							<strong>Numéro</strong>
+						</th>
+						<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+							<strong>Date</strong>
+						</th>			            
+					</xpath>
+					
+					<xpath expr="//table[contains(@class, 'table table-condensed')][1]/thead/tr/th[4]" position="replace">
+						<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+							<strong>Verseur</strong>
+						</th>
+						<th style="vertical-align:middle;text-align:center;border-right: 1px solid black !important;">
+							<strong>Partenaire</strong>
+						</th>			            
+					</xpath>
+					
+					<xpath expr="//table[contains(@class, 'table table-condensed')][1]/tbody/tr/td[1]" position="replace">
+						<td style="border-right: 1px solid black !important;height:40px;">
+							<span t-field="line.op_number"/>
+						</td>
+						<td style="border-right: 1px solid black !important;height:40px;">
+							<span t-field="line.date"/>
+						</td>		    			            
+					</xpath>
+					
+					<xpath expr="//table[contains(@class, 'table table-condensed')][1]/tbody/tr/td[4]" position="replace">
+						<td style="border-right: 1px solid black !important;">
+							<span t-field="line.user_id.name"/>
+						</td>
+						<td style="border-right: 1px solid black !important;">
+							<span t-field="line.partner_id.name"/>
+						</td>	    			            
+					</xpath>
+					
+					<xpath expr="//table[contains(@class, 'table table-condensed')][1]/tbody/tr[2]" position="replace">
+						<tr>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+											<td style="border-right: 1px solid black !important;border-top: 0  !important;"/>
+										</tr>	    			            
+					</xpath>
+				</data>
+			</field>
+		</record>
+
+
+
+</data>
+</openerp>

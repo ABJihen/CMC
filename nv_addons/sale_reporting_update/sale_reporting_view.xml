@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+              
+    <!-- Order customer analysis --> 
+    
+    
+    
+
+	<record id="view_order_customer_analysis_tree1" model="ir.ui.view">
+        <field name="name">order.customer.analysis.tree1</field>
+        <field name="model">stock.move</field>
+        <field name="priority" eval="50"/>	
+        <field name="arch" type="xml">
+            <tree string="Order Customer Analysis" create="false" delete="false">
+		        <field name="picking_id" />
+	            <field name="create_date"/>
+                <field name="partner"/>
+                <field name="salesman_id"/>
+                <field name="classe"/>
+                <field name="categ_id"/>
+                <field name="product_id" />
+		        <field name="product_uom_qty_sale"/>
+		        <field name="product_deliver_qty"/>
+                <field name="product_qty" string="Reste"/>
+                <field name="product_available_qty"/>
+                <field name="state" invisible="1"/>
+               
+               
+                
+           </tree>
+        </field>
+    </record>
+    <record id="view_order_customer_comptoir_analysis_tree1" model="ir.ui.view">
+        <field name="name">order.customer.comptoir.analysis.tree1</field>
+        <field name="model">stock.move</field>
+        <field name="priority" eval="50"/>
+        <field name="arch" type="xml">
+            <tree string="Order Customer Analysis" create="false" delete="false">
+		        <field name="picking_id" />
+	            <field name="create_date"/>
+                <field name="partner"/>
+                <field name="salesman_id"/>
+                <field name="classe"/>
+                <field name="categ_id"/>
+                <field name="product_id" />
+		        <field name="product_uom_qty_sale"/>
+		        <field name="product_deliver_qty"/>
+                <field name="product_qty" string="Reste"/>
+                <field name="product_available_qty"/>
+                <field name="state" invisible="1"/>
+           </tree>
+        </field>
+    </record>
+
+
+    
+</data>
+</openerp>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+
+        <report
+                id="cash_voucher"
+                model="account.bank.statement.line"
+                string="Cash voucher"
+                report_type="qweb-pdf"
+                name="bank_cash.report_cash_voucher"
+                file="cash_voucher"
+
+        />
+
+        <record id="paperformat_cash_voucher" model="report.paperformat">
+            <field name="name">Cash voucher</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">65</field>
+            <field name="margin_bottom">20</field>
+            <field name="margin_left">10</field>
+            <field name="margin_right">10</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">60</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="cash_voucher" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="bank_cash.paperformat_cash_voucher"/>
+        </record>
+  </data>
+</openerp>

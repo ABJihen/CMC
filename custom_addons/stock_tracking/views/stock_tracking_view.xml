@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+
+
+        <!--  Make the purchase-->
+
+        <record id="wizard_form_view" model="ir.ui.view">
+            <field name="name">Create purchase order</field>
+            <field name="model">product.product.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Create purchase order">
+                    <group colspan="2">
+                        <label string="Select an exist purchase order to add product or create a new"/>
+                    </group>
+                    <group>
+                        <field name="orders" String="purchase order"/>
+                    </group>
+
+                    <footer>
+                        <button name="makeOrder" string="Confirm" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+    <act_window name="Create purchase order"
+            res_model="product.product.wizard"
+            src_model="product.product"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="action_view_purchase_order_product"
+            />
+
+        <record id="stock_tracking_tree_view" model="ir.ui.view">
+            <field name="name">stock.tracking.tree</field>
+            <field name="model">product.product</field>
+            <field name="arch" type="xml">
+                <tree string="Product Variants" colors="red:stock_min_qty>qty_available">
+                    <field name="default_code"/>
+                    <field name="name"/>
+                    <field name="uom_id"/>
+                    <field name="classe"/>
+                    <field name="categ_id"/>
+                    <field name="qty_available"/>
+                    <field name="confirmed_client_instance"/>
+                    <field name="confirmed_supplier_order"/>
+                    <field name="qty_expected"/>                    
+                    <field name="currency_list_price"/>
+                    <field name="standard_price"/>
+                    <field name="purchase_cost_price"/>
+                    <field name="last_purchase_price"/>
+                    <field name="qty_sold_n"/>
+                    <field name="nbr_sales_n"/>
+                    <field name="nbr_customers_n"/>
+                    <field name="qty_purchased_n"/>
+                    <!--<field name="qty_net_internal_consumption_n"/>-->
+                    <field name="qty_sold_n_1"/>
+                    <field name="nbr_sales_n_1"/>
+                    <field name="nbr_customers_n_1"/>
+                    <field name="customer_nbr_n_1_n"/>
+                    <field name="qty_purchased_n_1"/>
+                    <!--<field name="qty_net_internal_consumption_n_1"/>-->
+                    <field name="qty_stock_eoy_n_1"/>
+                    <!--<field name="qty_stock_min"/>-->
+                    <field name="reference_supplier"/>
+                    <!--<field name="replenishment_times_required"/>-->
+                    <!--<field name="date_order_triggered"/>-->
+                    <field name="state" invisible="1"/>
+                    <field name="product_tmpl_id" invisible="1"/>
+                    <field name="qty_monthly_sold"/>
+                    <field name="nbr_order_year"/>
+                    <field name="stock_min_nbr_year"/>
+                    <field name="stock_min_qty"/>
+                    <field name="order_qty"/>
+                    <field name="order_value"/>
+                    <field name="nbr_month_rotation_stock"/>
+                    <field name="order_state"/>
+                </tree>
+            </field>         
+        </record>
+
+        <record id="action_stock_tracking" model="ir.actions.act_window">
+            <field name="name">Stock Tracking</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">product.product</field>
+            <field name="view_mode">tree</field>
+            <field name="view_type">form</field>
+            <field name="view_id" ref="stock_tracking_tree_view"/>
+        </record>
+
+        <menuitem id="menu_stock_tracking" action="action_stock_tracking" parent="base.menu_product"/>
+
+        <template id="assets_backend_tree_pager" name="tree pager" inherit_id="web.assets_backend">
+            <xpath expr="//script[@src='/web/static/src/js/view_list.js']" position="replace">
+                <script type="text/javascript" src="/stock_tracking/static/src/js/view_list.js"></script>
+            </xpath>
+        </template>
+
+
+        <!-- Product Quantity Stock Min Lower Quantity Stock -->
+    <record model="ir.ui.view" id="product_qty_stock_min_lower_qty_stock_tree_view">
+        <field name="name">product.qty.stock.min.lower.qty.stock.tree.view</field>
+        <field name="model">report.stock.tracking</field>
+        <field name="type">tree</field>
+        <field name="arch" type="xml">
+            <tree string="Product Quantity Stock Min Lower Quantity Stock">
+                <field name="default_code"/>
+                <field name="name_template"/>
+                <field name="uom_id"/>
+                <field name="classe"/>
+                <field name="categ_id"/>
+                <field name="qty_available"/>
+                <!--<field name="confirmed_client_instance"/>-->
+                <field name="confirmed_supplier_order"/>
+                <field name="qty_expected"/>
+                <field name="currency_list_price"/>
+                <field name="standard_price"/>
+                <field name="purchase_cost_price"/>
+                <field name="last_purchase_price"/>
+                <field name="qty_sold_n"/>
+                <field name="nbr_sales_n"/>
+                <field name="nbr_customers_n"/>
+                <field name="qty_purchased_n"/>
+                <!--<field name="qty_net_internal_consumption_n"/>-->
+                <field name="qty_sold_n_1"/>
+                <field name="nbr_sales_n_1"/>
+                <field name="nbr_customers_n_1"/>
+                <field name="qty_purchased_n_1"/>
+                <!--<field name="qty_net_internal_consumption_n_1"/>-->
+                <field name="qty_stock_eoy_n_1"/>
+                <!--<field name="qty_stock_min"/>-->
+                <field name="reference_supplier"/>
+                <!--<field name="replenishment_times_required"/>-->
+                <!--<field name="date_order_triggered"/>-->
+                <field name="qty_monthly_sold"/>
+                <field name="nbr_orders_year"/>
+                <field name="stock_min_nbr_year"/>
+                <field name="stock_min_qty"/>
+                <field name="order_qty"/>
+                <field name="order_value"/>
+            </tree>
+        </field>
+    </record>
+
+
+
+      <record id="action_product_qty_stock_min_lower_qty_stock" model="ir.actions.act_window">
+                <field name="name">Product Quantity Stock Min Lower Quantity Stock</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">report.stock.tracking</field>
+                <field name="context">{'search_default_current_year': 1}</field>
+                <field name="view_id" ref="product_qty_stock_min_lower_qty_stock_tree_view"/>
+                <field name="view_mode">tree</field>
+        </record>
+
+
+   <!--<menuitem-->
+       <!--action="action_product_qty_stock_min_lower_qty_stock"-->
+       <!--id="menu_product_qty_stock_min_lower_qty_stock"-->
+       <!--sequence="110"-->
+       <!--parent="base.menu_product"/>-->
+
+
+
+
+
+        <!-- Product Quantity sale lower -->
+    <record model="ir.ui.view" id="product_qty_sale_lower_tree_view">
+        <field name="name">product.sale.lower.tree.view</field>
+        <field name="model">product.sale.lower</field>
+        <field name="type">tree</field>
+        <field name="arch" type="xml">
+            <tree string="Product Sale lower">
+                <field name="partner_id"/>
+                <field name="product_classe_id"/>
+                <field name="categ_id"/>
+                <field name="salesman_id"/>
+                <field name="product_id"/>
+                <field name="currency_list_price"/>
+                <field name="quarter_sale"/>
+                <field name="moy_yearly_sale"/>
+                <field name="lower_rate"/>
+            </tree>
+        </field>
+    </record>
+
+	<record id="product_qty_sale_lower_filter" model="ir.ui.view">
+	<field name="name">product.sale.lower.filter</field>
+	<field name="model">product.sale.lower</field>
+	<field name="arch" type="xml">
+	<search string="Search Sale lower">
+	        <field name="product_id" filter_domain="[('product_id','=',self)]" string="Product"/>
+	        <separator/>
+           <group expand="0" string="Group By...">
+                   <filter string="Product" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'product_id'}"/>
+                   <filter string="Partner" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'partner_id'}"/>
+                   <filter string="salesman" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'salesman_id'}"/>
+                   <filter string="Classe" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'product_classe_id'}"/>
+                   <filter string="Category" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'categ_id'}"/>
+
+            </group>
+	</search>
+	</field>
+	</record>
+   <record id="product_non_sold_lower_filter" model="ir.ui.view">
+        <field name="name">product.non.sold.filter</field>
+        <field name="model">product.non.sold</field>
+        <field name="arch" type="xml">
+        <search string="Search Not sold">
+                <field name="product_id" filter_domain="[('product_id','=',self)]" string="Product"/>
+                <separator/>
+           <group expand="0" string="Group By...">
+                   <filter string="Product" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'product_id'}"/>
+                   <filter string="Partner" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'partner_id'}"/>
+                   <filter string="salesman" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'salesman_id'}"/>
+                   <filter string="Classe" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'product_classe_id'}"/>
+                   <filter string="Category" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'categ_id'}"/>
+
+            </group>
+	</search>
+	</field>
+	</record>
+             <!-- Product non sold -->
+    <record model="ir.ui.view" id="product_non_sold_tree_view">
+        <field name="name">product.non.sold.tree.view</field>
+        <field name="model">product.non.sold</field>
+        <field name="type">tree</field>
+        <field name="arch" type="xml">
+            <tree string="Product Non Sold">
+                <field name="partner_id"/>
+                <field name="product_classe_id"/>
+                <field name="categ_id"/>
+                <field name="salesman_id"/>
+                <field name="product_id"/>
+                <field name="currency_list_price"/>
+                <field name="moy_yearly_sale"/>
+                <field name="quarter_sale"/>
+
+            </tree>
+        </field>
+    </record>
+
+        <!--<record id="action_product_non_sold" model="ir.actions.act_window">-->
+                <!--<field name="name">Product Non sold</field>-->
+                <!--<field name="type">ir.actions.act_window</field>-->
+                <!--<field name="res_model">product.non.sold</field>-->
+                <!--<field name="context">{'search_default_current_year': 1}</field>-->
+                <!--<field name="view_id" ref="product_non_sold_tree_view"/>-->
+                <!--<field name="view_mode">tree</field>-->
+        <!--</record>-->
+
+
+   <!--<menuitem-->
+       <!--action="action_product_non_sold"-->
+       <!--name="Product non sold"-->
+       <!--id="menu_product_non_sold_tree_view"-->
+       <!--sequence="130" parent="base.menu_product"/>-->
+
+    </data>
+</openerp>        

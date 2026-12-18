@@ -1,0 +1,103 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_office_order_filestore
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-11-25 09:54+0000\n"
+"PO-Revision-Date: 2024-11-25 09:54+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,attachment_id:0
+#: field:save.file.wizard,datas:0
+msgid "Attachment"
+msgstr "Fichier"
+
+#. module: sale_office_order_filestore
+#: field:sale.office.order,attachment_id:0
+msgid "Attachments"
+msgstr "Fichier"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: sale_office_order_filestore
+#: model:ir.model,name:sale_office_order_filestore.model_sale_office_order
+msgid "Email Thread"
+msgstr "Bureau d'Ordre"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,datas_fname:0
+msgid "File Name"
+msgstr "Nom Fichier"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: sale_office_order_filestore
+#: field:save.file.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: sale_office_order_filestore
+#: code:addons/sale_office_order_filestore/sale_office_order.py:68
+#, python-format
+msgid "No file saved."
+msgstr "Aucun fichier à télécharger."
+
+#. module: sale_office_order_filestore
+#: field:ir.attachment,office_id:0
+msgid "Office"
+msgstr "Bureau d'Ordre"
+
+#. module: sale_office_order_filestore
+#: view:sale.office.order:sale_office_order_filestore.sale_office_order_tree_view
+#: view:save.file.wizard:sale_office_order_filestore.view_save_file_wizard
+msgid "Save"
+msgstr "Enregistrer"
+
+#. module: sale_office_order_filestore
+#: code:addons/sale_office_order_filestore/sale_office_order.py:56
+#: model:ir.actions.act_window,name:sale_office_order_filestore.action_save_file_wizard
+#, python-format
+msgid "Save File"
+msgstr "Enregistrer Fichier"
+
+#. module: sale_office_order_filestore
+#: code:addons/sale_office_order_filestore/sale_office_order.py:68
+#, python-format
+msgid "Warning!"
+msgstr "Attention"
+

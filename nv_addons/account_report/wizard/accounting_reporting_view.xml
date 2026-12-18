@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	
+
+
+<!-- Turnover BY Month -->
+         <record id="report_account_wizard_form_view" model="ir.ui.view">
+            <field name="name">report.account.wizard.form</field>
+            <field name="model">report.account.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties Account" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                    </group>
+                    <footer>
+                        <button name="action_open_window" string="Open Report" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Report Account"
+            res_model="report.account.wizard"
+            src_model="report.month.account"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_account_wizard_act_window"/>
+
+ <record id="report_rs_wizard_form_view" model="ir.ui.view">
+            <field name="name">report.rs.wizard.form</field>
+            <field name="model">report.rs.account.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Properties Account" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="from_date" />
+                        <field name="to_date" />
+                    </group>
+                    <group> <field name="type" /></group>
+                    <footer>
+                        <button name="action_open_window" string="Open Report" type="object" class="oe_highlight" context="{'partner_show_name_only': True}"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <act_window name="Report RS Account"
+            res_model="report.rs.account.wizard"
+            src_model="report.rs.account"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_rs_account_wizard_act_window"/>
+
+
+ 
+    </data>
+</openerp>

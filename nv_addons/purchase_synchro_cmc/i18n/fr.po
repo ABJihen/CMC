@@ -1,0 +1,227 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* purchase_synchro_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-08-20 10:01+0000\n"
+"PO-Revision-Date: 2022-08-20 10:01+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: purchase_synchro_cmc
+#: model:email.template,body_html:purchase_synchro_cmc.purchase_order_mail_template
+msgid "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Ci_joint la Commande d'achat: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>Quotation n°</strong>: ${ctx['sale_name']}</li>\n"
+"						  			<li><strong>Products Number</strong>: ${ctx['products_number']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</table>\n"
+"									\n"
+"					<br/><br/>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+msgstr "\n"
+"        \n"
+" 			\n"
+"			<div>\n"
+"				<div>\n"
+"\n"
+"				    <p>Bonjour,</p>\n"
+"				    \n"
+"				    <p>Ci_joint la Commande d'achat: </p>\n"
+"				\n"
+"				    <table style=\"width:80% !important; margin:auto !important;\">\n"
+"					    <tr>\n"
+"					        <td width=\"50%\">\n"
+"						        <ul style=\"list-style-type:square;\">\n"
+"						  			<li><strong>Devis n°</strong>: ${ctx['sale_name']}</li>\n"
+"						  			<li><strong>Nombre articles</strong>: ${ctx['products_number']}</li>\n"
+"								</ul>\n"
+"							</td>				      \n"
+"					    </tr>				    				    					    \n"
+"					</table>\n"
+"									\n"
+"					<br/><br/>\n"
+"					\n"
+"				  </div>\n"
+"			</div>\n"
+"			<br><br><br><br>\n"
+"			--\n"
+"			<p style=\"color:red;\"><strong>CECI EST UN E-MAIL AUTOMATISÉ. VEUILLEZ NE PAS RÉPONDRE.</strong></p>\n"
+"			Cordialement\n"
+"			\n"
+"			 \n"
+"			"
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:77
+#, python-format
+msgid "%s is already synchronized with %s."
+msgstr "%s est déjà synchronisé avec %s."
+
+#. module: purchase_synchro_cmc
+#: view:purchase.synchro:purchase_synchro_cmc.view_purchase_synchro
+msgid "Are you sure you want to synchronize this Purchase Order?"
+msgstr "Êtes-vous sûr de vouloir synchroniser cette Demande de Prix ?"
+
+#. module: purchase_synchro_cmc
+#: model:email.template,report_name:purchase_synchro_cmc.purchase_order_mail_template
+msgid "CA_CMCN_${ctx['purchase_name']}"
+msgstr "CA_CMCN_${ctx['purchase_name']}"
+
+#. module: purchase_synchro_cmc
+#: view:purchase.synchro:purchase_synchro_cmc.view_purchase_synchro
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:205
+#, python-format
+msgid "Commande Achat envoye par mail a: %s"
+msgstr "Commande Achat envoyé par mail à: %s"
+
+#. module: purchase_synchro_cmc
+#: field:purchase.synchro,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: purchase_synchro_cmc
+#: field:purchase.synchro,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:77
+#, python-format
+msgid "Error!"
+msgstr "Erreur!"
+
+#. module: purchase_synchro_cmc
+#: field:purchase.synchro,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: purchase_synchro_cmc
+#: field:purchase.synchro,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: purchase_synchro_cmc
+#: field:purchase.synchro,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: purchase_synchro_cmc
+#: field:purchase.order,mark_so_as_sent:0
+msgid "Mark so as sent"
+msgstr "Synchronisé et envoyé"
+
+#. module: purchase_synchro_cmc
+#: model:res.groups,name:purchase_synchro_cmc.group_purchase_syn
+msgid "PURCHASE SYN"
+msgstr "SYN ACHAT"
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:94
+#, python-format
+msgid "Products not found!"
+msgstr "Produits introuvables !"
+
+#. module: purchase_synchro_cmc
+#: model:ir.model,name:purchase_synchro_cmc.model_purchase_order
+msgid "Purchase Order"
+msgstr "Bon de commande"
+
+#. module: purchase_synchro_cmc
+#: model:res.groups,name:purchase_synchro_cmc.group_sale_synchro
+msgid "Sale Synchro"
+msgstr "Achat Synchro"
+
+#. module: purchase_synchro_cmc
+#: model:ir.actions.act_window,name:purchase_synchro_cmc.action_purchase_synchro
+#: view:purchase.order:purchase_synchro_cmc.purchase_order_form
+#: view:purchase.synchro:purchase_synchro_cmc.view_purchase_synchro
+msgid "Synchronize Purchase"
+msgstr "Synchroniser achat"
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:29
+#, python-format
+msgid "Target server not configured for partner %s."
+msgstr "Serveur cible non configuré pour le partenaire %s."
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:29
+#, python-format
+msgid "Target server not found!"
+msgstr "Serveur cible introuvable!"
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:55
+#, python-format
+msgid "Unable to Connect to Database."
+msgstr "Impossible de se connecter à la base de données."
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:166
+#, python-format
+msgid "Unable to create sale order. %s"
+msgstr "Impossible de créer une commande client. %s"
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:65
+#, python-format
+msgid "Unable to search the partner."
+msgstr "Impossible de rechercher le partenaire."
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:73
+#, python-format
+msgid "Unable to search the pricelist."
+msgstr "Impossible de rechercher la liste de prix."
+
+#. module: purchase_synchro_cmc
+#: code:addons/purchase_synchro_cmc/wizard/purchase_synchronize.py:96
+#, python-format
+msgid "Units of measure not found!"
+msgstr "Unités de mesure introuvables !"
+
+#. module: purchase_synchro_cmc
+#: model:email.template,subject:purchase_synchro_cmc.purchase_order_mail_template
+msgid "[Odoo ${ctx['company_name']}] Commande Achat ${ctx['purchase_name']}"
+msgstr "[Odoo ${ctx['company_name']}] Commande Achat ${ctx['purchase_name']}"
+
+#. module: purchase_synchro_cmc
+#: view:purchase.synchro:purchase_synchro_cmc.view_purchase_synchro
+msgid "or"
+msgstr "ou"
+

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+      <record id="product_photo" model="res.groups">
+	    	<field name="name">PHOTO PRODUITS</field>
+	   		<field name="category_id" ref="base.module_category_sales_management"/>
+		</record>
+      <record id="view_product_form" model="ir.ui.view">
+            <field name="name">product.template.form.webcam</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_form_view"/>
+            <field name="arch" type="xml">
+				<xpath expr="//page[@name='sales']" position="after">
+					 <page string="Image" class="page_oe_center">
+                                <field name="image" widget="image"/>
+					 </page>
+				</xpath>
+            </field>
+        </record>
+        <template id="product_template_webcam_assets" inherit_id="web.assets_backend">
+            <xpath expr="." position="inside">
+                <script type="text/javascript" src="/product_template_webcam/static/src/lib/adapter.js" />
+                <script type="text/javascript" src="/product_template_webcam/static/src/js/main.js" />
+                <link rel="stylesheet" href="/product_template_webcam/static/src/css/main.css"/>
+            </xpath>
+        </template>
+    </data>
+</openerp>

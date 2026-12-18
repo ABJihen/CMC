@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+
+<!--layout HEADEAR and fOOTER for BL -->
+<template id="layout_bl_b">
+<t t-name="report_qweb_bl_template_b.bl_b">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="report_qweb_bl_template_b.layout_header_bl_b"/> 
+    <t t-raw="0"/> 
+  <t t-call="report_qweb_bl_template_b.layout_footer_bl_b"/> 
+</t>
+</template>
+<!--layout HEADEAR and fOOTER for BL Mail -->
+<template id="layout_bl_mail">
+<t t-name="report_qweb_bl_template_b.bl_mail">
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="report_qweb_bl_template_b.layout_header_bl_mail"/> 
+    <t t-raw="0"/> 
+  <t t-call="report_qweb_bl_template_b.layout_footer_bl_mail"/> 
+</t>
+</template>
+<!--layout HEADEAR BL-->
+<template id="layout_header_bl_b">
+<t t-name="report_qweb_bl_template_b.layout_header_bl_b">
+   <div class="header">
+                     <table class="header" width="100%">
+                                    <tr>
+                                        <td width="60%"></td>
+					<td width="40%" style="font-size:118%"><b>ksar said le : <span t-esc="formatLang(o.date,date=True)"/></b><br/></td>
+                                    </tr>
+                                    <tr>
+                                        <td width="60%"></td>
+                                        <td width="40%" style="font-size:118%;"><b>B.L.No: <span t-field="o.name"/></b><br/><br/></td>
+                                    </tr>
+				    <tr>
+                                        <td width="60%"><br/></td>
+                                        <td width="40%"><br/></td>
+                                    </tr>
+                                    <tr>
+                                        <td width="60%"><br/></td>
+                                        <td style="text-align:right;font-size:105%;"> 
+                                        <span t-if="o.partner_id.parent_id">
+                                           <span t-field="o.partner_id.parent_id.customs_code"/>
+                                        </span>                                      
+                                         <span t-if="not (o.partner_id.parent_id)">
+                                            <span t-field="o.partner_id.customs_code"/>
+                                         </span>  
+                                         </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="60%"><br/></td>
+                                        <td style="text-align:right;font-size:105%;" >
+                                        <span t-if="o.partner_id.resident == 'R'"> R</span>
+					<span t-if="o.partner_id.resident == 'N'"> N</span>
+                                         </td>
+                                    </tr>
+                                    <tr>
+                                      <td width="60%"></td>
+                                      <td width="40%" class="td_f10" style="text-align:center;font-size:105%;">                                  
+				      <span t-field="o.partner_id.name"/><br />
+                                      <span t-field="o.partner_id.street"/> <span t-field="o.partner_id.city"/><br />
+                                      <span t-field="o.partner_id.state_id.name"/>
+                                      <span t-field="o.partner_id.zip"/>                                 
+                              
+                                    </td>
+                                    </tr>
+                     
+                             
+                      			          
+                                <tr>
+		               <td width="60%" style="text-align:center;"><br/>B.C.No : <span t-field="o.sale_id.client_order_ref"></span> </td>
+                                    <td width="40%" class="td_f10" style="text-align:center;font-size:105%;">                                  
+                  
+                                      <span t-if="o.partner_id.tax_number">
+                                            M.F<span t-field="o.partner_id.tax_number"/><br />
+				      </span>
+				      <span t-if="not (o.partner_id.tax_number)">
+                                            <br />
+				      </span>
+                                      <span t-if="o.partner_id.parent_id">
+                                         <span t-field="o.partner_id.parent_id.customs_code"/>
+                                      </span>         
+                                      <span t-if="not (o.partner_id.parent_id)">       
+                                         <span t-field="o.partner_id.customs_code"/>
+                                     </span>
+                                    </td>   
+                                </tr>
+                                <tr>   
+                                  <td width="60%">                                    
+                                    </td>
+                                    <td></td>
+                                    
+                                </tr>                
+                    </table>		    
+   </div>
+</t>
+</template>
+
+<!--layout FOOTER BL-->
+<template id="layout_footer_bl_b">
+<t t-name="report_qweb_bl_template_b.layout_footer_bl_b">
+    <div class="footer">
+        <script>
+				  window.onload = function() {
+				      var vars = {};
+				      var x = document.location.search.substring(1).split('&amp;');
+				      for (var i in x) {
+				          var z = x[i].split('=', 2);
+				          vars[z[0]] = unescape(z[1]);
+				      }
+				      //if current page number == last page number
+				      if (vars['page'] != vars['topage']) {
+					document.getElementById('body').innerHTML = "<div></div>";
+				      }
+				  };
+        </script> 
+        <div id="body">
+  	
+         <br/><br/> 
+  	  <table style="padding-left: 15px;font-size=105%;" width=" 100%">
+                                      <tr>
+					  <td width="60%">ARRETE LE PRESENT BON A LA SOMME DE :</td>
+					  <td style="text-align:right;width:40%;"><b>TOTAL : <span t-esc="formatLang(o.amount_total , digits=2)"/>  <span t-field="o.company_id.sale_price_currency_id.name"/> </b></td>
+				     </tr>
+                                      <tr>
+					  <td width="60%"><b><span t-esc="o.amount_to_text"/></b></td>
+					  <td style="text-align:right;width:40%"><b>NET A PAYER : <span t-esc="formatLang(o.amount_total , digits=2)"/>  <span t-field="o.company_id.sale_price_currency_id.name"/></b></td>
+				     </tr>
+        </table>
+        <br /> 
+        <table style="padding-left: 15px;" width=" 100%">
+				      <tr>
+                                        <td width="60%">
+                                        Visa de l agent des ddouanes affecte<br />
+                                        a l entrepot franc fournisseur </td>
+					<td style="text-align:right;width:40%">Via de l agent des douanes<br />
+                                        affecte a l entrepot acquereur</td>     
+				      </tr>
+        </table>
+        <br />
+  	<table style="padding-left: 15px;" width=" 100%">
+                                      <tr>
+                                         <td width="60%" style="font-size:105%;">Les Prix et les totaux sont en <span t-field="o.company_id.sale_price_currency_id.name"/> <br/><br/>
+                                             <span t-field="company.info_douane"/>
+                                             <br/>LIVRE CONFORME SANS PLOMB</td>
+					 <td></td>
+				     </tr>
+        </table> 
+	</div>  
+    </div>      
+</t>
+</template>
+<!--layout HEADEAR Invoice Mail-->
+<template id="style">
+  <script>       
+    body, table, td, span, div {
+			                font-family: Helvetica;
+                            font-size:90%;
+                           border-width:1px; 
+                           border-style:solid; 
+                           border-color:black;
+                            
+                            }
+    hr {
+	border: 1;
+	height: 3px;
+	color: #08298A;
+       }
+       
+    
+ </script>
+</template>			    
+<template id="layout_header_bl_mail">
+<t t-name="report_qweb_bl_template_b.layout_header_bl_mail">
+   <div class="header">
+       <style>
+	 span{
+	 font-family: Helvetica Neue,Helvetica,Arial,sans-serif; 
+			        font-size: 12px; 
+			        font-style: normal;}
+           fieldset {
+           border-radius:12px;
+           border-color:#08298A;
+           border-width:1px;
+           border-style:solid;
+           text-align:right;
+           font-size:75%;
+           }
+       </style>
+        <table width= "100%" style="border:0;">
+            <tr>
+                <td width="35%" style="text-align:center;font-size:100%;border:0px;">
+                    <img t-if="company.logo" t-att-src="'data:image/png;base64,%s' % company.logo" style="max-height:100px;"/><br/>
+                </td>
+													
+                <td  width="45%" style="border:0px;"> </td>
+                <td style="text-align:left;vertical-align:bottom;border:0px; width=20%">
+                    <font color= "#08298A">Ksar said le:</font> <span t-esc="formatLang(o.date,date=True)"/><br/>
+		    <font color= "#08298A">B.L.No:</font> <span t-field="o.name"/>
+                </td>
+            </tr>
+        </table>	
+	<br/>
+        <table width="100%" style="border:0;">			          
+           <tr>
+
+               <td width="40%" style="border:0px;font-size:75%;vertical-align:top;padding-left:10mm;">
+                     <b>  Tèl.: <span t-field="company.phone"/></b> <br/>
+                     <b> E-mail: <span t-field="company.email"/></b><br/><br/><br/><br/><br/>
+
+                </td>
+               <td width="20%" style="border:0px;font-size:75%;text-align:center"></td>
+
+            <td width="40%" style="border:0px;">
+                <fieldset >
+                    <legend style="color:#08298A;text-align:center;border:none;font:none;width:70%;">BON DE LIVRAISON</legend>
+		    <span t-if="o.partner_id.parent_id">
+                         <span t-field="o.partner_id.parent_id.customs_code"/>
+                    </span>                                      
+                    <span t-if="not (o.partner_id.parent_id)">
+                         <span t-field="o.partner_id.customs_code"/>
+                    </span><br />                   
+                    <p style="text-align:center;"><span t-field="o.partner_id.name"/><br />
+                    <span t-field="o.partner_id.street"/> <span t-field="o.partner_id.city"/><br />
+                    <span t-field="o.partner_id.state_id.code"/> <span t-field="o.partner_id.state_id.name"/> <span t-field="o.partner_id.zip"/><br/>
+                    <span t-if="o.partner_id.tax_number">M.F<span t-field="o.partner_id.tax_number"/>
+                    </span>
+                    <span t-if="not (o.partner_id.tax_number)"></span><br />
+		    <span t-if="o.partner_id.parent_id">
+                         <span t-field="o.partner_id.parent_id.customs_code"/>
+                    </span>                                      
+                    <span t-if="not (o.partner_id.parent_id)">
+                         <span t-field="o.partner_id.customs_code"/>
+                    </span>
+		    </p>
+                </fieldset>
+            </td>
+           </tr>
+        </table>
+       <br/>
+
+   </div>
+</t>
+</template>
+<!--layout FOOTER Invoice Mail-->
+<template id="layout_footer_bl_mail">
+<t t-name="report_qweb_bl_template_b.layout_footer_bl_mail">
+    <div class="footer">
+        <style>
+             body, table, td, span, div {
+	                         
+			          font-family: Helvetica Neue,Helvetica,Arial,sans-serif; 
+			          font-size: 12px; 
+				  font-style: normal;
+                                  border-radius: 14px;
+                            }
+            td{
+                border:1px solid #08298A;
+                border-radius: 14px;
+		padding:5px
+            }
+
+        </style>
+
+
+  	    <script>
+				  window.onload = function() {
+				      var vars = {};
+				      var x = document.location.search.substring(1).split('&amp;');
+				      for (var i in x) {
+				          var z = x[i].split('=', 2);
+				          vars[z[0]] = unescape(z[1]);
+				      }
+				      //if current page number == last page number
+				      if (vars['page'] != vars['topage']) {
+					document.getElementById('body').innerHTML = "<div><br /><br /><br /><br /><br /><br /><br /></div>";
+				      }
+				  };
+             </script>			
+	     <div id="body">             
+		    <table width="100%" style="border:0px;"> 
+                                <tr>
+                                   <td width="55%" style="text-align:left;border:0px;">
+				    <div style="border-radius:12px; border:1px solid #08298A;">				      
+				     <table width="100%" style="border:0px"> 
+					<tr>
+					  <td width="100%" style="border:0px;padding-top:0px;"><font color="#08298A"><b>ARRETEE LA PRESENTE BON A LA SOMME DE :</b></font><br/></td>
+					</tr>
+					<tr>
+					   <td width="100%" style="border:0px"><b><span t-esc="o.amount_to_text"/><span t-field="o.company_id.sale_price_currency_id.name"/></b></td>
+					</tr>
+				     
+				       <br /><br />
+				     <tr>
+					 <td width="100%" style="border:0px">Visa à l'agent des douanes affecte <br/>
+					a l entrepot franc fournisseur <br/><br/>
+					Les Prix et les totaux sont en Euro</td>
+				    </tr>
+				      
+				   </table>    
+				   </div>
+				 </td>
+
+                                    <td width="10%" style="border:0px; "></td>
+				    
+                                    <td width="35%" style="border:0px;">
+				     <div style="border-radius:12px; border:1px solid #08298A;">				   
+				       <table width="100%" style="border:0px"> 
+					<tr>
+					  <td width="40%" style="border:0px"><b>TOTAL </b></td>
+					  <td width="10%" style="border:0px;text-align:left;"><b>:</b></td>
+					  <td width="50%" style="border:0px;text-align:center;"><b><span t-esc="formatLang(o.amount_total, digits=2)"/> <span t-field="o.company_id.sale_price_currency_id.name"/></b></td>
+					</tr>
+					<tr>
+					   <td width="40%" style="border:0px"><b>NET A PAYER </b></td>
+					   <td width="10%" style="border:0px;text-align:left;"><b>:</b></td>
+					   <td width="50%" style="border:0px;text-align:center;"><b><span t-esc="formatLang(o.amount_total, digits=2)"/> <span t-field="o.company_id.sale_price_currency_id.name"/></b></td>
+					</tr>
+				     
+				       <br /><br />
+				     <tr>
+					 <td width="100%" colspan="3" style="border:0px">Visa de l agent des douanes affecte<br />
+                                        affecte a l entrepot acquereur</td>
+				    </tr>
+				      
+				     </table> 
+					  <br />                            
+				        
+				    </div>
+				   </td>                                 
+                                </tr>
+				<tr>
+				 <td width="55%" style="text-align:left;font-size:90%;border:0px;">
+				 <span t-field="company.info_douane"/><br />
+				 LIVRE CONFORME SANS PLOMB 	
+				 </td>
+				  
+				</tr>
+	          </table> 
+                
+         </div>
+        <br /><br />
+                
+                
+        <div style="text-align:center;font-size:73%; border-radius: 0px;background-color:#2E64FE;">
+	  <br />
+		 <div style="border-width: 1px; border-style: dashed; border-color: #FFFFFF; border-right: 0px; border-left: 0px;">
+		   <br />
+		   <b><font color= "#FFFFFF"><span t-field="company.street"/> - <span t-field="company.street2"/> - <span t-field="company.city"/> - <span t-field="company.country_id"/> - TEL : 12 lignes groupées <span t-field="company.phone"/> - Fax : <span t-field="company.fax"/> <br />
+		    CD: <span t-field="company.sale_note"/> - CCB: <span t-foreach="company.bank_ids" t-as="bank">
+                    <span t-if="bank.footer==True" >
+                        <span t-field="bank.acc_number"/> - <span t-field="bank.bank_name"/> <span t-field="bank.bank.street"/> <span t-field="bank.bank.country"/>
+                    </span>
+                </span>
+		- MF : <span t-field="company.vat"/></font></b>
+		<br /><br />
+	        </div>
+	  <br />
+         </div>
+		
+	      
+                
+   </div>      
+</t>
+</template>
+
+</data>
+</openerp> 

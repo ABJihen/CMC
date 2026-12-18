@@ -1,0 +1,146 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* account_voucher_cmc_update
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-09 09:01+0000\n"
+"PO-Revision-Date: 2025-01-09 09:01+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_voucher_cmc_update
+#: model:ir.model,name:account_voucher_cmc_update.model_account_voucher
+msgid "Accounting Voucher"
+msgstr "Justificatif comptable"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,attachment_id:0
+#: field:save.cx5.file.wizard,datas:0
+msgid "Attachment"
+msgstr "Fichier CX5"
+
+#. module: account_voucher_cmc_update
+#: field:account.voucher,attachment_id:0
+msgid "CX5 File"
+msgstr "Fichier CX5"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: account_voucher_cmc_update
+#: code:addons/account_voucher_cmc_update/account_voucher.py:32
+#: code:addons/account_voucher_cmc_update/account_voucher.py:95
+#, python-format
+msgid "Error"
+msgstr "Erreur"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,datas_fname:0
+msgid "File Name"
+msgstr "Non Fichier"
+
+#. module: account_voucher_cmc_update
+#: field:account.voucher,attach:0
+msgid "Have Attachment"
+msgstr "Avec CX5"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: account_voucher_cmc_update
+#: field:save.cx5.file.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: account_voucher_cmc_update
+#: code:addons/account_voucher_cmc_update/account_voucher.py:71
+#, python-format
+msgid "No file saved."
+msgstr "Aucun fichier enregistré."
+
+#. module: account_voucher_cmc_update
+#: field:account.voucher,resident:0
+msgid "Resident"
+msgstr "Résident"
+
+#. module: account_voucher_cmc_update
+#: view:save.cx5.file.wizard:account_voucher_cmc_update.view_save_cx5_file_wizard
+msgid "Save"
+msgstr "Enregistrer"
+
+#. module: account_voucher_cmc_update
+#: view:account.voucher:account_voucher_cmc_update.view_account_voucher_tree
+msgid "Save CX5 File"
+msgstr "Enregistrer CX5"
+
+#. module: account_voucher_cmc_update
+#: code:addons/account_voucher_cmc_update/account_voucher.py:59
+#: model:ir.actions.act_window,name:account_voucher_cmc_update.action_save_cx5_file_wizard
+#, python-format
+msgid "Save File"
+msgstr "Enregistrer Fichier"
+
+#. module: account_voucher_cmc_update
+#: field:account.voucher,sequence:0
+msgid "Sequence"
+msgstr "Séquence"
+
+#. module: account_voucher_cmc_update
+#: field:account.voucher,titre:0
+msgid "Titres"
+msgstr "Titres"
+
+#. module: account_voucher_cmc_update
+#: code:addons/account_voucher_cmc_update/account_voucher.py:71
+#, python-format
+msgid "Warning"
+msgstr "Attention!"
+
+#. module: account_voucher_cmc_update
+#: code:addons/account_voucher_cmc_update/account_voucher.py:32
+#, python-format
+msgid "You cannot add more than one file."
+msgstr "Vous ne pouvez pas ajouter plus d'un fichier."
+
+#. module: account_voucher_cmc_update
+#: code:addons/account_voucher_cmc_update/account_voucher.py:95
+#, python-format
+msgid "You cannot post a payment with line not containing titre."
+msgstr "Vous ne pouvez pas comptabiliser un paiement avec une facture sans titre."
+
+#. module: account_voucher_cmc_update
+#: view:account.voucher:account_voucher_cmc_update.view_account_voucher_tree1
+msgid "sequence,date desc"
+msgstr "sequence,date desc"
+

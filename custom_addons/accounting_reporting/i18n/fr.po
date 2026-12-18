@@ -1,0 +1,1107 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* accounting_reporting
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-05-18 09:45+0000\n"
+"PO-Revision-Date: 2018-05-18 09:45+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "AUTRE"
+msgstr "AUTRE"
+
+#. module: accounting_reporting
+#: field:turnover.customer.analysis,actif_customer:0
+msgid "Actif Customer"
+msgstr "Client Actif"
+
+#. module: accounting_reporting
+#: field:res.partner,activity_segment:0
+msgid "Activity segment"
+msgstr "Segment d'activité"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "August"
+msgstr "Août"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "BUREAU D’ETUDE"
+msgstr "BUREAU D’ETUDE"
+
+#. module: accounting_reporting
+#: field:res.partner,bl_price:0
+msgid "Bl price"
+msgstr "Bl price"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/report/salesmanTurnoverXLS.py:98
+#, python-format
+msgid "CA global"
+msgstr "CA global"
+
+#. module: accounting_reporting
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_tree
+#: field:report.category.turnover,cc_turnover:0
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_tree
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_tree
+#: field:report.salesman.categ.turnover.null,cc_turnover:0
+#: field:report.salesman.turnover,cc_turnover:0
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_tree
+#: field:report.salesman.user.categ.turnover.null,cc_turnover:0
+msgid "CC Turnover"
+msgstr "Chiffre d'Affaire (TND)"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "CHEMISE "
+msgstr "CHEMISE "
+
+#. module: accounting_reporting
+#: field:turnover.salesman,ca_currency:0
+#: field:turnover.salesman.user,ca_currency:0
+msgid "Ca currency"
+msgstr "Devise"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin.wizard:accounting_reporting.line_invoice_margin_wizard_form_view
+#: view:product.variation.wizard:accounting_reporting.product_variation_wizard_form_view
+#: view:turnover.customer.analysis:accounting_reporting.turnover_customer_analysis_form_view
+#: view:turnover.month:accounting_reporting.turnover_month_form_view
+#: view:turnover.salesman:accounting_reporting.turnover_salesman_form_view
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+#: view:turnover.turnover:accounting_reporting.turnover_turnover_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: accounting_reporting
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_filter
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_filter
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_filter
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_filter
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_filter
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_filter
+msgid "Classe"
+msgstr "Classe"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/report/salesmanTurnoverXLS.py:92
+#, python-format
+msgid "Client"
+msgstr "Client"
+
+#. module: accounting_reporting
+#: field:report.month.turnover,cc_turnover:0
+msgid "Company Currency Turnover"
+msgstr "Chiffre d'affaire (TND)"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,cost_price:0
+msgid "Cost Price"
+msgstr "Coût de revient (pondéré)"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,cost_total:0
+msgid "Cost Total"
+msgstr "Total des achats"
+
+#. module: accounting_reporting
+#: help:line.invoice.margin,standard_price:0
+msgid "Cost price of the product template used for standard stock valuation in accounting and used as a base price on purchase orders. Expressed in the default unit of measure of the product."
+msgstr "Cost price of the product template used for standard stock valuation in accounting and used as a base price on purchase orders. Expressed in the default unit of measure of the product."
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,cost_price_purchase:0
+msgid "Cost price purchase"
+msgstr "Dernier coût d'achat"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin.wizard,create_uid:0
+#: field:product.variation.wizard,create_uid:0
+#: field:turnover.customer.analysis,create_uid:0
+#: field:turnover.month,create_uid:0
+#: field:turnover.salesman,create_uid:0
+#: field:turnover.salesman.user,create_uid:0
+#: field:turnover.turnover,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin.wizard,create_date:0
+#: field:product.variation.wizard,create_date:0
+#: field:turnover.customer.analysis,create_date:0
+#: field:turnover.month,create_date:0
+#: field:turnover.salesman,create_date:0
+#: field:turnover.salesman.user,create_date:0
+#: field:turnover.turnover,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: accounting_reporting
+#: model:res.groups,name:accounting_reporting.group_customer_turnover
+msgid "Customer Turnover"
+msgstr "CA Client"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,date:0
+#: field:line.invoice.refund,date:0
+#: field:report.category.turnover,date:0
+#: field:report.invoice.refund,date:0
+#: field:report.month.turnover,date:0
+#: field:report.salesman.categ.turnover.null,date:0
+#: field:report.salesman.turnover,date:0
+#: field:report.salesman.user.categ.turnover.null,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: accounting_reporting
+#: field:report.category.turnover,day:0
+#: field:report.month.turnover,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: accounting_reporting
+#: selection:turnover.salesman,ca_currency:0
+#: selection:turnover.salesman.user,ca_currency:0
+msgid "Dinars"
+msgstr "Dinars"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,display_name:0
+#: field:line.invoice.margin.wizard,display_name:0
+#: field:line.invoice.refund,display_name:0
+#: field:product.variation.price,display_name:0
+#: field:product.variation.wizard,display_name:0
+#: field:report.accounting_reporting.report_turnoverspecial_category,display_name:0
+#: field:report.category.turnover,display_name:0
+#: field:report.invoice.refund,display_name:0
+#: field:report.month.turnover,display_name:0
+#: field:report.salesman.categ.turnover.null,display_name:0
+#: field:report.salesman.turnover,display_name:0
+#: field:report.salesman.user.categ.turnover.null,display_name:0
+#: field:turnover.customer.analysis,display_name:0
+#: field:turnover.month,display_name:0
+#: field:turnover.salesman,display_name:0
+#: field:turnover.salesman.user,display_name:0
+#: field:turnover.turnover,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: accounting_reporting
+#: field:res.partner,email_purchase:0
+msgid "Email purchase"
+msgstr "Email achat/magasin"
+
+#. module: accounting_reporting
+#: selection:turnover.salesman,ca_currency:0
+#: selection:turnover.salesman.user,ca_currency:0
+msgid "Euros"
+msgstr "Euros"
+
+#. module: accounting_reporting
+#: field:turnover.customer.analysis,exl_inc:0
+msgid "Exclude Tags"
+msgstr "Exclure Tags"
+
+#. module: accounting_reporting
+#: view:turnover.salesman:accounting_reporting.turnover_salesman_form_view
+msgid "Export Excel"
+msgstr "Export Excel"
+
+#. module: accounting_reporting
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+msgid "Export Excel CA per Classe"
+msgstr "Export Excel CA par Classe"
+
+#. module: accounting_reporting
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+msgid "Export Excel CA per Customer"
+msgstr "Export Excel CA per Client"
+
+#. module: accounting_reporting
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+msgid "Export Excel Instances"
+msgstr "Export Excel Instances"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_filter
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_filter
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_filter
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_filter
+#: view:res.partner:accounting_reporting.view_turnover_customer_analysis_search
+msgid "Extended Filters..."
+msgstr "Recherche Avancée..."
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: accounting_reporting
+#: view:res.partner:accounting_reporting.view_turnover_customer_analysis_search
+msgid "Follow Customer Turnover"
+msgstr "CA par Client"
+
+#. module: accounting_reporting
+#: model:ir.ui.menu,name:accounting_reporting.menu_action_turnover_customer_analysis
+msgid "Follow Null Turnover"
+msgstr "CATEGORIE NON VENDUE"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/wizard/accounting_reporting.py:278
+#: model:ir.actions.act_window,name:accounting_reporting.turnover_customer_analysis_act_window
+#, python-format
+msgid "Follow Turnover"
+msgstr "Catégorie non vendue"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin.wizard,from_date:0
+#: field:turnover.customer.analysis,from_date:0
+#: field:turnover.month,from_date:0
+#: field:turnover.salesman,from_date:0
+#: field:turnover.salesman.user,from_date:0
+#: field:turnover.turnover,from_date:0
+msgid "From"
+msgstr "Période du"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin.wizard:accounting_reporting.line_invoice_margin_wizard_form_view
+#: view:product.variation.wizard:accounting_reporting.product_variation_wizard_form_view
+#: view:turnover.customer.analysis:accounting_reporting.turnover_customer_analysis_form_view
+#: view:turnover.month:accounting_reporting.turnover_month_form_view
+#: view:turnover.salesman:accounting_reporting.turnover_salesman_form_view
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+#: view:turnover.turnover:accounting_reporting.turnover_turnover_form_view
+msgid "General Information"
+msgstr "Information Générale"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Gerber"
+msgstr "Gerber"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Glues"
+msgstr "Colles"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.line_invoice_margin_graph
+msgid "Graph Sale Margin"
+msgstr "Graph Marge des ventes"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.sale_product_variation_graph
+msgid "Graph Sale Variation"
+msgstr "Graph Sale Variation"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_filter
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_filter
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_filter
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_filter
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_filter
+#: view:res.partner:accounting_reporting.view_turnover_customer_analysis_search
+msgid "Group By..."
+msgstr "Grouper par..."
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,id:0
+#: field:line.invoice.margin.wizard,id:0
+#: field:line.invoice.refund,id:0
+#: field:product.variation.price,id:0
+#: field:product.variation.wizard,id:0
+#: field:report.accounting_reporting.report_turnoverspecial_category,id:0
+#: field:report.category.turnover,id:0
+#: field:report.invoice.refund,id:0
+#: field:report.month.turnover,id:0
+#: field:report.salesman.categ.turnover.null,id:0
+#: field:report.salesman.turnover,id:0
+#: field:report.salesman.user.categ.turnover.null,id:0
+#: field:turnover.customer.analysis,id:0
+#: field:turnover.month,id:0
+#: field:turnover.salesman,id:0
+#: field:turnover.salesman.user,id:0
+#: field:turnover.turnover,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: accounting_reporting
+#: field:report.month.turnover,turnover:0
+msgid "Invoice Currency Turnover"
+msgstr "Chiffre d'Affaire (EUR)"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,invoice_number:0
+msgid "Invoice Number"
+msgstr "Ref Facture"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Ironing"
+msgstr "Repassage"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "JEANS"
+msgstr "JEANS"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "LINGERIE"
+msgstr "LINGERIE"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,__last_update:0
+#: field:line.invoice.margin.wizard,__last_update:0
+#: field:line.invoice.refund,__last_update:0
+#: field:product.variation.price,__last_update:0
+#: field:product.variation.wizard,__last_update:0
+#: field:report.accounting_reporting.report_turnoverspecial_category,__last_update:0
+#: field:report.category.turnover,__last_update:0
+#: field:report.invoice.refund,__last_update:0
+#: field:report.month.turnover,__last_update:0
+#: field:report.salesman.categ.turnover.null,__last_update:0
+#: field:report.salesman.turnover,__last_update:0
+#: field:report.salesman.user.categ.turnover.null,__last_update:0
+#: field:turnover.customer.analysis,__last_update:0
+#: field:turnover.month,__last_update:0
+#: field:turnover.salesman,__last_update:0
+#: field:turnover.salesman.user,__last_update:0
+#: field:turnover.turnover,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin.wizard,write_uid:0
+#: field:product.variation.wizard,write_uid:0
+#: field:turnover.customer.analysis,write_uid:0
+#: field:turnover.month,write_uid:0
+#: field:turnover.salesman,write_uid:0
+#: field:turnover.salesman.user,write_uid:0
+#: field:turnover.turnover,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin.wizard,write_date:0
+#: field:product.variation.wizard,write_date:0
+#: field:turnover.customer.analysis,write_date:0
+#: field:turnover.month,write_date:0
+#: field:turnover.salesman,write_date:0
+#: field:turnover.salesman.user,write_date:0
+#: field:turnover.turnover,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,last_price_purchase:0
+msgid "Last price purchase"
+msgstr "Dernier prix d'achat"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_line_invoice_margin
+msgid "Line Invoice Margin"
+msgstr "Marge des Vente"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Lining"
+msgstr "Doublure"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "MAILLE"
+msgstr "MAILLE"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,margin:0
+#: field:product.variation.price,variation:0
+msgid "Margin"
+msgstr "Marge"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_filter
+#: field:product.variation.price,month:0
+#: field:report.category.turnover,month:0
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_filter
+#: field:report.month.turnover,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: accounting_reporting
+#: selection:turnover.customer.analysis,exl_inc:0
+msgid "No (Include)"
+msgstr "Non (Inclure)"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: accounting_reporting
+#: model:res.groups,name:accounting_reporting.group_null_turnover
+msgid "Null Category Turnover"
+msgstr "Catégorie non vendu"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: accounting_reporting
+#: view:turnover.customer.analysis:accounting_reporting.turnover_customer_analysis_form_view
+msgid "Open Result"
+msgstr "Ouvrir Résultat"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin.wizard:accounting_reporting.line_invoice_margin_wizard_form_view
+msgid "Open Sale Margin"
+msgstr "Ouvrir Marge des ventes"
+
+#. module: accounting_reporting
+#: view:product.variation.wizard:accounting_reporting.product_variation_wizard_form_view
+msgid "Open Sale Variation"
+msgstr "Ouvrir Variation"
+
+#. module: accounting_reporting
+#: view:turnover.month:accounting_reporting.turnover_month_form_view
+msgid "Open Turnover By Month"
+msgstr "Ouvrir CA Par Mois"
+
+#. module: accounting_reporting
+#: view:turnover.salesman:accounting_reporting.turnover_salesman_form_view
+msgid "Open Turnover By Salesman"
+msgstr "Ouvrir CA Par Commercial"
+
+#. module: accounting_reporting
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+msgid "Open Turnover By Salesman By User"
+msgstr "Ouvrir CA par commercial"
+
+#. module: accounting_reporting
+#: view:turnover.turnover:accounting_reporting.turnover_turnover_form_view
+msgid "Open Turnover By category"
+msgstr "Ouvrir CA Par Catégorie"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "PIECE A MANCHE"
+msgstr "PIECE A MANCHE"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "PLATFORME"
+msgstr "PLATFORME"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_res_partner
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_filter
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,partner_id:0
+#: field:line.invoice.margin.wizard,partner_id:0
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_filter
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+#: field:product.variation.price,partner_id:0
+#: field:product.variation.wizard,partner_id:0
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_filter
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_tree
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_filter
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_tree
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_filter
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_tree
+#: field:report.salesman.categ.turnover.null,partner_id:0
+#: field:report.salesman.turnover,partner_id:0
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_filter
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_tree
+#: field:report.salesman.user.categ.turnover.null,partner_id:0
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: accounting_reporting
+#: field:line.invoice.refund,partner_id:0
+#: field:report.category.turnover,partner_id:0
+#: field:report.invoice.refund,partner_id:0
+#: field:report.month.turnover,partner_id:0
+msgid "Partner id"
+msgstr "Partner id"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Pieces"
+msgstr "Pièces"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Points"
+msgstr "Aiguilles"
+
+#. module: accounting_reporting
+#: view:turnover.turnover:accounting_reporting.turnover_turnover_form_view
+msgid "Print Turnover"
+msgstr "Imprimer chiffre d'affaire"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_filter
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,product_id:0
+#: field:line.invoice.refund,product_id:0
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_filter
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+#: field:product.variation.price,product_id:0
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_filter
+#: field:report.category.turnover,product_id:0
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_filter
+#: field:report.salesman.categ.turnover.null,product_id:0
+#: field:report.salesman.turnover,product_id:0
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_filter
+#: field:report.salesman.user.categ.turnover.null,product_id:0
+msgid "Product"
+msgstr "Produit"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,categ_id:0
+#: field:line.invoice.margin.wizard,categ_id:0
+#: field:product.variation.price,categ_id:0
+#: field:report.category.turnover,categ_id:0
+#: field:report.salesman.categ.turnover.null,categ_id:0
+#: field:report.salesman.categ.turnover.null,product_classe_id:0
+#: field:report.salesman.turnover,categ_id:0
+#: field:report.salesman.turnover,product_classe_id:0
+#: field:report.salesman.user.categ.turnover.null,categ_id:0
+#: field:report.salesman.user.categ.turnover.null,product_classe_id:0
+#: field:turnover.customer.analysis,categ_id:0
+msgid "Product Category"
+msgstr "Catégorie de produit"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,product_classe_id:0
+#: field:product.variation.price,product_classe_id:0
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_filter
+#: field:report.category.turnover,product_classe_id:0
+msgid "Product Classe"
+msgstr "Classe"
+
+#. module: accounting_reporting
+#: model:res.groups,name:accounting_reporting.group_product_variation_price
+msgid "Product Variation Price"
+msgstr "Variation des prix"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_product_variation_price
+msgid "Product variation price"
+msgstr "Product variation price"
+
+#. module: accounting_reporting
+#: view:turnover.salesman:accounting_reporting.turnover_salesman_form_view
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+msgid "Properties Salesman Turnover"
+msgstr "Ca par commerciel"
+
+#. module: accounting_reporting
+#: view:turnover.month:accounting_reporting.turnover_month_form_view
+#: view:turnover.turnover:accounting_reporting.turnover_turnover_form_view
+msgid "Properties Turnover"
+msgstr "Chiffre d'Affaire (EUR)"
+
+#. module: accounting_reporting
+#: view:turnover.customer.analysis:accounting_reporting.turnover_customer_analysis_form_view
+msgid "Properties categories"
+msgstr "Properties categories"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,list_price:0
+msgid "Public price"
+msgstr "Prix de liste"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Quilting"
+msgstr "Piquage"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_partner_categ_rel
+msgid "Relation Partner and Product Category"
+msgstr "Relation Partner and Product Category"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/wizard/accounting_reporting.py:360
+#: model:ir.actions.act_window,name:accounting_reporting.sale_product_variation_act_window
+#: model:ir.ui.menu,name:accounting_reporting.menu_action_sale_product_variation
+#: view:product.variation.wizard:accounting_reporting.product_variation_wizard_form_view
+#, python-format
+msgid "SALE VARIATION"
+msgstr "VARIATION des prix"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/wizard/accounting_reporting.py:317
+#: model:ir.actions.act_window,name:accounting_reporting.line_invoice_margin_act_window
+#: model:ir.model,name:accounting_reporting.model_line_invoice_margin_wizard
+#: model:ir.ui.menu,name:accounting_reporting.menu_action_line_invoice_margin
+#: view:line.invoice.margin.wizard:accounting_reporting.line_invoice_margin_wizard_form_view
+#: model:res.groups,name:accounting_reporting.group_sale_margin
+#, python-format
+msgid "Sale Margin"
+msgstr "Marge des ventes"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,sale_price:0
+msgid "Sale Price"
+msgstr "Prix de vente"
+
+#. module: accounting_reporting
+#: field:product.variation.price,sale_price_max:0
+msgid "Sale Price MAX"
+msgstr "Prix de vente MAX"
+
+#. module: accounting_reporting
+#: field:product.variation.price,sale_price_min:0
+msgid "Sale Price MIN"
+msgstr "Prix de vente MIN"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+msgid "Sale Price Max"
+msgstr "Prix de vente Max"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+msgid "Sale Price Min"
+msgstr "Prix de vente Min"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,sale_quantity:0
+msgid "Sale Quantity"
+msgstr "Quantité Vendue"
+
+#. module: accounting_reporting
+#: field:line.invoice.refund,sale_rate:0
+msgid "Sale Rate"
+msgstr "Court de vent"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,sale_total:0
+msgid "Sale Total"
+msgstr "Total des Ventes"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_product_variation_wizard
+msgid "Sale Variation"
+msgstr "Variation des prix"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,salesman_id:0
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_filter
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_tree
+#: field:report.salesman.categ.turnover.null,salesman_id:0
+#: field:report.salesman.turnover,salesman_id:0
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_filter
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_tree
+#: field:report.salesman.user.categ.turnover.null,salesman_id:0
+#: field:turnover.salesman,salesman:0
+msgid "Salesman"
+msgstr "Commercial"
+
+#. module: accounting_reporting
+#: model:res.groups,name:accounting_reporting.group_salesman_turnover
+msgid "Salesman Turnover"
+msgstr "CA Commercial"
+
+#. module: accounting_reporting
+#: model:res.groups,name:accounting_reporting.group_salesman_turnover_user
+msgid "Salesman Turnover Per User"
+msgstr "Indicateurs Commerciaux"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_filter
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_filter
+msgid "Search Sale Margin"
+msgstr "Search Marge des ventes"
+
+#. module: accounting_reporting
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_filter
+msgid "Search Salesman Turnover"
+msgstr "Chercher"
+
+#. module: accounting_reporting
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_filter
+msgid "Search Salesman User Turnover"
+msgstr "Chercher"
+
+#. module: accounting_reporting
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_filter
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_filter
+msgid "Search Turnover"
+msgstr "Rechercher CA"
+
+#. module: accounting_reporting
+#: selection:product.variation.price,month:0
+#: selection:report.category.turnover,month:0
+#: selection:report.month.turnover,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Service"
+msgstr "Service"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/report/salesmanTurnoverXLS.py:99
+#, python-format
+msgid "Solde client"
+msgstr "Solde client"
+
+#. module: accounting_reporting
+#: field:line.invoice.margin,standard_price:0
+msgid "Standard price"
+msgstr "Prix de revient (pondéré)"
+
+#. module: accounting_reporting
+#: field:line.invoice.refund,state:0
+#: field:report.category.turnover,state_id:0
+#: field:report.invoice.refund,state:0
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_filter
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_tree
+msgid "State"
+msgstr "État"
+
+#. module: accounting_reporting
+#: field:report.month.turnover,state_id:0
+msgid "State id"
+msgstr "Région"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+#: field:line.invoice.margin,supplier:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Supply"
+msgstr "Fourniture"
+
+#. module: accounting_reporting
+#: model:ir.ui.menu,name:accounting_reporting.menu_action_turnover_salesman_user
+msgid "TURNOVER BY SALESMAN "
+msgstr "Indicateurs Commerciaux"
+
+#. module: accounting_reporting
+#: field:turnover.customer.analysis,category_id:0
+msgid "Tags"
+msgstr "Tags"
+
+#. module: accounting_reporting
+#: view:turnover.customer.analysis:accounting_reporting.turnover_customer_analysis_form_view
+msgid "Tags..."
+msgstr "Tags..."
+
+#. module: accounting_reporting
+#: field:line.invoice.margin.wizard,to_date:0
+#: field:turnover.customer.analysis,to_date:0
+#: field:turnover.month,to_date:0
+#: field:turnover.salesman,to_date:0
+#: field:turnover.salesman.user,to_date:0
+#: field:turnover.turnover,to_date:0
+msgid "To"
+msgstr "jusqu'à"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/report/salesmanTurnoverXLS.py:97
+#, python-format
+msgid "Total CA"
+msgstr "Total CA"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+msgid "Tree Sale Margin"
+msgstr "Marge des ventes"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+msgid "Tree Sale Variation"
+msgstr "Variation des prix"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_turnover_turnover
+#: field:line.invoice.refund,subtotal:0
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_tree
+#: field:report.category.turnover,turnover:0
+#: view:report.month.turnover:accounting_reporting.view_report_month_turnover_tree
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_tree
+#: field:report.salesman.categ.turnover.null,turnover:0
+#: field:report.salesman.turnover,turnover:0
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_tree
+#: field:report.salesman.user.categ.turnover.null,turnover:0
+msgid "Turnover"
+msgstr "Chiffre d'affaire (EUR)"
+
+#. module: accounting_reporting
+#: view:report.category.turnover:accounting_reporting.view_report_category_turnover_graph
+msgid "Turnover Analysis"
+msgstr "Analyse CA"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/wizard/accounting_reporting.py:83
+#: model:ir.actions.act_window,name:accounting_reporting.turnover_month_act_window
+#: model:ir.model,name:accounting_reporting.model_turnover_month
+#, python-format
+msgid "Turnover By Month"
+msgstr "CA PAR MOIS"
+
+#. module: accounting_reporting
+#: model:ir.actions.act_window,name:accounting_reporting.turnover_salesman_act_window
+#: model:ir.ui.menu,name:accounting_reporting.menu_action_turnover_salesman
+msgid "Turnover By Salesman"
+msgstr "CA PAR COMMERCIAL"
+
+#. module: accounting_reporting
+#: model:ir.actions.act_window,name:accounting_reporting.turnover_salesman_user_act_window
+msgid "Turnover By Salesman By User"
+msgstr "Indicateurs Commerciaux"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_turnover_customer_analysis
+#: view:res.partner:accounting_reporting.view_turnover_customer_analysis_form_inherit
+#: view:res.partner:accounting_reporting.view_turnover_customer_analysis_tree
+msgid "Turnover Customer Analysis"
+msgstr "CA des Clients"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/wizard/accounting_reporting.py:118
+#: model:ir.model,name:accounting_reporting.model_turnover_salesman
+#: view:report.salesman.categ.turnover.null:accounting_reporting.view_report_salesman_turnover_tree
+#, python-format
+msgid "Turnover Salesman"
+msgstr "CA par Commercial"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_report_salesman_turnover
+msgid "Turnover Salesman Statistics"
+msgstr "Statistique CA par commercial"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/wizard/accounting_reporting.py:172
+#: view:report.salesman.user.categ.turnover.null:accounting_reporting.view_report_salesman_user_turnover_tree
+#, python-format
+msgid "Turnover Salesman User"
+msgstr "Indicateurs Commerciaux"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_turnover_salesman_user
+msgid "Turnover Salesman user"
+msgstr "Indicateurs Commerciaux"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_line_invoice_refund
+#: model:ir.model,name:accounting_reporting.model_report_category_turnover
+#: model:ir.model,name:accounting_reporting.model_report_invoice_refund
+#: model:ir.model,name:accounting_reporting.model_report_month_turnover
+msgid "Turnover Statistics"
+msgstr "Statistiques CA"
+
+#. module: accounting_reporting
+#: code:addons/accounting_reporting/wizard/accounting_reporting.py:44
+#: model:ir.actions.act_window,name:accounting_reporting.turnover_turnover_act_window
+#: model:ir.ui.menu,name:accounting_reporting.menu_action_turnover_turnover
+#, python-format
+msgid "Turnover by category"
+msgstr "CA PAR CATEGORIE"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "Turnover by category of the month"
+msgstr "Chiffre d'affaire par categories du mois de"
+
+#. module: accounting_reporting
+#: model:ir.ui.menu,name:accounting_reporting.menu_action_turnover_month
+msgid "Turnover by month"
+msgstr "CA PAR MOIS"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_report_salesman_categ_turnover_null
+msgid "Turnover null Salesman Statistics"
+msgstr "Turnover null Salesman Statistics"
+
+#. module: accounting_reporting
+#: model:ir.model,name:accounting_reporting.model_report_salesman_user_categ_turnover_null
+msgid "Turnover null Salesman per User Statistics"
+msgstr "Turnover null Salesman per User Statistics"
+
+#. module: accounting_reporting
+#: field:line.invoice.refund,type:0
+#: field:report.invoice.refund,type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: accounting_reporting
+#: selection:res.partner,activity_segment:0
+msgid "VETTEMENT TRAVAIL"
+msgstr "VETTEMENT TRAVAIL"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_filter
+#: field:product.variation.price,year:0
+#: field:report.category.turnover,year:0
+#: field:report.month.turnover,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: accounting_reporting
+#: selection:turnover.customer.analysis,exl_inc:0
+msgid "Yes (Exclude)"
+msgstr "Oui (Exclure)"
+
+#. module: accounting_reporting
+#: field:report.invoice.refund,amount_total:0
+msgid "amount_total"
+msgstr "Montant Total"
+
+#. module: accounting_reporting
+#: model:ir.actions.report.xml,name:accounting_reporting.action_report_turnover_special_category
+msgid "category"
+msgstr "category"
+
+#. module: accounting_reporting
+#: field:report.invoice.refund,cc_amount_total:0
+msgid "cc_amount_total"
+msgstr "Montant en dev. soci."
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+msgid "cost_price_purchase"
+msgstr "Dernier cout d'achat"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+msgid "cost_total"
+msgstr "Total des achats"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "in dinars :"
+msgstr "en dinars :"
+
+#. module: accounting_reporting
+#: view:website:accounting_reporting.report_turnoverspecial_category
+msgid "in euro :"
+msgstr "en euro :"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+msgid "last_price_purchase"
+msgstr "Dernier prix d'achat"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+msgid "month"
+msgstr "mois"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin.wizard:accounting_reporting.line_invoice_margin_wizard_form_view
+#: view:product.variation.wizard:accounting_reporting.product_variation_wizard_form_view
+#: view:turnover.customer.analysis:accounting_reporting.turnover_customer_analysis_form_view
+#: view:turnover.month:accounting_reporting.turnover_month_form_view
+#: view:turnover.salesman:accounting_reporting.turnover_salesman_form_view
+#: view:turnover.salesman.user:accounting_reporting.turnover_salesman_user_form_view
+#: view:turnover.turnover:accounting_reporting.turnover_turnover_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: accounting_reporting
+#: view:line.invoice.margin:accounting_reporting.view_line_invoice_margin_tree
+msgid "sale_total"
+msgstr "Total des ventes"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+msgid "variation"
+msgstr "variation"
+
+#. module: accounting_reporting
+#: view:product.variation.price:accounting_reporting.view_sale_product_variation_tree
+msgid "year"
+msgstr "année"
+

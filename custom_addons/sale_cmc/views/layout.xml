@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report.-->
+<openerp>
+<data>
+  
+<!--layout HEADEAR and fOOTER for CASA CASA MOBILI -->
+<template id="layout_devismail">
+<t t-name="sale_cmc.layout_devismail"> <!-- Multicompany --> 
+  <t t-if="o and 'company_id' in o"> 
+    <t t-set="company" t-value="o.company_id"/> 
+  </t> 
+  
+  <t t-if="not o or not 'company_id' in o"> 
+    <t t-set="company" t-value="res_company"/> 
+  </t> 
+    <t t-call="sale_cmc.layout_header_devismail"/> 
+    <t t-raw="0"/> 
+  <t t-call="sale_cmc.layout_footer_devismail"/> 
+</t>
+</template>
+
+
+<!--layout HEADEAR -->
+<template id="layout_header_devismail">
+<t t-name="sale_cmc.layout_header_devismail"> <!-- Multicompany --> 
+   <div class="header"> 
+
+        <center><img t-if="company.logo" t-att-src="'data:image/png;base64,%s' % company.logo" style="max-height:120px;"/></center>
+        <center><span t-field="company.name"/></center>
+    
+   </div>
+</t>
+</template>
+
+
+<!--layout FOOTER -->
+<template id="layout_footer_devismail">
+<t t-name="sale_cmc.layout_footer_devismail"> <!-- Multicompany --> 
+    <div class="footer">
+      <center><table>
+	    <tr><td style="border:0px;" align="center"><span t-field="company.street"/> - <span t-field="company.zip"/> <span t-field="company.street2"/> - <span t-field="company.country_id"/></td></tr>
+	    <tr><td style="border:0px;" align="center">TVA Code: <span t-field="company.vat"/> - RC: <span t-field="company.company_registry"/> - Customs Code: <span t-field="company.sale_note"/></td></tr>
+	    <tr><td style="border:0px;" align="center">Phone: +216 <span t-field="company.phone"/> - Fax: +216 <span t-field="company.fax"/> - <b>E-mail: <span t-field="company.email"/></b></td></tr>
+	  </table></center>
+    </div>      
+</t>
+</template>
+
+</data>
+</openerp>

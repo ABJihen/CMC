@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <template id="style">
+                    body, table, td, span, div {
+                        font-family: Dejavu Sans;
+                        font-size:15px;
+                    }
+
+                    table {
+                    border-collapse:collapse;
+                    width:100%;
+
+                    }
+
+                    th, td {
+                    border:1px solid black;
+                    padding: 5px;
+                    }
+
+                    hr {
+                      border:1px solid black;
+                      width:50%;
+                      margin-left:0;
+                      text-align:left;
+                    }
+
+                       td {
+                                        word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                        overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                        vertical-align:top;
+
+                                    }
+        </template>
+
+        <template id="report_customerpaymentallocations">
+            <t t-call="report.html_container">
+                <div class="header">
+                    <table width= "100%" style="border:0;">
+                        <tr>
+                            <td width="35%" style="text-align:center;font-size:100%;border:0px;">
+                                <img t-if="company.logo" t-att-src="'data:image/png;base64,%s' % company.logo" style="max-height:100px;"/><br/>
+                            </td>
+
+                            <td  width="45%" style="border:0px;"> </td>
+                            <td style="text-align:left;vertical-align:bottom;border:0px; width=20%">
+                                On:<span t-esc="time.strftime('%d/%m/%Y', time.localtime())"/>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="page">
+                    <style type="text/css">
+                        <t t-call="customer_portfolio_cmc.style"/>
+                    </style>
+
+                    <p><center><h3>Customer payments allocations</h3></center></p>
+                    <br/>
+                    <table width="100%" style="border:1">
+                        <tr>
+                            <th>Date</th>
+                            <th>Customer</th>
+                            <th>Reference</th>
+                            <th>Method payment</th>
+                            <th>Payment amount</th>
+                            <th>Invoice</th>
+                            <th>Titre</th>
+                            <th>Amount</th>
+                            <th>Amount in invoice currency</th>
+                        </tr>
+
+                        <t t-foreach="docs" t-as="o">
+                            <t t-set="i" t-value="1" />
+                            <t t-set="lines" t-value="o.line_cr_ids.filtered(lambda l:l.amount > 0)" />
+                            <t t-foreach="lines" t-as="line">
+                                <tr>
+                                    <t t-if="i == 1">
+                                        <td t-att-rowspan="len(lines)"><span t-field="o.date"/></td>
+                                        <td t-att-rowspan="len(lines)"><span t-field="o.partner_id.name"/></td>
+                                        <td t-att-rowspan="len(lines)"><span t-field="o.reference"/></td>
+                                        <td t-att-rowspan="len(lines)"><span t-field="o.journal_id.name"/></td>
+                                        <td t-att-rowspan="len(lines)"><span t-field="o.amount"/></td>
+                                    </t>
+                                    <td><span t-field="line.move_line_id.move_id"/></td>
+                                    <td><span t-field="line.transit_titre_id"/></td>
+                                    <td><span t-field="line.amount"/></td>
+                                    <td><span t-field="line.amount_invoice_rate"/></td>
+                                </tr>
+                                <t t-set="i" t-value="i + 1"/>
+                            </t>
+                        </t>
+                    </table>
+                </div>
+            </t>
+        </template>
+    </data>
+</openerp>

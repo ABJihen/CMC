@@ -1,0 +1,56 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* stock_return_authorize
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-03 10:03+0000\n"
+"PO-Revision-Date: 2025-12-03 10:03+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_return_authorize
+#: field:stock.picking,auth_return:0
+msgid "Authorize the return ?"
+msgstr "Autoriser le retour ?"
+
+#. module: stock_return_authorize
+#: view:stock.picking:stock_return_authorize.view_stock_picking
+msgid "Autoriser Retour"
+msgstr "Autoriser Retour"
+
+#. module: stock_return_authorize
+#: model:res.groups,name:stock_return_authorize.group_authorize_return
+msgid "Autoriser Return"
+msgstr "Autoriser Retour"
+
+#. module: stock_return_authorize
+#: code:addons/stock_return_authorize/model/stock_picking.py:49
+#, python-format
+msgid "Can not confirm a return picking !\n"
+"Please contact your director !"
+msgstr "Impossible d'effectuer le transfert du retour !\n"
+"Veuillez contacter le responsable !"
+
+#. module: stock_return_authorize
+#: model:ir.model,name:stock_return_authorize.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: stock_return_authorize
+#: code:addons/stock_return_authorize/model/stock_picking.py:49
+#, python-format
+msgid "Return blocked!"
+msgstr "Retour Bloqué!"
+
+#. module: stock_return_authorize
+#: view:stock.picking:stock_return_authorize.view_stock_picking
+msgid "Reverse Transfer"
+msgstr "Annuler le transfert"
+

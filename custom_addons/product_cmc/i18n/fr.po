@@ -1,0 +1,460 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* product_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171001\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-03-25 09:26+0000\n"
+"PO-Revision-Date: 2019-03-25 09:26+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:427
+#, python-format
+msgid " : Pas de connexion"
+msgstr " : Pas de connexion"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:403
+#: code:addons/product_cmc/product_cmc.py:422
+#, python-format
+msgid " : the product "
+msgstr " : le produit "
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:424
+#, python-format
+msgid " Verify the product unit and the product category"
+msgstr " Vérifier l'unité de produit et la catégorie de produit"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:422
+#, python-format
+msgid " has been created in the server \n"
+""
+msgstr " a été créé sur le serveur  \n"
+""
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:403
+#, python-format
+msgid " has been updated in the server \n"
+""
+msgstr " a été mis à jour sur le serveur  \n"
+""
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:69
+#: code:addons/product_cmc/product_cmc.py:71
+#: code:addons/product_cmc/product_cmc.py:294
+#, python-format
+msgid "%s (COPY)"
+msgstr "%s (COPIE)"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:293
+#, python-format
+msgid "%s (copy)"
+msgstr "%s (COPIE)"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:439
+#, python-format
+msgid "%s ."
+msgstr "%s ."
+
+#. module: product_cmc
+#: view:product.product:product_cmc.view_product_form2
+msgid "- update"
+msgstr "- mettre à jour"
+
+#. module: product_cmc
+#: view:product.template:product_cmc.view_product_template_form
+msgid "Accounting"
+msgstr "Comptabilité"
+
+#. module: product_cmc
+#: code:addons/product_cmc/stock_change_purchase_cost_price.py:74
+#, python-format
+msgid "Active ID is not set in Context."
+msgstr "L'identifiant Actif n'est pas défini dans le contexte."
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:438
+#, python-format
+msgid "Alert!"
+msgstr "Alerte!"
+
+#. module: product_cmc
+#: view:product.template:product_cmc.view_product_only_form1
+msgid "Are you sure you want to synchronize this Product ?"
+msgstr "Êtes-vous sûr de vouloir synchroniser ce produit ?"
+
+#. module: product_cmc
+#: field:product.product,baracode_cmc:0
+#: view:product.template:product_cmc.view_product_template_form
+#: field:product.template,baracode_cmc:0
+msgid "CMC Barcode"
+msgstr "Code à bare"
+
+#. module: product_cmc
+#: help:product.product,baracode_cmc:0
+#: help:product.template,baracode_cmc:0
+msgid "CMC International Article Number used for product identification."
+msgstr "Numéro d'article international CMC utilisé pour l'identification du produit."
+
+#. module: product_cmc
+#: model:ir.actions.report.xml,name:product_cmc.report_code_barre
+msgid "CMC barcode "
+msgstr "Code à barre"
+
+#. module: product_cmc
+#: view:stock.change.purchase.cost.price:product_cmc.view_change_purchase_cost_price
+msgid "Cancel"
+msgstr "Anuller"
+
+#. module: product_cmc
+#: model:ir.actions.act_window,name:product_cmc.action_view_change_purchase_cost_price
+#: model:ir.model,name:product_cmc.model_stock_change_purchase_cost_price
+#: view:stock.change.purchase.cost.price:product_cmc.view_change_purchase_cost_price
+msgid "Change Purchase Cost Price"
+msgstr "Changer Prix de revient Pondéré"
+
+#. module: product_cmc
+#: field:product.product,classe:0
+#: field:product.template,classe:0
+msgid "Class"
+msgstr "Classe"
+
+#. module: product_cmc
+#: field:product.category,classe:0
+msgid "Classe"
+msgstr "Classe"
+
+#. module: product_cmc
+#: field:product.category,code_ngp:0
+#: view:product.template:product_cmc.view_product_template_form
+#: field:product.template,code_ngp:0
+msgid "Code NGP"
+msgstr "Code NGP"
+
+#. module: product_cmc
+#: model:res.groups,name:product_cmc.group_standard_price
+msgid "Consulter prix de revient"
+msgstr "Consulter prix de revient"
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: product_cmc
+#: help:product.category,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: product_cmc
+#: field:product.category,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: product_cmc
+#: field:product.product,forecasted_qty:0
+#: field:product.template,forecasted_qty:0
+msgid "Forcasted Quantity"
+msgstr "Quantité Disponible"
+
+#. module: product_cmc
+#: view:product.product:product_cmc.product_search_iherit_form_view
+msgid "Group by..."
+msgstr "Regrouper par..."
+
+#. module: product_cmc
+#: help:product.category,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: product_cmc
+#: help:product.category,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: product_cmc
+#: help:stock.change.purchase.cost.price,new_purchase_cost_price:0
+msgid "If cost price is increased, stock variation account will be debited and stock output account will be credited with the value = (difference of amount * quantity available).\n"
+"If cost price is decreased, stock variation account will be creadited and stock input account will be debited."
+msgstr "If cost price is increased, stock variation account will be debited and stock output account will be credited with the value = (difference of amount * quantity available).\n"
+"If cost price is decreased, stock variation account will be creadited and stock input account will be debited."
+
+#. module: product_cmc
+#: field:product.product,incoming_order_qty:0
+#: field:product.template,incoming_order_qty:0
+msgid "Incoming/Order"
+msgstr "Qté Entrante/BC"
+
+#. module: product_cmc
+#: view:product.product:product_cmc.view_product_form2
+#: view:product.template:product_cmc.view_product_only_form1
+msgid "Internal number"
+msgstr "Référence interne"
+
+#. module: product_cmc
+#: model:res.groups,name:product_cmc.group_inventory_per_product
+msgid "Inventaire par article"
+msgstr "Inventaire par article"
+
+#. module: product_cmc
+#: field:product.category,message_is_follower:0
+msgid "Is a Follower"
+msgstr "est un abonné"
+
+#. module: product_cmc
+#: field:product.product,last_inventory_date:0
+msgid "Last Inventory Date"
+msgstr "Dernière date d'inventaire"
+
+#. module: product_cmc
+#: field:product.category,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: product_cmc
+#: field:product.product,last_purchase_price:0
+#: field:product.template,last_purchase_price:0
+msgid "Last purchase price"
+msgstr "Dernier Coût d'achat pondéré"
+
+#. module: product_cmc
+#: field:product.category,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: product_cmc
+#: help:product.category,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages et historique des comunication"
+
+#. module: product_cmc
+#: model:res.groups,name:product_cmc.group_edit_standard_price
+msgid "Modifier prix de revient"
+msgstr "Modifier prix de revient"
+
+#. module: product_cmc
+#: field:product.category,poids:0
+msgid "Poids par colis (KG)"
+msgstr "Poids par colis (KG)"
+
+#. module: product_cmc
+#: field:stock.change.purchase.cost.price,new_purchase_cost_price:0
+msgid "Price"
+msgstr "Coût d'achat pondéré"
+
+#. module: product_cmc
+#: model:ir.model,name:product_cmc.model_product_product
+msgid "Product"
+msgstr "Article"
+
+#. module: product_cmc
+#: model:ir.model,name:product_cmc.model_product_category
+msgid "Product Category"
+msgstr "Catégorie d'articles"
+
+#. module: product_cmc
+#: view:product.product:product_cmc.view_product_form2
+#: view:product.template:product_cmc.view_product_only_form1
+msgid "Product Name"
+msgstr "Nom de l'article"
+
+#. module: product_cmc
+#: model:ir.model,name:product_cmc.model_product_template
+msgid "Product Template"
+msgstr "Modèle d'article"
+
+#. module: product_cmc
+#: view:product.product:product_cmc.view_product_form2
+#: field:product.product,purchase_cost_price:0
+#: view:product.template:product_cmc.view_product_only_form1
+#: field:product.template,purchase_cost_price:0
+#: view:stock.change.purchase.cost.price:product_cmc.view_change_purchase_cost_price
+msgid "Purchase Cost Price"
+msgstr "Coût de revient (pondéré)"
+
+#. module: product_cmc
+#: view:product.product:product_cmc.product_search_iherit_form_view
+msgid "Rack"
+msgstr "Rayon"
+
+#. module: product_cmc
+#: field:product.product,stock_min:0
+#: field:product.template,stock_min:0
+msgid "Stock Min"
+msgstr "Stock Min"
+
+#. module: product_cmc
+#: field:product.product,stock_security:0
+#: field:product.template,stock_security:0
+msgid "Stock Security"
+msgstr "Stock Sécurité"
+
+#. module: product_cmc
+#: view:product.template:product_cmc.view_template_property_form_new
+msgid "Stock and Expected Variations"
+msgstr "Stock et variations prévues"
+
+#. module: product_cmc
+#: field:product.category,message_summary:0
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: product_cmc
+#: view:product.template:product_cmc.view_product_only_form1
+msgid "Synchronize Product"
+msgstr "Synchroniser le produit"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:317
+#, python-format
+msgid "Target server not configured for SERVER %s."
+msgstr "Serveur cible non configuré pour le SERVEUR %s."
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:316
+#, python-format
+msgid "Target server not found!"
+msgstr "Serveur cible non trouvé!"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:277
+#, python-format
+msgid "The Reference must be upper !"
+msgstr "La référence doit être en majuscule !"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:279
+#, python-format
+msgid "The Reference must be without space !"
+msgstr "La référence doit être sans espace !"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:269
+#, python-format
+msgid "The baracode must be unique !"
+msgstr "Le code à barre doit être unique !"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:286
+#, python-format
+msgid "The name must be without space !"
+msgstr "Le nom doit être sans espace !"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:55
+#, python-format
+msgid "The reference of the product must be unique !"
+msgstr "La référence du produit doit être unique !"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:345
+#, python-format
+msgid "Unable to Connect to Database. 'Error: %s'"
+msgstr "Impossible de se connecter à la base de données. 'Error: %s'"
+
+#. module: product_cmc
+#: code:addons/product_cmc/product_cmc.py:431
+#, python-format
+msgid "Unable to create product. 'Error: %s'"
+msgstr "Impossible de créer le produit. 'Error: %s'"
+
+#. module: product_cmc
+#: field:product.category,colis:0
+msgid "Unite par colis"
+msgstr "Unite par colis"
+
+#. module: product_cmc
+#: field:product.category,message_unread:0
+msgid "Unread Messages"
+msgstr "Messages non lu"
+
+#. module: product_cmc
+#: field:product.category,website_message_ids:0
+msgid "Website Messages"
+msgstr "Messages site web"
+
+#. module: product_cmc
+#: help:product.category,website_message_ids:0
+msgid "Website communication history"
+msgstr "Communication site web"
+
+#. module: product_cmc
+#: view:stock.change.purchase.cost.price:product_cmc.view_change_purchase_cost_price
+msgid "_Apply"
+msgstr "_Appliquer"
+
+#. module: product_cmc
+#: model:res.groups,name:product_cmc.group_synchronize_product
+msgid "boutton synchroniser article"
+msgstr "boutton synchroniser article"
+
+#. module: product_cmc
+#: field:product.product,company_sale_currency_id:0
+#: field:product.template,company_sale_currency_id:0
+msgid "company Sale currency"
+msgstr "Devise de vente"
+
+#. module: product_cmc
+#: field:product.template,company_currency_id:0
+msgid "company currency"
+msgstr "Devise société"
+
+#. module: product_cmc
+#: view:stock.change.purchase.cost.price:product_cmc.view_change_purchase_cost_price
+msgid "or"
+msgstr "oû"
+
+#. module: product_cmc
+#: view:product.template:product_cmc.view_template_property_form_new
+msgid "⇒ Request Procurement"
+msgstr "⇒ Demander l'approvisionnement"
+
+#. module: product_cmc
+#: view:product.template:product_cmc.view_template_property_form_new
+msgid "⇒ Update"
+msgstr "⇒ Mettre à jour"
+

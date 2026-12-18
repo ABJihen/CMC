@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+	<data>	
+		
+		
+		<!--  REPORT -->	
+		<record id="view_message_order_tree" model="ir.ui.view">
+            <field name="name">message.order.tree</field>
+            <field name="model">message.order</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Mails SO"  fonts="bold:state=='received'" colors="grey:state=='cancel';blue:state=='received';">
+		            <field name="date" />
+                    <field name="name" />
+                    <field name="subject"/>
+                    <!--field name="description"/-->
+                    <field name="email_from"/> 
+                    <field name="email_cc"/>                                     
+                    <field name="partner_id" string="Partner"/>
+                    <field name="user_id"/>
+                    <field name="office_id"/>                  
+                    <field name="state"/>
+		            
+                </tree>
+            </field>
+        </record>
+
+     <!--record id="view_message_order_filter" model="ir.ui.view">
+            <field name="name">message.order.select</field>
+            <field name="model">message.order</field>
+            <field name="arch" type="xml">
+                <search string="Search Report Office Order">
+                    <group expand="0" string="Extended Filters...">
+                    <field name="hour"/>
+                    <field name="partner_id"/>
+                   </group> 
+	           <group expand="0" string="Group By..."> 
+                    <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                    <filter name="group_year" string="Year" icon="terp-accessories-archiver" context="{'group_by':'year'}"/>
+                    <filter name="group_month" string="Month" icon="terp-accessories-archiver" context="{'group_by':'month'}"/>                    
+                    <filter name="group_day" string="Day" icon="terp-accessories-archiver" context="{'group_by':'day'}"/>	
+                    <filter name="group_hour" string="Hour" icon="terp-accessories-archiver" context="{'group_by':'hour'}"/>		      
+                   </group>
+	        </search>
+            </field>
+        </record--> 
+        
+        <record id="view_message_order_form" model="ir.ui.view">
+            <field name="name">message.order.form</field>
+            <field name="model">message.order</field>
+            <field name="arch" type="xml">
+                <form delete="false">
+                	<header>
+	                      <!--<button name="engagment_print" string="Print" type="object" class="oe_highlight" groups="base.group_user"/>>
+	                      <button name="action_done" string="Validate" type="object" class="oe_highlight" attrs="{'invisible':[('state', 'in', ['done','cancel'])]}"/-->
+	                      <button name="action_done" string="SAISIE BC" type="object" class="oe_highlight" attrs="{'invisible':[('state', 'in', ['confirmed','cancel'])]}"/>
+	                      <button name="action_cancel" string="Cancel" type="object" class="oe_highlight" attrs="{'invisible':[('state', 'in', ['confirmed','cancel'])]}"/>
+	                      <field name="state" widget="statusbar" clickabe="True" statusbar_visible="received,confirmed,cancel"/>
+	                </header>
+					<sheet>
+						<h1>
+							<field name="name" class="oe_inline" readonly="1" />
+						</h1>
+						<group>
+							<field name="date" readonly="1"/>
+							<field name="email_from" readonly="1"/> 
+		                    <field name="email_cc" readonly="1"/>                                     
+		                    <field name="partner_id" string="Partner" readonly="1"/>
+							<field name="subject" readonly="1"/>
+							<field name="description" readonly="1"/>
+							<field name="office_id" readonly="1"/>
+							
+
+
+							<!-- <field name="employee_id" invisible="0" /> <field name="prod_barcode" 
+								/> <field name="employee_barcode" invisible="0" /> <field name="weight" widget="char" 
+								/> -->
+						</group>
+					</sheet>
+					<div class="oe_chatter">
+						<field name="message_follower_ids" widget="mail_followers" />
+						<field name="message_ids" widget="mail_thread" />
+					</div>
+				</form>
+            </field>
+        </record>
+
+       <record id="message_order_action"
+			model="ir.actions.act_window">
+			<field name="name">Mails SO</field>
+			<field name="type">ir.actions.act_window</field>
+			<field name="res_model">message.order</field>
+			<field name="view_type">form</field>
+			<field name="view_id" ref="view_message_order_tree" />
+			<field name="view_mode">tree,form</field>
+		</record>
+		
+       <menuitem id="menu_message_order"  
+	       name="Mails SO" 
+	       parent="sale_cmc.menu_office_order" 
+	       action="message_order_action" 
+	       sequence="50" 
+	       groups="base.group_sale_manager"/> 
+	       
+	       
+	     <record model="ir.rule" id="no_edit_in_done_state">
+           <field name="name">No Edit in done state</field>
+            <field name="model_id" ref="model_message_order"/>
+           <!--field name="groups" eval="[(4, ref('base.group_user'))]"/-->
+           <field eval="0" name="perm_unlink"/>
+           <field eval="0" name="perm_write"/>
+           <field eval="1" name="perm_read"/>
+           <field eval="0" name="perm_create"/>
+           <field name="domain_force">[('state', '=', 'confirmed'])]</field>
+
+   </record>
+
+    
+	</data>
+</openerp>  

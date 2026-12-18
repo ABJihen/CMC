@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data> 
+<template id="style_id">  
+  			table, td, span{
+			    font-family: Dejavu Sans;
+			    font-size:14px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+		        th {
+			bgcolor: 00FF00;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_cautionreturned">
+  <t t-call="report.html_container">
+   <t t-call="report.external_layout"> 
+     <div class="page">
+	    <style type="text/css">
+	      <t t-call="caution_deposit.style_id"/>
+	    </style>         
+             <br /> 
+	     <p><center><b><font color="#000080"> Recap Cautions Returned on <span t-esc="get_year()"/></font></b></center></p>
+                   <br /> <br />
+		<table border="1">
+		   <t t-set="columns_count" t-value="get_count_bank()+1"/>
+	          <thead>
+                        <tr>
+			    <th rowspan="2" align="center" style="background-color:#7FFFD4;">Nature caution</th>
+                            <th rowspan="2" align="center" style="background-color:#7FFFD4;">Year N-1</th>
+                            <th rowspan="2" align="center" style="background-color:#7FFFD4;">Accumulated N</th>
+			    <th t-att-colspan="columns_count" align="center" style="background-color:#7FFFD4;">Month outstanding M</th>
+                            <th rowspan="2" align="center" style="background-color:#7FFFD4;">Accumulated deposits returned to the month M</th>
+			</tr>
+			 <tr> 
+			  
+			    <span t-foreach="get_bank()" t-as="bank"> 
+				<th align="center" style="background-color:#7FFFD4;"><span t-esc="bank[0]"/></th>
+			    </span>
+                                 <th align="center" style="background-color:#7FFFD4;">POOL</th>
+			  </tr>
+
+		  </thead>
+		  <tbody>		       		         			 
+		         
+		      <span t-foreach="get_caution_type()" t-as="t">
+		       		         			 
+		          <tr>                         
+                             <td> <span t-esc="t[0]"/> </td>
+			     
+                             <t t-set="var" t-value="False"/> 			     
+			     <td>
+			      <span t-if="get_caution_year()"> 
+			       <span t-foreach="get_caution_year()" t-as="a">
+				<span t-if="t[0]==a[0]">
+				    <span t-esc="a[1]"/>
+				    <t t-set="var" t-value="True"/>
+				</span>
+			      </span>
+			      </span>
+			      <span t-if="var==False">
+				  0.0
+			      </span>
+			      </td>
+			      
+			      <t t-set="var" t-value="False"/>   			
+			      <td>
+				<span t-if="get_caution_current_year()">
+			        <span t-foreach="get_caution_current_year()" t-as="b"> 
+				  <span t-if="t[0]==b[0]">
+				    <span t-esc="b[1]"/>
+				    <t t-set="var" t-value="True"/>
+				  </span>
+			       </span>
+			      </span>
+			      <span t-if="var==False">
+				  0.0
+			      </span>
+			      </td>
+			     
+			      			  
+			     <span t-foreach="get_bank()" t-as="bank">
+			      <t t-set="var" t-value="False"/>
+			     <td>
+			       <span t-if="get_caution_bank()">
+			         <span t-foreach="get_caution_bank()" t-as="caution_bank">
+				   <span t-if="bank[0]==caution_bank[2] and t[0]==caution_bank[0]">
+				     <span t-esc="caution_bank[1]"/>
+				     <t t-set="var" t-value="True"/>
+				   </span>
+			          </span>
+			        </span>
+			       <span t-if="var==False">
+				  0.0
+			      </span>
+		             </td>
+			     </span>			    
+			  
+			   <t t-set="var" t-value="False"/>     
+			    <td>
+			    <span t-if="get_caution_pool()"> 
+			      <span t-foreach="get_caution_pool()" t-as="p">
+				<span t-if="t[0]==p[0]">
+				  <span t-esc="p[1]"/>
+				  <t t-set="var" t-value="True"/>
+				</span>
+			      </span>
+			   </span>
+			   <span t-if="var==False">
+				  0.0
+			   </span>
+			  </td>
+			  
+			 <t t-set="var" t-value="False"/> 
+			 <td>
+			    <span t-if="get_caution_pool()"> 
+			      <span t-foreach="get_caution_pool()" t-as="p">
+				<span t-if="t[0]==p[0]">
+				   <span t-esc="p[1]"/>
+				   <t t-set="var" t-value="True"/>
+				</span>
+			      </span>
+			   </span>
+			   <span t-if="var==False">
+				  0.0
+			   </span>
+			  </td>
+			 			  
+		       </tr>
+		      </span>
+		     
+		     <tr>
+		       <td style="background-color:#FFFF00;" align="center"><b>Total cautions</b></td>
+		       <td style="background-color:#FFFF00;"><span t-esc="get_caution_total_year()"/></td>
+		       <td style="background-color:#FFFF00;"><span t-esc="get_caution_total_current_year()"/></td>
+		       <span t-foreach="get_bank()" t-as="bank">
+			 <td style="background-color:#FFFF00;">
+			     <span t-if="get_caution_total_bank()">
+			         <span t-foreach="get_caution_total_bank()" t-as="caution_total_bank">
+				   <span t-if="bank[0]==caution_total_bank[1]">
+				     <span t-esc="caution_total_bank[0]"/>
+				   </span>
+			          </span>
+			        </span>
+			  </td>
+			</span>
+		       <td style="background-color:#FFFF00;"><span t-esc="get_caution_total_pool()"/></td>
+		       <td style="background-color:#FFFF00;"><span t-esc="get_caution_total_pool()"/></td>
+		     </tr>
+                 </tbody>
+	  </table>
+      </div>
+     </t>
+   </t>
+</template>
+</data>
+</openerp>

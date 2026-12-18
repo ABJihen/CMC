@@ -1,0 +1,1634 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+      <menuitem id="menu_key_performance" name="Key Performance"
+         sequence="200" groups="group_key_performance_user_cmc"/>
+
+      <menuitem id="menu_axe_financier" name="Axe Financier"
+        parent="menu_key_performance" sequence="1" groups="group_key_performance_user_cmc"/> 
+	
+      <menuitem id="menu_axe_marche" name="Axe Marche"
+        parent="menu_key_performance" sequence="2" groups="group_key_performance_user_cmc"/>
+
+      <menuitem id="menu_axe_processus" name="Axe Processus"
+        parent="menu_key_performance" sequence="3" groups="group_key_performance_user_cmc"/>
+	
+      <menuitem id="menu_concurrences" name="Concurrences"
+        parent="menu_axe_marche" sequence="1" groups="group_key_performance_user_cmc"/>
+	
+      <menuitem id="menu_product_and_service" name="Products/Services"
+        parent="menu_axe_marche" sequence="2" groups="group_key_performance_user_cmc"/>
+	
+      <menuitem id="menu_commercial" name="Commercial"
+        parent="menu_axe_processus" sequence="1" groups="group_key_performance_user_cmc"/>
+	
+      <menuitem id="menu_supplier" name="Supplier"
+        parent="menu_axe_processus" sequence="3" groups="group_key_performance_user_cmc"/>
+	
+      <menuitem id="menu_logistique" name="Logistique"
+        parent="menu_axe_processus" sequence="5" groups="group_key_performance_user_cmc"/>
+	
+      <menuitem id="menu_purchases" name="Purchases"
+        parent="menu_axe_processus" sequence="4" groups="group_key_performance_user_cmc"/>
+	
+      <menuitem id="menu_relation_partner" name="Relations Partners"
+        parent="menu_axe_marche" sequence="3" groups="group_key_performance_user_cmc"/>
+ <!-- Evolution Turnover -->
+ 
+        <record id="view_report_evolution_turnover_graph" model="ir.ui.view">
+            <field name="name">report.month.turnover.graph</field>
+            <field name="model">report.evolution.turnover</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Report Evolution Turnover" type="line" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name='designation' type="col"/>
+                        <field name="cc_turnover" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	
+	<record id="report_evolution_turnover_action" model="ir.actions.act_window">
+            <field name="name">Evolution Turnover</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.evolution.turnover</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_evolution_turnover_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="report_evolution_turnover_action" id="menu_report_evolution_turnover"
+            parent="menu_axe_financier"
+            sequence="1" groups="group_evolution_turnover"/> 
+	    
+ <!-- Performance Financier -->
+ 
+         <record id="view_report_performance_financier_kanban" model="ir.ui.view">
+            <field name="name">report.performance.financier.kanban</field>
+            <field name="model">report.performance.financier</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Performance Financier <field name="year"/></strong></h4>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="ratio" widget="gauge" style="width:250px; height:150px;" options="{'max_value': 20}">Ratio</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+                                        <h6 class="text-center">Total encaissement/Total decaissement</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="report_performance_financier_filter" model="ir.ui.view">
+            <field name="name">report.performance.financier.select</field>
+            <field name="model">report.performance.financier</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="report_performance_financier_action" model="ir.actions.act_window">
+            <field name="name">Performance Financier</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.performance.financier</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_performance_financier_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="report_performance_financier_action" id="menu_report_performance_financier"
+            parent="menu_axe_financier"
+            sequence="2" groups="group_performance_financier"/> 
+	    
+ <!-- Performance Recouvrement -->
+ 
+         <record id="view_report_performance_recouvrement_kanban" model="ir.ui.view">
+            <field name="name">report.performance.recouvrement.kanban</field>
+            <field name="model">report.total.recouvrement</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+				    <h4 class="text-center"><strong>Performance Recouvrement/Mois</strong></h4>
+				    <h3 class="text-center"><strong><field name="month"/>/<field name="year"/></strong></h3>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <center><field name="taux" widget="gauge" style="width:250px; height:150px;" ></field></center>    
+                                    </div>
+                                    <div class="oe_center">
+					<h6 class="text-center">Recouvrement m/Recouvrement m-1</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="report_performance_recouvrement_filter" model="ir.ui.view">
+            <field name="name">report.performance.recouvrement.select</field>
+            <field name="model">report.total.recouvrement</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="report_performance_recouvrement_action" model="ir.actions.act_window">
+            <field name="name">Performance Recouvrement</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.total.recouvrement</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_performance_recouvrement_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="report_performance_recouvrement_action" id="menu_report_performance_recouvrement"
+            parent="menu_axe_financier"
+            sequence="11" groups="group_performance_recouvrement"/> 
+	    
+ <!-- Rate payment -->
+ 
+        <record id="view_report_rate_payment_graph" model="ir.ui.view">
+            <field name="name">report.rate.payment.graph</field>
+            <field name="model">report.rate.payment</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Report Rate Payment" type="bar" stacked="False">
+		        <field name='month' type="row"/>
+                        <field name='designation' type="col"/>
+                        <field name="taux" type="measure"/>
+                        <field name="amount" type="measure"/>
+		</graph> 
+            </field>
+        </record>
+	 <record id="report_rate_payment_filter" model="ir.ui.view">
+            <field name="name">report.rate.payment.select</field>
+            <field name="model">report.rate.payment</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>	
+	<record id="report_rate_payment_action" model="ir.actions.act_window">
+            <field name="name">Rate Payment</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.rate.payment</field>
+            <field name="context">{'search_default_current_year': 1, 'measures': ['taux']}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_rate_payment_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="report_rate_payment_action" id="menu_report_rate_payment"
+            parent="menu_axe_financier"
+            sequence="3" groups="group_rate_payment"/> 
+	    
+ <!-- Rate Echeance Decaissement -->
+
+        <record id="view_report_rate_echeance_decaissement_kanban" model="ir.ui.view">
+            <field name="name">report.rate.echeance.decaissement.kanban</field>
+            <field name="model">report.rate.echeance.decaissement</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h2 class="text-center"><strong>Taux des echeances au decaissement</strong></h2>
+                                    <div class="oe_right">
+                                      
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                     n = <field name='periode'/>                                    
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <field name="taux" widget="gauge" style="width:250px; height: 150px;" options="{'max_value': 1, 'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Echeance dans n</field>
+                                      <field name="taux1" widget="gauge" style="width:250px; height: 150px;" options="{'max_value': 1, 'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Echeance dans n+30</field>
+				      <field name="taux2" widget="gauge" style="width:250px; height: 150px;" options="{'max_value': 1, 'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Echeance dans n+60</field>            
+                                    </div>
+
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+        <act_window name="Rate Echeance Decaissement"
+            res_model="rate.echeance.decaissement"
+            src_model="report.rate.echeance.decaissement"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_rate_echeance_decaissement_action"/>	
+	
+        <menuitem action="report_rate_echeance_decaissement_action" id="menu_report_rate_echeance_decaissement"
+            parent="menu_axe_financier"
+            sequence="4" groups="group_rate_echeance_decaissement"/> 
+
+ <!-- Rate Echeance Encaissement -->
+
+        <record id="view_report_rate_echeance_encaissement_kanban" model="ir.ui.view">
+            <field name="name">report.rate.echeance.encaissement.kanban</field>
+            <field name="model">report.rate.echeance.encaissement</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h2 class="text-center"><strong>Taux des echeances au encaissement</strong></h2>
+                                    <div class="oe_right">
+                                     
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                      n = <field name='periode'/>                                    
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <field name="taux" widget="gauge" style="width:250px; height: 150px;"  options="{'max_value': 1, 'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Echeance dans n</field>
+                                      <field name="taux1" widget="gauge" style="width:250px; height: 150px;" options="{'max_value': 1, 'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Echeance dans n+30</field>
+				      <field name="taux2" widget="gauge" style="width:250px; height: 150px;" options="{'max_value': 1, 'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Echeance dans n+60</field>            
+                                    </div>
+
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+	
+        <act_window name="Rate Echeance Encaissement"
+            res_model="rate.echeance.encaissement"
+            src_model="report.rate.echeance.encaissement"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_rate_echeance_encaissement_action"/>  
+	    
+        <menuitem action="report_rate_echeance_encaissement_action" id="menu_report_rate_echeance_encaissement"
+            parent="menu_axe_financier"
+            sequence="5" groups="group_rate_echeance_encaissement"/> 
+	    
+ <!-- Rate Refund Customer -->
+ 
+        <record id="view_report_rate_refund_graph" model="ir.ui.view">
+            <field name="name">report.rate.refund.graph</field>
+            <field name="model">report.rate.refund</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Rate Refund Customer" type="bar" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name='designation' type="col"/>
+                        <field name="cc_turnover" type="measure"/>                      
+		</graph> 
+            </field>
+        </record>
+	
+	 <record id="report_rate_refund_filter" model="ir.ui.view">
+            <field name="name">report.rate.refund.select</field>
+            <field name="model">report.rate.refund</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">               
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="report_rate_refund_action" model="ir.actions.act_window">
+            <field name="name">Rate Refund Customer</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.rate.refund</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_rate_refund_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="report_rate_refund_action" id="menu_report_rate_refund"
+            parent="menu_product_and_service"
+            sequence="10" groups="group_rate_refund"/> 
+	    
+ <!-- Evolution Turnover per Salsman -->
+ 
+        <record id="view_report_salesman_evolution_turnover_graph" model="ir.ui.view">
+            <field name="name">report.rate.refund.graph</field>
+            <field name="model">report.salesman.evolution.turnover</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Evolution Turnover per Salesman" type="bar" stacked="False">
+                        <field name='year' type="col"/>
+			<field name='salesman_id' type="row"/>
+                        <field name="cc_turnover" type="measure"/>                        
+		</graph> 
+            </field>
+        </record>
+
+        <act_window name="Evolution Turnover per Salesman"
+            res_model="salesman.evolution.turnover"
+            src_model="report.salesman.evolution.turnover"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_salesman_evolution_turnover_action"/>
+	    
+        <menuitem action="report_salesman_evolution_turnover_action" id="menu_report_salesman_evolution_turnover"
+            parent="menu_commercial"
+            sequence="5" groups="group_salesman_evolution_turnover"/> 
+	    
+ <!-- value to purchase per family -->
+ 
+        <record id="view_report_category_purchase_graph" model="ir.ui.view">
+            <field name="name">report.category.purchase.graph</field>
+            <field name="model">report.category.purchase</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Value purchase" type="pie" stacked="False">
+		        <field name='year_current' type="row"/>
+			<field name='product_classe_id' type="row"/>
+                        <field name="cc_amount" type="measure" sum="Total"/>
+                        
+		</graph> 
+            </field>
+        </record>
+
+	
+	<record id="report_purchase_category_action" model="ir.actions.act_window">
+            <field name="name">Value purchase per family product</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.category.purchase</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_category_purchase_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="report_purchase_category_action" id="menu_report_category_purchase"
+            parent="menu_supplier"
+            sequence="5" groups="group_purchase_category"/> 
+	    
+ <!-- Evolution Montant moyen commande -->
+ 
+        <record id="view_report_evolution_amount_order_graph" model="ir.ui.view">
+            <field name="name">report.evolution.amount.order.graph</field>
+            <field name="model">report.evolution.amount.order</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Amount Evolution Order" type="line" stacked="True"> 
+                        <field name='month' type="row"/>
+                        <field name="amount" type="measure"/>
+			<field name="number" type="measure"/>
+		</graph> 
+            </field>
+        </record>
+	
+	 <record id="report_evolution_amount_order_filter" model="ir.ui.view">
+            <field name="name">report.evolution.amount.order.select</field>
+            <field name="model">report.evolution.amount.order</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">               
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="report_evolution_amount_order_action" model="ir.actions.act_window">
+            <field name="name">Amount Evolution Order</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.evolution.amount.order</field>
+            <field name="context">{'search_default_current_year': 1, 'measures': ['amount']}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_evolution_amount_order_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="report_evolution_amount_order_action" id="menu_report_evolution_amount_order"
+            parent="menu_commercial"
+            sequence="3" groups="group_evolution_amount_order"/> 
+
+ <!-- Taux des remplacements des titres -->
+ 
+        <record id="view_report_rate_payment_replaced_kanban" model="ir.ui.view">
+            <field name="name">report.rate.payment.replaced.kanban</field>
+            <field name="model">report.rate.payment.replaced</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h3 class="text-center"><strong>Report Rate Payment Replaced <field name="year"/></strong></h3>
+				    <div class="oe_right">
+                                     
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis"> 
+
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <center><field name="taux" widget="gauge" style="width:250px; height: 150px;">% Mts invoiced</field></center>         
+                                    </div>
+                                    <div class="oe_center">
+                                        <h6 class="text-center">Total payment replaced*100/Total payment unpaid</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+	
+       	 <record id="report_rate_payment_replaced_filter" model="ir.ui.view">
+            <field name="name">report.rate.payment.replaced.select</field>
+            <field name="model">report.rate.payment.replaced</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">               
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="report_rate_payment_replaced_action" model="ir.actions.act_window">
+            <field name="name">Report Rate Payment Replaced</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.rate.payment.replaced</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_rate_payment_replaced_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>  
+	    
+        <menuitem action="report_rate_payment_replaced_action" id="menu_report_rate_payment_replaced"
+            parent="menu_axe_financier"
+            sequence="13" groups="group_rate_payment_replaced"/>
+	    
+ <!-- Performance Financier -->
+ 
+         <record id="view_report_ca_partner_cotunas_kanban" model="ir.ui.view">
+            <field name="name">report.ca.partner.cotunas.kanban</field>
+            <field name="model">report.ca.partner.cotunas</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Rate Partner Assured <field name="year"/></strong></h4>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="cc_turnover" widget="gauge" style="width:250px; height:150px;" options="{'levelcolors': ['#CC0000','#ffff00','#009900']}" >Taux</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+                                        <h6 class="text-center">Total CA Partner Insured*100/Total CA</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="report_ca_partner_cotunas_filter" model="ir.ui.view">
+            <field name="name">report.ca.partner.cotunas.select</field>
+            <field name="model">report.ca.partner.cotunas</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="report_ca_partner_cotunas_action" model="ir.actions.act_window">
+            <field name="name">Report CA Partner Assured</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.ca.partner.cotunas</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_ca_partner_cotunas_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="report_ca_partner_cotunas_action" id="menu_report_ca_partner_cotunas"
+            parent="menu_axe_financier"
+            sequence="10" groups="group_report_taux_partner_cotunas"/> 
+	    
+ <!-- Marge Brute -->
+ 
+        <record id="view_marge_brute_graph" model="ir.ui.view">
+            <field name="name">ca.marge.brute.graph</field>
+            <field name="model">ca.marge.brute</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Marge Brute" type="bar" stacked="True" color="color_partner_id">
+                        <field name='year' type="row"/>
+                        <field name='designation' type="col" style="color:#CC0000;"/>
+                        <field name="rate" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+        <record id="marge_brute_filter" model="ir.ui.view">
+            <field name="name">ca.marge.brute.select</field>
+            <field name="model">ca.marge.brute</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	
+	<act_window name="Marge Brute"
+            res_model="marge.brute"
+            src_model="ca.marge.brute"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="marge_brute_action"/>
+	    
+
+        <menuitem action="marge_brute_action" id="menu_marge_brute"
+            parent="menu_axe_financier"
+            sequence="14" groups="group_marge_brute"/> 	
+	    
+	    
+	 <!-- CA avec des clients traditionnels -->
+
+        <record id="view_report_ca_partner_traditionnal_kanban" model="ir.ui.view">
+            <field name="name">report.ca.partner.traditionnal.kanban</field>
+            <field name="model">report.ca.partner.traditionnal</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">
+		     <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h3 class="text-center"><strong>CA Partner</strong></h3>
+                                    <div class="oe_right">
+                                     
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+				      <div>
+					  Date Created Partner: <field name="date"/> 
+				      </div>
+				      <div>
+					  CA from: <field name="date_invoiced"/>
+				      </div>
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <field name="turnover_traditionnal" widget="gauge" style="width:250px; height: 150px;"  options="{'max_value': 1}">CA Partner Traditionnal</field>
+                                      <field name="turnover_new" widget="gauge" style="width:250px; height: 150px;" options="{'max_value': 1}">CA New Partner</field>           
+                                    </div>
+                                    <div class="oe_center">
+					<h6 class="text-center">CA partner (traditionnal/new)/∑ CA</h6>
+                                   </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	<act_window name="CA Traditionnal/New Partner"
+            res_model="ca.partner.traditionnal"
+            src_model="report.ca.partner.traditionnal"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_ca_partner_traditionnal_action"/>	
+	
+        <menuitem action="report_ca_partner_traditionnal_action" id="menu_report_ca_partner_traditionnal"
+            parent="menu_concurrences"
+            sequence="1" groups="group_ca_partner_traditionnal"/>
+	    
+ <!-- Taux de respect des délais de livraison -->
+ 
+         <record id="view_rate_respect_delivery_date_kanban" model="ir.ui.view">
+            <field name="name">rate.respect.delivery.date.kanban</field>
+            <field name="model">rate.respect.delivery.date</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+				    <h4 class="text-center"><strong>Rate Respect Delivery Date <field name="month"/>/<field name="year"/></strong></h4>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="taux" widget="gauge" style="width:250px; height:150px;" options="{'max_value': 1}">Taux</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+                                        <h6 class="text-center">Number BL respect delivery date/Number Total BL</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="rate_respect_delivery_date_filter" model="ir.ui.view">
+            <field name="name">rate.respect.delivery.date.select</field>
+            <field name="model">rate.respect.delivery.date</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="rate_respect_delivery_date_action" model="ir.actions.act_window">
+            <field name="name">Rate Respect Delivery Date</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.respect.delivery.date</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_respect_delivery_date_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="rate_respect_delivery_date_action" id="menu_rate_respect_delivery_date"
+            parent="menu_product_and_service"
+            sequence="2" groups="group_rate_respect_delivery_date"/> 
+	    
+ <!-- CA nouveaux produits -->
+ 	
+       <record id="view_report_ca_new_product_kanban" model="ir.ui.view">
+            <field name="name">report.ca.new.product.kanban</field>
+            <field name="model">report.ca.new.product</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h3 class="text-center"><strong>CA Product</strong></h3>
+                                    <div class="oe_right">
+                                      
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+				      <div>
+				       Date: <field name="date"/>
+				     </div>
+				     <div>
+				       CA from: <field name="date_invoiced"/> 
+				     </div>
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <field name="taux_traditionnal" widget="gauge" style="width:250px; height: 150px;">CA New Product%</field>
+                                      <field name="taux_new" widget="gauge" style="width:250px; height: 150px;">CA Traditionnal Product%</field>          
+                                    </div>
+                                    <div class="oe_center">
+                                        <h6 class="text-center">CA new product * 100/CA product Total</h6>
+                                   </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+	
+	 <act_window name="CA New Product"
+            res_model="ca.new.product"
+            src_model="report.ca.new.product"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_ca_new_product_action"/>
+
+        <menuitem action="report_ca_new_product_action" id="menu_report_ca_new_product"
+            parent="menu_product_and_service"
+            sequence="6" groups="group_ca_new_product"/> 
+	    
+ <!-- Taux de remise moyen per product category-->
+ 	
+       <record id="view_report_discount_moyen_kanban" model="ir.ui.view">
+            <field name="name">report.discount.moyen.kanban</field>
+            <field name="model">report.discount.moyen</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h3 class="text-center"><strong>Rate Discount Moyen</strong></h3>
+                                    <div class="oe_right">
+                                      
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                         <field name='categ_id'/>                                 
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <center><field name="rate" widget="gauge" style="width:250px; height: 150px;" options="{'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Rate</field></center>                                                 
+                                    </div>
+                                   <div class="oe_center">
+                                        <h6 class="text-center">CA Before Discount-CA</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+	
+	 <record id="report_discount_moyen_filter" model="ir.ui.view">
+            <field name="name">report.discount.moyen.select</field>
+            <field name="model">report.discount.moyen</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	 <act_window name="Report Discount Moyen"
+            res_model="discount.moyen"
+            src_model="report.discount.moyen"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_discount_moyen_action"/>
+
+        <menuitem action="report_discount_moyen_action" id="menu_report_discount_moyen"
+            parent="menu_commercial"
+            sequence="3" groups="group_discount_moyen"/> 
+	    
+ <!-- Taux de remise moyen global-->
+ 	
+       <record id="view_report_discount_moyen_global_kanban" model="ir.ui.view">
+            <field name="name">report.discount.moyen.global.kanban</field>
+            <field name="model">report.discount.moyen.global</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h3 class="text-center"><strong>Rate Discount Moyen Global</strong></h3>
+                                    <div class="oe_right">
+                                      
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                       <h3 class="text-center"><field name='month'/>/<field name='year'/></h3>                             
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <center><field name="rate" widget="gauge" style="width:250px; height: 150px;" options="{'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Rate</field></center>                                                 
+                                    </div>
+                                   <div class="oe_center">
+                                        <h6 class="text-center">CA After Discount-CA</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+	
+	 <record id="report_discount_moyen_global_filter" model="ir.ui.view">
+            <field name="name">report.discount.moyen.global.select</field>
+            <field name="model">report.discount.moyen.global</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="report_discount_moyen_global_action" model="ir.actions.act_window">
+            <field name="name">Rate Discount Moyen Global</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.discount.moyen.global</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_discount_moyen_global_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="report_discount_moyen_global_action" id="menu_report_discount_moyen_global"
+            parent="menu_commercial"
+            sequence="4" groups="group_discount_moyen_global"/>
+	    
+<!-- Taux de commande en retard -->
+ 
+        <record id="view_rate_delay_order_graph" model="ir.ui.view">
+            <field name="name">rate.delay.order.graph</field>
+            <field name="model">rate.delay.order</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Rate Delay Order" type="pie" stacked="False">
+			<field name='designation' type="row"/>
+                        <field name="number" type="measure" sum="Total"/>
+                        
+		</graph> 
+            </field>
+        </record>
+        <record id="rate_delay_order_filter" model="ir.ui.view">
+            <field name="name">rate.delay.order.select</field>
+            <field name="model">rate.delay.order</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="rate_delay_order_action" model="ir.actions.act_window">
+            <field name="name">Rate Delay Order</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.delay.order</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_delay_order_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="rate_delay_order_action" id="menu_rate_delay_order"
+            parent="menu_product_and_service"
+            sequence="3" groups="group_rate_delay_order"/> 
+	    
+<!-- Taux de repture de stock -->
+ 
+        <record id="view_rate_solde_out_graph" model="ir.ui.view">
+            <field name="name">rate.solde.out.graph</field>
+            <field name="model">rate.solde.out</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Rate Solde Out" type="pie" stacked="False">
+			<field name='designation' type="row"/>
+                        <field name="number" type="measure" sum="Total"/>
+                        
+		</graph> 
+            </field>
+        </record>
+	
+        <record id="rate_solde_out_filter" model="ir.ui.view">
+            <field name="name">rate.solde.out.select</field>
+            <field name="model">rate.solde.out</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="rate_solde_out_action" model="ir.actions.act_window">
+            <field name="name">Rate Solde Out</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.solde.out</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_solde_out_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="rate_solde_out_action" id="menu_rate_solde_out"
+            parent="menu_product_and_service"
+            sequence="1" groups="group_rate_sold_out"/>
+	    
+	 <!-- Rentabilite/client -->
+ 	
+       <record id="view_rate_profitability_partner_kanban" model="ir.ui.view">
+            <field name="name">rate.profitability.partner.kanban</field>
+            <field name="model">rate.profitability.partner</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+				    <h3 class="text-center"><strong>Profitability / Partner (TOP 20 CA <field name='year'/>)</strong></h3>
+                                    <div class="oe_right">
+                                      
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+				      <div><h4 class="text-center"><field name='partner_id'/></h4></div> 
+				      <div>Order By CA</div>
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <center><field name="marge" widget="gauge" style="width:250px; height: 150px;" options="{'max_value': 200}">Marge</field></center>                                                 
+                                    </div>
+                                   <div class="oe_center">
+					<h6 class="text-center">(PV-PR)*100/PR</h6>
+                                    </div>				    
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+	
+	<record id="rate_profitability_partner_action" model="ir.actions.act_window">
+            <field name="name">Rate Profitability Partner</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.profitability.partner</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_profitability_partner_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="rate_profitability_partner_action" id="menu_rate_profitability_partner"
+            parent="menu_commercial"
+            sequence="8" groups="group_rate_profitability_partner"/>  
+	    
+ <!-- Evolution delai moyen commande-livraison -->
+ 
+        <record id="view_average_time_order_graph" model="ir.ui.view">
+            <field name="name">average.time.order.graph</field>
+            <field name="model">average.time.order</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Average Time Order" type="line" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name="average_time" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="average_time_order" model="ir.ui.view">
+            <field name="name">average.time.order.select</field>
+            <field name="model">average.time.order</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="average_time_order_action" model="ir.actions.act_window">
+            <field name="name">Average Time Order</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">average.time.order</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_average_time_order_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="average_time_order_action" id="menu_average_time_order"
+            parent="menu_logistique"
+            sequence="3" groups="group_average_time_order"/> 
+
+ <!-- Evolution delai moyen facturation -->
+ 
+        <record id="view_average_time_invoiced_graph" model="ir.ui.view">
+            <field name="name">average.time.invoiced.graph</field>
+            <field name="model">average.time.invoiced</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Average Time Invoiced" type="bar" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name="average_time" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="average_time_invoiced" model="ir.ui.view">
+            <field name="name">average.time.invoiced.select</field>
+            <field name="model">average.time.invoiced</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="average_time_invoiced_action" model="ir.actions.act_window">
+            <field name="name">Average Time Invoiced</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">average.time.invoiced</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_average_time_invoiced_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="average_time_invoiced_action" id="menu_average_time_invoiced"
+            parent="menu_logistique"
+            sequence="4" groups="group_average_time_invoiced"/> 
+	    
+ <!-- Evolution delai de traitement commande achat -->
+ 
+        <record id="view_average_time_purchase_order_graph" model="ir.ui.view">
+            <field name="name">average.time.purchase.order.graph</field>
+            <field name="model">average.time.purchase.order</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Average Time Purchase Order" type="bar" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name="average_time" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="average_time_purchase_order" model="ir.ui.view">
+            <field name="name">average.time.purchase.order.select</field>
+            <field name="model">average.time.purchase.order</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="average_time_purchase_order_action" model="ir.actions.act_window">
+            <field name="name">Average Time Purchase Order</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">average.time.purchase.order</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_average_time_purchase_order_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="average_time_purchase_order_action" id="menu_average_time_purchase_order"
+            parent="menu_purchases"
+            sequence="1" groups="group_average_time_purchase_order"/>
+	    
+ <!-- taux de commande non conformes -->
+ 	
+       <record id="view_rate_order_returned_kanban" model="ir.ui.view">
+            <field name="name">rate.order.returned.kanban</field>
+            <field name="model">rate.order.returned</field>
+            <field name="arch" type="xml">
+                   <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card">
+                               
+                                <div class="oe_kanban_content">
+                                    <h3 class="text-center"><strong>Rate Order Not Conformity</strong></h3>
+                                    <div class="oe_right">
+                                      
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                       <h3 class="text-center"><field name='year'/></h3>                             
+                                    </div>
+                                    <div class="oe_type_gauge">
+				      <center><field name="rate" widget="gauge" style="width:250px; height: 150px;" options="{'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Rate</field></center>                                                 
+                                    </div>
+                                   <div class="oe_center">
+					<h6 class="text-center">Number BR Returned*100/Number BR Transfered</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+	
+	 <record id="rate_order_returned_filter" model="ir.ui.view">
+            <field name="name">rate.order.returned.select</field>
+            <field name="model">rate.order.returned</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="rate_order_returned_action" model="ir.actions.act_window">
+            <field name="name">Rate Order Not Conformity</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.order.returned</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_order_returned_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="rate_order_returned_action" id="menu_rate_order_returned"
+            parent="menu_supplier"
+            sequence="5" groups="group_rate_order_returned"/>
+
+ <!-- taux de commande conformes -->
+ 
+        <record id="view_rate_conformity_order_graph" model="ir.ui.view">
+            <field name="name">rate.conformity.order.graph</field>
+            <field name="model">rate.conformity.order</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+		 <graph string="Rate Conformity Order (Nomber BC received - Nomber BR return)/Nomber BC received" type="bar" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name="rate" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="rate_conformity_order" model="ir.ui.view">
+            <field name="name">rate.conformity.order.select</field>
+            <field name="model">rate.conformity.order</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="rate_conformity_order_action" model="ir.actions.act_window">
+            <field name="name">Rate Conformity Order</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.conformity.order</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_conformity_order_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="rate_conformity_order_action" id="menu_rate_conformity_order"
+            parent="menu_supplier"
+            sequence="6" groups="group_rate_conformity_order"/>
+
+ <!-- Evolution du resultat exploitation -->
+ 
+        <record id="view_evolution_result_exploitation_graph" model="ir.ui.view">
+            <field name="name">evolution.result.exploitation.graph</field>
+            <field name="model">evolution.result.exploitation</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Evolution Result Exploitation" type="line" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name="taux" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="evolution_result_exploitation" model="ir.ui.view">
+            <field name="name">evolution.result.exploitation.select</field>
+            <field name="model">evolution.result.exploitation</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="evolution_result_exploitation_action" model="ir.actions.act_window">
+            <field name="name">Evolution Result Exploitation</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">evolution.result.exploitation</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_evolution_result_exploitation_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="evolution_result_exploitation_action" id="menu_evolution_result_exploitation"
+            parent="menu_axe_financier"
+            sequence="3" groups="group_evolution_result_exploitation"/>	 
+	
+ <!-- Evolution des ventes des articles -->
+ 
+        <record id="view_ca_product_graph" model="ir.ui.view">
+            <field name="name">ca.product.graph</field>
+            <field name="model">ca.product</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Evolution Sale Product" type="pivot" stacked="False">
+                        <field name='month' type="col"/>
+			<field name='categ_id' type="row"/>
+                        <field name="cc_turnover" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="ca_product" model="ir.ui.view">
+            <field name="name">ca.product.select</field>
+            <field name="model">ca.product</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="ca_product_action" model="ir.actions.act_window">
+            <field name="name">Evolution Sale Product</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">ca.product</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_ca_product_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="ca_product_action" id="menu_ca_product"
+            parent="menu_product_and_service"
+            sequence="4" groups="group_ca_product"/>
+	    
+ <!-- Evolution CA des clients important -->
+ 
+        <record id="view_report_ca_partner_important_graph" model="ir.ui.view">
+            <field name="name">report.ca.partner.important.graph</field>
+            <field name="model">report.ca.partner.important</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Evolution CA Partner Important (CA partner important(Top 20 CA current year -1)/Total CA current year)" type="bar">
+                        <field name='month' type="row"/>
+			<field name='partner_id' type="col"/>
+                        <field name="cc_turnover" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="report_ca_partner_important" model="ir.ui.view">
+            <field name="name">report.ca.partner.important.select</field>
+            <field name="model">report.ca.partner.important</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="report_ca_partner_important_action" model="ir.actions.act_window">
+            <field name="name">Evolution CA Partner Important</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.ca.partner.important</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_report_ca_partner_important_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="report_ca_partner_important_action" id="menu_report_ca_partner_important"
+            parent="menu_relation_partner"
+            sequence="2" groups="group_report_ca_partner_important"/>
+	    
+ <!-- Evolution de la couverture moyenne de stock -->
+ 
+        <record id="view_value_stock_graph" model="ir.ui.view">
+            <field name="name">value.stock.graph</field>
+            <field name="model">value.stock</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Evolution Couverture Moyenne stock" type="bar" stacked="False">
+                        <field name='month' type="row"/>
+                        <field name="value" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="value_stock" model="ir.ui.view">
+            <field name="name">value.stock.select</field>
+            <field name="model">value.stock</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	<record id="value_stock_action" model="ir.actions.act_window">
+            <field name="name">Evolution Couverture Moyenne stock</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">value.stock</field>
+            <field name="context">{'search_default_current_year': 1, 'measures': ['value']}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_value_stock_graph"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="value_stock_action" id="menu_value_stock"
+            parent="menu_product_and_service"
+            sequence="6" groups="group_value_stock"/>	
+	    
+ <!-- Evolution delai moyen commande-reception -->
+ 
+          <record id="view_evolution_time_order_br_kanban" model="ir.ui.view">
+            <field name="name">evolution.time.order.br.kanban</field>
+            <field name="model">evolution.time.order.br</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Evolution Time Order/BR</strong></h4>
+				    <h3 class="text-center"><strong><field name="month"/>/<field name="year"/></strong></h3>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="time" widget="gauge" style="width:250px; height:150px;">Time</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+                                        <h6 class="text-center">Date planned delivery-Date BR</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="evolution_time_order_br_filter" model="ir.ui.view">
+            <field name="name">evolution.time.order.br.select</field>
+            <field name="model">evolution.time.order.br</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="evolution_time_order_br_action" model="ir.actions.act_window">
+            <field name="name">Evolution Time Order/BR</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">evolution.time.order.br</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_evolution_time_order_br_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="evolution_time_order_br_action" id="menu_evolution_time_order_br"
+            parent="menu_supplier"
+            sequence="1" groups="group_evolution_time_order_br"/>
+	    
+ <!--Taux de reception on-time-->
+ 
+          <record id="view_rate_receipt_on_time_kanban" model="ir.ui.view">
+            <field name="name">rate.receipt.on.time.kanban</field>
+            <field name="model">rate.receipt.on.time</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Rate Receipt On-time</strong></h4>
+				    <h4 class="text-center"><strong><field name="month"/>/<field name="year"/></strong></h4>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="taux" widget="gauge" style="width:250px; height:150px;" options="{'levelcolors': ['#CC0000','#009900']}">Taux</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+					<h6 class="text-center">Number BR On-Time*100/Number Total BR</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="rate_receipt_on_time_filter" model="ir.ui.view">
+            <field name="name">rate.receipt.on.time.select</field>
+            <field name="model">rate.receipt.on.time</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="rate_receipt_on_time_action" model="ir.actions.act_window">
+            <field name="name">Rate Receipt On-time</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.receipt.on.time</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_receipt_on_time_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="rate_receipt_on_time_action" id="menu_rate_receipt_on_time"
+            parent="menu_supplier"
+            sequence="3" groups="group_rate_receipt_on_time"/>	    
+
+ <!--Taux de reception delay-->
+ 
+          <record id="view_rate_receipt_delay_kanban" model="ir.ui.view">
+            <field name="name">rate.receipt.delay.kanban</field>
+            <field name="model">rate.receipt.delay</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Rate Receipt Delay</strong></h4>
+				    <h4 class="text-center"><strong><field name="month"/>/<field name="year"/></strong></h4>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="taux" widget="gauge" style="width:250px; height:150px;" options="{'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}">Taux</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+					<h6 class="text-center">Number BR Delay*100/Number Total BR</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="rate_receipt_delay_filter" model="ir.ui.view">
+            <field name="name">rate.receipt.delay.select</field>
+            <field name="model">rate.receipt.delay</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="rate_receipt_delay_action" model="ir.actions.act_window">
+            <field name="name">Rate Receipt Delay</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.receipt.delay</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_receipt_delay_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="rate_receipt_delay_action" id="menu_rate_receipt_delay"
+            parent="menu_supplier"
+            sequence="3" groups="group_rate_receipt_delay"/>
+	    
+ <!--Taux de reception delay-->
+ 
+          <record id="view_rate_reference_inventory_kanban" model="ir.ui.view">
+            <field name="name">rate.reference.inventory.kanban</field>
+            <field name="model">rate.reference.inventory</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Rate Reference Inventory</strong></h4>
+				    <h4 class="text-center"><strong><field name="month"/>/<field name="year"/></strong></h4>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="taux" widget="gauge" style="width:250px; height:150px;" options="{'levelcolors': ['#009900']}">%Ref inventory</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+					<h6 class="text-center">Number Reference Inventory*100/Number Total Reference</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="rate_reference_inventory_filter" model="ir.ui.view">
+            <field name="name">rate.reference.inventory.select</field>
+            <field name="model">rate.reference.inventory</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="rate_reference_inventory_action" model="ir.actions.act_window">
+            <field name="name">Rate Reference Inventory</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">rate.reference.inventory</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_rate_reference_inventory_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="rate_reference_inventory_action" id="menu_rate_reference_inventory"
+            parent="menu_logistique"
+            sequence="7" groups="group_rate_reference_inventory"/>	        
+
+ <!-- Evolution du delai de reglement -->
+ 
+        <record id="view_evolution_time_payment_graph" model="ir.ui.view">
+            <field name="name">evolution.time.payment.graph</field>
+            <field name="model">evolution.time.payment</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Evolution Time Payment" type="bar" stacked="True">
+                        <field name='month' type="row"/>
+			<field name="designation" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+	<record id="evolution_time_payment" model="ir.ui.view">
+            <field name="name">evolution.time.payment.select</field>
+            <field name="model">evolution.time.payment</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<act_window name="Evolution Time Payment"
+            res_model="evolution.payment"
+            src_model="evolution.time.payment"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="evolution_time_payment_action"/>
+
+        <menuitem action="evolution_time_payment_action" id="menu_evolution_time_payment"
+            parent="menu_relation_partner"
+            sequence="6" groups="group_evolution_time_payment"/>            
+    </data>
+</openerp>

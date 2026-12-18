@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+
+        <!-- Sequences for caution.deposit -->
+        <record id="seq_type_caution_deposit" model="ir.sequence.type">
+            <field name="name">Caution Deposit</field>
+            <field name="code">caution.deposit</field>
+        </record>
+
+        <record id="seq_caution_deposit" model="ir.sequence">
+            <field name="name">Caution Deposit</field>
+            <field name="code">caution.deposit</field>
+            <field name="prefix">CAUT</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+    </data>
+</openerp>

@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_report_payment_supplier,access.report.payment.supplier,model_report_payment_supplier,base.group_user,1,1,1,1
+access_monthly_schedule_payment_supplier_instance,access.monthly.schedule.payment.supplier.instance.invoice,model_monthly_schedule_payment_supplier_instance,base.group_user,1,1,1,1
+access_monthly_schedule_payment_supplier,access.monthly.schedule.payment.supplier.invoice,model_monthly_schedule_payment_supplier,base.group_user,1,1,1,1

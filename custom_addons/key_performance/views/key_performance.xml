@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+      
+      <!--rate purchase partner convention -->
+ 
+         <record id="view_value_purchase_convention_kanban" model="ir.ui.view">
+            <field name="name">value.purchase.convention.kanban</field>
+            <field name="model">value.purchase.convention</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_card oe_kanban_stock_picking_type">
+                               
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Rate purchase partner convention <field name="year"/></strong></h4>
+                                    <div class="oe_right">
+                                        
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                                                          
+                                    </div>
+                                    <div class="oe_type_gauge">
+				        <center><field name="cc_amount" widget="gauge" style="width:250px; height:150px;">Rate</field></center>                                                                      
+                                    </div>
+                                    <div class="oe_center">
+                                        <h6 class="text-center">Total value purchase partner convention * 100 / Total value purchase</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+	 <record id="value_purchase_convention_filter" model="ir.ui.view">
+            <field name="name">value.purchase.convention.select</field>
+            <field name="model">value.purchase.convention</field>
+            <field name="priority">1</field>
+            <field name="arch" type="xml">                      
+              <search string="Search">
+		<filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+		</search>
+            </field>
+        </record>
+	
+	<record id="value_purchase_convention_action" model="ir.actions.act_window">
+            <field name="name">Rate purchase partner convention</field>
+            <field name="type">ir.actions.act_window</field>
+	    <field name="res_model">value.purchase.convention</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="view_value_purchase_convention_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+        <menuitem action="value_purchase_convention_action" id="menu_value_purchase_convention"
+            parent="menu_supplier"
+            sequence="7"/>  
+    </data>
+</openerp>

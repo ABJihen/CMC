@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_invoice_slip,access.invoice.slip,model_invoice_slip,base.group_user,1,1,1,1
+access_report_supplier_invoice,access.report.supplier.invoice,model_report_supplier_invoice,base.group_user,1,1,1,1 
+access_report_bill_cashing,access.report.bill.cashing,model_report_bill_cashing,base.group_user,1,1,1,1
+access_report_bill_supplier,access.report.bill.supplier,model_report_bill_supplier,base.group_user,1,1,1,1
+access_commitment_check,access.commitment.check,model_commitment_check,base.group_user,1,1,1,1
+access_commitment_traite,access.commitment.traite,model_commitment_traite,base.group_user,1,1,1,1
+access_commitment_local_virement,access.commitment.local.virement,model_commitment_local_virement,base.group_user,1,1,1,1
+access_commitment_external_virement,access.commitment.external.virement,model_commitment_external_virement,base.group_user,1,1,1,1
+access_commitment,access.commitment,model_commitment,base.group_user,1,1,1,1
+access_turnover,access.turnover,model_turnover,base.group_user,1,1,1,1
+access_report_outsanding_supplier_external,access.report.outsanding.supplier.external,model_report_outsanding_supplier_external,base.group_user,1,1,1,1
+access_report_commitment_receipe,access.report.commitment.receipe,model_report_commitment_receipe,base.group_user,1,1,1,1

@@ -1,0 +1,173 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* partner_turnover_xlsx
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 12:07+0000\n"
+"PO-Revision-Date: 2024-07-31 12:07+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: partner_turnover_xlsx
+#: code:addons/partner_turnover_xlsx/report/partner_turnover_xlsx.py:58
+#, python-format
+msgid "Bank"
+msgstr "Banque"
+
+#. module: partner_turnover_xlsx
+#: model:ir.actions.report.xml,name:partner_turnover_xlsx.partner_turnover_xlsx
+msgid "CA Client"
+msgstr "CA PAR CLIENT"
+
+#. module: partner_turnover_xlsx
+#: model:ir.ui.menu,name:partner_turnover_xlsx.menu_action_partner_turnover
+msgid "CA PAR CLIENT"
+msgstr "CA PAR CLIENT"
+
+#. module: partner_turnover_xlsx
+#: view:partner.turnover.xlsx.wizard:partner_turnover_xlsx.partner_turnover_xlsx_wizard_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: partner_turnover_xlsx
+#: code:addons/partner_turnover_xlsx/report/partner_turnover_xlsx.py:54
+#, python-format
+msgid "Client"
+msgstr "Client"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,create_uid:0
+#: field:partner.turnover.xlsx.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,create_date:0
+#: field:partner.turnover.xlsx.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,display_name:0
+#: field:partner.turnover.xlsx.wizard,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: partner_turnover_xlsx
+#: view:partner.turnover.xlsx.wizard:partner_turnover_xlsx.partner_turnover_xlsx_wizard_form
+msgid "Export XLSX"
+msgstr "Exporter XLSX"
+
+#. module: partner_turnover_xlsx
+#: field:partner.turnover.xlsx.wizard,from_date:0
+msgid "From"
+msgstr "De"
+
+#. module: partner_turnover_xlsx
+#: view:partner.turnover.xlsx.wizard:partner_turnover_xlsx.partner_turnover_xlsx_wizard_form
+msgid "General Information"
+msgstr "Informations Générales"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,id:0
+#: field:partner.turnover.xlsx.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,__last_update:0
+#: field:partner.turnover.xlsx.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,write_uid:0
+#: field:partner.turnover.xlsx.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,write_date:0
+#: field:partner.turnover.xlsx.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: partner_turnover_xlsx
+#: code:addons/partner_turnover_xlsx/wizard/partner_turnover_xlsx_wizard.py:70
+#, python-format
+msgid "Non Resident"
+msgstr "Non Résident"
+
+#. module: partner_turnover_xlsx
+#: model:ir.model,name:partner_turnover_xlsx.model_res_partner
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: partner_turnover_xlsx
+#: model:ir.actions.act_window,name:partner_turnover_xlsx.report_partner_turnover_wizard_act_window
+msgid "Partner Monthly Turnover"
+msgstr "CA PAR CLIENT"
+
+#. module: partner_turnover_xlsx
+#: code:addons/partner_turnover_xlsx/report/partner_turnover_xlsx.py:59
+#, python-format
+msgid "Payment Term"
+msgstr "Condition de règlement"
+
+#. module: partner_turnover_xlsx
+#: model:ir.model,name:partner_turnover_xlsx.model_partner_turnover_xlsx_wizard
+msgid "Print Partner Turnover"
+msgstr "Print Partner Turnover"
+
+#. module: partner_turnover_xlsx
+#: view:partner.turnover.xlsx.wizard:partner_turnover_xlsx.partner_turnover_xlsx_wizard_form
+msgid "Properties Account"
+msgstr "Properties Account"
+
+#. module: partner_turnover_xlsx
+#: code:addons/partner_turnover_xlsx/report/partner_turnover_xlsx.py:55
+#: code:addons/partner_turnover_xlsx/wizard/partner_turnover_xlsx_wizard.py:67
+#, python-format
+msgid "Resident"
+msgstr "Résident"
+
+#. module: partner_turnover_xlsx
+#: field:res.partner,resident_bank_id:0
+msgid "Resident Bank"
+msgstr "Banque (Résident)"
+
+#. module: partner_turnover_xlsx
+#: field:account.payment.term.resident,name:0
+#: field:res.partner,resident_payment_term:0
+msgid "Resident Payment Term"
+msgstr "Mode de règlement (Résident)"
+
+#. module: partner_turnover_xlsx
+#: field:partner.turnover.xlsx.wizard,to_date:0
+msgid "To"
+msgstr "à"
+
+#. module: partner_turnover_xlsx
+#: code:addons/partner_turnover_xlsx/report/partner_turnover_xlsx.py:56
+#, python-format
+msgid "Total EUR"
+msgstr "Total EUR"
+
+#. module: partner_turnover_xlsx
+#: code:addons/partner_turnover_xlsx/report/partner_turnover_xlsx.py:57
+#, python-format
+msgid "Total TND"
+msgstr "Total TND"
+
+#. module: partner_turnover_xlsx
+#: view:partner.turnover.xlsx.wizard:partner_turnover_xlsx.partner_turnover_xlsx_wizard_form
+msgid "or"
+msgstr "ou"
+

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+	<report 
+            id="action_report_account_mail_invoice"
+            model="account.invoice"
+            string="FACTURE MAIL"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_e.report_accountmailinvoice"
+            attachment_use="False"
+            file="report_qweb_invoice_template_e.report_accountmailinvoice"
+        />
+	
+	<report 
+            id="action_report_account_mail_refund"
+            model="account.invoice"
+            string="AVR FINANCIAL MAIL"
+            report_type="qweb-pdf"
+            name="report_qweb_invoice_template_e.report_accountmailrefund"
+            attachment_use="False"
+            file="report_qweb_invoice_template_e.report_accountmailrefund"
+        />
+
+     
+      <record id="paperformat_invoice_mail" model="report.paperformat">
+	  <field name="name">Invoice mail Template E</field>
+	  <field name="default" eval="True"/>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+      
+       <record id="paperformat_financial_invoice_mail" model="report.paperformat">
+	  <field name="name"> financial Invoice mail Template E</field>
+	  <field name="default" eval="True"/>
+	  <field name="orientation">Portrait</field>
+	  <field name="dpi">90</field>
+      </record>
+       
+   
+     
+     <record id="report_qweb_invoice_template_e.action_report_account_mail_invoice" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_e.paperformat_invoice_mail" />
+     </record> 
+     
+     <record id="report_qweb_invoice_template_e.action_report_account_mail_refund" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="report_qweb_invoice_template_e.paperformat_financial_invoice_mail" />
+     </record>                        
+     
+    </data>
+</openerp> 

@@ -1,0 +1,580 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* declaration_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20170225\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-03-29 09:08+0000\n"
+"PO-Revision-Date: 2017-03-29 09:08+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: declaration_cmc
+#: field:appurement.line,price_subtotal:0
+msgid "Amount"
+msgstr "Valeur"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+#: selection:declaration.line,state:0
+msgid "Appured"
+msgstr "Appurer"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+#: view:declaration.line:declaration_cmc.view_declaration_line_tree
+#: model:ir.actions.act_window,name:declaration_cmc.action_declaration_line
+#: model:ir.model,name:declaration_cmc.model_declaration_line
+#: model:ir.ui.menu,name:declaration_cmc.management_declaration_line
+msgid "Appurement"
+msgstr "Appurement"
+
+#. module: declaration_cmc
+#: model:ir.model,name:declaration_cmc.model_appurement_line
+msgid "Appurement Line"
+msgstr "Ligne Appurement"
+
+#. module: declaration_cmc
+#: view:appurement.line:declaration_cmc.view_appurement_line_tree
+msgid "Appurement line"
+msgstr "Ligne Appurement"
+
+#. module: declaration_cmc
+#: selection:declaration,type:0
+msgid "CF"
+msgstr "CF"
+
+#. module: declaration_cmc
+#: field:customs.clearance,clearance_date:0
+msgid "Clearance Date"
+msgstr "Date"
+
+#. module: declaration_cmc
+#: field:customs.clearance.line,code_ngp:0
+#: view:declaration.line:declaration_cmc.declaration_line_filter
+#: field:declaration.line,code_ngp:0
+msgid "Code NGP"
+msgstr "Code NGP"
+
+#. module: declaration_cmc
+#: field:appurement.line,create_uid:0
+#: field:customs.clearance,create_uid:0
+#: field:customs.clearance.line,create_uid:0
+#: field:declaration,create_uid:0
+#: field:declaration.line,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: declaration_cmc
+#: field:appurement.line,create_date:0
+#: field:customs.clearance,create_date:0
+#: field:customs.clearance.line,create_date:0
+#: field:declaration,create_date:0
+#: field:declaration.line,create_date:0
+msgid "Created on"
+msgstr "Crée le"
+
+#. module: declaration_cmc
+#: field:account.invoice,customs_clearance_id:0
+#: view:customs.clearance:declaration_cmc.view_customs_clearance_form
+#: view:customs.clearance:declaration_cmc.view_customs_clearance_tree
+#: field:customs.clearance.line,customs_clearance_id:0
+#: model:ir.actions.act_window,name:declaration_cmc.action_customs_clearance
+#: model:ir.model,name:declaration_cmc.model_customs_clearance
+#: model:ir.ui.menu,name:declaration_cmc.management_customs_clearance
+msgid "Customs Clearance"
+msgstr "Fiche appurement"
+
+#. module: declaration_cmc
+#: view:customs.clearance:declaration_cmc.view_customs_clearance_form
+#: field:customs.clearance,clearance_line_ids:0
+#: model:ir.model,name:declaration_cmc.model_customs_clearance_line
+msgid "Customs Clearance Line"
+msgstr "Lignes fiche appurement"
+
+#. module: declaration_cmc
+#: field:declaration,date_invoice:0
+msgid "Date invoice"
+msgstr "Date facture"
+
+#. module: declaration_cmc
+#: field:declaration,date:0
+#: field:declaration.line,date:0
+msgid "Date of declaration"
+msgstr "Date de déclaration"
+
+#. module: declaration_cmc
+#: help:appurement.line,message_last_post:0
+#: help:customs.clearance,message_last_post:0
+#: help:declaration,message_last_post:0
+#: help:declaration.line,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: declaration_cmc
+#: field:account.invoice,declaration_id:0
+#: field:customs.clearance.line,declaration_id:0
+#: view:declaration:declaration_cmc.view_declaration_form
+#: field:declaration.line,name:0
+#: model:ir.model,name:declaration_cmc.model_declaration
+msgid "Declaration"
+msgstr "Déclaration"
+
+#. module: declaration_cmc
+#: field:appurement.line,declaration_line_id:0
+#: field:declaration,line_ids:0
+#: field:declaration.line,invoice_lines:0
+msgid "Declaration Line"
+msgstr "Ligne Déclaration"
+
+#. module: declaration_cmc
+#: view:declaration:declaration_cmc.view_declaration_form
+msgid "Declaration line"
+msgstr "Ligne Déclaration"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.declaration_line_filter
+msgid "Description NGP"
+msgstr "Intitulé NGP"
+
+#. module: declaration_cmc
+#: field:appurement.line,display_name:0
+#: field:customs.clearance,display_name:0
+#: field:customs.clearance.line,display_name:0
+#: field:declaration,display_name:0
+#: field:declaration.line,display_name:0
+msgid "Display Name"
+msgstr "Afficher Nom"
+
+#. module: declaration_cmc
+#: selection:customs.clearance,state:0
+#: selection:declaration,state:0
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: declaration_cmc
+#: field:appurement.line,message_follower_ids:0
+#: field:customs.clearance,message_follower_ids:0
+#: field:declaration,message_follower_ids:0
+#: field:declaration.line,message_follower_ids:0
+msgid "Followers"
+msgstr "Abonnées"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+msgid "Force Appured"
+msgstr "Forcer Appurement"
+
+#. module: declaration_cmc
+#: view:customs.clearance:declaration_cmc.customs_clearance_filter
+#: view:declaration.line:declaration_cmc.declaration_line_filter
+msgid "Group By..."
+msgstr "Grouper par..."
+
+#. module: declaration_cmc
+#: help:appurement.line,message_summary:0
+#: help:customs.clearance,message_summary:0
+#: help:declaration,message_summary:0
+#: help:declaration.line,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: declaration_cmc
+#: field:appurement.line,id:0
+#: field:customs.clearance,id:0
+#: field:customs.clearance.line,id:0
+#: field:declaration,id:0
+#: field:declaration.line,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: declaration_cmc
+#: help:appurement.line,message_unread:0
+#: help:customs.clearance,message_unread:0
+#: help:declaration,message_unread:0
+#: help:declaration.line,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: declaration_cmc
+#: model:ir.model,name:declaration_cmc.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: declaration_cmc
+#: field:appurement.line,invoice_line_id:0
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+#: model:ir.actions.act_window,name:declaration_cmc.action_account_invoice_line_tree1
+#: model:ir.model,name:declaration_cmc.model_account_invoice_line
+msgid "Invoice Line"
+msgstr "Lignes de facture"
+
+#. module: declaration_cmc
+#: view:account.invoice.line:declaration_cmc.view_invoice_line_tree_declaration
+msgid "Invoice line"
+msgstr "Lignes de facture"
+
+#. module: declaration_cmc
+#: view:account.invoice:declaration_cmc.account_invoice_clearance_tree_view
+#: view:customs.clearance:declaration_cmc.view_customs_clearance_form
+#: field:customs.clearance,invoice_ids:0
+msgid "Invoices"
+msgstr "Factures"
+
+#. module: declaration_cmc
+#: field:appurement.line,message_is_follower:0
+#: field:customs.clearance,message_is_follower:0
+#: field:declaration,message_is_follower:0
+#: field:declaration.line,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: declaration_cmc
+#: field:appurement.line,message_last_post:0
+#: field:customs.clearance,message_last_post:0
+#: field:declaration,message_last_post:0
+#: field:declaration.line,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: declaration_cmc
+#: field:appurement.line,__last_update:0
+#: field:customs.clearance,__last_update:0
+#: field:customs.clearance.line,__last_update:0
+#: field:declaration,__last_update:0
+#: field:declaration.line,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: declaration_cmc
+#: field:appurement.line,write_uid:0
+#: field:customs.clearance,write_uid:0
+#: field:customs.clearance.line,write_uid:0
+#: field:declaration,write_uid:0
+#: field:declaration.line,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: declaration_cmc
+#: field:appurement.line,write_date:0
+#: field:customs.clearance,write_date:0
+#: field:customs.clearance.line,write_date:0
+#: field:declaration,write_date:0
+#: field:declaration.line,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: declaration_cmc
+#: field:appurement.line,message_ids:0
+#: field:customs.clearance,message_ids:0
+#: field:declaration,message_ids:0
+#: field:declaration.line,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: declaration_cmc
+#: help:appurement.line,message_ids:0
+#: help:customs.clearance,message_ids:0
+#: help:declaration,message_ids:0
+#: help:declaration.line,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: declaration_cmc
+#: view:account.invoice.line:declaration_cmc.account_invoice_line_filter
+msgid "Name"
+msgstr "Nom"
+
+#. module: declaration_cmc
+#: field:customs.clearance.line,code_ngp_id:0
+#: field:declaration.line,code_ngp_id:0
+msgid "Name Code NGP"
+msgstr "Nom Code NGP"
+
+#. module: declaration_cmc
+#: selection:declaration.line,state:0
+msgid "Not Appured"
+msgstr "Non Appuré"
+
+#. module: declaration_cmc
+#: field:declaration,name:0
+msgid "Number"
+msgstr "Numéro"
+
+#. module: declaration_cmc
+#: field:appurement.line,price_unit:0
+msgid "Price Unit"
+msgstr "Prix Unitaire"
+
+#. module: declaration_cmc
+#: field:appurement.line,quantity:0
+#: field:declaration.line,quantity:0
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: declaration_cmc
+#: field:appurement.line,quantity_appured:0
+#: field:customs.clearance.line,quantity_appured:0
+msgid "Quantity Appured"
+msgstr "Quantité Appurée"
+
+#. module: declaration_cmc
+#: field:customs.clearance.line,quantity_saled:0
+msgid "Quantity Saled"
+msgstr "Quantité vendue"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+msgid "Quantity invoice"
+msgstr "Quantité Facturée"
+
+#. module: declaration_cmc
+#: field:declaration.line,quantity_rest:0
+msgid "Quantity rest appured"
+msgstr "Quantité reste à appurée"
+
+#. module: declaration_cmc
+#: field:appurement.line,quantity_rest_invoice:0
+msgid "Quantity rest invoice"
+msgstr "Quantité facturée reste à appurée"
+
+#. module: declaration_cmc
+#: field:customs.clearance,record_number:0
+msgid "Record number"
+msgstr "Numéro"
+
+#. module: declaration_cmc
+#: selection:declaration,type:0
+msgid "SA"
+msgstr "SA"
+
+#. module: declaration_cmc
+#: selection:declaration,type:0
+msgid "SE"
+msgstr "SE"
+
+#. module: declaration_cmc
+#: selection:declaration,type:0
+msgid "SN"
+msgstr "SN"
+
+#. module: declaration_cmc
+#: selection:declaration,type:0
+msgid "SS"
+msgstr "SS"
+
+#. module: declaration_cmc
+#: view:account.invoice.line:declaration_cmc.account_invoice_line_filter
+#: view:customs.clearance:declaration_cmc.customs_clearance_filter
+#: view:declaration.line:declaration_cmc.declaration_line_filter
+msgid "Search"
+msgstr "Chercher"
+
+#. module: declaration_cmc
+#: view:account.invoice.line:declaration_cmc.account_invoice_line_filter
+msgid "State open and paid"
+msgstr "Statut ouverte et payé"
+
+#. module: declaration_cmc
+#: view:customs.clearance:declaration_cmc.customs_clearance_filter
+#: field:customs.clearance,state:0
+#: field:declaration,state:0
+#: view:declaration.line:declaration_cmc.declaration_line_filter
+#: field:declaration.line,state:0
+msgid "Status"
+msgstr "Statut"
+
+#. module: declaration_cmc
+#: field:appurement.line,message_summary:0
+#: field:customs.clearance,message_summary:0
+#: field:declaration,message_summary:0
+#: field:declaration.line,message_summary:0
+msgid "Summary"
+msgstr "Conclusion"
+
+#. module: declaration_cmc
+#: field:declaration,partner_id:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: declaration_cmc
+#: field:declaration,supplier_invoice_number:0
+msgid "Supplier Invoice Number"
+msgstr "Numéro facture fournisseur"
+
+#. module: declaration_cmc
+#: view:account.invoice:declaration_cmc.account_invoice_clearance_tree_view
+#: view:customs.clearance:declaration_cmc.view_customs_clearance_form
+#: view:declaration:declaration_cmc.view_declaration_form
+msgid "Total"
+msgstr "Total"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_tree
+msgid "Total Quantity"
+msgstr "Total Quantité"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+msgid "Total Quantity Appured"
+msgstr "Quantité Appurée"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+msgid "Total Quantity Rest"
+msgstr "Quantité reste à appurée"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_tree
+msgid "Total Rest Quantity"
+msgstr "Quantité reste à appurée"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_tree
+msgid "Total Rest Value"
+msgstr "Valeur reste à appurée"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_tree
+msgid "Total Value"
+msgstr "Total Valeur"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+msgid "Total Value Appured"
+msgstr "Total Valeur Appurée"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+msgid "Total Value Invoice"
+msgstr "Total Valeur facturée"
+
+#. module: declaration_cmc
+#: view:declaration.line:declaration_cmc.view_declaration_line_form
+msgid "Total Value Rest"
+msgstr "Total Valeur reste à appurée"
+
+#. module: declaration_cmc
+#: field:declaration,transit_charges_previsionnel:0
+msgid "Transit charges previsionnel"
+msgstr "Charges de transit"
+
+#. module: declaration_cmc
+#: view:account.invoice.line:declaration_cmc.account_invoice_line_filter
+msgid "Type"
+msgstr "Type"
+
+#. module: declaration_cmc
+#: field:declaration,type:0
+msgid "Type of declaration"
+msgstr "Type de déclaration"
+
+#. module: declaration_cmc
+#: field:appurement.line,message_unread:0
+#: field:customs.clearance,message_unread:0
+#: field:declaration,message_unread:0
+#: field:declaration.line,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: declaration_cmc
+#: view:declaration:declaration_cmc.view_declaration_form
+msgid "VMP"
+msgstr "VMP"
+
+#. module: declaration_cmc
+#: view:customs.clearance:declaration_cmc.view_customs_clearance_form
+#: selection:declaration,state:0
+msgid "Validate"
+msgstr "Valider"
+
+#. module: declaration_cmc
+#: selection:customs.clearance,state:0
+msgid "Validated"
+msgstr "Validé"
+
+#. module: declaration_cmc
+#: field:declaration.line,value:0
+msgid "Value"
+msgstr "Valeur"
+
+#. module: declaration_cmc
+#: field:appurement.line,value_appured:0
+#: field:customs.clearance.line,value_appured:0
+msgid "Value Appured"
+msgstr "Valeur Appurée"
+
+#. module: declaration_cmc
+#: field:customs.clearance.line,value_saled:0
+msgid "Value Saled"
+msgstr "Valeur vendue"
+
+#. module: declaration_cmc
+#: code:addons/declaration_cmc/declaration_cmc.py:43
+#, python-format
+msgid "Value declaration is 0"
+msgstr "Valeur declaration est égale à 0"
+
+#. module: declaration_cmc
+#: code:addons/declaration_cmc/declaration_cmc.py:40
+#, python-format
+msgid "Value declaration is different to value line declaration"
+msgstr "Valeur déclaration est différente du valeur ligne déclaration"
+
+#. module: declaration_cmc
+#: field:declaration.line,value_rest:0
+msgid "Value rest appured"
+msgstr "Valeur reste à appurée"
+
+#. module: declaration_cmc
+#: field:appurement.line,value_rest_invoice:0
+msgid "Value rest invoice"
+msgstr "Valeur facturée reste à appurée"
+
+#. module: declaration_cmc
+#: code:addons/declaration_cmc/declaration_cmc.py:40
+#: code:addons/declaration_cmc/declaration_cmc.py:43
+#: code:addons/declaration_cmc/declaration_cmc.py:106
+#, python-format
+msgid "Warnning:"
+msgstr "Attention:"
+
+#. module: declaration_cmc
+#: field:appurement.line,website_message_ids:0
+#: field:customs.clearance,website_message_ids:0
+#: field:declaration,website_message_ids:0
+#: field:declaration.line,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: declaration_cmc
+#: help:appurement.line,website_message_ids:0
+#: help:customs.clearance,website_message_ids:0
+#: help:declaration,website_message_ids:0
+#: help:declaration.line,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+
+#. module: declaration_cmc
+#: view:declaration:declaration_cmc.view_declaration_tree
+#: view:declaration.line:declaration_cmc.declaration_line_filter
+#: model:ir.actions.act_window,name:declaration_cmc.action_declaration
+msgid "declaration"
+msgstr "déclaration"
+
+#. module: declaration_cmc
+#: view:declaration:declaration_cmc.view_declaration_form
+msgid "validate"
+msgstr "Valider"
+
+#. module: declaration_cmc
+#: field:declaration,valeur_facture:0
+msgid "value of declaration"
+msgstr "Valeur de déclaration"
+

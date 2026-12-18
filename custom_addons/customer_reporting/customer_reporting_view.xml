@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>        
+     <record id="view_customer_statement_tree" model="ir.ui.view">
+        <field name="name">customer.balance.tree</field>
+        <field name="model">customer.balance</field>
+        <field name="arch" type="xml">
+            <tree string="Customer Analysis" create="false" delete="false">         
+                    <field name="date"/>
+                    <field name="partner_id" domain="[('customer', '=', True)]"/>
+                    <field name="mouvement" />
+                    <field name="state" />
+                    <field name="debit" string="debit"  sum='Total_debit'/>
+                    <field name="credit" string="credit" sum='Total_credit'/>
+                    <field name="solde_commercial" sum='Total_solde'/>
+                    <field name="type" invisible="1" />
+                    <field name="journal_id" invisible="1"/>
+                    <field name="solde" widget="monetary"/>
+                    <field name="state_id" invisible="1" />
+            </tree>
+        </field>
+    </record>
+    
+    <record id="view_customer_statement_form" model="ir.ui.view">
+        <field name="name">customer.balance.form</field>
+        <field name="model">customer.balance</field>
+        <field name="arch" type="xml">
+            <form string="Customer Analysis" create="false" delete="false">
+	      <group>
+		  <group>
+                    <field name="date" string="Date"/>
+                    <field name="partner_id" domain="[('customer', '=', True)]" string="Partner"/>
+                    <field name="mouvement" />
+                    <field name="debit" string="debit"  sum='Total_debit'/>
+                    <field name="credit" string="credit" sum='Total_credit'/>
+                    <field name="solde_commercial" string="Solde Commercial" sum='Total_solde'/>
+		  </group>  
+		  <group>
+                    <field name="type" string="Type"/>
+                    <field name="journal_id" string="Journal"/>
+                    <field name="solde" string="Solde" widget="monetary"/>
+                    <field name="invoice_id" string="Invoice"/>
+                    <field name="voucher_id" string="Reglement"/>
+                    <field name="state_id" string="State"/>
+		 </group>
+	     </group>       
+            </form>
+        </field>
+    </record>
+    
+    <record id="view_customer_statement_graph" model="ir.ui.view">
+         <field name="name">customer.balance.graph</field>
+         <field name="model">customer.balance</field>
+         <field name="arch" type="xml">
+             <graph string="Customer Analysis" type="bar">
+                 <field name="partner_id" domain="[('customer', '=', True)]"/>
+                 <field name="mouvement" operator="+" />
+             </graph>
+         </field>
+    </record>
+    
+    
+     <record id="view_customer_statement_search" model="ir.ui.view">
+        <field name="name">customer.statement.search</field>
+        <field name="model">customer.balance</field>
+        <field name="arch" type="xml">
+            <search string="Customer Status">
+                <field name="date" default_focus="1"/>            
+                <group expand="0" string="Extended Filters...">               
+                    <field name="partner_id" domain="[('customer', '=', True)]"/>                  
+                </group>
+                <group expand="1" string="Group By...">       
+                    <filter name="group_partner" string="Partner" icon="terp-stock_symbol-selection" context="{'group_by':'partner_id'}"/>
+                    <filter name="group_state_id" string="Region" icon="terp-stock_symbol-selection" context="{'group_by':'state_id'}"/> 
+                </group>
+                
+            </search>
+        </field>
+    </record>
+
+ <!-- Extrait de compte fournisseur -->
+ 
+     <record id="view_supplier_statement_tree" model="ir.ui.view">
+        <field name="name">supplier.balance.tree</field>
+        <field name="model">supplier.balance</field>
+        <field name="arch" type="xml">
+            <tree string="Supplier Analysis" create="false" delete="false">         
+                    <field name="date"/>
+                    <field name="partner_id" domain="[('supplier', '=', True)]"/>
+                    <field name="mouvement" />
+                    <field name="state" />
+                    <field name="debit" string="debit"  sum='Total_debit'/>
+                    <field name="credit" string="credit" sum='Total_credit'/>
+                    <field name="solde_commercial" sum='Total_solde'/>
+                    <field name="type" invisible="1" />
+                    <field name="journal_id" invisible="1"/>
+                    <field name="solde" widget="monetary"/>
+            </tree>
+        </field>
+    </record>
+    
+    <record id="view_supplier_statement_form" model="ir.ui.view">
+        <field name="name">supplier.balance.form</field>
+        <field name="model">supplier.balance</field>
+        <field name="arch" type="xml">
+            <form string="Supplier Analysis" create="false" delete="false">
+	      <group>
+		  <group>
+                    <field name="date" string="Date"/>
+                    <field name="partner_id" domain="[('supplier', '=', True)]" string="Partner"/>
+                    <field name="mouvement" />
+                    <field name="debit" string="debit"  sum='Total_debit'/>
+                    <field name="credit" string="credit" sum='Total_credit'/>
+                    <field name="solde_commercial" string="Solde Commercial" sum='Total_solde'/>
+		  </group>  
+		  <group>
+                    <field name="type" string="Type"/>
+                    <field name="journal_id" string="Journal"/>
+                    <field name="solde" string="Solde" widget="monetary"/>
+                    <field name="invoice_id" string="Invoice"/>
+                    <field name="voucher_id" string="Reglement"/>
+		 </group>
+	     </group>       
+            </form>
+        </field>
+    </record>
+    
+     <record id="view_supplier_statement_search" model="ir.ui.view">
+        <field name="name">supplier.statement.search</field>
+        <field name="model">supplier.balance</field>
+        <field name="arch" type="xml">
+            <search string="Supplier Status">
+                <field name="date" default_focus="1"/>            
+                <group expand="0" string="Extended Filters...">               
+                    <field name="partner_id" domain="[('supplier', '=', True)]"/>                  
+                </group>
+                <group expand="1" string="Group By...">       
+                    <filter name="group_partner" string="Partner" icon="terp-stock_symbol-selection" context="{'group_by':'partner_id'}"/>
+                </group>             
+            </search>
+        </field>
+    </record>
+    
+  <!--  -->   
+    <record id="view_balance_invoice_unpaid_tree" model="ir.ui.view">
+        <field name="name">balance.invoice.unpaid.tree</field>
+        <field name="model">balance.invoice.unpaid</field>
+        <field name="arch" type="xml">
+            <tree string="Customer" create="false" delete="false">         
+                    <field name="partner_id" domain="[('customer', '=', True)]"/>
+                    <field name="date"/>
+                    <field name="mouvement" />
+                    <field name="debit_calc" sum="Total_debit"/>
+                    <field name="credit" sum="Total_credit"/>
+                    <field name="solde_calc" string="Solde" sum="Total_solde"/>
+
+            </tree>
+        </field>
+    </record>
+    <record id="view_balance_invoice_unpaid_form" model="ir.ui.view">
+        <field name="name">balance.invoice.unpaid.form</field>
+        <field name="model">balance.invoice.unpaid</field>
+        <field name="arch" type="xml">
+            <form string="Customer Analysis" create="false" delete="false">
+	        <group>
+		  <group>
+                    <field name="date" string="Date"/>
+                    <field name="partner_id" domain="[('customer', '=', True)]" string="Partner"/>
+                    <field name="mouvement" string="Movement"/>
+                    <field name="debit_calc" string="Debit"/>
+                    <field name="credit" string="Credit"/>
+		 </group>
+		 <group>
+                    <field name="type" string="Type"/>
+                    <field name="solde_calc" string="Solde" widget="monetary"/>
+                    <field name="invoice_id" string="Invoice"/>
+                    <field name="voucher_id" string="Reglement"/>
+		</group>    
+              </group>      
+            </form>
+        </field>
+    </record>
+    
+     <record id="view_customer_invoice_unpaid_search" model="ir.ui.view">
+        <field name="name">balance.invoice.unpaid.search</field>
+        <field name="model">balance.invoice.unpaid</field>
+        <field name="arch" type="xml">
+            <search string="Customer">
+                <field name="date" default_focus="1"/>            
+                <group expand="0" string="Extended Filters...">               
+                    <field name="partner_id" domain="[('customer', '=', True)]"/>                  
+                </group>
+            </search>
+        </field>
+    </record>
+
+
+
+
+
+
+
+</data>
+</openerp>

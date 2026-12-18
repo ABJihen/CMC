@@ -1,0 +1,242 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* turnover_month_zone
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-05-18 09:45+0000\n"
+"PO-Revision-Date: 2018-05-18 09:45+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: turnover_month_zone
+#: model:ir.model,name:turnover_month_zone.model_res_partner
+#: field:res.partner,area_id:0
+msgid "Area"
+msgstr "Zone"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "August"
+msgstr "Août"
+
+#. module: turnover_month_zone
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_tree
+msgid "CC Turnover"
+msgstr "Chiffre d'Affaire (TND)"
+
+#. module: turnover_month_zone
+#: view:turnover.month:turnover_month_zone.turnover_month_zone_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,cc_turnover:0
+msgid "Company Currency Turnover"
+msgstr "Chiffre d'affaire (TND)"
+
+#. module: turnover_month_zone
+#: field:turnover.month.zone,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: turnover_month_zone
+#: field:turnover.month.zone,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,display_name:0
+#: field:turnover.month.zone,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: turnover_month_zone
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_filter
+msgid "Extended Filters..."
+msgstr "Recherche Avancée..."
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: turnover_month_zone
+#: field:turnover.month.zone,from_date:0
+msgid "From"
+msgstr "Période du"
+
+#. module: turnover_month_zone
+#: view:turnover.month.zone:turnover_month_zone.turnover_month_zone_form_view
+msgid "General Information"
+msgstr "Information Générale"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,id:0
+#: field:turnover.month,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,turnover:0
+msgid "Invoice Currency Turnover"
+msgstr "Chiffre d'Affaire (EUR)"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: turnover_month_zone
+#: field:report.month.zone.turnover,__last_update:0
+#: field:turnover.month.zone,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: turnover_month_zone
+#: field:turnover.month.zone,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: turnover_month_zone
+#: field:turnover.month.zone,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: turnover_month_zone
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_filter
+#: field:report.month.turnover.zone,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: turnover_month_zone
+#: view:turnover.month.zone:turnover_month_zone.turnover_month_zone_form_view
+msgid "Open Turnover By Month By Zone"
+msgstr "Ouvrir CA Par Mois Par Zone"
+
+#. module: turnover_month_zone
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_filter
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_tree
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,partner_id:0
+msgid "Partner id"
+msgstr "Partner id"
+
+#. module: turnover_month_zone
+#: view:turnover.month.zone:turnover_month_zone.turnover_month_zone_form_view
+msgid "Properties Turnover"
+msgstr "Chiffre d'Affaire (EUR)"
+
+#. module: turnover_month_zone
+#: selection:report.month.turnover.zone,month:0
+msgid "September"
+msgstr "Septembre"
+
+#. module: turnover_month_zone
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_filter
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_tree
+msgid "State"
+msgstr "État"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,state_id:0
+msgid "State id"
+msgstr "Région"
+
+#. module: turnover_month_zone
+#: field:turnover.month.zone,to_date:0
+msgid "To"
+msgstr "jusqu'à"
+
+#. module: turnover_month_zone
+#: view:report.month.turnover.zone:turnover_month_zone.view_report_month_turnover_zone_tree
+msgid "Turnover"
+msgstr "Chiffre d'affaire (EUR)"
+
+#. module: turnover_month_zone
+#: code:addons/turnover_month_zone/wizard/turnover_month_zone.py:46
+#: model:ir.actions.act_window,name:turnover_month_zone.turnover_zone_month_act_window
+#: model:ir.model,name:turnover_month_zone.model_turnover_month_zone
+#, python-format
+msgid "Turnover By Month By Zone"
+msgstr "CA PAR MOIS PAR ZONE"
+
+#. module: turnover_month_zone
+#: model:ir.ui.menu,name:turnover_month_zone.menu_action_turnover_month_zone
+msgid "Turnover By Month By Zone"
+msgstr "CA PAR MOIS PAR ZONE"
+
+#. module: turnover_month_zone
+#: field:report.month.turnover.zone,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: turnover_month_zone
+#: view:turnover.month.zone:turnover_month_zone.turnover_month_zone_form_view
+msgid "or"
+msgstr "ou"
+
+
+#. module: turnover_month_zone
+#: selection:res.partner,activity_segment:0
+msgid "BUREAU D’ETUDE"
+msgstr "BUREAU D’ETUDE"

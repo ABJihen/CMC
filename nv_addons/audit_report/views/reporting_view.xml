@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+        <menuitem id="menu_reporting" name="Reporting" sequence="200" />
+
+        <!--My Dashboard Menu-->
+        <menuitem id="menu_reporting_my_dash" name="My Dash" parent="menu_reporting" sequence="1" />
+        <menuitem id="menu_board_my_dash"  parent="menu_reporting_my_dash" action="board.open_board_my_dash_action"  sequence="1" />
+        <!--menuitem id="menu_indicators_commercial" name="Commercial" parent="menu_indicators" sequence="2" groups="group_indicators_commercial_user_cmc"/>
+        <menuitem id="menu_indicators_purchase" name="Purchase" parent="menu_indicators" sequence="3" groups="group_indicators_purchase_user_cmc"/>
+        <menuitem id="menu_indicators_sale" name="Sale" parent="menu_indicators" sequence="4" groups="group_indicators_sale_user_cmc"/-->
+        <menuitem id="menu_margin_reporting" name="margin" parent="menu_reporting" sequence="5" />
+        <!--menuitem id="menu_indicators_logistic" name="Logistic" parent="menu_indicators" sequence="6" groups="group_indicators_logistic_user_cmc"/>
+        <menuitem id="menu_indicators_comptable" name="Comptable" parent="menu_indicators" sequence="7" groups="group_indicators_comptable_user_cmc"/-->
+
+       </data>
+</openerp>

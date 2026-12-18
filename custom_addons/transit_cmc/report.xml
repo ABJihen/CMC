@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="action_report_facture_globale_transit"
+            model="account.invoice"
+            string="Facture Globale"
+            report_type="qweb-pdf"
+            name="transit_cmc.report_factureglobaletransit"
+            attachment_use="False"
+            file="transit_cmc.report_factureglobaletransit"
+	    menu="False"
+        />         
+        <report 
+            id="action_report_facture_globale_partner"
+            model="account.invoice"
+            string="Invoice Globale Per Partner"
+            report_type="qweb-pdf"
+            name="transit_cmc.report_factureglobalepartner"
+            attachment_use="False"
+            file="transit_cmc.report_factureglobalepartner"
+	    menu="False"
+        /> 
+    </data> 
+</openerp> 

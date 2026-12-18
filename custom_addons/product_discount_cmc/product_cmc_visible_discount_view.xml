@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>   
+        <record id="product_cmc_pricelist_item_form_view" model="ir.ui.view">
+                <field name="name">product.cmc.pricelist.item.form</field>
+                <field name="model">product.pricelist.item</field>
+                 <field name="inherit_id" ref="product.product_pricelist_item_form_view"/>
+                <field name="arch" type="xml">
+                     <xpath expr="/form/group/field[@name='categ_id']" position="after">
+                        <field name="active"/>
+                    </xpath>
+                    <xpath expr="/form/group/field[@name='sequence']" position="after">                              
+                        <field name="visible_discount"/>
+                    </xpath>
+                     <xpath expr="/form/group/field[@name='price_max_margin']" position="after">
+                    <newline/>
+                    <field name="price_result"  />        
+                    <button name="button_dummy"  string="(update)" type="object" class="oe_edit_only oe_link" colspan="4"/>
+                    <field name="note" colspan="6" placeholder="Put an internal note..."/>
+                    </xpath>
+                    <field name="base" position="replace">
+                      <field name="base"/>
+                    </field>
+                </field>
+       </record>
+
+
+        <record id="product_pricelist_item_tree_inherit_view" model="ir.ui.view">
+            <field name="name">product.pricelist.item.tree</field>
+            <field name="model">product.pricelist.item</field>
+            <field name="arch" type="xml">
+                <tree string="Products Listprices Items">
+                    <field name="create_date" />
+                    <field name="sequence"/>
+                    <field name="visible_discount"/>
+                    <!--<field name="write_date" />-->
+                    <field name="last_invoice_date"/>
+                    <field colspan="4" name="name"/>
+                    <field name="price_list_id"/>
+                    <field name="product_id"/>
+                    <field name="categ_id"/>
+                    <field name="base"/>
+                    <field name="price_discount" />
+                    <field name="price_surcharge" />
+                    <field name="price_result"/>
+                    <field name="currency_list_price"/>
+                    <field name="standard_price" groups="product_cmc.group_standard_price"/>
+                    <field name="purchase_cost_price" groups="product_cmc.group_standard_price"/>
+                    <field name="margin_cr" groups="product_cmc.group_standard_price"/>
+                    <field name="margin_pv" groups="product_cmc.group_standard_price"/>
+                </tree>
+            </field>
+        </record>
+
+         <record id="product_cmc_pricelist_version_form_view" model="ir.ui.view">
+            <field name="name">product.cmc.pricelist.version.form</field>
+            <field name="model">product.pricelist.version</field>
+            <field name="inherit_id" ref="product.product_pricelist_version_form_view" />
+            <field name="arch" type="xml">               
+                <field name="items_id" position="after">
+                    <div class="oe_chatter" >
+                        <field name="message_item_ids"/>
+                    </div>  
+                </field>
+               
+            </field>
+        </record>
+        <record model="ir.ui.view" id="product_pricelist_item_view_search">
+            <field name="name">product.pricelist.item.search</field>
+            <field name="model">product.pricelist.item</field>
+            <field name="arch" type="xml">
+                <search string="Products Price Item Item Search">
+
+                    <group expand="0" string="Group By...">
+                   <filter string="Product" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'product_id'}"/>
+                   <filter string="Category" icon="terp-stock_effects-object-colorize" domain="[]" context="{'group_by':'categ_id'}"/>
+            </group>
+                </search>
+            </field>
+        </record>
+
+  <record id="product_price_item_action" model="ir.actions.act_window">
+            <field name="name">Lignes Liste de prix</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">product.pricelist.item</field>
+            <field name="view_type">form</field>
+            <field name="view_id" ref="product_pricelist_item_tree_inherit_view"/>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem
+            action="product_price_item_action" id="menu_product_price_item"
+            parent="product.menu_product_pricelist_main" sequence="4"/>
+    </data>
+</openerp>

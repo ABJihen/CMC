@@ -1,0 +1,664 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_reporting
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-10-15 09:15+0000\n"
+"PO-Revision-Date: 2019-10-15 09:15+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:159
+#, python-format
+msgid "(%)Annulee / tot periode"
+msgstr "(%)Annulée / tot période"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:157
+#, python-format
+msgid "(%)Confirmee / Traitee"
+msgstr "(%)Confirmée / Traitée"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:160
+#, python-format
+msgid "(%)Dispo / encour"
+msgstr "(%)Dispo / encour"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:161
+#, python-format
+msgid "(%)En attente / encour"
+msgstr "(%)En attente / encour"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:155
+#, python-format
+msgid "(%)Non traitee / encour "
+msgstr "(%)Non traitée / encour "
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:158
+#, python-format
+msgid "(%)Terminee / tot periode "
+msgstr "(%)Terminée / tot période "
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:156
+#, python-format
+msgid "(%)Traitee / encour"
+msgstr "(%)Traitée / encour"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:163
+#, python-format
+msgid "(%)Traitee dans delai"
+msgstr "(%)Traitée dans délai"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:162
+#, python-format
+msgid "(%)Traitee hors delai"
+msgstr "(%)Traitée hors délai"
+
+#. module: sale_reporting
+#: view:stock.move:sale_reporting.view_order_customer_analysis_tree
+#: view:stock.move:sale_reporting.view_order_customer_comptoir_analysis_tree
+msgid "Afficher quantite"
+msgstr "Afficher quantite"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:152
+#, python-format
+msgid "Appro"
+msgstr "Appro"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,bl_global:0
+msgid "BL global"
+msgstr "BL global"
+
+#. module: sale_reporting
+#: view:order.customer.analysis:sale_reporting.order_customer_analysis_form_view
+#: view:product.margin.analysis:sale_reporting.product_margin_analysis_form_view
+#: view:purchase.order.wizard:sale_reporting.wizard_form_view
+#: view:sale.analysis:sale_reporting.sale_analysis_form_view
+#: view:stock.move:sale_reporting.view_order_customer_analysis_form_inherit
+#: view:stock.picking.wizard:sale_reporting.wizard_bl_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,cancel_instance:0
+msgid "Cancel instance"
+msgstr "Afficher les instances annulées"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/sale_reporting.py:215
+#, python-format
+msgid "Commanded"
+msgstr "Commanded"
+
+#. module: sale_reporting
+#: view:purchase.order.wizard:sale_reporting.wizard_form_view
+#: view:stock.picking.wizard:sale_reporting.wizard_bl_form_view
+msgid "Confirm"
+msgstr "Créer ou ajouter"
+
+#. module: sale_reporting
+#: field:stock.move,confirmed_supplier_order:0
+msgid "Confirmed supplier order"
+msgstr "Quantité commande confirmée"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,contact_id:0
+#: field:stock.move,contact_id:0
+msgid "Contact"
+msgstr "Contact"
+
+#. module: sale_reporting
+#: help:stock.move,standard_price:0
+msgid "Cost price of the product template used for standard stock valuation in accounting and used as a base price on purchase orders. Expressed in the default unit of measure of the product."
+msgstr "Prix de revient du modèle de produit utilisé pour la valorisation des stocks standard en comptabilité et utilisé comme prix de base pour les commandes d'achat. Exprimé dans l'unité de mesure par défaut du produit. "
+
+#. module: sale_reporting
+#: model:ir.actions.act_window,name:sale_reporting.action_view_bl_instance
+#: view:stock.picking.wizard:sale_reporting.wizard_bl_form_view
+msgid "Create Global BL"
+msgstr "Crée BL Global"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:451
+#, python-format
+msgid "Create Global BL "
+msgstr "Crée BL Global"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:328
+#: code:addons/sale_reporting/wizard/sale_reporting.py:384
+#: model:ir.actions.act_window,name:sale_reporting.action_view_purchase_order_instance
+#: view:purchase.order.wizard:sale_reporting.wizard_form_view
+#, python-format
+msgid "Create purchase order"
+msgstr "Crée un bon de commande"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,create_uid:0
+#: field:product.margin.analysis,create_uid:0
+#: field:purchase.order.wizard,create_uid:0
+#: field:qty.show.wizard,create_uid:0
+#: field:sale.analysis,create_uid:0
+#: field:stock.picking.wizard,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,create_date:0
+#: field:product.margin.analysis,create_date:0
+#: field:purchase.order.wizard,create_date:0
+#: field:qty.show.wizard,create_date:0
+#: field:sale.analysis,create_date:0
+#: field:stock.picking.wizard,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: sale_reporting
+#: help:stock.move,date_write:0
+msgid "Creation Date, usually the time of the order"
+msgstr "Creation Date, usually the time of the order"
+
+#. module: sale_reporting
+#: view:order.customer.analysis:sale_reporting.order_customer_analysis_form_view
+msgid "Cumulate result Excel"
+msgstr "Exporter Etat suivi instance"
+
+#. module: sale_reporting
+#: view:product.product:sale_reporting.view_product_margin_analysis_tree
+msgid "Currency"
+msgstr "Devise"
+
+#. module: sale_reporting
+#: help:stock.move,product_available_qty:0
+msgid "Current quantity of products.\n"
+"In a context with a single Stock Location, this includes goods stored at this Location, or any of its children.\n"
+"In a context with a single Warehouse, this includes goods stored in the Stock Location of this Warehouse, or any of its children.\n"
+"stored in the Stock Location of the Warehouse of this Shop, or any of its children.\n"
+"Otherwise, this includes goods stored in any Stock Location with 'internal' type."
+msgstr "Current quantity of products.\n"
+"In a context with a single Stock Location, this includes goods stored at this Location, or any of its children.\n"
+"In a context with a single Warehouse, this includes goods stored in the Stock Location of this Warehouse, or any of its children.\n"
+"stored in the Stock Location of the Warehouse of this Shop, or any of its children.\n"
+"Otherwise, this includes goods stored in any Stock Location with 'internal' type."
+
+#. module: sale_reporting
+#: field:stock.move,date_write:0
+msgid "Date"
+msgstr "Date"
+
+#. module: sale_reporting
+#: field:product.margin.analysis,default_code:0
+#: field:sale.analysis,default_code:0
+msgid "Default Code"
+msgstr "Référence"
+
+#. module: sale_reporting
+#: field:stock.move,product_deliver_qty:0
+msgid "Deliver Qty"
+msgstr "Quantité livré"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,display_name:0
+#: field:product.margin.analysis,display_name:0
+#: field:purchase.order.wizard,display_name:0
+#: field:qty.show.wizard,display_name:0
+#: field:sale.analysis,display_name:0
+#: field:stock.picking.wizard,display_name:0
+msgid "Display Name"
+msgstr "Nom"
+
+#. module: sale_reporting
+#: view:product.product:sale_reporting.view_sale_analysis_search
+msgid "Extended Filters..."
+msgstr "Extended Filters..."
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:265
+#: model:ir.actions.act_window,name:sale_reporting.order_customer_analysis_act_window
+#: model:ir.actions.act_window,name:sale_reporting.order_customer_analysis_comptoir_act_window
+#: model:ir.ui.menu,name:sale_reporting.menu_action_order_customer_analysis
+#, python-format
+msgid "Follow Reliqaut"
+msgstr "SUIVI DES INSTANCES"
+
+#. module: sale_reporting
+#: view:stock.move:sale_reporting.view_order_customer_analysis_form_inherit
+#: view:stock.move:sale_reporting.view_order_customer_analysis_tree
+msgid "Force Treated"
+msgstr "Forcer La confirmation"
+
+#. module: sale_reporting
+#: field:stock.move,force_treated:0
+msgid "Force treated"
+msgstr "Confirmation forcée"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,from_date:0
+#: field:sale.analysis,from_date:0
+msgid "From"
+msgstr "Du"
+
+#. module: sale_reporting
+#: view:order.customer.analysis:sale_reporting.order_customer_analysis_form_view
+#: view:product.margin.analysis:sale_reporting.product_margin_analysis_form_view
+#: view:sale.analysis:sale_reporting.sale_analysis_form_view
+msgid "General Information"
+msgstr "Informations Générales"
+
+#. module: sale_reporting
+#: view:product.product:sale_reporting.view_sale_analysis_search
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: sale_reporting
+#: field:order.customer.analysis,id:0
+#: field:product.margin.analysis,id:0
+#: field:purchase.order.wizard,id:0
+#: field:qty.show.wizard,id:0
+#: field:sale.analysis,id:0
+#: field:stock.picking.wizard,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/sale_reporting.py:259
+#: model:ir.actions.act_window,name:sale_reporting.qty_show_wizard_action
+#: view:qty.show.wizard:sale_reporting.qty_show_wizard_form_view
+#, python-format
+msgid "Information"
+msgstr "Information"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,__last_update:0
+#: field:product.margin.analysis,__last_update:0
+#: field:purchase.order.wizard,__last_update:0
+#: field:qty.show.wizard,__last_update:0
+#: field:sale.analysis,__last_update:0
+#: field:stock.picking.wizard,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,write_uid:0
+#: field:product.margin.analysis,write_uid:0
+#: field:purchase.order.wizard,write_uid:0
+#: field:qty.show.wizard,write_uid:0
+#: field:sale.analysis,write_uid:0
+#: field:stock.picking.wizard,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,write_date:0
+#: field:product.margin.analysis,write_date:0
+#: field:purchase.order.wizard,write_date:0
+#: field:qty.show.wizard,write_date:0
+#: field:sale.analysis,write_date:0
+#: field:stock.picking.wizard,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: sale_reporting
+#: field:stock.move,currency_list_price:0
+msgid "List price"
+msgstr "Prix de vente de l'article"
+
+#. module: sale_reporting
+#: help:stock.move,supplier_id:0
+msgid "Main Supplier who has highest priority in Supplier List."
+msgstr "Fournisseur de référence."
+
+#. module: sale_reporting
+#: field:product.product,product_margin:0
+msgid "Margin"
+msgstr "Marge"
+
+#. module: sale_reporting
+#: field:qty.show.wizard,message:0
+msgid "Message: "
+msgstr "Message: "
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:380
+#, python-format
+msgid "No partner declared for picking: %s "
+msgstr "No partner declared for picking: %s "
+
+#. module: sale_reporting
+#: field:stock.move,nbr_customers_n_1:0
+msgid "Number of customers N-1"
+msgstr "Nombre de client N-1"
+
+#. module: sale_reporting
+#: field:stock.move,nbr_sales_n_1:0
+msgid "Number of sales N-1"
+msgstr "Nombre de vente N-1"
+
+#. module: sale_reporting
+#: view:order.customer.analysis:sale_reporting.order_customer_analysis_form_view
+#: view:product.margin.analysis:sale_reporting.product_margin_analysis_form_view
+#: view:sale.analysis:sale_reporting.sale_analysis_form_view
+msgid "Open Result"
+msgstr "Chercher"
+
+#. module: sale_reporting
+#: model:ir.model,name:sale_reporting.model_order_customer_analysis
+#: view:stock.move:sale_reporting.view_order_customer_analysis_form_inherit
+#: view:stock.move:sale_reporting.view_order_customer_analysis_tree
+#: view:stock.move:sale_reporting.view_order_customer_comptoir_analysis_form_inherit
+#: view:stock.move:sale_reporting.view_order_customer_comptoir_analysis_tree
+msgid "Order Customer Analysis"
+msgstr "Suivi des instances"
+
+#. module: sale_reporting
+#: field:stock.move,order_state:0
+msgid "Order state"
+msgstr "Etat de BC"
+
+#. module: sale_reporting
+#: view:purchase.report:sale_reporting.view_purchase_order_inherit_search
+msgid "Orders"
+msgstr "Commandes"
+
+#. module: sale_reporting
+#: model:ir.actions.act_window,name:sale_reporting.product_margin_analysis_act_window
+#: model:ir.ui.menu,name:sale_reporting.menu_action_product_margin_analysis
+msgid "PRODUCT MARGIN"
+msgstr "MARGES DES ARTICLES"
+
+#. module: sale_reporting
+#: model:ir.actions.act_window,name:sale_reporting.sale_analysis_act_window
+#: model:ir.ui.menu,name:sale_reporting.menu_action_sale_analysis
+msgid "PRODUCT SALE"
+msgstr "VENTES DES ARTICLES"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,partner_id:0
+#: field:product.margin.analysis,partner_id:0
+#: field:sale.analysis,partner_id:0
+#: view:stock.move:sale_reporting.view_order_customer_analysis_search
+msgid "Partner"
+msgstr "Client"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:443
+#, python-format
+msgid "Partner not identical : %s "
+msgstr "Partenaire ne sont pas identique: %s "
+
+#. module: sale_reporting
+#: field:stock.move,percentage_qty_rest:0
+msgid "Percentage rest quantity en %"
+msgstr "Pourcentage de qté restant en %"
+
+#. module: sale_reporting
+#: model:ir.model,name:sale_reporting.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: sale_reporting
+#: help:stock.move,currency_list_price:0
+msgid "Precio de venta expresado en la moneda seleccionada."
+msgstr "Precio de venta expresado en la moneda seleccionada."
+
+#. module: sale_reporting
+#: model:ir.model,name:sale_reporting.model_product_product
+#: field:order.customer.analysis,product_id:0
+#: field:product.margin.analysis,product_id:0
+#: field:sale.analysis,product_id:0
+#: view:stock.move:sale_reporting.view_order_customer_analysis_search
+msgid "Product"
+msgstr "Article"
+
+#. module: sale_reporting
+#: field:product.margin.analysis,product_brand_id:0
+#: field:sale.analysis,product_brand_id:0
+msgid "Product Brand"
+msgstr "Marque"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,categ_id:0
+#: field:product.margin.analysis,categ_id:0
+#: field:sale.analysis,categ_id:0
+msgid "Product Category"
+msgstr "Catégorie"
+
+#. module: sale_reporting
+#: field:product.margin.analysis,classe_categ_id:0
+#: view:product.product:sale_reporting.view_sale_analysis_search
+#: field:sale.analysis,classe_categ_id:0
+msgid "Product Classe"
+msgstr "Classe"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:162
+#: view:product.product:sale_reporting.view_product_margin_analysis_graph
+#: view:product.product:sale_reporting.view_product_margin_analysis_tree
+#, python-format
+msgid "Product Margin"
+msgstr "MARGES DES ARTICLES"
+
+#. module: sale_reporting
+#: model:ir.model,name:sale_reporting.model_product_margin_analysis
+#: model:ir.model,name:sale_reporting.model_report_product_margin_analysis
+msgid "Product Margin Analysis"
+msgstr "Marges des Articles"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:103
+#: view:product.product:sale_reporting.view_sale_analysis_graph
+#: view:product.product:sale_reporting.view_sale_analysis_search
+#: view:product.product:sale_reporting.view_sale_analysis_tree
+#, python-format
+msgid "Product Sale"
+msgstr "VENTES DES ARTICLES"
+
+#. module: sale_reporting
+#: view:order.customer.analysis:sale_reporting.order_customer_analysis_form_view
+#: view:product.margin.analysis:sale_reporting.product_margin_analysis_form_view
+#: view:sale.analysis:sale_reporting.sale_analysis_form_view
+msgid "Properties categories"
+msgstr "Properties categories"
+
+#. module: sale_reporting
+#: field:stock.move,product_uom_qty_sale:0
+msgid "Qty"
+msgstr "Quantité commandée"
+
+#. module: sale_reporting
+#: field:stock.move,product_available_qty:0
+msgid "Quantity On Hand"
+msgstr "Quantité en stock"
+
+#. module: sale_reporting
+#: field:product.product,product_qty_saled:0
+msgid "Quantity Saled"
+msgstr "Quantité vendue"
+
+#. module: sale_reporting
+#: field:stock.move,qty_sold_n_1:0
+msgid "Quantity sold N-1"
+msgstr "Quantité vendue n-1"
+
+#. module: sale_reporting
+#: view:sale.report:sale_reporting.view_order_product_inherit_search
+msgid "Quotations"
+msgstr "Devis"
+
+#. module: sale_reporting
+#: view:stock.move:sale_reporting.view_order_customer_analysis_tree
+#: view:stock.move:sale_reporting.view_order_customer_comptoir_analysis_tree
+msgid "Reste"
+msgstr "Reste"
+
+#. module: sale_reporting
+#: model:ir.model,name:sale_reporting.model_report_sale_analysis
+#: model:ir.model,name:sale_reporting.model_sale_analysis
+msgid "Sale Analysis"
+msgstr "Analyse des ventes"
+
+#. module: sale_reporting
+#: field:product.product,sale_value:0
+msgid "Sale Value"
+msgstr "Valeur des ventes"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,sale_not_sold:0
+msgid "Sale not sold"
+msgstr "Commandes confirmées et non livrées"
+
+#. module: sale_reporting
+#: view:sale.report:sale_reporting.view_order_product_inherit_search
+msgid "Sales"
+msgstr "Ventes"
+
+#. module: sale_reporting
+#: view:purchase.order.wizard:sale_reporting.wizard_form_view
+msgid "Select an exist purchase order to add product or create a new"
+msgstr "Select an exist purchase order to add product or create a new"
+
+#. module: sale_reporting
+#: field:stock.move,standard_price:0
+msgid "Standard price"
+msgstr "Prix de revient de lâ€™article"
+
+#. module: sale_reporting
+#: model:ir.model,name:sale_reporting.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:132
+#, python-format
+msgid "Suivi des instances"
+msgstr "Suivi des instances"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,supplier_id:0
+#: field:stock.move,supplier_id:0
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: sale_reporting
+#: help:stock.move,contact_id:0
+msgid "The internal user that is in charge of communicating with this contact if any."
+msgstr "Chargé fournisseur."
+
+#. module: sale_reporting
+#: view:purchase.report:sale_reporting.view_purchase_order_inherit_search
+#: view:sale.report:sale_reporting.view_order_product_inherit_search
+msgid "This Year"
+msgstr "Cette année"
+
+#. module: sale_reporting
+#: field:order.customer.analysis,to_date:0
+#: field:sale.analysis,to_date:0
+msgid "To"
+msgstr "Au"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:153
+#, python-format
+msgid "Tot. INS. de la periode"
+msgstr "Tot. INS. de la période"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:154
+#, python-format
+msgid "Tot. INS. en cour"
+msgstr "Tot. INS. en cour"
+
+#. module: sale_reporting
+#: view:product.product:sale_reporting.view_sale_analysis_tree
+msgid "Total qty"
+msgstr "Total quantité"
+
+#. module: sale_reporting
+#: view:product.product:sale_reporting.view_sale_analysis_tree
+msgid "Total value"
+msgstr "Total Valeur"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:90
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:96
+#, python-format
+msgid "confirmed"
+msgstr "Confirmé"
+
+#. module: sale_reporting
+#: model:ir.model,name:sale_reporting.model_purchase_order_wizard
+#: model:ir.model,name:sale_reporting.model_stock_picking_wizard
+msgid "instance make purchase order"
+msgstr "instance make purchase order"
+
+#. module: sale_reporting
+#: help:stock.move,qty_sold_n_1:0
+msgid "it is the amount of quantity sold in the last year"
+msgstr "it is the amount of quantity sold in the last year"
+
+#. module: sale_reporting
+#: view:order.customer.analysis:sale_reporting.order_customer_analysis_form_view
+#: view:product.margin.analysis:sale_reporting.product_margin_analysis_form_view
+#: view:purchase.order.wizard:sale_reporting.wizard_form_view
+#: view:sale.analysis:sale_reporting.sale_analysis_form_view
+#: view:stock.picking.wizard:sale_reporting.wizard_bl_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:90
+#, python-format
+msgid "processed"
+msgstr "Traitée"
+
+#. module: sale_reporting
+#: field:purchase.order.wizard,orders:0
+msgid "purchase order"
+msgstr "Bon de commande"
+
+#. module: sale_reporting
+#: field:stock.move,ref_bl_global:0
+msgid "reference global BC"
+msgstr "reference global BC"
+
+#. module: sale_reporting
+#: help:stock.move,nbr_customers_n_1:0
+msgid "that's the number of customers in the last year"
+msgstr "that's the number of customers in the last year"
+
+#. module: sale_reporting
+#: help:stock.move,nbr_sales_n_1:0
+msgid "that's the number of sales in the last year"
+msgstr "that's the number of sales in the last year"
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/wizard/sale_reporting.py:324
+#: code:addons/sale_reporting/wizard/sale_reporting.py:378
+#, python-format
+msgid "the product : %s is commanded in purchase order n°: %s."
+msgstr "L'article : %s est commander dans un BC n°: %s."
+
+#. module: sale_reporting
+#: code:addons/sale_reporting/report/backorder_cumulated_xls.py:84
+#: code:addons/sale_reporting/sale_reporting.py:211
+#, python-format
+msgid "untreated"
+msgstr "Non traitée"
+

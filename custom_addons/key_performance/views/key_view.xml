@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+        
+      
+ 
+	    
+	    
+	    <!-- Taux de réglement des factures du mois en cours -->
+        <record id="report_invoice_paid_current_month_graph" model="ir.ui.view">
+            <field name="name">report.invoice.paid.current_month.graph</field>
+            <field name="model">report.invoice.paid.current.month</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Report invoice paid current month" type="bar" stacked="True">   
+                        <field name='designation' type="row"/>
+                        <field name='month'  type="col"/>
+                        <field name="total_invoice" type="measure"/>
+                        
+		</graph> 
+            </field>
+        </record>
+
+       <record id="report_invoice_paid_current_month_filter" model="ir.ui.view">
+            <field name="name">report.invoice.paid.current.month.select</field>
+            <field name="model">report.invoice.paid.current.month</field>
+            <field name="arch" type="xml">
+	      <search string="Search invoice paid current month">
+		      <filter name="designation" string="Designation" icon="terp-go-month" context="{'group_by':'designation'}"/>
+		      <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+                      
+	        </search>
+            </field>
+        </record>
+	
+	<record id="action_invoice_paid_current_month" model="ir.actions.act_window">
+            <field name="name">Invoice paid current month</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.invoice.paid.current.month</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="report_invoice_paid_current_month_graph"/>
+	    <field name="search_view_id" ref="report_invoice_paid_current_month_filter"/>
+            <field name="view_mode">graph</field>
+        </record>
+
+        <menuitem action="action_invoice_paid_current_month" id="menu_invoice_paid_current_month"
+            parent="menu_axe_financier"
+            sequence="7" groups="group_invoice_paid_current_month"/> 
+
+            
+  <!-- Taux des clients bloque -->
+        <record id="report_customer_blocked_graph" model="ir.ui.view">
+            <field name="name">report_customer_blocked.graph</field>
+            <field name="model">report.customer.blocked</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="report customer blocked" type="bar" stacked="True">   
+                        <field name='designation' type="row"/>
+                        <field name="taux" type="measure"/>
+                        
+		</graph> 
+            </field>
+        </record>
+
+       <record id="report_customer_blocked_filter" model="ir.ui.view">
+            <field name="name">report_customer_blocked.select</field>
+            <field name="model">report.customer.blocked</field>
+            <field name="arch" type="xml">
+	      <search string="Search report customer blocked">
+		      <filter name="designation" string="designation" icon="terp-go-month" context="{'group_by':'designation'}"/>
+		      <filter name="taux" string="Taux" icon="terp-go-month" context="{'group_by':'taux'}"/>
+                      
+	        </search>
+            </field>
+        </record>
+	
+	<record id="action_report_customer_blocked" model="ir.actions.act_window">
+            <field name="name">Report customer blocked</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.customer.blocked</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="report_customer_blocked_graph"/>
+	    <field name="search_view_id" ref="report_customer_blocked_filter"/>
+            <field name="view_mode">graph</field>
+        </record>
+        
+        <menuitem action="action_report_customer_blocked" id="menu_report_customer_blocked"
+            parent="menu_concurrences"
+            sequence="2" groups="group_report_customer_blocked"/> 
+	
+<!-- Taux des clients inactif -->
+       
+
+        
+         <record id="report_customer_inactive_kanban" model="ir.ui.view">
+            <field name="name">report_customer_inactive.kanban</field>
+            <field name="model">report.customer.inactive</field>
+            <field name="arch" type="xml">
+                <kanban class="oe_background_grey" create="0">                    
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_color_3 oe_kanban_card">
+
+                                <div class="oe_kanban_content">
+                                    <h4 class="text-center"><strong>Incative Customer</strong></h4>
+                                    <div class="oe_right">
+                                    </div>
+                                    <div class="oe_items_list oe_kanban_ellipsis">
+                                         From: <field name="date_from"/> To: <field name="date_to"/>
+                                    </div>
+                                    <div class="oe_type_gauge">
+                                       <field name="rate" widget="gauge" style="width:250px; height:150px;" options="{'max_value': 1, 'levelcolors': ['#009900','#ffff00','#CC0000','#CC0000']}" >Rate</field>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+        
+        
+        
+
+	
+	<record id="action_report_customer_inactive" model="ir.actions.act_window">
+            <field name="name">Report customer inactive</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.customer.inactive</field>
+            <field name="context">{}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="report_customer_inactive_kanban"/>
+            <field name="view_mode">kanban</field>
+        </record>
+
+         <act_window name="Customer inactive"
+            res_model="customer.inactive"
+            src_model="report.customer.inactive"
+            view_mode="form"
+            target="new"
+            key2="client_action_multi"
+            id="report_customer_inactive_action"/>
+
+
+        <menuitem action="report_customer_inactive_action" id="menu_report_customer_inactive"
+            parent="menu_concurrences"
+            sequence="1" groups="group_report_customer_inactive"/> 
+
+ <!-- Taux unpaid -->
+        <record id="report_taux_unpaid_graph" model="ir.ui.view">
+            <field name="name">report taux unpaid graph</field>
+            <field name="model">report.taux.unpaid</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="report taux unpaid kpi" type="line" stacked="True">   
+                        <field name='year' type="row"/>
+                        <field name='month' type="row"/>
+                        <field name="taux_unpaid" type="measure"/>
+                        
+		</graph> 
+            </field>
+        </record>
+
+       <record id="report_taux_unpaid_filter" model="ir.ui.view">
+            <field name="name">report taux unpaid select</field>
+            <field name="model">report.taux.unpaid</field>
+            <field name="arch" type="xml">
+	      <search string="Search report_taux_unpaid_kpi">
+		       <filter name="year" string="year" icon="terp-go-month" context="{'group_by':'year'}" />
+		       <filter name="month" string="month" icon="terp-go-month" context="{'group_by':'month'}"/>
+		        <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('year', '=' ,(context_today()).strftime('%%Y'))]" help="Current Year"/>
+	     </search>
+            </field>
+        </record>
+	
+	<record id="action_report_taux_unpaid" model="ir.actions.act_window">
+            <field name="name">report taux unpaid</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">report.taux.unpaid</field>
+            <field name="context">{'search_default_current_year': 1}</field>
+            <field name="domain">[]</field>
+	    <field name="view_id" ref="report_taux_unpaid_graph"/>
+	    <field name="search_view_id" ref="report_taux_unpaid_filter"/>
+            <field name="view_mode">graph</field>
+        </record>
+        
+        <menuitem action="action_report_taux_unpaid" id="report_taux_unpaid_menu"  parent="menu_axe_financier" sequence="6" groups="group_report_taux_unpaid"/>            
+		
+		
+		
+		
+		
+
+		
+    </data>
+</openerp> 

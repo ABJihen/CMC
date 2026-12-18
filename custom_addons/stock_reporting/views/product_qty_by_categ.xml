@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_productqtybycateg">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="stock_reporting.style"/>
+        </style>
+              <br/>
+		<table>
+	          <thead>
+                    <tr>
+                        <th width="80%">Category</th>
+                        <th width="20%">Quantity</th>
+		 </tr>
+              </thead>
+              <tbody>
+	        <t t-set="i" t-value="1"/>
+		<span t-foreach="get_qty_categ(data).iteritems()" t-as="item">
+                    <tr>
+		      <span t-foreach="item[1]" t-as="a">
+			<td>
+			    <t t-if="(i%2 != 0)"><span t-esc="a"/></t>
+			    <t t-if="(i%2 == 0)"><span t-esc="decimal(a)"/></t>
+			</td>
+			<t t-set="i" t-value="i+1"/>
+		      </span>  
+                    </tr>
+		</span>
+            </tbody>
+          </table>
+        </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>

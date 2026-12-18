@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            id="report_account_bank_statement"
+            string="Caisse"
+            model="account.bank.statement" 
+            report_type="qweb-pdf"
+            file="account_bank_statement_print.report_bankstatement" 
+            name="account_bank_statement_print.report_bankstatement" 
+        />
+    </data>
+</openerp>

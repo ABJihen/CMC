@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <report 
+            string="Demande Achat NGP" 
+            id="action_report_demande_achat_ngp" 
+            model="purchase.order" 
+            name="demande_achat_ngp.report_demandeachatngp" 
+            file="demande_achat_ngp.report_demandeachatngp" 
+            report_type="qweb-pdf"
+        />
+
+       
+    </data>
+</openerp>

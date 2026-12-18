@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Custom report.-->
+<openerp>
+<data>
+<template id="style">  
+  			body, table, td, span, div {
+			    font-family: Dejavu Sans;
+			    font-size:15px;
+			}
+			
+			table {
+			border-collapse:collapse;
+			width:100%;
+
+			}
+
+			th, td {
+			border:1px solid black;
+			padding: 5px;
+			}
+			
+			hr {
+			  border:1px solid black;
+			  width:50%;
+			  margin-left:0; 
+			  text-align:left;
+			}
+
+		       td {
+                                word-wrap: break-word;         /* All browsers since IE 5.5+ */
+                                overflow-wrap: break-word;     /* Renamed property in CSS3 draft spec */
+                                vertical-align:top;
+                                
+                            }
+</template>  
+<template id="report_factureglobaletransit">
+  <t t-call="report.html_container">
+    <t t-foreach="docs" t-as="o">
+      <t t-call="report.external_layout">
+       <div class="page">
+        <style type="text/css">
+            <t t-call="transit_cmc.style"/>
+        </style>
+		<br/><br/>
+                <p> <b>Dated:</b> <span t-esc="get_start_date(data)"/> <b>Until :</b> <span t-esc="get_end_date(data)"/>
+                    <br />
+                    <b>Region: </b> <span t-esc="get_state(data)"/>   <b>Customer :</b>
+                               <span t-if="get_resident(data)== 'R'">
+                                    Resident
+				</span>    
+                                <span t-if="get_resident(data)== 'N'">
+                                    Not Resident
+                                </span>
+                </p>
+	        <table>
+	          <thead>
+                        <tr>
+                            <th width="5%">Quantity</th>
+                            <th width="25%">Designation Article</th>
+                            <th width="12%">Code NGP</th>
+                            <th width="8%">PU (EUR) </th>
+                            <th width="10%">Value (EUR) </th>
+                            <th width="8%">PU (TND)</th>
+                            <th width="12%">Value (TND)</th>
+                            <th width="12%">WEIGHT (KG)</th>                            
+			</tr>	
+		  </thead>
+                <t t-set="ngp" t-value="test"/>
+                <t t-set="q1" t-value="0"/>
+                <t t-set="p1" t-value="0"/>
+                <t t-set="v1" t-value="0"/>
+                <t t-set="p2" t-value="0"/>
+                <t t-set="v2" t-value="0"/>
+                <t t-set="q2" t-value="0"/>
+                <t t-set="tot" t-value="0"/>
+
+		  <tbody>
+                    <span t-foreach="lines(data)" t-as="a">
+                                 <span t-if="ngp==test">
+                                     <t t-set="ngp" t-value="a[7]"/>
+                                 </span>
+                                 <span t-if="ngp!=a[7]">
+                                     <tr>
+                                        <td><b><span t-esc="q1"/></b></td>
+                                        <td><b><span t-esc="title"/></b></td>
+                                        <td><b><span t-esc="ngp"/></b></td>
+                                        <td><b><span t-esc="formatLang(p1/tot, digits=2)"/></b></td>
+                                        <td><b><span t-esc="formatLang(v1, digits=2)"/></b></td>
+                                        <td><b><span t-esc="formatLang(p2/tot, digits=3)"/></b></td>
+                                        <td><b><span t-esc="formatLang(v2, digits=3)"/></b></td>
+                                        <td><b><span t-esc="q2"/></b></td>
+                                     </tr>
+                                     <t t-set="ngp" t-value="a[7]"/>
+                                     <t t-set="title" t-value="a[8]"/>
+                                     <t t-set="q1" t-value="0"/>
+                                     <t t-set="p1" t-value="0"/>
+                                     <t t-set="v1" t-value="0"/>
+                                     <t t-set="p2" t-value="0"/>
+                                     <t t-set="v2" t-value="0"/>
+                                     <t t-set="q2" t-value="0"/>
+                                     <t t-set="tot" t-value="0"/>
+
+                                 </span>
+
+                                <tr>
+                                    <td><span t-esc="a[0]"/>  <t t-set="q1" t-value="q1+a[0]"/></td>
+                                    <td style="text-align:left"><span t-esc="get_categ_name(a[3])"/></td>
+                                    <td> <span t-esc="a[7]"/> </td>
+                                    <td><span t-esc="formatLang((a[6] / a[0]), digits=2)"/> <t t-set="p1" t-value="(p1+(a[6] / a[0]))"/></td>
+                                    <td><span t-esc="formatLang(a[6] , digits=2)"/> <t t-set="v1" t-value="v1+a[6]"/></td>
+                                    <td><span t-esc="formatLang((a[2] / a[0]), digits=3)"/> <t t-set="p2" t-value="(p2+(a[2] / a[0]))"/></td>
+                                    <td><span t-esc="formatLang(a[2] , digits=3)"/> <t t-set="v2" t-value="v2+a[2]"/></td>
+                                    <td>
+                                        <span t-if="a[4]>0">
+                                            <span t-esc="formatLang((a[5]/a[4])*a[0])"/> <t t-set="q2" t-value="q2+((a[5]/a[4])*a[0])"/>
+                                        </span>
+                                    </td>
+                               </tr>
+                                <t t-set="tot" t-value="tot+1"/>
+                                <t t-set="title" t-value="a[8]"/>
+
+                    </span>	
+
+                    <tr>
+                                <td><b><span t-esc="q1"/></b></td>
+                                <td><b><span t-esc="b"/></b></td>
+                                <td><b><span t-esc="ngp"/></b></td>
+                                <td><b><span t-esc="formatLang(p1/tot, digits=2)"/></b></td>
+                                <td><b><span t-esc="formatLang(v1, digits=2)"/></b></td>
+                                <td><b><span t-esc="formatLang(p2/tot, digits=3)"/></b></td>
+                                <td><b><span t-esc="formatLang(v2, digits=3)"/></b></td>
+                                <td><b><span t-esc="q2"/></b></td>
+                    </tr>
+                    <tr>
+                        <td>Total:</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><b><u><span t-esc="total_eur(data)"/></u></b></td>
+                        <td></td>
+                        <td><b><u><span t-esc="total_tnd(data)"/></u></b></td>
+                        <td><u></u></td>
+                     </tr>
+		</tbody>
+		</table>
+                <p> 
+                    STOPPED THIS BILL IN THE SUM OF:
+                    <span t-if="get_resident(data)== 'R'">
+                        <span t-esc="amount_to_text_fr((total_tnd(data)),'DINARS')"/>
+		    </span>
+		    <span t-if="get_resident(data)== 'N'">	
+                        <span t-esc="amount_to_text_fr((total_eur(data)),'EUROS')"/>
+                    </span>  
+                    <br />
+                    GROSS WEIGHT: <span t-esc="poids(data)"/>
+                    <br />
+                    PARCEL NUMBER: <span t-esc="nb_colis(data)"/>
+                    <br />
+                    PAYMENT: VIREMENT BANCAIRE A VUE <br />
+                    DELIVERY MODE: CF 
+                    <br />                
+                    TOTAL DISCOUNT:  
+                    <span t-if="get_resident(data)== 'R'">
+                       <span t-esc="formatLang(total_remise(data),digits=3)"/>
+		    </span>
+                    <span t-if="get_resident(data)== 'N'">
+                        <span t-esc="formatLang(total_remise(data),digits=2)"/>
+		    </span>  
+                </p>
+           </div>
+     </t>
+    </t>
+  </t>
+</template>
+</data>
+</openerp>
+ 

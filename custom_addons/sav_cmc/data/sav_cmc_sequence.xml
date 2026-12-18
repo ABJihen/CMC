@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+
+        <!-- Sequences for technical intervention-->
+        <record id="seq_type_technical_intervention" model="ir.sequence.type">
+            <field name="name">Technical Intervention</field>
+            <field name="code">technical.intervention</field>
+        </record>
+
+        <record id="seq_technical_intervention" model="ir.sequence">
+            <field name="name">Technical Intervention</field>
+            <field name="code">technical.intervention</field>
+            <field name="prefix">INT</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <!-- Sequences for book intervention-->
+        <record id="seq_type_intervention_book" model="ir.sequence.type">
+            <field name="name">Intervention Book</field>
+            <field name="code">intervention.book</field>
+        </record>
+
+        <record id="seq_intervention_book" model="ir.sequence">
+            <field name="name">Intervention Book</field>
+            <field name="code">intervention.book</field>
+            <field name="prefix">CR_INT</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+    </data>
+</openerp>

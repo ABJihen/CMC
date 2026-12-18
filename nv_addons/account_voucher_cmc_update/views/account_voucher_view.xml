@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+    <!-- Transit titre -->
+
+        <record model="ir.ui.view" id="view_account_voucher_form">
+            <field name="name">Account Voucher</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="customer_portfolio_cmc.inherit_account_voucher_form"/>          
+            <field name="arch" type="xml">
+        
+	      		 <xpath  expr="//page[@string='Extra Info']/group" position="after">
+	      		 	<group>
+                         <field name="attachment_id" widget="many2many_binary" attrs="{'invisible': ['|',('state','!=','posted'),('type', '=', 'payable')]}"/>
+                         
+                     </group>
+	      		 </xpath>      
+            </field>
+    </record>
+
+    <record model="ir.ui.view" id="view_account_voucher_tree">
+            <field name="name">Account Voucher</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="account_voucher.view_voucher_tree"/>
+            <field name="arch" type="xml">                
+                    <field name="partner_id" position="after"> 
+                    	<field name="resident" attrs="{'invisible': [('type', '=', 'payable')]}"/>
+                    </field> 
+                    
+                    <field name="state" position="before"> 
+                    	<field name="titre" attrs="{'invisible': [('type', '=', 'payable')]}"/>
+                    </field> 
+                    <field name="state" position="after"> 
+                    	<button string="Save CX5 File" type="object" class="oe_finesse_highlight" name="save_cx5" icon="gtk-floppy" attrs="{'invisible': ['|','|','|',('attach','=',False),('resident','=','R'),('state','!=','posted'),('type', '=', 'payable')]}"/>
+                    	<field name="sequence" invisible="1"/>
+                    	<field name="attach" invisible="1"/>
+                    </field>                                                   
+            </field>
+    </record>
+     <record model="ir.ui.view" id="view_account_voucher_tree1">
+            <field name="name">Account Voucher</field>
+            <field name="model">account.voucher</field>
+            <field name="inherit_id" ref="account_voucher.view_voucher_tree"/>
+            <field name="arch" type="xml">
+                	<xpath expr="//tree[@string='Voucher Entries']" position="attributes">
+				      	<attribute name="default_order">sequence,date desc</attribute>
+					</xpath>
+			</field>
+    </record>
+   <!--record id="action_unique_identifier" model="ir.actions.act_window">
+        
+            <field name="context">{'order': 'state'}</field>
+   </record-->
+
+    
+</data>
+</openerp>

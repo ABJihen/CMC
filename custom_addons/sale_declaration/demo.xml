@@ -1,0 +1,21 @@
+<openerp>
+    <data>
+        <!--  -->
+        <!-- <record model="sale.declaration" id="sale_declaration0"> -->
+         <!--   <field name="date_declaration">sale_declaration 0</field> -->
+         <!--   <field name="num_declaration">sale_declaration 0</field> -->
+         <!--   <field name="type_selection">sale_declaration 0</field> -->
+        <!--</record> -->
+       <!-- <record model="sale_declaration.sale_declaration" id="sale_declaration1"> -->
+          <!--  <field name="date_declaration">sale_declaration 1</field> -->
+           <!-- <field name="num_declaration">sale_declaration 1</field> -->
+          <!--  <field name="type_selection">sale_declaration 1</field> -->
+      <!--  </record> -->
+             <!--   <record model="sale_declaration.sale_declaration" id="sale_declaration2"> -->
+            <!--<field name="date_declaration">sale_declaration 2</field> -->
+           <!-- <field name="num_declaration">sale_declaration 2</field> -->
+           <!-- <field name="type_selection">sale_declaration 2</field> -->
+        <!--</record> -->
+      <!--  -->
+    </data>
+</openerp>

@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+<!-- Delivery carrier Program -->
+
+
+        <record model="ir.ui.view" id="report_transit_tree_view">
+            <field name="name">report.transit.tree</field>
+            <field name="model">report.transit</field>
+            <field name="type">tree</field>
+            <field name="arch" type="xml">
+	        	<tree string="Report Transit">               
+	                <field name="date_invoice"/>
+	    			 <field name="invoice_id"/>
+	   				 <field name="partner_id"/>
+	    			 <field name="resident"/>
+	    			 <field name="date_declaration"/>                               
+               </tree>
+            </field>
+    </record>
+    
+    <record id="report_transit_filter_view" model="ir.ui.view">
+            <field name="name">report.transit.filter</field>
+            <field name="model">report.transit</field>
+            <field name="arch" type="xml">
+                <search string="Transit">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="resident" string="Resident"/>
+                   </group> 
+		              <filter name="year" string="Year" icon="terp-go-month" context="{'group_by':'year'}"/>
+		              <filter name="month" string="Month" icon="terp-go-month" context="{'group_by':'month'}"/>
+		              <filter name="day" string="Day" icon="terp-go-month" context="{'group_by':'day'}"/>
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="resident" string="Resident" icon="terp-go-month" context="{'group_by':'resident'}"/>
+	        </search>
+            </field>
+        </record> 
+        
+        <record id="report_transit_calendar_view"
+			model="ir.ui.view">
+			<field name="name">report.transit.calendar</field>
+			<field name="model">report.transit</field>
+			<field name="arch" type="xml">
+				<calendar string="Test Schedule" date_start="date_declaration"
+					date_stop="date_declaration" color="partner_id" 
+					mode="month" quick_add="False">
+					<field name="partner_id" />
+					
+				</calendar>
+			</field>
+		</record>
+
+    <record id="report_transit_action"
+			model="ir.actions.act_window">
+			<field name="name">Report Transit</field>
+			<field name="type">ir.actions.act_window</field>
+			<field name="res_model">report.transit</field>
+			<field name="view_type">form</field>
+			<field name="view_id" ref="report_transit_tree_view" />
+			<field name="view_mode">tree,calendar</field>
+		</record>
+				
+		<menuitem action="report_transit_action"
+			id="menu_report_transit"
+			parent="transit_cmc.menu_finance_transit"
+			groups="transit_cmc.group_transit_user_cmc"
+			sequence="2" />
+
+       
+       
+	
+
+   
+</data>
+</openerp>

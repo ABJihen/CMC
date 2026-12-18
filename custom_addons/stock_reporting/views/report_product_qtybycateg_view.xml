@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<openerp>
+<data>
+
+       <record id="report_productqtybycateg_view" model="ir.ui.view">
+            <field name="name">Product By Category</field>
+            <field name="model">report.productqtybycateg</field>
+            <field name="arch" type="xml">
+             <form string="Properties" version="7.0">
+                    <group col="4" string="General Information">
+                        <field name="categ_id" attrs="{'invisible':[('classe', '!=', False)]}"/>
+                        <field name="classe" attrs="{'invisible':[('categ_id', '!=', False)]}"/>			
+                    </group>
+                    <footer>
+                        <button name="check_report" string="Print" type="object" class="oe_highlight"/>
+                        or
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+           </field>
+        </record>
+        
+       <record id="action_report_productqtybycateg" model="ir.actions.act_window">
+             <field name="name">Product By Category</field>
+             <field name="res_model">report.productqtybycateg</field>
+             <field name="type">ir.actions.act_window</field>
+             <field name="view_type">form</field>
+             <field name="view_mode">form</field>
+             <field name="view_id" ref="report_productqtybycateg_view"/>
+             <field name="context">{}</field>
+             <field name="target">new</field>
+       </record>
+       
+       
+       <menuitem id="menu_report_productqtybycateg" name="Product By Category" parent="stock.next_id_61" action="action_report_productqtybycateg" sequence="5" groups="group_product_by_category"/>
+
+</data>
+</openerp>

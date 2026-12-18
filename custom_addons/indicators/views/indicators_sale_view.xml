@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+        <!-- sale_value -->
+
+        <record id="view_sale_value_graph" model="ir.ui.view">
+            <field name="name">sale.value.graph</field>
+            <field name="model">sale.value</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Sale Value" type="pivot" stacked="False">
+                        <field name="date" interval="year" type="row"/>
+			            <field name='classe_id' type="col"/>
+                        <field name="eur_sale_value" type="measure"/>
+                        <field name="cc_sale_value" type="measure"/>
+                        <field name="sale_quantity" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+         <record id="view_sale_value_tree" model="ir.ui.view">
+            <field name="name">sale.value.tree</field>
+            <field name="model">sale.value</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Sale Value" >
+                     <field name="date" />
+                     <field name='classe_id'/>
+                     <field name='categ_id'/>
+                     <field name='product_id'/>
+                     <field name="eur_sale_value" />
+                     <field name="cc_sale_value" />
+                     <field name="sale_quantity" />
+                 </tree>
+            </field>
+        </record>
+        <record id="sale_value_filter" model="ir.ui.view">
+                <field name="name">sale.value.select</field>
+                <field name="model">sale.value</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('date','&lt;=', time.strftime('%%Y-12-31')),('date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+                    </search>
+                </field>
+        </record>
+        <record id="sale_value_action" model="ir.actions.act_window">
+                <field name="name">Sale Value</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">sale.value</field>
+                <field name="context">{'search_default_current_year': 1}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_sale_value_graph"/>
+                <field name="view_mode">graph,tree</field>
+        </record>
+
+        <menuitem action="sale_value_action" id="menu_sale_value" parent="menu_indicators_sale" sequence="1" groups="group_indicators_sale_user_cmc"/>
+
+        <!-- sale_value_refund-->
+
+        <record id="view_sale_value_refund_graph" model="ir.ui.view">
+            <field name="name">sale.value.refund.graph</field>
+            <field name="model">sale.value.refund</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <graph string="Sale Value Refund" type="pivot" stacked="False">
+                        <field name="date" interval="year" type="row"/>
+			            <field name='classe_id' type="col"/>
+                        <field name="eur_sale_value" type="measure"/>
+                        <field name="cc_sale_value" type="measure"/>
+                        <field name="sale_quantity" type="measure"/>
+                 </graph>
+            </field>
+        </record>
+        <record id="view_sale_value_refund_tree" model="ir.ui.view">
+            <field name="name">sale.value.refund.tree</field>
+            <field name="model">sale.value.refund</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Sale Value Refund" >
+                     <field name="date" />
+                     <field name='classe_id'/>
+                     <field name='categ_id'/>
+                     <field name='product_id'/>
+                     <field name="eur_sale_value" />
+                     <field name="cc_sale_value" />
+                     <field name="sale_quantity" />
+                 </tree>
+            </field>
+        </record>
+        <record id="sale_value_refund_filter" model="ir.ui.view">
+                <field name="name">sale.value.refund.select</field>
+                <field name="model">sale.value.refund</field>
+                <field name="priority">1</field>
+                <field name="arch" type="xml">
+                    <search string="Search">
+                        <filter name="current_year" icon="terp-document-new" string="Current Year"  domain="[('date','&lt;=', time.strftime('%%Y-12-31')),('date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+                    </search>
+                </field>
+        </record>
+         <record id="sale_value_refund_action" model="ir.actions.act_window">
+                <field name="name">Sale Value Refund</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">sale.value.refund</field>
+                <field name="context">{'search_default_current_year': 1}</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_sale_value_refund_graph"/>
+                <field name="view_mode">graph,tree</field>
+        </record>
+
+
+        <menuitem action="sale_value_refund_action" id="menu_sale_value_refund" parent="menu_indicators_sale" sequence="2" groups="group_indicators_sale_user_cmc"/>
+
+
+
+
+        <!-- Recovery Tracking-->
+        <record id="view_sale_recovery_tracking_tree" model="ir.ui.view">
+            <field name="name">sale.recovery.tracking.tree</field>
+            <field name="model">sale.recovery.tracking</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                 <tree string="Recovery Tracking">
+                     <field name="customs_code"/>
+                     <field name="property_account_receivable"/>
+                     <field name="partner_id"/>
+                     <field name="sector_id"/>
+                     <field name="area_id"/>
+                     <field name="charge_of_recovery"/>
+                     <field name="insurance_credit_limit"/>
+                     <field name="company_credit_limit"/>
+                     <field name="commercial_credit"/>
+                     <field name="cc_turnover"/>
+                     <field name="cc_solde_m_1"/>
+                     <field name="cc_turnover_m_1"/>
+                     <field name="cc_solde_m_2"/>
+                     <field name="cc_turnover_m_2"/>
+                     <field name="cc_solde_m_3"/>
+                     <field name="cc_turnover_m_3"/>
+                     <field name="cc_turnover_last_year"/>
+                 </tree>
+            </field>
+        </record>
+
+
+
+        <record id="sale_recovery_tracking_action" model="ir.actions.act_window">
+                <field name="name">Recovery Tracking CC</field>
+                <field name="type">ir.actions.act_window</field>
+                <field name="res_model">sale.recovery.tracking</field>
+                <field name="domain">[]</field>
+                <field name="view_id" ref="view_sale_recovery_tracking_tree"/>
+                <field name="view_mode">tree</field>
+        </record>
+
+        <menuitem action="sale_recovery_tracking_action" id="menu_sale_recovery_tracking" parent="menu_indicators_sale" sequence="2" groups="group_indicators_sale_user_cmc"/>
+
+
+
+
+    </data>
+</openerp>

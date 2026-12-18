@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+	<data>
+        <record id="view_titre_attach_save_wizard" model="ir.ui.view">
+        <field name="name">view_titre_attach_save_wizard</field>
+        <field name="model">titre.attach.save.wizard</field>
+        <field name="arch" type="xml">
+        <form string="Save">
+                
+                <group>
+                        <group>
+                                <field name="cx5_attachment_id" invisible="1" readonly="1"/>
+                                <field name="cx5_datas" filename="cx5_datas_fname" readonly="1"/>
+                           		<field name="cx5_datas_fname" invisible="1" readonly="1"/>
+                           		
+                           		<field name="vert_attachment_id" invisible="1" readonly="1"/>
+                                <field name="vert_datas" filename="vert_datas_fname" readonly="1"/>
+                           		<field name="vert_datas_fname" invisible="1" readonly="1"/>
+                           		
+                           		<field name="titre_attachment_id" invisible="1" readonly="1"/>
+                                <field name="titre_datas" filename="titre_datas_fname" readonly="1"/>
+                           		<field name="titre_datas_fname" invisible="1" readonly="1"/>
+                           		
+                           		<field name="declaration_attachment_id" invisible="1" readonly="1"/>
+                                <field name="declaration_datas" filename="declaration_datas_fname" readonly="1"/>
+                           		<field name="declaration_datas_fname" invisible="1" readonly="1"/>
+                        </group>
+                </group>
+                <footer>
+                        <!--button name="change_location" 
+                                string="Apply" 
+                                type="object" 
+                                class="btn-primary"/-->
+                        <button string="OK" class="btn-default" special="cancel" />
+                </footer>
+        </form>
+        </field>
+        </record>
+
+        <record id="action_titre_attach_save_wizard" model="ir.actions.act_window">
+	        <field name="name">Save File</field>
+	        <field name="res_model">titre.attach.save.wizard</field>
+	        <field name="view_type">form</field>
+	        <field name="view_mode">form</field>
+	        <field name="view_id" ref="view_titre_attach_save_wizard"/>
+	        <field name="target">new</field>
+        </record>
+
+	</data>
+</openerp>
+ 

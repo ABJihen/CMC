@@ -1,0 +1,900 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* machine_manager
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20161118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-12-30 14:51+0000\n"
+"PO-Revision-Date: 2016-12-30 14:51+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: machine_manager
+#: field:res.users,issue_count:0
+msgid "# Issues"
+msgstr "# Problèmes"
+
+#. module: machine_manager
+#: field:res.users,meeting_count:0
+msgid "# Meetings"
+msgstr "# Réunion"
+
+#. module: machine_manager
+#: field:res.users,supplier_invoice_count:0
+msgid "# Supplier Invoices"
+msgstr "# Factures Fournisseurs"
+
+#. module: machine_manager
+#: field:res.users,task_count:0
+msgid "# Tasks"
+msgstr "# Les tâches"
+
+#. module: machine_manager
+#: field:res.users,purchase_order_count:0
+msgid "# of Purchase Order"
+msgstr "# Du bon de commande achat"
+
+#. module: machine_manager
+#: field:res.users,sale_order_count:0
+msgid "# of Sales Order"
+msgstr "# Du bon de commande vente"
+
+#. module: machine_manager
+#: field:machinery,warrexpcy:0
+msgid "(or) cycles"
+msgstr "(ou) cycles"
+
+#. module: machine_manager
+#: field:res.users,property_account_payable:0
+msgid "Account Payable"
+msgstr "Compte à payer
+
+#. module: machine_manager
+#: field:res.users,property_account_receivable:0
+msgid "Account Receivable"
+msgstr "Compte recevable"
+
+#. module: machine_manager
+#: field:res.users,property_account_receivable_bill:0
+msgid "Account Receivable Bill"
+msgstr "Compte à recevoir"
+
+#. module: machine_manager
+#: field:res.users,property_account_receivable_discount_bill:0
+msgid "Account Receivable Discount Bill"
+msgstr "Compte de compte à recevoir"
+
+#. module: machine_manager
+#: selection:machinery,status:0
+msgid "Active"
+msgstr "Active"
+
+#. module: machine_manager
+#: field:machinery,actcycles:0
+msgid "Actual Cycles"
+msgstr "Cycles Actuels"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Additional Details"
+msgstr "Détails supplémentaires"
+
+#. module: machine_manager
+#: field:res.users,over_credit:0
+msgid "Allow Over Credit?"
+msgstr "Autoriser sur le crédit?"
+
+#. module: machine_manager
+#: field:machinery,ambit:0
+msgid "Ambit"
+msgstr "Portée"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Analysis Information"
+msgstr "Informations d'analyse"
+
+#. module: machine_manager
+#: field:res.users,area_id:0
+msgid "Area"
+msgstr "Région"
+
+#. module: machine_manager
+#: field:machinery,assetacc:0
+msgid "Asset Account"
+msgstr "Compte d'actif"
+
+#. module: machine_manager
+#: field:machinery,product:0
+msgid "Associated product"
+msgstr "Produit associé"
+
+#. module: machine_manager
+#: field:machinery,bcyl:0
+msgid "Base Cycles"
+msgstr "Cycles de base"
+
+#. module: machine_manager
+#: selection:machinery,primarymeter:0
+msgid "Calendar"
+msgstr "Calendrier"
+
+#. module: machine_manager
+#: field:product.product,machine_ok:0
+#: field:product.template,machine_ok:0
+msgid "Can be a Machine"
+msgstr "Peut être une machine"
+
+#. module: machine_manager
+#: field:machinery,card:0
+msgid "Card"
+msgstr "Carte"
+
+#. module: machine_manager
+#: field:machinery,cardexp:0
+msgid "Card Expiration"
+msgstr "Expiration de carte"
+
+#. module: machine_manager
+#: field:res.users,categ_part_rel_ids:0
+msgid "Categ part rel ids"
+msgstr "Categ part rel ids"
+
+#. module: machine_manager
+#: field:res.users,charge_of_recovery:0
+msgid "Charge of recovery"
+msgstr "Charge de récupération"
+
+#. module: machine_manager
+#: help:res.users,vat_subjected:0
+msgid "Check this box if the partner is subjected to the VAT. It will be used for the VAT legal statement."
+msgstr "Cochez cette case si le partenaire est soumis à la TVA. Il sera utilisé pour la déclaration légale de TVA."
+
+#. module: machine_manager
+#: help:res.users,salesman:0
+msgid "Check this box if this contact is a salesman."
+msgstr "Cochez cette case si ce contact est un vendeur."
+
+#. module: machine_manager
+#: field:res.users,commercial_credit:0
+msgid "Commercial Credit"
+msgstr "Crédit commercial"
+
+#. module: machine_manager
+#: field:res.users,ref_companies:0
+msgid "Companies that refers to partner"
+msgstr "Les entreprises qui font référence aux partenaires"
+
+#. module: machine_manager
+#: field:machinery,company:0
+msgid "Company"
+msgstr "Compagnie"
+
+#. module: machine_manager
+#: field:res.users,contract_ids:0
+#: field:res.users,contracts_count:0
+msgid "Contracts"
+msgstr "Contrats"
+
+#. module: machine_manager
+#: field:machine.model,create_uid:0
+#: field:machinery,create_uid:0
+#: field:machinery.users,create_uid:0
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: machine_manager
+#: field:machine.model,create_date:0
+#: field:machinery,create_date:0
+#: field:machinery.users,create_date:0
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Current Details"
+msgstr "Détails actuels"
+
+#. module: machine_manager
+#: field:res.users,property_stock_customer:0
+msgid "Customer Location"
+msgstr "Emplacement client"
+
+#. module: machine_manager
+#: field:res.users,property_payment_term:0
+msgid "Customer Payment Term"
+msgstr "Terme de paiement du client"
+
+#. module: machine_manager
+#: selection:machinery,primarymeter:0
+msgid "Cycles"
+msgstr "Cycles"
+
+#. module: machine_manager
+#: field:machinery,purch_cycles:0
+msgid "Cycles at Purchase"
+msgstr "Cycles à l'achat"
+
+#. module: machine_manager
+#: field:machinery,warrexp:0
+msgid "Date"
+msgstr "Date"
+
+#. module: machine_manager
+#: help:machinery,bdate:0
+msgid "Date on which the cycles is recorded"
+msgstr "Date d'enregistrement des cycles"
+
+#. module: machine_manager
+#: help:res.users,last_reconciliation_date:0
+msgid "Date on which the partner accounting entries were fully reconciled last time. It differs from the last date where a reconciliation has been made for this partner, as here we depict the fact that nothing more was to be reconciled at this date. This can be achieved in 2 different ways: either the last unreconciled debit/credit entry of this partner was reconciled, either the user pressed the button \"Nothing more to reconcile\" during the manual reconciliation process."
+msgstr "Date à laquelle les écritures comptables partenaires ont été entièrement conciliées la dernière fois. Il diffère de la dernière date où un rapprochement a été fait pour ce partenaire, car ici nous montrons le fait que rien de plus ne devait être réconcilié à cette date. Cela peut être réalisé de deux manières différentes: soit la dernière entrée de crédit / crédit non réconciliée de ce partenaire a été réconciliée, soit l'utilisateur a appuyé sur le bouton «Rien de plus à réconcilier» pendant le processus de réconciliation manuelle."
+
+#. module: machine_manager
+#: field:machinery,deprecperiod:0
+msgid "Depr. period"
+msgstr "Période de dépréciation"
+
+#. module: machine_manager
+#: field:machinery,depracc:0
+msgid "Depreciation Account"
+msgstr "Compte d'amortissement"
+
+#. module: machine_manager
+#: field:machinery,deprecperc:0
+msgid "Depreciation in %"
+msgstr "Amortissement %"
+
+#. module: machine_manager
+#: help:product.product,machine_ok:0
+#: help:product.template,machine_ok:0
+msgid "Determines if the product is related with a machine."
+msgstr "Détermine si le produit est lié à une machine."
+
+#. module: machine_manager
+#: field:machine.model,display_name:0
+#: field:machinery,display_name:0
+#: field:machinery.users,display_name:0
+msgid "Display Name"
+msgstr "Afficher Nom"
+
+#. module: machine_manager
+#: field:machinery,enrolldate:0
+msgid "Enrollment date"
+msgstr "Date de l'inscription"
+
+#. module: machine_manager
+#: help:machinery,warrexpcy:0
+msgid "Expiry cycles for warranty of product"
+msgstr "Cycles d'expiration pour la garantie du produit"
+
+#. module: machine_manager
+#: help:machinery,warrexp:0
+msgid "Expiry date for warranty of product"
+msgstr "Date d'expiration de la garantie du produit"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Extra Information"
+msgstr "Informations supplémentaires"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Financial Details"
+msgstr "Détails financiers"
+
+#. module: machine_manager
+#: field:res.users,property_account_position:0
+msgid "Fiscal Position"
+msgstr "Position fiscale"
+
+#. module: machine_manager
+#: field:machinery,frame:0
+msgid "Frame Number"
+msgstr "Numéro du cadre"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machine_view_search
+msgid "Group By"
+msgstr "Grouper par"
+
+#. module: machine_manager
+#: selection:machinery,deprecperiod:0
+msgid "Half Yearly"
+msgstr "Semestriel"
+
+#. module: machine_manager
+#: model:ir.model,name:machine_manager.model_machinery
+msgid "Holds records of Machines"
+msgstr "Tenue des dossiers des machines"
+
+#. module: machine_manager
+#: field:machinery.users,end_date:0
+msgid "Homologation End Date"
+msgstr "Date de fin d'homologation"
+
+#. module: machine_manager
+#: field:machinery.users,start_date:0
+msgid "Homologation Start Date"
+msgstr "Homologation Date de début"
+
+#. module: machine_manager
+#: selection:machinery,primarymeter:0
+msgid "Hour Meter"
+msgstr "Compteur horaire"
+
+#. module: machine_manager
+#: field:machine.model,id:0
+#: field:machinery,id:0
+#: field:machinery.users,id:0
+msgid "ID"
+msgstr "Id."
+
+#. module: machine_manager
+#: selection:machinery,status:0
+msgid "InActive"
+msgstr "InActive"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Insurance"
+msgstr "Assurance"
+
+#. module: machine_manager
+#: field:machinery,insurance:0
+msgid "Insurance Name"
+msgstr "Nom de l'assurance"
+
+#. module: machine_manager
+#: field:machinery,product_categ:0
+msgid "Internal category"
+msgstr "Catégorie interne"
+
+#. module: machine_manager
+#: selection:machinery,ambit:0
+msgid "International"
+msgstr "International"
+
+#. module: machine_manager
+#: field:res.users,invoice_ids:0
+msgid "Invoices"
+msgstr "Factures"
+
+#. module: machine_manager
+#: field:res.users,journal_item_count:0
+msgid "Journal Items"
+msgstr "Articles de journal"
+
+#. module: machine_manager
+#: field:machine.model,__last_update:0
+#: field:machinery,__last_update:0
+#: field:machinery.users,__last_update:0
+msgid "Last Modified on"
+msgstr "Dernière modification le"
+
+#. module: machine_manager
+#: field:machine.model,write_uid:0
+#: field:machinery,write_uid:0
+#: field:machinery.users,write_uid:0
+msgid "Last Updated by"
+msgstr "Mis à jour par"
+
+#. module: machine_manager
+#: field:machine.model,write_date:0
+#: field:machinery,write_date:0
+#: field:machinery.users,write_date:0
+msgid "Last Updated on"
+msgstr "Mis à jour le"
+
+#. module: machine_manager
+#: field:res.users,calendar_last_notif_ack:0
+msgid "Last notification marked as read from base Calendar"
+msgstr "Dernière notification marquée comme étant lue à partir de la base Calendrier"
+
+#. module: machine_manager
+#: help:machinery,bcyl:0
+msgid "Last recorded cycles"
+msgstr "Derniers cycles enregistrés"
+
+#. module: machine_manager
+#: field:res.users,last_reconciliation_date:0
+msgid "Latest Full Reconciliation Date"
+msgstr "Dernière date de rapprochement complet"
+
+#. module: machine_manager
+#: field:res.users,opportunity_ids:0
+msgid "Leads and Opportunities"
+msgstr "Pistes et opportunités"
+
+#. module: machine_manager
+#: selection:machinery,ownership:0
+msgid "Lease"
+msgstr "Un bail"
+
+#. module: machine_manager
+#: selection:machinery,ambit:0
+msgid "Local"
+msgstr "Locale"
+
+#. module: machine_manager
+#: field:machinery,mac:0
+msgid "MAC Address"
+msgstr "Adresse MAC"
+
+#. module: machine_manager
+#: model:ir.actions.act_window,name:machine_manager.product_machine_action
+#: field:machinery.users,machine:0
+msgid "Machine"
+msgstr "Machine"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Machine Details"
+msgstr "Détails Machine"
+
+#. module: machine_manager
+#: model:ir.actions.act_window,name:machine_manager.machinemodel_action
+#: model:ir.ui.menu,name:machine_manager.machinemodel_menu
+msgid "Machine Model"
+msgstr "Modèle de machine"
+
+#. module: machine_manager
+#: field:machinery,name:0
+msgid "Machine Name"
+msgstr "Nom de machine"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+#: field:machinery,users:0
+#: view:machinery.users:machine_manager.machine_user_view_form
+#: view:machinery.users:machine_manager.machine_user_view_tree
+msgid "Machine Users"
+msgstr "Utilisateurs de machines"
+
+#. module: machine_manager
+#: model:ir.model,name:machine_manager.model_machine_model
+msgid "Machine model"
+msgstr "Modèle de machine"
+
+#. module: machine_manager
+#: field:machinery,policy:0
+msgid "Machine policy"
+msgstr "Politique de la machine"
+
+#. module: machine_manager
+#: help:machinery,purch_date:0
+msgid "Machine's date of purchase"
+msgstr "Date d'achat de la machine"
+
+#. module: machine_manager
+#: model:ir.module.category,name:machine_manager.module_machinery_category
+msgid "Machinery Management"
+msgstr "Gestion des machines"
+
+#. module: machine_manager
+#: model:ir.actions.act_window,name:machine_manager.machine_form_action
+#: model:ir.actions.act_window,name:machine_manager.machine_user_action
+#: model:ir.ui.menu,name:machine_manager.menu_machinery_config
+#: model:ir.ui.menu,name:machine_manager.menu_machines
+#: view:machinery:machine_manager.machine_view_tree
+#: view:machinery:machine_manager.machines_view_form
+#: view:product.product:machine_manager.product_machine_button_view
+#: field:product.product,machine_count:0
+#: field:product.product,machines:0
+#: field:res.users,machines:0
+msgid "Machines"
+msgstr "Machines"
+
+#. module: machine_manager
+#: field:res.users,sector_id:0
+msgid "Main Sector"
+msgstr "Secteur principal"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Maintenance"
+msgstr "Maintenance"
+
+#. module: machine_manager
+#: model:res.groups,name:machine_manager.group_machine_manager
+msgid "Manager"
+msgstr "Responsable"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Manufacture Details"
+msgstr "Détails de la fabrication"
+
+#. module: machine_manager
+#: field:product.product,manufacturer:0
+msgid "Manufacturer"
+msgstr "Fabricant"
+
+#. module: machine_manager
+#: field:product.product,manufacturer_pref:0
+msgid "Manufacturer Product Code"
+msgstr "Code produit du fabricant"
+
+#. module: machine_manager
+#: field:product.product,manufacturer_pname:0
+msgid "Manufacturer Product Name"
+msgstr "Nom du produit Fabriqué"
+
+#. module: machine_manager
+#: field:product.product,manufacturer_purl:0
+msgid "Manufacturer Product URL"
+msgstr "URL du produit Fabriqué"
+
+#. module: machine_manager
+#: model:ir.model,name:machine_manager.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "Ordre de fabrication"
+
+#. module: machine_manager
+#: field:res.users,meeting_ids:0
+msgid "Meetings"
+msgstr "Réunions"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machine_view_search
+#: field:machinery,model:0
+msgid "Model"
+msgstr "Modèle"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machine_view_search
+msgid "Model type"
+msgstr "Type de modèle"
+
+#. module: machine_manager
+#: selection:machinery,deprecperiod:0
+msgid "Monthly"
+msgstr "Mensuel"
+
+#. module: machine_manager
+#: field:machine.model,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: machine_manager
+#: selection:machinery,ambit:0
+msgid "National"
+msgstr "Nationale"
+
+#. module: machine_manager
+#: field:res.users,nbr_machine:0
+msgid "Number of Machine"
+msgstr "Nombre de machines"
+
+#. module: machine_manager
+#: help:res.users,nbr_machine:0
+msgid "Number of Machine in the company."
+msgstr "Nombre de machines dans l'entreprise."
+
+#. module: machine_manager
+#: field:res.users,opportunity_count:0
+msgid "Opportunity"
+msgstr "Opportunité"
+
+#. module: machine_manager
+#: selection:machinery,status:0
+msgid "Out of Service"
+msgstr "Hors service"
+
+#. module: machine_manager
+#: selection:machinery,ownership:0
+msgid "Own"
+msgstr "Own"
+
+#. module: machine_manager
+#: field:machinery,ownership:0
+msgid "Ownership"
+msgstr "La possession"
+
+#. module: machine_manager
+#: field:res.users,partnership_agreement:0
+msgid "Partnership agreement"
+msgstr "Accord de partenariat"
+
+#. module: machine_manager
+#: field:res.users,debit_limit:0
+msgid "Payable Limit"
+msgstr "Limite payable"
+
+#. module: machine_manager
+#: field:machinery,phone:0
+msgid "Phone number"
+msgstr "Numéro de téléphone"
+
+#. module: machine_manager
+#: field:res.users,phonecall_count:0
+#: field:res.users,phonecall_ids:0
+msgid "Phonecalls"
+msgstr "Appels téléphoniques"
+
+#. module: machine_manager
+#: field:machinery,power:0
+msgid "Power (Kw)"
+msgstr "Puissance (Kw)"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Preventive Maintenance"
+msgstr "Maintenance préventive"
+
+#. module: machine_manager
+#: field:machinery,primarymeter:0
+msgid "Primary Meter"
+msgstr "Mètre primaire"
+
+#. module: machine_manager
+#: model:ir.model,name:machine_manager.model_product_product
+#: view:machinery:machine_manager.machine_view_search
+msgid "Product"
+msgstr "Article"
+
+#. module: machine_manager
+#: field:machinery,serial:0
+#: field:machinery,serial_char:0
+msgid "Product Serial #"
+msgstr "Numéro de série Produit#"
+
+#. module: machine_manager
+#: model:ir.model,name:machine_manager.model_product_template
+msgid "Product Template"
+msgstr "Template Produit"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machine_view_search
+msgid "Product category"
+msgstr "Catégorie de Produit"
+
+#. module: machine_manager
+#: field:res.users,production_regime:0
+msgid "Production regime"
+msgstr "Régime de Production"
+
+#. module: machine_manager
+#: field:machinery,purch_date:0
+msgid "Purchase Date"
+msgstr "Date d'achat"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Purchase Info"
+msgstr "Info Achat"
+
+#. module: machine_manager
+#: field:machinery,purch_inv:0
+msgid "Purchase Invoice"
+msgstr "Facture Achat"
+
+#. module: machine_manager
+#: field:res.users,property_product_pricelist_purchase:0
+msgid "Purchase Pricelist"
+msgstr "Liste de prix achat"
+
+#. module: machine_manager
+#: field:machinery,purch_cost:0
+msgid "Purchase Value"
+msgstr "Valeur Achat"
+
+#. module: machine_manager
+#: field:machinery,purch_partner:0
+msgid "Purchased From"
+msgstr "Acheté de"
+
+#. module: machine_manager
+#: selection:machinery,deprecperiod:0
+msgid "Quarterly"
+msgstr "Trimestriel"
+
+#. module: machine_manager
+#: field:machinery,bdate:0
+msgid "Record Date"
+msgstr "Date d'enregistrement"
+
+#. module: machine_manager
+#: selection:machinery,ownership:0
+msgid "Rental"
+msgstr "De location"
+
+#. module: machine_manager
+#: field:res.users,sale_order_ids:0
+msgid "Sales Order"
+msgstr "commande de ventes"
+
+#. module: machine_manager
+#: field:res.users,salesman:0
+msgid "Salesman"
+msgstr "Vendeur"
+
+#. module: machine_manager
+#: field:machinery,salvage_value:0
+msgid "Salvage Value"
+msgstr "Valeur de récupération"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machine_view_search
+msgid "Search machinery"
+msgstr "Recherche de machines"
+
+#. module: machine_manager
+#: help:machinery,product_categ:0
+msgid "Select category for the current product"
+msgstr "Sélectionnez une catégorie pour le produit en cours"
+
+#. module: machine_manager
+#: field:machinery,status:0
+msgid "Status"
+msgstr "Status"
+
+#. module: machine_manager
+#: field:machinery,location:0
+msgid "Stk Location"
+msgstr "Emplacement Stock"
+
+#. module: machine_manager
+#: field:res.users,property_stock_supplier:0
+msgid "Supplier Location"
+msgstr "Localisation du fournisseur"
+
+#. module: machine_manager
+#: field:res.users,property_supplier_payment_term:0
+msgid "Supplier Payment Term"
+msgstr "Terme de paiement du fournisseur"
+
+#. module: machine_manager
+#: field:res.users,task_ids:0
+msgid "Tasks"
+msgstr "Les tâches"
+
+#. module: machine_manager
+#: help:res.users,property_account_position:0
+msgid "The fiscal position will determine taxes and accounts used for the partner."
+msgstr "La position fiscale déterminera les impôts et les comptes utilisés pour le partenaire."
+
+#. module: machine_manager
+#: help:res.users,property_account_payable:0
+msgid "This account will be used instead of the default one as the payable account for the current partner"
+msgstr "Ce compte sera utilisé à la place de celui par défaut comme compte à payer pour le partenaire actuel"
+
+#. module: machine_manager
+#: help:res.users,property_account_receivable:0
+msgid "This account will be used instead of the default one as the receivable account for the current partner"
+msgstr "Ce compte sera utilisé à la place de celui par défaut comme compte recevable pour le partenaire en cours"
+
+#. module: machine_manager
+#: help:res.users,property_account_receivable_bill:0
+msgid "This account will be used instead of the default one as the receivable bill account for the current partner"
+msgstr "Ce compte sera utilisé à la place de celui par défaut comme compte de facture à recevoir pour le partenaire en cours"
+
+#. module: machine_manager
+#: help:res.users,property_account_receivable_discount_bill:0
+msgid "This account will be used instead of the default one as the receivable discount bill account for the current partner"
+msgstr "Ce compte sera utilisé à la place de celui par défaut comme compte de facturation à escompte pour le partenaire actuel"
+
+#. module: machine_manager
+#: help:machinery,location:0
+msgid "This association is necessary if you want to make repair orders with the machine"
+msgstr "Cette association est nécessaire si vous souhaitez effectuer des réparations avec la machine"
+
+#. module: machine_manager
+#: help:res.users,property_supplier_payment_term:0
+msgid "This payment term will be used instead of the default one for purchase orders and supplier invoices"
+msgstr "Ce terme de paiement sera utilisé à la place du paiement par défaut pour les bons de commande et les factures fournisseurs"
+
+#. module: machine_manager
+#: help:res.users,property_payment_term:0
+msgid "This payment term will be used instead of the default one for sale orders and customer invoices"
+msgstr "Ce terme de paiement sera utilisé à la place de celui par défaut pour les commandes de vente et les factures de clients"
+
+#. module: machine_manager
+#: help:res.users,property_product_pricelist_purchase:0
+msgid "This pricelist will be used, instead of the default one, for purchases from the current partner"
+msgstr "Cette liste de prix sera utilisée, au lieu de celle par défaut, pour les achats auprès du partenaire actuel"
+
+#. module: machine_manager
+#: help:machinery,product:0
+msgid "This product will contain information about the machine such as the manufacturer."
+msgstr "Ce produit contient des informations sur la machine telles que le fabricant."
+
+#. module: machine_manager
+#: help:res.users,property_stock_customer:0
+msgid "This stock location will be used, instead of the default one, as the destination location for goods you send to this partner"
+msgstr "Ce lieu de stock sera utilisé, au lieu de celui par défaut, comme emplacement de destination pour les marchandises que vous envoyez à ce partenaire"
+
+#. module: machine_manager
+#: help:res.users,property_stock_supplier:0
+msgid "This stock location will be used, instead of the default one, as the source location for goods you receive from the current partner"
+msgstr "Cet emplacement de stock sera utilisé, au lieu de celui par défaut, comme emplacement source pour les marchandises que vous recevez du partenaire actuel"
+
+#. module: machine_manager
+#: field:res.users,total_invoiced:0
+msgid "Total Invoiced"
+msgstr "Total Facturé"
+
+#. module: machine_manager
+#: field:res.users,debit:0
+msgid "Total Payable"
+msgstr "Total à payer"
+
+#. module: machine_manager
+#: field:res.users,credit:0
+msgid "Total Receivable"
+msgstr "Total à recevoir"
+
+#. module: machine_manager
+#: help:res.users,credit:0
+msgid "Total amount this customer owes you."
+msgstr "Montant total que ce client vous doit."
+
+#. module: machine_manager
+#: help:res.users,debit:0
+msgid "Total amount you have to pay to this supplier."
+msgstr "Montant total que vous devez payer à ce fournisseur."
+
+#. module: machine_manager
+#: field:machine.model,model_type:0
+#: field:machinery,model_type:0
+msgid "Type"
+msgstr "Type"
+
+#. module: machine_manager
+#: field:machinery.users,m_user:0
+#: model:res.groups,name:machine_manager.group_machine_user
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: machine_manager
+#: code:addons/machine_manager/models/machinery.py:96
+#: sql_constraint:machinery.users:0
+#, python-format
+msgid "User already defined for the machine"
+msgstr "Utilisateur déjà défini pour la machine"
+
+#. module: machine_manager
+#: model:ir.model,name:machine_manager.model_res_users
+msgid "Users"
+msgstr "Utilisateurs"
+
+#. module: machine_manager
+#: field:res.users,vat_subjected:0
+msgid "VAT Legal Statement"
+msgstr "Déclaration légale"
+
+#. module: machine_manager
+#: view:machinery:machine_manager.machines_view_form
+msgid "Warranty Expiry"
+msgstr "Expiration de la garantie"
+
+#. module: machine_manager
+#: field:machinery,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: machine_manager
+#: selection:machinery,deprecperiod:0
+msgid "Yearly"
+msgstr "Annuel"
+
+#. module: machine_manager
+#: field:res.users,categ_rel_ids:0
+msgid "sales mans"
+msgstr "Vendeurs"
+
+#. module: machine_manager
+#: view:machine.model:machine_manager.machinemodel_view_tree
+msgid "tree_string"
+msgstr "tree_string"
+
+#. module: machine_manager
+#: field:mrp.production,weight:0
+msgid "weight"
+msgstr "Poids"

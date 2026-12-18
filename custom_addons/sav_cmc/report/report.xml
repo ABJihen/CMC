@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="0">
+
+
+    <report
+                    id="technical_intervention"
+                    model="technical.intervention"
+                    string="Technical Intervention"
+                    report_type="qweb-pdf"
+                    name="sav_cmc.report_technical_intervention"
+                    file="technical_intervention"
+                    menu="False"
+
+                />
+
+        <record id="paperformat_technical_intervention" model="report.paperformat">
+            <field name="name">Technical Intervention</field>
+            <field name="default" eval="True"/>
+            <field name="format">A4</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">65</field>
+            <field name="margin_bottom">20</field>
+            <field name="margin_left">3</field>
+            <field name="margin_right">3</field>
+            <field name="header_line" eval="False"/>
+            <field name="header_spacing">60</field>
+            <field name="dpi">90</field>
+        </record>
+
+        <record id="technical_intervention" model="ir.actions.report.xml">
+            <field name="paperformat_id" ref="sav_cmc.paperformat_technical_intervention"/>
+        </record>
+  </data>
+</openerp>

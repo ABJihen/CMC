@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <record id="cancel_invoice" model="res.groups">
+	    	<field name="name">ANNULER FACTURE</field>
+	   		<field name="category_id" ref="base.module_category_accounting_and_finance"/>
+		</record>
+		<record id="edit_picking" model="res.groups">
+	    	<field name="name">MODIFIER BONS INTERNES</field>
+	   		<field name="category_id" ref="base.module_category_warehouse_management"/>
+		</record>
+		<record id="edit_picking_manager" model="res.groups">
+	    	<field name="name">MODIFIER BONS BR/BL</field>
+	   		<field name="category_id" ref="base.module_category_warehouse_management"/>
+		</record>
+        
+    </data>
+</openerp>

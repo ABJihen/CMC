@@ -1,0 +1,793 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sale_cmc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20171009\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-03-07 14:31+0000\n"
+"PO-Revision-Date: 2019-03-07 14:31+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:207
+#, python-format
+msgid " the purhase_cost_price is 0: "
+msgstr "Le prix de revient d'achat est 0: "
+
+#. module: sale_cmc
+#: view:website:sale_cmc.layout_footer_devismail
+msgid "- Customs Code:"
+msgstr "- Code en douane:"
+
+#. module: sale_cmc
+#: view:website:sale_cmc.layout_footer_devismail
+msgid "- Fax: +216"
+msgstr "- Fax: +216"
+
+#. module: sale_cmc
+#: view:website:sale_cmc.layout_footer_devismail
+msgid "- RC:"
+msgstr "- RC:"
+
+#. module: sale_cmc
+#: view:sale.order.line:sale_cmc.sale_new_product_form_view
+msgid "Affect product"
+msgstr "Affecter l'article"
+
+#. module: sale_cmc
+#: view:sale.order:sale_cmc.cmc_view_order_form
+msgid "Allow Sale"
+msgstr "Autoriser"
+
+#. module: sale_cmc
+#: field:sale.office.order,assigned_to_sale_order:0
+msgid "Assigned to sale order"
+msgstr "Assigné au BC"
+
+#. module: sale_cmc
+#: view:sale.order:sale_cmc.cmc_view_order_form
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Available"
+msgstr "Dispo."
+
+#. module: sale_cmc
+#: field:stock.move,code_barre:0
+msgid "Barcode"
+msgstr "Barcode"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "COMMERCIAL SERVICE"
+msgstr "LE SERVICE COMMERCIAL"
+
+#. module: sale_cmc
+#: field:stock.move,categ_id:0
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: sale_cmc
+#: field:stock.move,classe:0
+msgid "Classe"
+msgstr "Classe"
+
+#. module: sale_cmc
+#: field:stock.picking,nb_colis_calculated:0
+msgid "Colis calculated"
+msgstr "Colis calculated"
+
+#. module: sale_cmc
+#: view:sale.order:sale_cmc.cmc_view_order_form
+msgid "Confirm Sale"
+msgstr "Confirmer la vente"
+
+#. module: sale_cmc
+#: view:sale.order:sale_cmc.cmc_view_order_form
+msgid "Confirm quote"
+msgstr "Confirmer le devis"
+
+#. module: sale_cmc
+#: field:sale.order,contact:0
+msgid "Contact"
+msgstr "Contact"
+
+#. module: sale_cmc
+#: field:sale.office.order,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: sale_cmc
+#: field:sale.office.order,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: sale_cmc
+#: field:stock.picking,currency_id:0
+msgid "Currency"
+msgstr "Devise"
+
+#. module: sale_cmc
+#: help:sale.order.line,qty_available:0
+msgid "Current quantity of products.\n"
+"In a context with a single Stock Location, this includes goods stored at this Location, or any of its children.\n"
+"In a context with a single Warehouse, this includes goods stored in the Stock Location of this Warehouse, or any of its children.\n"
+"stored in the Stock Location of the Warehouse of this Shop, or any of its children.\n"
+"Otherwise, this includes goods stored in any Stock Location with 'internal' type."
+msgstr "Current quantity of products.\n"
+"In a context with a single Stock Location, this includes goods stored at this Location, or any of its children.\n"
+"In a context with a single Warehouse, this includes goods stored in the Stock Location of this Warehouse, or any of its children.\n"
+"stored in the Stock Location of the Warehouse of this Shop, or any of its children.\n"
+"Otherwise, this includes goods stored in any Stock Location with 'internal' type."
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "DESIGNATION"
+msgstr "DESIGNATION"
+
+#. module: sale_cmc
+#: field:sale.order.line,date_order:0
+msgid "Date BC"
+msgstr "Date BC"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "Date Ordered"
+msgstr "Date Ordered"
+
+#. module: sale_cmc
+#: field:stock.picking,sending_date:0
+msgid "Date envoie"
+msgstr "Date envoie"
+
+#. module: sale_cmc
+#: help:sale.office.order,message_last_post:0
+msgid "Date of the last message posted on the record."
+msgstr "Date of the last message posted on the record."
+
+#. module: sale_cmc
+#: field:stock.picking,date_reprise:0
+msgid "Date reprise"
+msgstr "Date reprise"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_stock_picking_out
+msgid "Delivery Orders"
+msgstr "Bons de livraisons"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Designation"
+msgstr "Désignation"
+
+#. module: sale_cmc
+#: selection:stock.picking,type_declaration:0
+msgid "Directe"
+msgstr "Directe"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Discount"
+msgstr "Rem(%)"
+
+#. module: sale_cmc
+#: field:sale.order.line,discount_copy:0
+msgid "Discount (%)"
+msgstr "Remise (%)"
+
+#. module: sale_cmc
+#: field:report.sale_cmc.report_devismail,display_name:0
+#: field:report.sale_cmc.report_devismailwithoutproductref,display_name:0
+#: field:sale.office.order,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: sale_cmc
+#: field:sale.order.line,disponible:0
+msgid "Disponible"
+msgstr "Disponible"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.layout_footer_devismail
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "E-mail:"
+msgstr "É-mail:"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_sale_office_order
+msgid "Email Thread"
+msgstr "Discussion par courriel"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:197
+#, python-format
+msgid "Erreur Instance"
+msgstr "Erreur Instance"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+msgid "Fax :"
+msgstr "Fax :"
+
+#. module: sale_cmc
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Fax:"
+msgstr "Fax :"
+
+#. module: sale_cmc
+#: field:import.delivery,data:0
+msgid "File"
+msgstr "Fichier"
+
+#. module: sale_cmc
+#: selection:stock.picking,type_declaration:0
+msgid "Fin du mois"
+msgstr "Fin du mois"
+
+#. module: sale_cmc
+#: field:sale.office.order,message_follower_ids:0
+msgid "Followers"
+msgstr "Followers"
+
+#. module: sale_cmc
+#: help:sale.office.order,message_summary:0
+msgid "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+msgstr "Holds the Chatter summary (number of messages, ...). This summary is directly in html format in order to be inserted in kanban views."
+
+#. module: sale_cmc
+#: field:report.sale_cmc.report_devismail,id:0
+#: field:report.sale_cmc.report_devismailwithoutproductref,id:0
+#: field:sale.office.order,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_cmc
+#: help:sale.office.order,message_unread:0
+msgid "If checked new messages require your attention."
+msgstr "If checked new messages require your attention."
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:60
+#, python-format
+msgid "If you change the pricelist of this order (and eventually the currency), prices of existing order lines will not be updated."
+msgstr "Si vous modifiez la liste de prix de cet ordre (et éventuellement la monnaie), les prix des lignes de commande existantes ne seront pas mis à jour."
+
+#. module: sale_cmc
+#: field:stock.picking,internal_number:0
+msgid "Internal Number"
+msgstr "Internal Number"
+
+#. module: sale_cmc
+#: field:stock.move,invoice_id:0
+msgid "Invoice"
+msgstr "Invoice"
+
+#. module: sale_cmc
+#: field:sale.office.order,message_is_follower:0
+msgid "Is a Follower"
+msgstr "Is a Follower"
+
+#. module: sale_cmc
+#: field:sale.office.order,message_last_post:0
+msgid "Last Message Date"
+msgstr "Last Message Date"
+
+#. module: sale_cmc
+#: field:report.sale_cmc.report_devismail,__last_update:0
+#: field:report.sale_cmc.report_devismailwithoutproductref,__last_update:0
+#: field:sale.office.order,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: sale_cmc
+#: field:sale.office.order,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: sale_cmc
+#: field:sale.office.order,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: sale_cmc
+#: view:product.product:sale_cmc.product_form_view_sale_order_button_inherit
+#: view:product.template:sale_cmc.product_template_form_view_sale_order_button_inherit
+msgid "Les Ventes"
+msgstr "Les Ventes"
+
+#. module: sale_cmc
+#: field:sale.order,pricelist_id_copy:0
+msgid "Liste de prix"
+msgstr "Liste de prix"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+msgid "MF"
+msgstr "MF"
+
+#. module: sale_cmc
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "MF:"
+msgstr "MF:"
+
+#. module: sale_cmc
+#: field:sale.office.order,message_ids:0
+msgid "Messages"
+msgstr "Messages"
+
+#. module: sale_cmc
+#: help:sale.office.order,message_ids:0
+msgid "Messages and communication history"
+msgstr "Messages and communication history"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "Name Customer"
+msgstr "Nom Client"
+
+#. module: sale_cmc
+#: field:sale.order,nbr_alert_instance:0
+msgid "Nbr alerte"
+msgstr "Nbr alerte"
+
+#. module: sale_cmc
+#: selection:stock.picking,type_declaration:0
+msgid "Not declaration"
+msgstr "Sans déclaration"
+
+#. module: sale_cmc
+#: field:stock.move,declaration:0
+msgid "Num SE"
+msgstr "Num SE"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Number:"
+msgstr "N°:"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "OFFER VALID 15 DAYS"
+msgstr "OFFRE VALABLE 15 JOURS."
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:148
+#, python-format
+msgid "Office order number is required."
+msgstr "Le N° bureau d'ordre est obligatoire."
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "Order Num"
+msgstr "Order N°"
+
+#. module: sale_cmc
+#: field:sale.office.order,order_date:0
+msgid "Order date"
+msgstr "Date CMD"
+
+#. module: sale_cmc
+#: field:sale.office.order,order_number:0
+#: field:sale.order,office_order_number:0
+#: field:sale.order,order_number:0
+msgid "Order num"
+msgstr "N° bureau d'ordre"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "PROFORMA INVOICE"
+msgstr "FACTURE PROFORMA"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+msgid "PU"
+msgstr "PU"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_stock_partial_move
+msgid "Partial Move Processing Wizard"
+msgstr "Assistant des mouvements de stock partiel"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_stock_cmc_partial_picking
+#: model:ir.model,name:sale_cmc.model_stock_partial_picking
+msgid "Partial Picking Processing Wizard"
+msgstr "Partial Picking Processing Wizard"
+
+#. module: sale_cmc
+#: field:sale.office.order,partner_id:0
+#: field:stock.move,partner:0
+msgid "Partner"
+msgstr "Client"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Phone:"
+msgstr "Tèl:"
+
+#. module: sale_cmc
+#: view:website:sale_cmc.layout_footer_devismail
+msgid "Phone: +216"
+msgstr "Tél.: +216"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_stock_picking
+msgid "Picking List"
+msgstr "Opération de manutention"
+
+#. module: sale_cmc
+#: field:stock.picking,poids_brut_calculated:0
+msgid "Poids calculated"
+msgstr "Poids calculated"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Price"
+msgstr "Prix"
+
+#. module: sale_cmc
+#: field:sale.order.line,price_unit_copy:0
+msgid "Price Unit"
+msgstr "Prix Unitaire"
+
+#. module: sale_cmc
+#: field:stock.move,price:0
+msgid "Price unitaire"
+msgstr "Price unitaire"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:59
+#, python-format
+msgid "Pricelist Warning!"
+msgstr "Prix Warning!"
+
+#. module: sale_cmc
+#: help:sale.order,pricelist_id_copy:0
+msgid "Pricelist for current sales order."
+msgstr "Pricelist for current sales order."
+
+#. module: sale_cmc
+#: view:sale.order:sale_cmc.cmc_view_order_form
+msgid "Print"
+msgstr "Imprimer"
+
+#. module: sale_cmc
+#: field:sale.office.order,product_number:0
+msgid "Product count"
+msgstr "Nombre d'article"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:191
+#, python-format
+msgid "Product: "
+msgstr "Produit: "
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "QUANTITY"
+msgstr "QUANTITÉ"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Qty"
+msgstr "Qté"
+
+#. module: sale_cmc
+#: field:sale.order.line,qty_available:0
+msgid "Qty Stock"
+msgstr "Qté Stock"
+
+#. module: sale_cmc
+#: view:sale.order:sale_cmc.cmc_view_order_form
+msgid "Qty stock"
+msgstr "Qté stock"
+
+#. module: sale_cmc
+#: field:stock.move,product_confirmed_qty:0
+msgid "Quantity Confirmed"
+msgstr "Quantité confirmé"
+
+#. module: sale_cmc
+#: model:ir.actions.report.xml,name:sale_cmc.report_sale_order_new
+msgid "Quotation"
+msgstr "Devis"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "Quotation Date"
+msgstr "Quotation Date"
+
+#. module: sale_cmc
+#: model:ir.actions.report.xml,name:sale_cmc.action_report_devismail
+msgid "Quotation Mail"
+msgstr "Devis Mail"
+
+#. module: sale_cmc
+#: model:ir.actions.report.xml,name:sale_cmc.action_report_devismailwithoutproductref
+msgid "Quotation Mail Without Product Reference"
+msgstr "Devis Mail sans référence article"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "Quotation Num"
+msgstr "Devis N°"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "RAY"
+msgstr "RAYON"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "REFERENCE"
+msgstr "REFERENCE"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "REMAINING AT YOUR ENTIRE DISPOSAL FOR ALL ADDITIONAL INFORMATION"
+msgstr "RESTANT À VOTRE ENTIÈRE DISPOSITION POUR TOUTES INFORMATIONS COMPLÉMENTAIRES."
+
+#. module: sale_cmc
+#: field:stock.move,loc_rack:0
+msgid "Rack"
+msgstr "Rayon"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+msgid "Reference"
+msgstr "Référence"
+
+#. module: sale_cmc
+#: field:stock.picking,state_id:0
+msgid "Region"
+msgstr "Région"
+
+#. module: sale_cmc
+#: field:stock.picking,resident:0
+msgid "Resident"
+msgstr "Resident"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_stock_return_picking
+msgid "Return Picking"
+msgstr "Retour de marchandise"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "STOCK"
+msgstr "STOCK"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "STOPPED THIS PROFORMA INVOICE FOR THE SUM OF:"
+msgstr "ARRÊTÉE LA PRÉSENTE FACTURE PROFORMA À LA SOMME DE:"
+
+#. module: sale_cmc
+#: model:ir.ui.menu,name:sale_cmc.menu_office_order
+#: view:sale.office.order:sale_cmc.sale_office_order_tree_view
+msgid "Sale Office Order"
+msgstr "Bureau d'ordre"
+
+#. module: sale_cmc
+#: model:ir.actions.act_window,name:sale_cmc.sale_office_order_action
+#: model:ir.ui.menu,name:sale_cmc.menu_sale_office_order
+msgid "Sale Office Order add"
+msgstr "Saisie CMD"
+
+#. module: sale_cmc
+#: view:sale.office.order:sale_cmc.sale_office_order_form_view
+msgid "Sale Office Order form"
+msgstr "Bureau d'ordre Saisie CMD"
+
+#. module: sale_cmc
+#: view:sale.office.order:sale_cmc.sale_office_order_form_view
+msgid "Sale Office form"
+msgstr "Sale Office form"
+
+#. module: sale_cmc
+#: model:ir.actions.report.xml,name:sale_cmc.report_devis_cmc
+msgid "Sale Order"
+msgstr "Bon de Commande "
+
+#. module: sale_cmc
+#: view:sale.order.line:sale_cmc.sale_new_product_form_view
+#: view:sale.order.line:sale_cmc.sale_new_product_tree_view
+msgid "Sale new product"
+msgstr "Nouveau produit commandé"
+
+#. module: sale_cmc
+#: model:ir.actions.act_window,name:sale_cmc.sale_new_product_action
+#: model:ir.ui.menu,name:sale_cmc.menu_sale_new_product
+msgid "Sale new product list"
+msgstr "Nouveau produit commandé"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:126
+#: model:ir.model,name:sale_cmc.model_sale_order
+#, python-format
+msgid "Sales Order"
+msgstr "Commande de vente"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Ligne de commandes de vente"
+
+#. module: sale_cmc
+#: field:sale.order,salesman_id:0
+msgid "Salesman"
+msgstr "Commercial"
+
+#. module: sale_cmc
+#: report:sale.devis:0
+msgid "Seized by"
+msgstr "Saisie par"
+
+#. module: sale_cmc
+#: help:stock.move,categ_id:0
+msgid "Select category for the current product"
+msgstr "Select category for the current product"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_stock_invoice_onshipping
+msgid "Stock Invoice Onshipping"
+msgstr "Facturation du stock au moment de l'expédition"
+
+#. module: sale_cmc
+#: model:ir.model,name:sale_cmc.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: sale_cmc
+#: field:sale.office.order,message_summary:0
+msgid "Summary"
+msgstr "Summary"
+
+#. module: sale_cmc
+#: view:website:sale_cmc.layout_footer_devismail
+msgid "TVA Code:"
+msgstr "Code TVA:"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "The:"
+msgstr "Le:"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:108
+#: code:addons/sale_cmc/sale_cmc.py:151
+#: code:addons/sale_cmc/sale_cmc.py:201
+#, python-format
+msgid "This partner is not a customer"
+msgstr "Ce partenaire n'est pas un client"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "To the attention of:"
+msgstr "A l'attention de :"
+
+#. module: sale_cmc
+#: field:stock.picking,amount_total:0
+msgid "Total"
+msgstr "Total"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+msgid "Total :"
+msgstr "Total :"
+
+#. module: sale_cmc
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Total:"
+msgstr "Total :"
+
+#. module: sale_cmc
+#: field:stock.picking,type_declaration:0
+msgid "Type de declaration"
+msgstr "Type de declaration"
+
+#. module: sale_cmc
+#: field:sale.office.order,message_unread:0
+msgid "Unread Messages"
+msgstr "Unread Messages"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "WAITING FOR YOUR CONFIRMATION Please accept, Sir, OUR DISTINGUISHED GREETINGS"
+msgstr "DANS L'ATTENTE DE VOTRE CONFIRMATION VEUILLEZ AGRÉER, MONSIEUR, NOS SALUTATIONS DISTINGUEES"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:108
+#: code:addons/sale_cmc/sale_cmc.py:148
+#: code:addons/sale_cmc/sale_cmc.py:151
+#: code:addons/sale_cmc/sale_cmc.py:157
+#: code:addons/sale_cmc/sale_cmc.py:201
+#, python-format
+msgid "Warning!"
+msgstr "Warning!"
+
+#. module: sale_cmc
+#: field:sale.office.order,website_message_ids:0
+msgid "Website Messages"
+msgstr "Website Messages"
+
+#. module: sale_cmc
+#: help:sale.office.order,website_message_ids:0
+msgid "Website communication history"
+msgstr "Website communication history"
+
+#. module: sale_cmc
+#: report:sale.order.new:0
+#: view:website:sale_cmc.report_devismail
+#: view:website:sale_cmc.report_devismailwithoutproductref
+msgid "Your contact:"
+msgstr "Votre contact:"
+
+#. module: sale_cmc
+#: field:sale.order,autoriser:0
+msgid "allow margin"
+msgstr "autoriser marge"
+
+#. module: sale_cmc
+#: field:stock.picking,declaration_id:0
+msgid "declaration"
+msgstr "declaration"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:191
+#, python-format
+msgid "exist in Instance N: "
+msgstr "exist dans Instance N: "
+
+#. module: sale_cmc
+#: model:res.groups,name:sale_cmc.group_sale_office_order
+msgid "group_sale_office_order"
+msgstr "Bureau d'ordre"
+
+#. module: sale_cmc
+#: code:addons/sale_cmc/sale_cmc.py:210
+#, python-format
+msgid "the marge of the product is negative: "
+msgstr "La marge de ce product est negative: "
+

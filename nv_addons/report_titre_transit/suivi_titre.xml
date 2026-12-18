@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+<data>
+<record id="view_report_suivi_titre_tree" model="ir.ui.view">
+            <field name="name">report.suivi.titre.tree</field>
+            <field name="model">report.suivi.titre</field>
+            <field name="priority" eval="50"/>
+            <field name="arch" type="xml">
+                <tree string="Suivi Titre">
+					<field name="date" string="Date"/>
+					<field name="titre_id" string="Titre"/>
+					<!--field name="bank_id" string="Banque"/-->					
+		            <field name="amount" string="Amount"/>
+		            <field name="titre_used_amount" string="Used Amount"/>
+		            <field name="currency_id" string="Devise"/>
+		            <field name="voucher_id" string="Voucher"/>		            
+                    <field name="partner_id" string="Partner"/>
+                    <field name="invoice" string="Invoice"/>                    
+                    <field name="pay_amount" string="Amount"/>                                                        
+                    
+                </tree>
+            </field>
+        </record>
+
+     <record id="view_report_suivi_titre_filter" model="ir.ui.view">
+            <field name="name">report.suivi.titre.select</field>
+            <field name="model">report.suivi.titre</field>
+            <field name="arch" type="xml">
+                <search string="Search Titre">
+                   <group expand="0" string="Extended Filters...">             
+                        <field name="partner_id"/>
+                        <field name="titre_id"/>
+                   </group> 
+                      <filter name="partner_id" string="Partner" icon="terp-go-month" context="{'group_by':'partner_id'}"/>
+                      <filter name="titre_id" string="Titre" icon="terp-go-month" context="{'group_by':'titre_id'}"/>
+	        </search>
+            </field>
+        </record>  
+
+		
+</data>
+</openerp>

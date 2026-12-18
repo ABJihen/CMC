@@ -1,0 +1,2678 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* key_performance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0-20160118\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-10-17 11:08+0000\n"
+"PO-Revision-Date: 2016-10-17 11:08+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_ca_product
+msgid " Report CA Product"
+msgstr "CA Product"
+
+#. module: key_performance
+#: view:report.rate.payment.replaced:key_performance.view_report_rate_payment_replaced_kanban
+msgid "% Mts invoiced"
+msgstr "% Mts Facturés"
+
+#. module: key_performance
+#: view:rate.reference.inventory:key_performance.view_rate_reference_inventory_kanban
+msgid "%Ref inventory"
+msgstr "%Réf inventoriés"
+
+#. module: key_performance
+#: view:rate.profitability.partner:key_performance.view_rate_profitability_partner_kanban
+msgid "(PV-PR)*100/PR"
+msgstr "(Prix de Ventes-Prix de revient)*100/Prix de revient"
+
+#. module: key_performance
+#: field:report.category.purchase,cc_amount:0
+msgid "Amont TND"
+msgstr "Montant TND"
+
+#. module: key_performance
+#: field:report.rate.conversion.devis,amount:0
+#: field:report.rate.payment,amount:0
+msgid "Amount"
+msgstr "Montant"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_evolution_amount_order_action
+#: model:ir.model,name:key_performance.model_report_evolution_amount_order
+#: model:ir.ui.menu,name:key_performance.menu_report_evolution_amount_order
+#: view:report.evolution.amount.order:key_performance.view_report_evolution_amount_order_graph
+#: model:res.groups,name:key_performance.group_evolution_amount_order
+msgid "Amount Evolution Order"
+msgstr "Evolution du montant moyen d'une commande"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "April"
+msgstr "Avril"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "August"
+msgstr "Août"
+
+#. module: key_performance
+#: field:average.time.invoiced,average_time:0
+#: field:average.time.order,average_time:0
+#: field:average.time.purchase.order,average_time:0
+msgid "Average Time"
+msgstr "Délai moyen"
+
+#. module: key_performance
+#: view:average.time.invoiced:key_performance.view_average_time_invoiced_graph
+#: model:ir.actions.act_window,name:key_performance.average_time_invoiced_action
+#: model:ir.model,name:key_performance.model_average_time_invoiced
+#: model:ir.ui.menu,name:key_performance.menu_average_time_invoiced
+#: model:res.groups,name:key_performance.group_average_time_invoiced
+msgid "Average Time Invoiced"
+msgstr "Evolution délai moyen facturation"
+
+#. module: key_performance
+#: view:average.time.order:key_performance.view_average_time_order_graph
+#: model:ir.actions.act_window,name:key_performance.average_time_order_action
+#: model:ir.model,name:key_performance.model_average_time_order
+#: model:ir.ui.menu,name:key_performance.menu_average_time_order
+#: model:res.groups,name:key_performance.group_average_time_order
+msgid "Average Time Order"
+msgstr "Evolution délai moyen commande-livraison"
+
+#. module: key_performance
+#: view:average.time.purchase.order:key_performance.view_average_time_purchase_order_graph
+#: model:ir.actions.act_window,name:key_performance.average_time_purchase_order_action
+#: model:ir.model,name:key_performance.model_average_time_purchase_order
+#: model:ir.ui.menu,name:key_performance.menu_average_time_purchase_order
+#: model:res.groups,name:key_performance.group_average_time_purchase_order
+msgid "Average Time Purchase Order"
+msgstr "Evolution délai de traitement des commandes"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_axe_financier
+msgid "Axe Financier"
+msgstr "Axe Financier"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_axe_marche
+msgid "Axe Marche"
+msgstr "Axe Marché"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_axe_processus
+msgid "Axe Processus"
+msgstr "Axe Processus"
+
+#. module: key_performance
+#: selection:evolution.time.payment,designation:0
+msgid "Balance"
+msgstr "Balance"
+
+#. module: key_performance
+#: view:report.discount.moyen.global:key_performance.view_report_discount_moyen_global_kanban
+msgid "CA After Discount-CA"
+msgstr "CA Après Remise-CA"
+
+#. module: key_performance
+#: view:report.discount.moyen:key_performance.view_report_discount_moyen_kanban
+msgid "CA Before Discount-CA"
+msgstr "CA Avant Remise-CA"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_ca_brute
+#: model:ir.model,name:key_performance.model_ca_marge_brute
+msgid "CA Brute"
+msgstr "CA Brute"
+
+#. module: key_performance
+#: view:report.ca.partner.traditionnal:key_performance.view_report_ca_partner_traditionnal_kanban
+msgid "CA New Partner"
+msgstr "CA Nouveau Client"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_ca_new_product_action
+#: model:ir.model,name:key_performance.model_ca_new_product
+#: model:ir.ui.menu,name:key_performance.menu_report_ca_new_product
+msgid "CA New Product"
+msgstr "CA Nouveau Produit"
+
+#. module: key_performance
+#: view:report.ca.new.product:key_performance.view_report_ca_new_product_kanban
+msgid "CA New Product%"
+msgstr "CA Nouveau Produit%"
+
+#. module: key_performance
+#: view:report.ca.partner.traditionnal:key_performance.view_report_ca_partner_traditionnal_kanban
+msgid "CA Partner"
+msgstr "CA des Clients"
+
+#. module: key_performance
+#: field:report.ca.partner.important,cc_turnover:0
+msgid "CA Partner Important"
+msgstr "CA Client Important"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_ca_partner_traditionnal
+#: view:report.ca.partner.traditionnal:key_performance.view_report_ca_partner_traditionnal_kanban
+#: model:res.groups,name:key_performance.group_ca_partner_traditionnal
+msgid "CA Partner Traditionnal"
+msgstr "CA Client Traditionnel"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_ca_product
+#: view:report.ca.new.product:key_performance.view_report_ca_new_product_kanban
+msgid "CA Product"
+msgstr "CA Produit"
+
+#. module: key_performance
+#: view:report.ca.new.product:key_performance.view_report_ca_new_product_kanban
+msgid "CA Traditionnal Product%"
+msgstr "CA Produit Traditionnel%"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_ca_partner_traditionnal_action
+#: model:ir.ui.menu,name:key_performance.menu_report_ca_partner_traditionnal
+msgid "CA Traditionnal/New Partner"
+msgstr "CA Traditionnel/Nouveau Client"
+
+#. module: key_performance
+#: field:ca.new.product,date_invoiced:0
+#: field:ca.partner.traditionnal,date_invoiced:0
+msgid "CA from"
+msgstr "CA jusqu'à le"
+
+#. module: key_performance
+#: view:report.ca.new.product:key_performance.view_report_ca_new_product_kanban
+#: view:report.ca.partner.traditionnal:key_performance.view_report_ca_partner_traditionnal_kanban
+msgid "CA from:"
+msgstr "CA jusqu'à le:"
+
+#. module: key_performance
+#: view:report.ca.new.product:key_performance.view_report_ca_new_product_kanban
+msgid "CA new product * 100/CA product Total"
+msgstr "CA nouveaux produits * 100/CA Total"
+
+#. module: key_performance
+#: view:report.ca.partner.traditionnal:key_performance.view_report_ca_partner_traditionnal_kanban
+msgid "CA partner (traditionnal/new)/∑ CA"
+msgstr "CA (Traditionnel/Nouveau) Client /∑ CA"
+
+#. module: key_performance
+#: field:report.salesman.evolution.turnover,cc_turnover:0
+msgid "CC Turnover"
+msgstr "CA TND"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_ca_line_invoice
+msgid "Ca line invoice"
+msgstr "CA ligne facture"
+
+#. module: key_performance
+#: view:ca.new.product:key_performance.ca_new_product_form_view
+#: view:ca.partner.traditionnal:key_performance.ca_partner_traditionnal_form_view
+#: view:customer.inactive:key_performance.customer_inactive_form_view
+#: view:discount.moyen:key_performance.discount_moyen_form_view
+#: view:evolution.payment:key_performance.evolution_payment_form_view
+#: view:marge.brute:key_performance.marge_brute_form_view
+#: view:rate.conversion.devis:key_performance.rate_conversion_devis_form_view
+#: view:rate.echeance.decaissement:key_performance.rate_echeance_decaissement_form_view
+#: view:rate.echeance.encaissement:key_performance.rate_echeance_encaissement_form_view
+#: view:salesman.evolution.turnover:key_performance.evolution_turnover_salesman_form_view
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_category_purchase
+msgid "Category Purchase"
+msgstr "Catégorie d'achats"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_commercial
+msgid "Commercial"
+msgstr "Commercial"
+
+#. module: key_performance
+#: field:report.total.decaissement,cc_amount:0
+#: field:report.total.encaissement,cc_amount:0
+#: field:total.payment,cc_amount:0
+#: field:total.recouvrement,cc_amount:0
+#: field:total.unpaid,cc_amount:0
+msgid "Company Currency Amount"
+msgstr "Montant TND"
+
+#. module: key_performance
+#: field:evolution.time.payment,cc_amount:0
+#: field:rate.invoice,cc_turnover:0
+#: field:rate.refund,cc_turnover:0
+#: field:report.ca.partner,cc_turnover:0
+#: field:report.ca.partner.cotunas,cc_turnover:0
+#: field:report.evolution.turnover,cc_turnover:0
+#: field:report.evolution.turnover.n,cc_turnover:0
+#: field:report.evolution.turnover.n.1,cc_turnover:0
+#: field:report.evolution.turnover.n.2,cc_turnover:0
+#: field:report.rate.refund,cc_turnover:0
+#: field:total.invoiced.not.payed,cc_amount:0
+msgid "Company Currency Turnover"
+msgstr "CA TND"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_concurrences
+msgid "Concurrences"
+msgstr "Concurrences"
+
+#. module: key_performance
+#: field:total.sale,cc_cost:0
+msgid "Cost Purchase"
+msgstr "Cost Purchase"
+
+#. module: key_performance
+#: field:line.sale.invoice,cc_cost:0
+#: field:profitability.partner,cc_cost:0
+#: field:report.rate.profitability.partner,cc_cost:0
+msgid "Cost purchased"
+msgstr "Coût d'achat"
+
+#. module: key_performance
+#: field:ca.new.product,create_uid:0
+#: field:ca.partner.traditionnal,create_uid:0
+#: field:customer.inactive,create_uid:0
+#: field:discount.moyen,create_uid:0
+#: field:evolution.payment,create_uid:0
+#: field:marge.brute,create_uid:0
+#: field:rate.conversion.devis,create_uid:0
+#: field:rate.echeance.decaissement,create_uid:0
+#: field:rate.echeance.encaissement,create_uid:0
+#: field:salesman.evolution.turnover,create_uid:0
+msgid "Created by"
+msgstr "Créer par"
+
+#. module: key_performance
+#: field:ca.new.product,create_date:0
+#: field:ca.partner.traditionnal,create_date:0
+#: field:customer.inactive,create_date:0
+#: field:discount.moyen,create_date:0
+#: field:evolution.payment,create_date:0
+#: field:marge.brute,create_date:0
+#: field:rate.conversion.devis,create_date:0
+#: field:rate.echeance.decaissement,create_date:0
+#: field:rate.echeance.encaissement,create_date:0
+#: field:salesman.evolution.turnover,create_date:0
+msgid "Created on"
+msgstr "Créer en"
+
+#. module: key_performance
+#: view:average.time.invoiced:key_performance.average_time_invoiced
+#: view:average.time.order:key_performance.average_time_order
+#: view:average.time.purchase.order:key_performance.average_time_purchase_order
+#: view:ca.marge.brute:key_performance.marge_brute_filter
+#: view:ca.product:key_performance.ca_product
+#: view:evolution.result.exploitation:key_performance.evolution_result_exploitation
+#: view:evolution.time.order.br:key_performance.evolution_time_order_br_filter
+#: view:evolution.time.payment:key_performance.evolution_time_payment
+#: view:rate.conformity.order:key_performance.rate_conformity_order
+#: view:rate.delay.order:key_performance.rate_delay_order_filter
+#: view:rate.order.returned:key_performance.rate_order_returned_filter
+#: view:rate.receipt.delay:key_performance.rate_receipt_delay_filter
+#: view:rate.receipt.on.time:key_performance.rate_receipt_on_time_filter
+#: view:rate.reference.inventory:key_performance.rate_reference_inventory_filter
+#: view:rate.respect.delivery.date:key_performance.rate_respect_delivery_date_filter
+#: view:rate.solde.out:key_performance.rate_solde_out_filter
+#: view:report.ca.partner.cotunas:key_performance.report_ca_partner_cotunas_filter
+#: view:report.ca.partner.important:key_performance.report_ca_partner_important
+#: field:report.category.purchase,year_current:0
+#: view:report.discount.moyen:key_performance.report_discount_moyen_filter
+#: view:report.discount.moyen.global:key_performance.report_discount_moyen_global_filter
+#: view:report.evolution.amount.order:key_performance.report_evolution_amount_order_filter
+#: view:report.performance.financier:key_performance.report_performance_financier_filter
+#: view:report.rate.payment:key_performance.report_rate_payment_filter
+#: view:report.rate.payment.replaced:key_performance.report_rate_payment_replaced_filter
+#: view:report.rate.refund:key_performance.report_rate_refund_filter
+#: view:report.taux.unpaid:key_performance.report_taux_unpaid_filter
+#: view:report.total.recouvrement:key_performance.report_performance_recouvrement_filter
+#: view:value.stock:key_performance.value_stock
+msgid "Current Year"
+msgstr "Année courant"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_customer_inactive_action
+#: model:ir.model,name:key_performance.model_customer_inactive
+#: model:ir.ui.menu,name:key_performance.menu_report_customer_inactive
+msgid "Customer inactive"
+msgstr "Clients inactifs"
+
+#. module: key_performance
+#: field:report.category.purchase,date:0
+#: field:report.rate.conversion.devis,date:0
+#: field:report.rate.payment,date:0
+#: field:report.rate.payment.caisse,date:0
+#: field:report.rate.payment.cheque,date:0
+#: field:report.rate.payment.ras,date:0
+#: field:report.rate.payment.total,date:0
+#: field:report.rate.payment.traite,date:0
+#: field:report.rate.payment.virement,date:0
+#: field:report.salesman.evolution.turnover,date:0
+#: field:respect.delivery.date,date:0
+#: field:value.stock.inventory,date:0
+msgid "Date"
+msgstr "Date"
+
+#. module: key_performance
+#: field:ca.new.product,date:0
+#: field:ca.partner.traditionnal,date:0
+msgid "Date Created"
+msgstr "Date Created"
+
+#. module: key_performance
+#: view:report.ca.partner.traditionnal:key_performance.view_report_ca_partner_traditionnal_kanban
+msgid "Date Created Partner:"
+msgstr "Date de création client:"
+
+#. module: key_performance
+#: field:respect.delivery.date,date_delivery:0
+msgid "Date delivery"
+msgstr "Date livraison"
+
+#. module: key_performance
+#: view:evolution.time.order.br:key_performance.view_evolution_time_order_br_kanban
+msgid "Date planned delivery-Date BR"
+msgstr "Date de livraison inscrite au BC-Date BR"
+
+#. module: key_performance
+#: view:report.ca.new.product:key_performance.view_report_ca_new_product_kanban
+msgid "Date:"
+msgstr "Date:"
+
+#. module: key_performance
+#: field:value.stock.incoming,day:0
+#: field:value.stock.outgoing,day:0
+msgid "Day"
+msgstr "Jour"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "December"
+msgstr "Décembre"
+
+#. module: key_performance
+#: field:ca.marge.brute,designation:0
+#: field:rate.delay.order,designation:0
+#: field:rate.solde.out,designation:0
+#: field:report.customer.blocked,designation:0
+#: field:report.evolution.turnover,designation:0
+#: field:report.evolution.turnover.n,designation:0
+#: field:report.evolution.turnover.n.1,designation:0
+#: field:report.evolution.turnover.n.2,designation:0
+#: view:report.invoice.paid.current.month:key_performance.report_invoice_paid_current_month_filter
+#: field:report.invoice.paid.current.month,designation:0
+#: field:report.rate.delay.order,designation:0
+#: field:report.rate.solde.out,designation:0
+#: field:total.invoiced.not.payed,designation:0
+#: field:total.payment,designation:0
+msgid "Designation"
+msgstr "Désignation"
+
+#. module: key_performance
+#: field:evolution.time.payment,designation:0
+msgid "Desingation"
+msgstr "Desingation"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_discount_moyen
+msgid "Discount Moyen"
+msgstr "Taux de Remise Moyen"
+
+#. module: key_performance
+#: model:res.groups,name:key_performance.group_discount_moyen_global
+msgid "Discount Moyen Global"
+msgstr "Taux de Remise Moyen Global"
+
+#. module: key_performance
+#: model:res.groups,name:key_performance.group_discount_moyen
+msgid "Discount Moyen per product category"
+msgstr "Taux de remise Moyen par catégorie d'article"
+
+#. module: key_performance
+#: view:report.rate.echeance.decaissement:key_performance.view_report_rate_echeance_decaissement_kanban
+#: view:report.rate.echeance.encaissement:key_performance.view_report_rate_echeance_encaissement_kanban
+msgid "Echeance dans n"
+msgstr "Echéance dans n"
+
+#. module: key_performance
+#: view:report.rate.echeance.decaissement:key_performance.view_report_rate_echeance_decaissement_kanban
+#: view:report.rate.echeance.encaissement:key_performance.view_report_rate_echeance_encaissement_kanban
+msgid "Echeance dans n+30"
+msgstr "Echéance dans n+30"
+
+#. module: key_performance
+#: view:report.rate.echeance.decaissement:key_performance.view_report_rate_echeance_decaissement_kanban
+#: view:report.rate.echeance.encaissement:key_performance.view_report_rate_echeance_encaissement_kanban
+msgid "Echeance dans n+60"
+msgstr "Echéance dans n+60"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_ca_partner_important_action
+#: model:ir.ui.menu,name:key_performance.menu_report_ca_partner_important
+#: model:res.groups,name:key_performance.group_report_ca_partner_important
+msgid "Evolution CA Partner Important"
+msgstr "Evolution CA Client Important"
+
+#. module: key_performance
+#: view:report.ca.partner.important:key_performance.view_report_ca_partner_important_graph
+msgid "Evolution CA Partner Important (CA partner important(Top 20 CA current year -1)/Total CA current year)"
+msgstr "Evolution CA client important (CA client important(Top 20 CA année courant -1)/Total CA année courant)"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.value_stock_action
+#: model:ir.ui.menu,name:key_performance.menu_value_stock
+#: model:res.groups,name:key_performance.group_value_stock
+#: view:value.stock:key_performance.view_value_stock_graph
+msgid "Evolution Couverture Moyenne stock"
+msgstr "Evolution Couverture Moyenne stock"
+
+#. module: key_performance
+#: view:evolution.result.exploitation:key_performance.view_evolution_result_exploitation_graph
+#: model:ir.actions.act_window,name:key_performance.evolution_result_exploitation_action
+#: model:ir.model,name:key_performance.model_evolution_result_exploitation
+#: model:ir.ui.menu,name:key_performance.menu_evolution_result_exploitation
+#: model:res.groups,name:key_performance.group_evolution_result_exploitation
+msgid "Evolution Result Exploitation"
+msgstr "Evolution du Résult d'exploitation (Marge sur coût matiére)"
+
+#. module: key_performance
+#: view:ca.product:key_performance.view_ca_product_graph
+#: model:ir.actions.act_window,name:key_performance.ca_product_action
+#: model:ir.ui.menu,name:key_performance.menu_ca_product
+#: model:res.groups,name:key_performance.group_ca_product
+msgid "Evolution Sale Product"
+msgstr "Evolution des ventes des articles"
+
+#. module: key_performance
+#: view:evolution.time.order.br:key_performance.view_evolution_time_order_br_kanban
+#: model:ir.actions.act_window,name:key_performance.evolution_time_order_br_action
+#: model:ir.model,name:key_performance.model_evolution_time_order_br
+#: model:ir.ui.menu,name:key_performance.menu_evolution_time_order_br
+#: model:res.groups,name:key_performance.group_evolution_time_order_br
+msgid "Evolution Time Order/BR"
+msgstr "Evolution délai commande-réception"
+
+#. module: key_performance
+#: view:evolution.time.payment:key_performance.view_evolution_time_payment_graph
+#: model:ir.actions.act_window,name:key_performance.evolution_time_payment_action
+#: model:ir.model,name:key_performance.model_evolution_time_payment
+#: model:ir.ui.menu,name:key_performance.menu_evolution_time_payment
+#: model:res.groups,name:key_performance.group_evolution_time_payment
+msgid "Evolution Time Payment"
+msgstr "Evolution du delai de réglement"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_evolution_turnover_action
+#: model:ir.ui.menu,name:key_performance.menu_report_evolution_turnover
+#: model:res.groups,name:key_performance.group_evolution_turnover
+msgid "Evolution Turnover"
+msgstr "Evolution CA"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_salesman_evolution_turnover_action
+#: model:ir.model,name:key_performance.model_report_salesman_evolution_turnover
+#: model:ir.ui.menu,name:key_performance.menu_report_salesman_evolution_turnover
+#: view:report.salesman.evolution.turnover:key_performance.view_report_salesman_evolution_turnover_graph
+#: model:res.groups,name:key_performance.group_salesman_evolution_turnover
+msgid "Evolution Turnover per Salesman"
+msgstr "Evolution CA par Commercial"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:314
+#: model:ir.model,name:key_performance.model_evolution_payment
+#, python-format
+msgid "Evolution time payment"
+msgstr "Evolution time payment"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "February"
+msgstr "Février"
+
+#. module: key_performance
+#: field:customer.inactive,from_date:0
+#: field:rate.conversion.devis,from_date:0
+#: field:salesman.evolution.turnover,from_date:0
+msgid "From"
+msgstr "Du"
+
+#. module: key_performance
+#: view:report.customer.inactive:key_performance.report_customer_inactive_kanban
+msgid "From:"
+msgstr "Du:"
+
+#. module: key_performance
+#: view:ca.new.product:key_performance.ca_new_product_form_view
+#: view:ca.partner.traditionnal:key_performance.ca_partner_traditionnal_form_view
+#: view:customer.inactive:key_performance.customer_inactive_form_view
+#: view:discount.moyen:key_performance.discount_moyen_form_view
+#: view:evolution.payment:key_performance.evolution_payment_form_view
+#: view:marge.brute:key_performance.marge_brute_form_view
+#: view:rate.conversion.devis:key_performance.rate_conversion_devis_form_view
+#: view:rate.echeance.decaissement:key_performance.rate_echeance_decaissement_form_view
+#: view:rate.echeance.encaissement:key_performance.rate_echeance_encaissement_form_view
+#: view:salesman.evolution.turnover:key_performance.evolution_turnover_salesman_form_view
+msgid "General Information"
+msgstr "Information Génerale"
+
+#. module: key_performance
+#: field:average.time.invoiced,id:0
+#: field:average.time.order,id:0
+#: field:average.time.purchase.order,id:0
+#: field:ca.line.invoice,id:0
+#: field:ca.marge.brute,id:0
+#: field:ca.new.product,id:0
+#: field:ca.partner.traditionnal,id:0
+#: field:ca.product,id:0
+#: field:customer.inactive,id:0
+#: field:discount.moyen,id:0
+#: field:evolution.payment,id:0
+#: field:evolution.result.exploitation,id:0
+#: field:evolution.time.order.br,id:0
+#: field:evolution.time.payment,id:0
+#: field:invoice.paiement.confirmed,id:0
+#: field:line.sale.invoice,id:0
+#: field:marge.brute,id:0
+#: field:number.bc.transfered,id:0
+#: field:number.bl.return,id:0
+#: field:number.bl.transfered,id:0
+#: field:order.bl,id:0
+#: field:order.br,id:0
+#: field:profitability.partner,id:0
+#: field:rate.conformity.order,id:0
+#: field:rate.conversion.devis,id:0
+#: field:rate.delay.order,id:0
+#: field:rate.echeance.decaissement,id:0
+#: field:rate.echeance.encaissement,id:0
+#: field:rate.invoice,id:0
+#: field:rate.order.returned,id:0
+#: field:rate.profitability.partner,id:0
+#: field:rate.receipt.delay,id:0
+#: field:rate.receipt.on.time,id:0
+#: field:rate.reference.inventory,id:0
+#: field:rate.refund,id:0
+#: field:rate.respect.delivery.date,id:0
+#: field:rate.solde.out,id:0
+#: field:receipt.delay,id:0
+#: field:receipt.on.time,id:0
+#: field:reference.inventory,id:0
+#: field:report.average.time.invoiced,id:0
+#: field:report.average.time.order,id:0
+#: field:report.average.time.purchase.order,id:0
+#: field:report.ca.new.product,id:0
+#: field:report.ca.partner,id:0
+#: field:report.ca.partner.cotunas,id:0
+#: field:report.ca.partner.important,id:0
+#: field:report.ca.partner.traditionnal,id:0
+#: field:report.ca.product,id:0
+#: field:report.category.purchase,id:0
+#: field:report.customer.blocked,id:0
+#: field:report.customer.inactive,id:0
+#: field:report.discount.moyen,id:0
+#: field:report.discount.moyen.global,id:0
+#: field:report.evolution.amount.order,id:0
+#: field:report.evolution.turnover,id:0
+#: field:report.evolution.turnover.n,id:0
+#: field:report.evolution.turnover.n.1,id:0
+#: field:report.evolution.turnover.n.2,id:0
+#: field:report.invoice.paid.current.month,id:0
+#: field:report.performance.financier,id:0
+#: field:report.rate.conversion.devis,id:0
+#: field:report.rate.delay.order,id:0
+#: field:report.rate.echeance.decaissement,id:0
+#: field:report.rate.echeance.encaissement,id:0
+#: field:report.rate.payment,id:0
+#: field:report.rate.payment.caisse,id:0
+#: field:report.rate.payment.cheque,id:0
+#: field:report.rate.payment.ras,id:0
+#: field:report.rate.payment.replaced,id:0
+#: field:report.rate.payment.total,id:0
+#: field:report.rate.payment.traite,id:0
+#: field:report.rate.payment.virement,id:0
+#: field:report.rate.profitability.partner,id:0
+#: field:report.rate.reference.inventory,id:0
+#: field:report.rate.refund,id:0
+#: field:report.rate.solde.out,id:0
+#: field:report.salesman.evolution.turnover,id:0
+#: field:report.taux.unpaid,id:0
+#: field:report.total.decaissement,id:0
+#: field:report.total.encaissement,id:0
+#: field:report.total.paiement,id:0
+#: field:report.total.recouvrement,id:0
+#: field:report.total.unpaid,id:0
+#: field:respect.delivery.date,id:0
+#: field:salesman.evolution.turnover,id:0
+#: field:time.order.br,id:0
+#: field:top.20.partner,id:0
+#: field:total.invoiced.not.payed,id:0
+#: field:total.payment,id:0
+#: field:total.recouvrement,id:0
+#: field:total.sale,id:0
+#: field:total.unpaid,id:0
+#: field:value.stock,id:0
+#: field:value.stock.incoming,id:0
+#: field:value.stock.inventory,id:0
+#: field:value.stock.outgoing,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_invoice_paiement_confirmed
+msgid "INVOICE PAIEMENT CONFIRMED "
+msgstr "paiement confirmé "
+
+#. module: key_performance
+#: view:report.customer.inactive:key_performance.report_customer_inactive_kanban
+msgid "Incative Customer"
+msgstr "Clients inactifs"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_account_invoice
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_invoice_paid_current_month
+msgid "Invoice Paid Current Month"
+msgstr "Taux règelement mois encours"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.action_invoice_paid_current_month
+#: model:ir.ui.menu,name:key_performance.menu_invoice_paid_current_month
+#: model:res.groups,name:key_performance.group_invoice_paid_current_month
+msgid "Invoice paid current month"
+msgstr "Taux règelement mois encours"
+
+#. module: key_performance
+#: selection:report.rate.refund,designation:0
+msgid "Invoiced"
+msgstr "Total Facturé"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "January"
+msgstr "Janvier"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "July"
+msgstr "Juillet"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "June"
+msgstr "Juin"
+
+#. module: key_performance
+#: model:ir.module.category,name:key_performance.module_key_performance
+#: model:ir.ui.menu,name:key_performance.menu_key_performance
+#: model:res.groups,name:key_performance.group_key_performance_user_cmc
+msgid "Key Performance"
+msgstr "Clé de Performance"
+
+#. module: key_performance
+#: field:ca.new.product,write_uid:0
+#: field:ca.partner.traditionnal,write_uid:0
+#: field:customer.inactive,write_uid:0
+#: field:discount.moyen,write_uid:0
+#: field:evolution.payment,write_uid:0
+#: field:marge.brute,write_uid:0
+#: field:rate.conversion.devis,write_uid:0
+#: field:rate.echeance.decaissement,write_uid:0
+#: field:rate.echeance.encaissement,write_uid:0
+#: field:salesman.evolution.turnover,write_uid:0
+msgid "Last Updated by"
+msgstr "Dérniére mise à jour par"
+
+#. module: key_performance
+#: field:ca.new.product,write_date:0
+#: field:ca.partner.traditionnal,write_date:0
+#: field:customer.inactive,write_date:0
+#: field:discount.moyen,write_date:0
+#: field:evolution.payment,write_date:0
+#: field:marge.brute,write_date:0
+#: field:rate.conversion.devis,write_date:0
+#: field:rate.echeance.decaissement,write_date:0
+#: field:rate.echeance.encaissement,write_date:0
+#: field:salesman.evolution.turnover,write_date:0
+msgid "Last Updated on"
+msgstr "Dérniére mise à jour en"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_logistique
+msgid "Logistique"
+msgstr "Logistique"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "March"
+msgstr "Mars"
+
+#. module: key_performance
+#: view:rate.profitability.partner:key_performance.view_rate_profitability_partner_kanban
+#: field:rate.profitability.partner,marge:0
+msgid "Marge"
+msgstr "Marge"
+
+#. module: key_performance
+#: selection:ca.marge.brute,designation:0
+msgid "Marge (Total CA-Total PR)"
+msgstr "Marge (Total CA-Total PR)"
+
+#. module: key_performance
+#: model:res.groups,name:key_performance.group_marge_brute
+msgid "Marge Brut"
+msgstr "Marge Brute"
+
+#. module: key_performance
+#: view:ca.marge.brute:key_performance.view_marge_brute_graph
+#: model:ir.actions.act_window,name:key_performance.marge_brute_action
+#: model:ir.ui.menu,name:key_performance.menu_marge_brute
+msgid "Marge Brute"
+msgstr "Marge Brute"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "May"
+msgstr "Mai"
+
+#. module: key_performance
+#: field:average.time.invoiced,month:0
+#: field:average.time.order,month:0
+#: field:average.time.purchase.order,month:0
+#: field:ca.line.invoice,month:0
+#: field:ca.product,month:0
+#: field:evolution.result.exploitation,month:0
+#: field:evolution.time.order.br,month:0
+#: field:evolution.time.payment,month:0
+#: field:number.bc.transfered,month:0
+#: field:number.bl.return,month:0
+#: field:number.bl.transfered,month:0
+#: field:rate.conformity.order,month:0
+#: field:rate.invoice,month:0
+#: field:rate.receipt.delay,month:0
+#: field:rate.receipt.on.time,month:0
+#: field:rate.reference.inventory,month:0
+#: field:rate.refund,month:0
+#: field:rate.respect.delivery.date,month:0
+#: field:report.average.time.invoiced,month:0
+#: field:report.average.time.order,month:0
+#: field:report.average.time.purchase.order,month:0
+#: field:report.ca.partner.important,month:0
+#: field:report.ca.product,month:0
+#: field:report.category.purchase,month:0
+#: field:report.discount.moyen.global,month:0
+#: field:report.evolution.amount.order,month:0
+#: field:report.evolution.turnover,month:0
+#: field:report.evolution.turnover.n,month:0
+#: field:report.evolution.turnover.n.1,month:0
+#: field:report.evolution.turnover.n.2,month:0
+#: view:report.invoice.paid.current.month:key_performance.report_invoice_paid_current_month_filter
+#: field:report.invoice.paid.current.month,month:0
+#: field:report.rate.payment,month:0
+#: field:report.rate.payment.caisse,month:0
+#: field:report.rate.payment.cheque,month:0
+#: field:report.rate.payment.ras,month:0
+#: field:report.rate.payment.total,month:0
+#: field:report.rate.payment.traite,month:0
+#: field:report.rate.payment.virement,month:0
+#: field:report.rate.profitability.partner,month:0
+#: field:report.rate.reference.inventory,month:0
+#: field:report.rate.refund,month:0
+#: field:report.salesman.evolution.turnover,month:0
+#: field:report.taux.unpaid,month:0
+#: field:report.total.paiement,month:0
+#: field:report.total.recouvrement,month:0
+#: field:report.total.unpaid,month:0
+#: field:respect.delivery.date,month:0
+#: field:time.order.br,month:0
+#: field:total.invoiced.not.payed,month:0
+#: field:total.payment,month:0
+#: field:total.recouvrement,month:0
+#: field:total.sale,month:0
+#: field:value.stock,month:0
+#: field:value.stock.incoming,month:0
+#: field:value.stock.inventory,month:0
+#: field:value.stock.outgoing,month:0
+msgid "Month"
+msgstr "Mois"
+
+#. module: key_performance
+#: field:report.evolution.amount.order,amount:0
+msgid "Moyen Amount EUR"
+msgstr "Montant Moyen Commande en EUR"
+
+#. module: key_performance
+#: field:report.taux.unpaid,name:0
+#: field:report.total.paiement,name:0
+#: field:report.total.unpaid,name:0
+msgid "Name"
+msgstr "Nom"
+
+#. module: key_performance
+#: field:report.total.paiement,amount:0
+#: field:report.total.unpaid,amount:0
+msgid "Nombre"
+msgstr "Nombre"
+
+#. module: key_performance
+#: selection:rate.solde.out,designation:0
+msgid "Not out of stock %"
+msgstr "Stock d'article en dessus du seuil min %"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "November"
+msgstr "Novembre"
+
+#. module: key_performance
+#: field:report.rate.conversion.devis,number:0
+msgid "Number"
+msgstr "Nombre"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_number_bc_transfered
+msgid "Number BC Transfered"
+msgstr "Number BC Transfered"
+
+#. module: key_performance
+#: field:respect.delivery.date,number_bl:0
+msgid "Number BL"
+msgstr "Nombre BL"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_number_bl_return
+msgid "Number BL Return"
+msgstr "Number BL Retourné"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_number_bl_transfered
+msgid "Number BL Transfered"
+msgstr "Nombre BL Livré"
+
+#. module: key_performance
+#: view:rate.respect.delivery.date:key_performance.view_rate_respect_delivery_date_kanban
+msgid "Number BL respect delivery date/Number Total BL"
+msgstr "Nombre BL en respect des dates de livraisons prévisionnelles/Nombre Total BL"
+
+#. module: key_performance
+#: view:rate.receipt.delay:key_performance.view_rate_receipt_delay_kanban
+msgid "Number BR Delay*100/Number Total BR"
+msgstr "Nombre de réception en retard*100/Nombre Total BR"
+
+#. module: key_performance
+#: view:rate.receipt.on.time:key_performance.view_rate_receipt_on_time_kanban
+msgid "Number BR On-Time*100/Number Total BR"
+msgstr "Nombre de réception dans le temps*100/Nombre Total BR"
+
+#. module: key_performance
+#: view:rate.order.returned:key_performance.view_rate_order_returned_kanban
+msgid "Number BR Returned*100/Number BR Transfered"
+msgstr "Nombre BR Retourné*100/Nombre BR Réçu"
+
+#. module: key_performance
+#: field:report.evolution.amount.order,number:0
+msgid "Number Order"
+msgstr "Nombre Commande"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_number_partner_important
+msgid "Number Partner Important"
+msgstr "Nombre Client Important"
+
+#. module: key_performance
+#: field:reference.inventory,number:0
+msgid "Number Reference Inventory"
+msgstr "Nombre de références inventoriées"
+
+#. module: key_performance
+#: view:rate.reference.inventory:key_performance.view_rate_reference_inventory_kanban
+msgid "Number Reference Inventory*100/Number Total Reference"
+msgstr "Nombre des références comptées*100/Nombre Total Références"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "October"
+msgstr "Octobre"
+
+#. module: key_performance
+#: view:ca.new.product:key_performance.ca_new_product_form_view
+#: view:ca.partner.traditionnal:key_performance.ca_partner_traditionnal_form_view
+#: view:customer.inactive:key_performance.customer_inactive_form_view
+#: view:discount.moyen:key_performance.discount_moyen_form_view
+#: view:evolution.payment:key_performance.evolution_payment_form_view
+#: view:marge.brute:key_performance.marge_brute_form_view
+#: view:rate.conversion.devis:key_performance.rate_conversion_devis_form_view
+#: view:rate.echeance.decaissement:key_performance.rate_echeance_decaissement_form_view
+#: view:rate.echeance.encaissement:key_performance.rate_echeance_encaissement_form_view
+#: view:salesman.evolution.turnover:key_performance.evolution_turnover_salesman_form_view
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: key_performance
+#: view:rate.profitability.partner:key_performance.view_rate_profitability_partner_kanban
+msgid "Order By CA"
+msgstr "Ordonné par CA"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_order_bl
+msgid "Order/BL"
+msgstr "Order/BL"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_order_br
+msgid "Order/BR"
+msgstr "Order/BR"
+
+#. module: key_performance
+#: field:evolution.payment,partner_id:0
+#: field:evolution.time.payment,partner_id:0
+#: field:profitability.partner,partner_id:0
+#: field:rate.profitability.partner,partner_id:0
+#: field:report.ca.partner,partner_id:0
+#: field:report.ca.partner.important,partner_id:0
+#: field:report.rate.profitability.partner,partner_id:0
+#: field:report.salesman.evolution.turnover,partner_id:0
+#: field:top.20.partner,partner_id:0
+#: field:total.invoiced.not.payed,partner_id:0
+#: field:total.payment,partner_id:0
+msgid "Partner"
+msgstr "Client"
+
+#. module: key_performance
+#: selection:evolution.time.payment,designation:0
+msgid "Payment"
+msgstr "Payment"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_performance_financier_action
+#: model:ir.model,name:key_performance.model_report_performance_financier
+#: model:ir.ui.menu,name:key_performance.menu_report_performance_financier
+#: view:report.performance.financier:key_performance.view_report_performance_financier_kanban
+#: model:res.groups,name:key_performance.group_performance_financier
+msgid "Performance Financier"
+msgstr "Performance Financiére"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_performance_recouvrement_action
+#: model:ir.ui.menu,name:key_performance.menu_report_performance_recouvrement
+#: model:res.groups,name:key_performance.group_performance_recouvrement
+msgid "Performance Recouvrement"
+msgstr "Performance Recouvrement"
+
+#. module: key_performance
+#: view:report.total.recouvrement:key_performance.view_report_performance_recouvrement_kanban
+msgid "Performance Recouvrement/Mois"
+msgstr "Performance Recouvrement/Mois"
+
+#. module: key_performance
+#: field:rate.echeance.decaissement,periode:0
+#: field:rate.echeance.encaissement,periode:0
+msgid "Periode"
+msgstr "Période"
+
+#. module: key_performance
+#: field:ca.marge.brute,product_id:0
+#: field:ca.product,product_id:0
+#: model:ir.model,name:key_performance.model_product_product
+#: field:line.sale.invoice,product_id:0
+#: field:marge.brute,product_id:0
+#: field:report.ca.product,product_id:0
+#: field:report.rate.profitability.partner,product_id:0
+#: field:report.salesman.evolution.turnover,product_id:0
+#: field:value.stock.incoming,product_id:0
+#: field:value.stock.inventory,product_id:0
+#: field:value.stock.outgoing,product_id:0
+msgid "Product"
+msgstr "Article"
+
+#. module: key_performance
+#: field:ca.line.invoice,categ_id:0
+#: field:ca.product,categ_id:0
+#: field:discount.moyen,categ_id:0
+#: field:report.ca.product,categ_id:0
+#: field:report.category.purchase,categ_id:0
+#: field:report.salesman.evolution.turnover,categ_id:0
+#: field:report.salesman.evolution.turnover,product_classe_id:0
+#: field:salesman.evolution.turnover,categ_id:0
+msgid "Product Category"
+msgstr "Catégorie de produit"
+
+#. module: key_performance
+#: field:report.category.purchase,product_classe_id:0
+msgid "Product Classe"
+msgstr "Classe de produit"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_product_and_service
+msgid "Products/Services"
+msgstr "Produits/Services"
+
+#. module: key_performance
+#: view:rate.profitability.partner:key_performance.view_rate_profitability_partner_kanban
+msgid "Profitability / Partner (TOP 20 CA"
+msgstr "Rentabilité / Client (TOP 20 CA"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_profitability_partner
+msgid "Profitability Partner"
+msgstr "Profitability Partner"
+
+#. module: key_performance
+#: view:ca.new.product:key_performance.ca_new_product_form_view
+#: view:ca.partner.traditionnal:key_performance.ca_partner_traditionnal_form_view
+#: view:customer.inactive:key_performance.customer_inactive_form_view
+#: view:discount.moyen:key_performance.discount_moyen_form_view
+#: view:evolution.payment:key_performance.evolution_payment_form_view
+#: view:marge.brute:key_performance.marge_brute_form_view
+#: view:rate.conversion.devis:key_performance.rate_conversion_devis_form_view
+#: view:rate.echeance.decaissement:key_performance.rate_echeance_decaissement_form_view
+#: view:rate.echeance.encaissement:key_performance.rate_echeance_encaissement_form_view
+msgid "Properties"
+msgstr "Propriétés"
+
+#. module: key_performance
+#: view:salesman.evolution.turnover:key_performance.evolution_turnover_salesman_form_view
+msgid "Properties Salesman Turnover"
+msgstr "Propriétés CA commercial"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_category_purchase
+msgid "Purchase Statistics"
+msgstr "Statistics des achats"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_purchases
+msgid "Purchases"
+msgstr "Achats"
+
+#. module: key_performance
+#: field:total.sale,quantity:0
+#: field:value.stock,quantity:0
+#: field:value.stock.incoming,quantity:0
+#: field:value.stock.inventory,quantity:0
+#: field:value.stock.outgoing,quantity:0
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: key_performance
+#: field:ca.marge.brute,rate:0
+#: field:number.bc.transfered,number:0
+#: field:number.bl.return,number:0
+#: field:number.bl.transfered,number:0
+#: field:rate.conformity.order,rate:0
+#: field:rate.delay.order,number:0
+#: view:rate.order.returned:key_performance.view_rate_order_returned_kanban
+#: field:rate.order.returned,rate:0
+#: field:rate.solde.out,number:0
+#: field:report.average.time.invoiced,number:0
+#: field:report.average.time.order,number:0
+#: field:report.average.time.purchase.order,number:0
+#: view:report.customer.inactive:key_performance.report_customer_inactive_kanban
+#: view:report.discount.moyen:key_performance.view_report_discount_moyen_kanban
+#: view:report.discount.moyen.global:key_performance.view_report_discount_moyen_global_kanban
+#: field:report.discount.moyen.global,rate:0
+#: field:report.rate.delay.order,number:0
+#: field:report.rate.solde.out,number:0
+msgid "Rate"
+msgstr "Taux"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_conformity_order_action
+#: model:ir.model,name:key_performance.model_rate_conformity_order
+#: model:ir.ui.menu,name:key_performance.menu_rate_conformity_order
+#: model:res.groups,name:key_performance.group_rate_conformity_order
+msgid "Rate Conformity Order"
+msgstr "Taux des commandes conformes"
+
+#. module: key_performance
+#: view:rate.conformity.order:key_performance.view_rate_conformity_order_graph
+msgid "Rate Conformity Order (Nomber BC received - Nomber BR return)/Nomber BC received"
+msgstr "Rate Conformity Order (Nomber BC received - Nomber BR return)/Nomber BC received"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_rate_conversion_devis
+msgid "Rate Conversion Devis"
+msgstr "Taux de conversion des devis en commande"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_delay_order_action
+#: model:ir.model,name:key_performance.model_rate_delay_order
+#: model:ir.ui.menu,name:key_performance.menu_rate_delay_order
+#: view:rate.delay.order:key_performance.view_rate_delay_order_graph
+#: model:res.groups,name:key_performance.group_rate_delay_order
+msgid "Rate Delay Order"
+msgstr "Taux de commandes en retard"
+
+#. module: key_performance
+#: selection:rate.delay.order,designation:0
+msgid "Rate Delay Order %"
+msgstr "Taux de commandes en retard %"
+
+#. module: key_performance
+#: view:report.discount.moyen:key_performance.view_report_discount_moyen_kanban
+msgid "Rate Discount Moyen"
+msgstr "Taux de Remise Moyen"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_discount_moyen_global_action
+#: model:ir.ui.menu,name:key_performance.menu_report_discount_moyen_global
+#: view:report.discount.moyen.global:key_performance.view_report_discount_moyen_global_kanban
+msgid "Rate Discount Moyen Global"
+msgstr "Taux de Remise Moyen Global"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_rate_echeance_decaissement_action
+#: model:ir.model,name:key_performance.model_rate_echeance_decaissement
+#: model:ir.ui.menu,name:key_performance.menu_report_rate_echeance_decaissement
+#: model:res.groups,name:key_performance.group_rate_echeance_decaissement
+msgid "Rate Echeance Decaissement"
+msgstr "Taux des échéances au décaissement"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_rate_echeance_encaissement_action
+#: model:ir.model,name:key_performance.model_rate_echeance_encaissement
+#: model:ir.ui.menu,name:key_performance.menu_report_rate_echeance_encaissement
+#: model:res.groups,name:key_performance.group_rate_echeance_encaissement
+msgid "Rate Echeance Encaissement"
+msgstr "Taux des échéances à l'encaissement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_rate_invoice
+msgid "Rate Invoice Customer"
+msgstr "Taux des factures clients"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:289
+#, python-format
+msgid "Rate Marge Brute"
+msgstr "Marge Brute"
+
+#. module: key_performance
+#: model:res.groups,name:key_performance.group_rate_order_returned
+msgid "Rate Order Not Conforme"
+msgstr "Taux de commandes non conformes"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_order_returned_action
+#: model:ir.ui.menu,name:key_performance.menu_rate_order_returned
+#: view:rate.order.returned:key_performance.view_rate_order_returned_kanban
+msgid "Rate Order Not Conformity"
+msgstr "Taux de commandes non conformes"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_rate_order_returned
+msgid "Rate Order Returned"
+msgstr "Taux de commandes retournées"
+
+#. module: key_performance
+#: view:report.ca.partner.cotunas:key_performance.view_report_ca_partner_cotunas_kanban
+msgid "Rate Partner Assured"
+msgstr "Taux de couverture Client Assuré"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_rate_payment_action
+#: model:ir.model,name:key_performance.model_report_rate_payment
+#: model:ir.ui.menu,name:key_performance.menu_report_rate_payment
+#: model:res.groups,name:key_performance.group_rate_payment
+msgid "Rate Payment"
+msgstr "Taux des réglements par titre"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_payment_total
+msgid "Rate Payment Total"
+msgstr "Rate Payment Total"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_payment_traite
+msgid "Rate Payment Traite"
+msgstr "Rate Payment Traite"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_payment_virement
+msgid "Rate Payment Virement"
+msgstr "Rate Payment Virement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_payment_caisse
+msgid "Rate Payment caisse"
+msgstr "Rate Payment caisse"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_payment_cheque
+msgid "Rate Payment cheque"
+msgstr "Rate Payment cheque"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_payment_ras
+msgid "Rate Payment ras"
+msgstr "Rate Payment ras"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_profitability_partner_action
+#: model:ir.model,name:key_performance.model_rate_profitability_partner
+#: model:ir.ui.menu,name:key_performance.menu_rate_profitability_partner
+#: model:res.groups,name:key_performance.group_rate_profitability_partner
+msgid "Rate Profitability Partner"
+msgstr "Rentabilité/client"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_receipt_delay_action
+#: model:ir.model,name:key_performance.model_rate_receipt_delay
+#: model:ir.ui.menu,name:key_performance.menu_rate_receipt_delay
+#: view:rate.receipt.delay:key_performance.view_rate_receipt_delay_kanban
+#: model:res.groups,name:key_performance.group_rate_receipt_delay
+msgid "Rate Receipt Delay"
+msgstr "Taux de réception en retard"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_receipt_on_time_action
+#: model:ir.model,name:key_performance.model_rate_receipt_on_time
+#: model:ir.ui.menu,name:key_performance.menu_rate_receipt_on_time
+#: view:rate.receipt.on.time:key_performance.view_rate_receipt_on_time_kanban
+#: model:res.groups,name:key_performance.group_rate_receipt_on_time
+msgid "Rate Receipt On-time"
+msgstr "Taux de réception On-time"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_reference_inventory_action
+#: model:ir.model,name:key_performance.model_rate_reference_inventory
+#: model:ir.ui.menu,name:key_performance.menu_rate_reference_inventory
+#: view:rate.reference.inventory:key_performance.view_rate_reference_inventory_kanban
+#: model:res.groups,name:key_performance.group_rate_reference_inventory
+msgid "Rate Reference Inventory"
+msgstr "Taux des références inventoriées"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_rate_refund_action
+#: model:ir.model,name:key_performance.model_rate_refund
+#: model:ir.model,name:key_performance.model_report_rate_refund
+#: model:ir.ui.menu,name:key_performance.menu_report_rate_refund
+#: view:report.rate.refund:key_performance.view_report_rate_refund_graph
+#: model:res.groups,name:key_performance.group_rate_refund
+msgid "Rate Refund Customer"
+msgstr "Taux des avoir client"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_respect_delivery_date_action
+#: model:ir.model,name:key_performance.model_rate_respect_delivery_date
+#: model:ir.ui.menu,name:key_performance.menu_rate_respect_delivery_date
+#: view:rate.respect.delivery.date:key_performance.view_rate_respect_delivery_date_kanban
+#: model:res.groups,name:key_performance.group_rate_respect_delivery_date
+msgid "Rate Respect Delivery Date"
+msgstr "Taux de respect des délais de livraisons"
+
+#. module: key_performance
+#: selection:rate.delay.order,designation:0
+msgid "Rate Respect delivery Order %"
+msgstr "Taux de commandes dans les délais %"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.rate_solde_out_action
+#: model:ir.model,name:key_performance.model_rate_solde_out
+#: model:ir.ui.menu,name:key_performance.menu_rate_solde_out
+#: view:rate.solde.out:key_performance.view_rate_solde_out_graph
+#: model:res.groups,name:key_performance.group_rate_sold_out
+msgid "Rate Solde Out"
+msgstr "Taux de Repture de stock"
+
+#. module: key_performance
+#: view:report.performance.financier:key_performance.view_report_performance_financier_kanban
+#: field:report.performance.financier,ratio:0
+msgid "Ratio"
+msgstr "Ratio"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_receipt_delay
+msgid "Receipt Delay"
+msgstr "Réception en retard"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_receipt_on_time
+msgid "Receipt On Time"
+msgstr "Récetion dans le temps"
+
+#. module: key_performance
+#: view:report.total.recouvrement:key_performance.view_report_performance_recouvrement_kanban
+msgid "Recouvrement m/Recouvrement m-1"
+msgstr "Recouvrement m/Recouvrement m-1"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_reference_inventory
+msgid "Reference Inventory"
+msgstr "Reference Inventory"
+
+#. module: key_performance
+#: selection:report.rate.refund,designation:0
+msgid "Refund"
+msgstr "Avoir client"
+
+#. module: key_performance
+#: field:report.salesman.evolution.turnover,state_id:0
+#: field:salesman.evolution.turnover,state_id:0
+msgid "Region"
+msgstr "Région"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_relation_partner
+msgid "Relations Partners"
+msgstr "Relations Clients"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_average_time_invoiced
+msgid "Report Average Time Invoiced"
+msgstr "Evolution du délai moyen de facturation"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_average_time_order
+msgid "Report Average Time Order"
+msgstr "Evolution délai moyen de commande"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_average_time_purchase_order
+msgid "Report Average Time Purchase Order"
+msgstr "Evolution délai moyen de commande achat"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:236
+#: model:ir.model,name:key_performance.model_report_ca_new_product
+#: model:res.groups,name:key_performance.group_ca_new_product
+#, python-format
+msgid "Report CA New Product"
+msgstr "CA Nouveau Produit"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_ca_partner
+msgid "Report CA Partner"
+msgstr "CA Client"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_ca_partner_cotunas_action
+#: model:ir.ui.menu,name:key_performance.menu_report_ca_partner_cotunas
+msgid "Report CA Partner Assured"
+msgstr "Taux de couverture Client Assuré"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_ca_partner_cotunas
+msgid "Report CA Partner COTUNAS"
+msgstr "Report CA Partner COTUNAS"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_ca_partner_important
+msgid "Report CA Partner Important"
+msgstr "CA client Important"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:206
+#: model:ir.model,name:key_performance.model_report_ca_partner_traditionnal
+#, python-format
+msgid "Report CA Partner Traditionnal"
+msgstr "CA Client Traditionnel"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_count_decaissement
+msgid "Report Count Decaissement"
+msgstr "Raport Total Décaissement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_count_encaissement
+msgid "Report Count Encaissement"
+msgstr "Raport Total Encaissement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_customer_inactive
+msgid "Report Customer Inactive"
+msgstr "Taux des clients inactifs"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:176
+#, python-format
+msgid "Report Customer inactive"
+msgstr "Taux des clients inactifs"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:264
+#: model:ir.actions.act_window,name:key_performance.report_discount_moyen_action
+#: model:ir.model,name:key_performance.model_report_discount_moyen
+#: model:ir.ui.menu,name:key_performance.menu_report_discount_moyen
+#, python-format
+msgid "Report Discount Moyen"
+msgstr "Taux de Remise Moyen"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_discount_moyen_global
+msgid "Report Discount Moyen Global"
+msgstr "Taux de Remise Moyen Global"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_echeance_encaissement
+msgid "Report Echeance Encaissement"
+msgstr "Echéance Encaissement"
+
+#. module: key_performance
+#: view:report.evolution.turnover:key_performance.view_report_evolution_turnover_graph
+msgid "Report Evolution Turnover"
+msgstr "Evolution CA"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_number_partner_important
+#: model:res.groups,name:key_performance.group_report_number_partner_important
+msgid "Report Number Partner Important"
+msgstr "Evolution Nombre Clients Importants"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:146
+#: model:ir.model,name:key_performance.model_report_rate_conversion_devis
+#, python-format
+msgid "Report Rate Conversion Devis"
+msgstr "Taux de conversion devis en commande"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_delay_order
+msgid "Report Rate Delay Order"
+msgstr "Taux de retard commande"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:44
+#: model:ir.model,name:key_performance.model_report_rate_echeance_decaissement
+#, python-format
+msgid "Report Rate Echeance Decaissement"
+msgstr "Taux des échéances au décaissement"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:72
+#: model:ir.model,name:key_performance.model_report_rate_echeance_encaissement
+#, python-format
+msgid "Report Rate Echeance Encaissement"
+msgstr "Taux des échéances à l'encaissement"
+
+#. module: key_performance
+#: view:report.rate.payment:key_performance.view_report_rate_payment_graph
+msgid "Report Rate Payment"
+msgstr "Taux des réglements par titre"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_rate_payment_replaced_action
+#: model:ir.model,name:key_performance.model_report_rate_payment_replaced
+#: model:ir.ui.menu,name:key_performance.menu_report_rate_payment_replaced
+#: view:report.rate.payment.replaced:key_performance.view_report_rate_payment_replaced_kanban
+#: model:res.groups,name:key_performance.group_rate_payment_replaced
+msgid "Report Rate Payment Replaced"
+msgstr "Taux des remplacements des titres"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_profitability_partner
+msgid "Report Rate Profitability Partner"
+msgstr "Taux de rentabilité client"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_reference_inventory
+msgid "Report Rate Reference Inventory"
+msgstr "Taux des références inventoriées"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_rate_solde_out
+msgid "Report Rate Solde Out"
+msgstr "Taux de repture de stock"
+
+#. module: key_performance
+#: code:addons/key_performance/wizard/key_performance_wizard.py:114
+#, python-format
+msgid "Report Salesman Evolution Turnover"
+msgstr "Evolution CA par commercial"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_stock_moyen
+msgid "Report Stock Moyen"
+msgstr "Stock Moyen"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_taux_unpaid
+msgid "Report Taux Unpaid"
+msgstr "Taux des règlements"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_total_paiement
+msgid "Report Total Paiement"
+msgstr "Total Paiement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_total_unpaid
+msgid "Report Total Unpaid"
+msgstr "Taux des impayés"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.action_report_customer_blocked
+#: model:ir.model,name:key_performance.model_report_customer_blocked
+#: model:ir.ui.menu,name:key_performance.menu_report_customer_blocked
+#: model:res.groups,name:key_performance.group_report_customer_blocked
+msgid "Report customer blocked"
+msgstr "Taux des clients bloqués"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_customer_creditlimit_solde
+msgid "Report customer creditlimit solde"
+msgstr "Limite de crédit"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.action_report_customer_inactive
+#: model:res.groups,name:key_performance.group_report_customer_inactive
+msgid "Report customer inactive"
+msgstr "Taux des clients inactifs"
+
+#. module: key_performance
+#: view:report.invoice.paid.current.month:key_performance.report_invoice_paid_current_month_graph
+msgid "Report invoice paid current month"
+msgstr "Taux règlement des factures mois encours"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_respect_delivery_date
+msgid "Respect Delivery Date"
+msgstr "Respecter date de livraison"
+
+#. module: key_performance
+#: field:rate.conversion.devis,salesman_id:0
+#: field:report.salesman.evolution.turnover,salesman_id:0
+#: field:salesman.evolution.turnover,salesman_id:0
+msgid "Salesman"
+msgstr "Commercial"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_salesman_evolution_turnover
+msgid "Salesman Evolution Turnover"
+msgstr "Evolution CA par commercial"
+
+#. module: key_performance
+#: view:average.time.invoiced:key_performance.average_time_invoiced
+#: view:average.time.order:key_performance.average_time_order
+#: view:average.time.purchase.order:key_performance.average_time_purchase_order
+#: view:ca.marge.brute:key_performance.marge_brute_filter
+#: view:ca.product:key_performance.ca_product
+#: view:evolution.result.exploitation:key_performance.evolution_result_exploitation
+#: view:evolution.time.order.br:key_performance.evolution_time_order_br_filter
+#: view:evolution.time.payment:key_performance.evolution_time_payment
+#: view:rate.conformity.order:key_performance.rate_conformity_order
+#: view:rate.delay.order:key_performance.rate_delay_order_filter
+#: view:rate.order.returned:key_performance.rate_order_returned_filter
+#: view:rate.receipt.delay:key_performance.rate_receipt_delay_filter
+#: view:rate.receipt.on.time:key_performance.rate_receipt_on_time_filter
+#: view:rate.reference.inventory:key_performance.rate_reference_inventory_filter
+#: view:rate.respect.delivery.date:key_performance.rate_respect_delivery_date_filter
+#: view:rate.solde.out:key_performance.rate_solde_out_filter
+#: view:report.ca.partner.cotunas:key_performance.report_ca_partner_cotunas_filter
+#: view:report.ca.partner.important:key_performance.report_ca_partner_important
+#: view:report.discount.moyen:key_performance.report_discount_moyen_filter
+#: view:report.discount.moyen.global:key_performance.report_discount_moyen_global_filter
+#: view:report.evolution.amount.order:key_performance.report_evolution_amount_order_filter
+#: view:report.performance.financier:key_performance.report_performance_financier_filter
+#: view:report.rate.payment:key_performance.report_rate_payment_filter
+#: view:report.rate.payment.replaced:key_performance.report_rate_payment_replaced_filter
+#: view:report.rate.refund:key_performance.report_rate_refund_filter
+#: view:report.total.recouvrement:key_performance.report_performance_recouvrement_filter
+#: view:value.stock:key_performance.value_stock
+msgid "Search"
+msgstr "Chercher"
+
+#. module: key_performance
+#: view:report.invoice.paid.current.month:key_performance.report_invoice_paid_current_month_filter
+msgid "Search invoice paid current month"
+msgstr "Chercher"
+
+#. module: key_performance
+#: view:report.customer.blocked:key_performance.report_customer_blocked_filter
+msgid "Search report customer blocked"
+msgstr "Chercher"
+
+#. module: key_performance
+#: view:report.taux.unpaid:key_performance.report_taux_unpaid_filter
+msgid "Search report_taux_unpaid_kpi"
+msgstr "Chercher"
+
+#. module: key_performance
+#: selection:average.time.invoiced,month:0
+#: selection:average.time.order,month:0
+#: selection:average.time.purchase.order,month:0
+#: selection:ca.product,month:0
+#: selection:evolution.result.exploitation,month:0
+#: selection:evolution.time.order.br,month:0
+#: selection:evolution.time.payment,month:0
+#: selection:number.bc.transfered,month:0
+#: selection:number.bl.return,month:0
+#: selection:number.bl.transfered,month:0
+#: selection:rate.conformity.order,month:0
+#: selection:rate.invoice,month:0
+#: selection:rate.receipt.delay,month:0
+#: selection:rate.receipt.on.time,month:0
+#: selection:rate.reference.inventory,month:0
+#: selection:rate.refund,month:0
+#: selection:rate.respect.delivery.date,month:0
+#: selection:report.average.time.invoiced,month:0
+#: selection:report.average.time.order,month:0
+#: selection:report.average.time.purchase.order,month:0
+#: selection:report.ca.partner.important,month:0
+#: selection:report.ca.product,month:0
+#: selection:report.category.purchase,month:0
+#: selection:report.discount.moyen.global,month:0
+#: selection:report.evolution.amount.order,month:0
+#: selection:report.evolution.turnover,month:0
+#: selection:report.evolution.turnover.n,month:0
+#: selection:report.evolution.turnover.n.1,month:0
+#: selection:report.evolution.turnover.n.2,month:0
+#: selection:report.invoice.paid.current.month,month:0
+#: selection:report.rate.payment,month:0
+#: selection:report.rate.payment.caisse,month:0
+#: selection:report.rate.payment.cheque,month:0
+#: selection:report.rate.payment.ras,month:0
+#: selection:report.rate.payment.total,month:0
+#: selection:report.rate.payment.traite,month:0
+#: selection:report.rate.payment.virement,month:0
+#: selection:report.rate.profitability.partner,month:0
+#: selection:report.rate.reference.inventory,month:0
+#: selection:report.rate.refund,month:0
+#: selection:report.salesman.evolution.turnover,month:0
+#: selection:report.taux.unpaid,month:0
+#: selection:report.total.paiement,month:0
+#: selection:report.total.recouvrement,month:0
+#: selection:report.total.unpaid,month:0
+#: selection:time.order.br,month:0
+#: selection:total.invoiced.not.payed,month:0
+#: selection:total.payment,month:0
+#: selection:total.sale,month:0
+#: selection:value.stock,month:0
+msgid "September"
+msgstr "Séptembre"
+
+#. module: key_performance
+#: selection:rate.solde.out,designation:0
+msgid "Solde Out %"
+msgstr "Stock d'article en repture %"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_marge_brute
+msgid "Statistics"
+msgstr "Statistiques"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_stock_initial
+msgid "Stock Initial"
+msgstr "Stock Initial"
+
+#. module: key_performance
+#: model:ir.ui.menu,name:key_performance.menu_supplier
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: key_performance
+#: view:rate.receipt.delay:key_performance.view_rate_receipt_delay_kanban
+#: view:rate.receipt.on.time:key_performance.view_rate_receipt_on_time_kanban
+#: view:rate.respect.delivery.date:key_performance.view_rate_respect_delivery_date_kanban
+#: field:rate.respect.delivery.date,taux:0
+#: view:report.ca.partner.cotunas:key_performance.view_report_ca_partner_cotunas_kanban
+#: view:report.customer.blocked:key_performance.report_customer_blocked_filter
+#: field:report.customer.blocked,taux:0
+#: field:report.rate.payment,taux:0
+#: field:report.rate.payment.caisse,taux:0
+#: field:report.rate.payment.cheque,taux:0
+#: field:report.rate.payment.ras,taux:0
+#: field:report.rate.payment.replaced,taux:0
+#: field:report.rate.payment.total,taux:0
+#: field:report.rate.payment.traite,taux:0
+#: field:report.rate.payment.virement,taux:0
+#: field:report.taux.unpaid,taux_unpaid:0
+#: field:report.total.recouvrement,taux:0
+msgid "Taux"
+msgstr "Taux"
+
+#. module: key_performance
+#: field:report.invoice.paid.current.month,total_invoice:0
+msgid "Taux Invoice"
+msgstr "Total factures"
+
+#. module: key_performance
+#: view:report.rate.echeance.decaissement:key_performance.view_report_rate_echeance_decaissement_kanban
+msgid "Taux des echeances au decaissement"
+msgstr "Taux des échéances au décaissement"
+
+#. module: key_performance
+#: view:report.rate.echeance.encaissement:key_performance.view_report_rate_echeance_encaissement_kanban
+msgid "Taux des echeances au encaissement"
+msgstr "Taux des échéances à l'encaissement"
+
+#. module: key_performance
+#: view:evolution.time.order.br:key_performance.view_evolution_time_order_br_kanban
+#: field:evolution.time.order.br,time:0
+#: field:order.bl,picking_count:0
+#: field:order.br,picking_count:0
+#: field:rate.receipt.delay,taux:0
+#: field:rate.receipt.on.time,taux:0
+#: field:rate.reference.inventory,taux:0
+#: field:receipt.delay,number:0
+#: field:receipt.on.time,number:0
+#: field:report.average.time.invoiced,time:0
+#: field:report.average.time.order,time:0
+#: field:report.average.time.purchase.order,time:0
+#: field:report.rate.reference.inventory,taux:0
+#: field:time.order.br,time:0
+msgid "Time"
+msgstr "Délai"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_time_order_br
+msgid "Time Order/BR"
+msgstr "Délai moyen BC/BR"
+
+#. module: key_performance
+#: field:customer.inactive,to_date:0
+#: field:rate.conversion.devis,to_date:0
+#: field:salesman.evolution.turnover,to_date:0
+msgid "To"
+msgstr "Au"
+
+#. module: key_performance
+#: view:report.customer.inactive:key_performance.report_customer_inactive_kanban
+msgid "To:"
+msgstr "Au:"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_top_20_partner
+msgid "Top 20 Partner"
+msgstr "Top 20 Clients"
+
+#. module: key_performance
+#: view:rate.delay.order:key_performance.view_rate_delay_order_graph
+#: view:rate.solde.out:key_performance.view_rate_solde_out_graph
+#: view:report.category.purchase:key_performance.view_report_category_purchase_graph
+msgid "Total"
+msgstr "Total"
+
+#. module: key_performance
+#: field:report.ca.new.product,turnover:0
+#: field:report.discount.moyen,cc_turnover:0
+msgid "Total CA"
+msgstr "Total CA"
+
+#. module: key_performance
+#: view:report.ca.partner.cotunas:key_performance.view_report_ca_partner_cotunas_kanban
+msgid "Total CA Partner Insured*100/Total CA"
+msgstr "Total CA Client Assuré*100/Total CA"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_total_decaissement
+#: field:report.rate.echeance.decaissement,total_dec:0
+msgid "Total Decaissement"
+msgstr "Total Décaissement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_total_encaissement
+#: field:report.rate.echeance.encaissement,total_enc:0
+msgid "Total Encaissement"
+msgstr "Total Encaissement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_total_invoiced
+msgid "Total Invoicd"
+msgstr "Total Facture"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_total_invoiced_not_payed
+msgid "Total Invoiced Not payed"
+msgstr "Total Invoiced Not payed"
+
+#. module: key_performance
+#: selection:ca.marge.brute,designation:0
+msgid "Total PR"
+msgstr "Total PR"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_total_payment
+msgid "Total Payment"
+msgstr "Total Payment"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_total_purchase
+msgid "Total Purchase"
+msgstr "Total Achats"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_total_recouvrement
+#: model:ir.model,name:key_performance.model_total_recouvrement
+msgid "Total Recouvrement"
+msgstr "Total Recouvrement"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_total_recouvrement_m
+#: model:ir.model,name:key_performance.model_total_recouvrement_m
+msgid "Total Recouvrement M"
+msgstr "Total Recouvrement M"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_total_sale
+msgid "Total Sale"
+msgstr "Total Ventes"
+
+#. module: key_performance
+#: field:evolution.result.exploitation,taux:0
+msgid "Total Sale-Total Purchase"
+msgstr "Total Ventes-Total Achats Consommé"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_total_unpaid
+msgid "Total Unpaid"
+msgstr "Total Unpayé"
+
+#. module: key_performance
+#: field:invoice.paiement.confirmed,cc_amount_total:0
+msgid "Total dinars"
+msgstr "Total dinars"
+
+#. module: key_performance
+#: view:report.performance.financier:key_performance.view_report_performance_financier_kanban
+msgid "Total encaissement/Total decaissement"
+msgstr "Total encaissement/Total décaissement"
+
+#. module: key_performance
+#: view:report.rate.payment.replaced:key_performance.view_report_rate_payment_replaced_kanban
+msgid "Total payment replaced*100/Total payment unpaid"
+msgstr "Total payment remplacés*100/Total payment impayés"
+
+#. module: key_performance
+#: field:ca.line.invoice,cc_turnover:0
+#: field:ca.product,cc_turnover:0
+#: field:line.sale.invoice,cc_turnover:0
+#: field:profitability.partner,cc_turnover:0
+#: field:rate.profitability.partner,cc_turnover:0
+#: field:report.ca.product,cc_turnover:0
+#: field:report.rate.profitability.partner,cc_turnover:0
+#: field:top.20.partner,cc_turnover:0
+#: field:total.sale,cc_turnover:0
+msgid "Turnover"
+msgstr "CA"
+
+#. module: key_performance
+#: field:ca.line.invoice,cc_turnover_after_discount:0
+msgid "Turnover After Discount"
+msgstr "CA Aprés Remise"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_evolution_turnover
+msgid "Turnover Evolution"
+msgstr "Evolution CA"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_evolution_turnover_n
+msgid "Turnover Evolution N"
+msgstr "Evolution CA N"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_evolution_turnover_n_1
+msgid "Turnover Evolution N-1"
+msgstr "Evolution CA N-1"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_report_evolution_turnover_n_2
+msgid "Turnover Evolution N-2"
+msgstr "Evolution CA N-2"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_line_purchase_invoice
+#: model:ir.model,name:key_performance.model_line_sale_invoice
+msgid "Turnover Statistics"
+msgstr "Statistiques CA"
+
+#. module: key_performance
+#: field:rate.invoice,designation:0
+#: field:rate.refund,designation:0
+#: field:report.rate.payment,designation:0
+#: field:report.rate.payment.caisse,designation:0
+#: field:report.rate.payment.cheque,designation:0
+#: field:report.rate.payment.ras,designation:0
+#: field:report.rate.payment.total,designation:0
+#: field:report.rate.payment.traite,designation:0
+#: field:report.rate.payment.virement,designation:0
+#: field:report.rate.refund,designation:0
+msgid "Type"
+msgstr "Type"
+
+#. module: key_performance
+#: field:value.stock,value:0
+msgid "Value"
+msgstr "Valeur"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_value_stock
+msgid "Value Stock"
+msgstr "Valeur de Stock"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_value_stock_incoming
+msgid "Value Stock Incoming"
+msgstr "Valeur de Stock Entrant"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_value_stock_inventory
+msgid "Value Stock Inventory"
+msgstr "Value Stock Inventory"
+
+#. module: key_performance
+#: model:ir.model,name:key_performance.model_value_stock_outgoing
+msgid "Value Stock Outgoing"
+msgstr "Valeur de Stock Sortant"
+
+#. module: key_performance
+#: view:report.category.purchase:key_performance.view_report_category_purchase_graph
+msgid "Value purchase"
+msgstr "Valeur des achats par famille de produit"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.report_purchase_category_action
+#: model:ir.ui.menu,name:key_performance.menu_report_category_purchase
+#: model:res.groups,name:key_performance.group_purchase_category
+msgid "Value purchase per family product"
+msgstr "Valeur des achats par famille de produit"
+
+#. module: key_performance
+#: field:average.time.invoiced,year:0
+#: field:average.time.order,year:0
+#: field:average.time.purchase.order,year:0
+#: field:ca.line.invoice,year:0
+#: field:ca.marge.brute,year:0
+#: field:ca.product,year:0
+#: field:evolution.result.exploitation,year:0
+#: field:evolution.time.order.br,year:0
+#: field:evolution.time.payment,year:0
+#: field:line.sale.invoice,year:0
+#: field:number.bc.transfered,year:0
+#: field:number.bl.return,year:0
+#: field:number.bl.transfered,year:0
+#: field:profitability.partner,year:0
+#: field:rate.conformity.order,year:0
+#: field:rate.delay.order,year:0
+#: field:rate.invoice,year:0
+#: field:rate.order.returned,year:0
+#: field:rate.profitability.partner,year:0
+#: field:rate.receipt.delay,year:0
+#: field:rate.receipt.on.time,year:0
+#: field:rate.reference.inventory,year:0
+#: field:rate.refund,year:0
+#: field:rate.respect.delivery.date,year:0
+#: field:rate.solde.out,year:0
+#: field:receipt.delay,year:0
+#: field:receipt.on.time,year:0
+#: field:reference.inventory,year:0
+#: field:report.average.time.invoiced,year:0
+#: field:report.average.time.order,year:0
+#: field:report.average.time.purchase.order,year:0
+#: field:report.ca.partner,year:0
+#: field:report.ca.partner.cotunas,year:0
+#: field:report.ca.partner.important,year:0
+#: field:report.ca.product,year:0
+#: field:report.category.purchase,year:0
+#: field:report.discount.moyen.global,year:0
+#: field:report.evolution.amount.order,year:0
+#: field:report.performance.financier,year:0
+#: field:report.rate.delay.order,year:0
+#: field:report.rate.payment,year:0
+#: field:report.rate.payment.caisse,year:0
+#: field:report.rate.payment.cheque,year:0
+#: field:report.rate.payment.ras,year:0
+#: field:report.rate.payment.replaced,year:0
+#: field:report.rate.payment.total,year:0
+#: field:report.rate.payment.traite,year:0
+#: field:report.rate.payment.virement,year:0
+#: field:report.rate.profitability.partner,year:0
+#: field:report.rate.reference.inventory,year:0
+#: field:report.rate.refund,year:0
+#: field:report.rate.solde.out,year:0
+#: field:report.salesman.evolution.turnover,year:0
+#: field:report.taux.unpaid,year:0
+#: field:report.total.decaissement,year:0
+#: field:report.total.encaissement,year:0
+#: field:report.total.paiement,year:0
+#: field:report.total.recouvrement,year:0
+#: field:report.total.unpaid,year:0
+#: field:respect.delivery.date,year:0
+#: field:time.order.br,year:0
+#: field:total.invoiced.not.payed,year:0
+#: field:total.payment,year:0
+#: field:total.recouvrement,year:0
+#: field:total.sale,year:0
+#: field:total.unpaid,year:0
+#: field:value.stock,year:0
+#: field:value.stock.incoming,year:0
+#: field:value.stock.inventory,year:0
+#: field:value.stock.outgoing,year:0
+msgid "Year"
+msgstr "Année"
+
+#. module: key_performance
+#: view:report.customer.blocked:key_performance.report_customer_blocked_filter
+msgid "designation"
+msgstr "Désignation"
+
+#. module: key_performance
+#: field:receipt.delay,month:0
+#: field:receipt.on.time,month:0
+#: field:reference.inventory,month:0
+#: view:report.taux.unpaid:key_performance.report_taux_unpaid_filter
+msgid "month"
+msgstr "mois"
+
+#. module: key_performance
+#: view:report.rate.echeance.decaissement:key_performance.view_report_rate_echeance_decaissement_kanban
+#: view:report.rate.echeance.encaissement:key_performance.view_report_rate_echeance_encaissement_kanban
+msgid "n ="
+msgstr "n ="
+
+#. module: key_performance
+#: field:invoice.paiement.confirmed,number:0
+msgid "number"
+msgstr "nombre"
+
+#. module: key_performance
+#: view:ca.new.product:key_performance.ca_new_product_form_view
+#: view:ca.partner.traditionnal:key_performance.ca_partner_traditionnal_form_view
+#: view:customer.inactive:key_performance.customer_inactive_form_view
+#: view:discount.moyen:key_performance.discount_moyen_form_view
+#: view:evolution.payment:key_performance.evolution_payment_form_view
+#: view:marge.brute:key_performance.marge_brute_form_view
+#: view:rate.conversion.devis:key_performance.rate_conversion_devis_form_view
+#: view:rate.echeance.decaissement:key_performance.rate_echeance_decaissement_form_view
+#: view:rate.echeance.encaissement:key_performance.rate_echeance_encaissement_form_view
+#: view:salesman.evolution.turnover:key_performance.evolution_turnover_salesman_form_view
+msgid "or"
+msgstr "ou"
+
+#. module: key_performance
+#: view:report.customer.blocked:key_performance.report_customer_blocked_graph
+msgid "report customer blocked"
+msgstr "Taux des clients blouqués"
+
+#. module: key_performance
+#: model:res.groups,name:key_performance.group_report_taux_partner_cotunas
+msgid "report taux partner cotunas"
+msgstr "Taux client COTUNAS"
+
+#. module: key_performance
+#: model:ir.actions.act_window,name:key_performance.action_report_taux_unpaid
+#: model:ir.ui.menu,name:key_performance.report_taux_unpaid_menu
+#: model:res.groups,name:key_performance.group_report_taux_unpaid
+msgid "report taux unpaid"
+msgstr "Taux des impayés"
+
+#. module: key_performance
+#: view:report.taux.unpaid:key_performance.report_taux_unpaid_graph
+msgid "report taux unpaid kpi"
+msgstr "Taux des impayés"
+
+#. module: key_performance
+#: field:report.rate.conversion.devis,state:0
+msgid "state"
+msgstr "Etat"
+
+#. module: key_performance
+#: field:invoice.paiement.confirmed,total_confirmed:0
+msgid "total confirmed "
+msgstr "Total confirmé "
+
+#. module: key_performance
+#: field:report.customer.inactive,total_customer:0
+msgid "total_customer"
+msgstr "Total client"
+
+#. module: key_performance
+#: view:report.taux.unpaid:key_performance.report_taux_unpaid_filter
+msgid "year"
+msgstr "Année"

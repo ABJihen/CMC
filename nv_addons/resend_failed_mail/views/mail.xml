@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data noupdate="1">
+    
+	    	<record id="ir_cron_scheduler_demo_action" model="ir.cron">
+	            <field name="name">Send Failed Emails</field>
+	            <field name="user_id" ref="base.user_root"/>
+	            <field name="interval_number">2</field>
+	            <field name="interval_type">hours</field>
+	            <field name="numbercall">-1</field>
+	            <field eval="False" name="doall"/>
+	            <field eval="'mail.mail'" name="model"/>
+	            <field eval="'send_failed_mail'" name="function"/>
+        	</record>            
+    </data>
+</openerp>
